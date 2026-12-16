@@ -7001,7 +7001,12593 @@ window.STUDY_DATA[11] = {
       "id": "dia",
       "name": "Địa lí",
       "hasCalculation": true,
-      "lessons": [],
+      "lessons": [
+        {
+          "id": "bai1",
+          "title": "Bài 1: Sự khác biệt về trình độ phát triển kinh tế - xã hội của các nhóm nước",
+          "summaryHtml": "\n<p><strong>1. Phân loại các nhóm nước:</strong> Căn cứ vào trình độ phát triển kinh tế - xã hội, thế giới chia thành 2 nhóm: <em>nước phát triển</em> và <em>nước đang phát triển</em> dựa trên 3 tiêu chí chính:</p>\n<ul>\n  <li><strong>GNI/người (theo WB):</strong> Chia 4 mức thu nhập: cao, trung bình cao, trung bình thấp và thấp.</li>\n  <li><strong>Cơ cấu ngành kinh tế:</strong> Tỉ trọng 3 khu vực (Nông - lâm - thủy sản; Công nghiệp - xây dựng; Dịch vụ) trong GDP.</li>\n  <li><strong>Chỉ số phát triển con người (HDI):</strong> Rất cao (&ge; 0,800), cao (0,700 – &lt; 0,800), trung bình (0,550 – &lt; 0,700), thấp (&lt; 0,550).</li>\n</ul>\n<p><strong>2. Sự khác biệt giữa hai nhóm nước:</strong></p>\n<ul>\n  <li><strong>Kinh tế:</strong> Nước phát triển có quy mô GDP lớn, tốc độ tăng trưởng ổn định, dịch vụ chiếm tỉ trọng rất cao (&gt;70%), đi đầu trong cách mạng công nghiệp và kinh tế tri thức. Nước đang phát triển có GDP bình quân thấp hơn nhưng tốc độ tăng trưởng kinh tế thường cao, đang chuyển dịch cơ cấu theo hướng công nghiệp hóa - hiện đại hóa.</li>\n  <li><strong>Xã hội:</strong> Nước phát triển có gia tăng dân số tự nhiên thấp, cơ cấu dân số già, tỉ lệ dân thành thị cao, tuổi thọ trung bình và số năm đi học cao. Nước đang phát triển có dân số đông, cơ cấu dân số trẻ (nhiều nước đang già hóa), quá trình đô thị hóa diễn ra nhanh nhưng còn tự phát, chất lượng cuộc sống đang được cải thiện.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b1_h_mc1",
+                  "question": "Chỉ số nào sau đây KHÔNG thuộc 3 tiêu chí chính để phân loại các nhóm nước phát triển và đang phát triển?",
+                  "options": [
+                    "Tổng thu nhập quốc gia bình quân đầu người (GNI/người)",
+                    "Cơ cấu ngành kinh tế",
+                    "Chỉ số phát triển con người (HDI)",
+                    "Mật độ dân số trung bình"
+                  ],
+                  "correct": 3,
+                  "explanation": "Phân loại nhóm nước dựa vào GNI/người, cơ cấu ngành kinh tế và HDI, không dựa vào mật độ dân số."
+                },
+                {
+                  "id": "d11_b1_h_mc2",
+                  "question": "Theo phân loại của Ngân hàng Thế giới (WB), GNI/người được chia thành bao nhiêu nhóm mức thu nhập?",
+                  "options": [
+                    "2 nhóm",
+                    "3 nhóm",
+                    "4 nhóm",
+                    "5 nhóm"
+                  ],
+                  "correct": 2,
+                  "explanation": "WB chia GNI/người thành 4 mức: thu nhập cao, trung bình cao, trung bình thấp và thấp."
+                },
+                {
+                  "id": "d11_b1_h_mc3",
+                  "question": "Ngưỡng chỉ số phát triển con người (HDI) được xếp vào mức rất cao là:",
+                  "options": [
+                    "Từ 0,800 trở lên",
+                    "Từ 0,700 đến dưới 0,800",
+                    "Từ 0,550 đến dưới 0,700",
+                    "Dưới 0,550"
+                  ],
+                  "correct": 0,
+                  "explanation": "HDI từ 0,800 trở lên thuộc nhóm rất cao."
+                },
+                {
+                  "id": "d11_b1_h_mc4",
+                  "question": "Trong cơ cấu GDP của các nước phát triển, ngành nào đóng góp tỉ trọng lớn nhất?",
+                  "options": [
+                    "Nông - lâm - thủy sản",
+                    "Công nghiệp khai khoáng",
+                    "Dịch vụ",
+                    "Xây dựng cơ bản"
+                  ],
+                  "correct": 2,
+                  "explanation": "Ở các nước phát triển, ngành dịch vụ chiếm tỉ trọng lớn nhất (thường trên 70% GDP)."
+                },
+                {
+                  "id": "d11_b1_h_mc5",
+                  "question": "Đặc điểm nổi bật về tốc độ tăng trưởng GDP của nhiều nước đang phát triển hiện nay là:",
+                  "options": [
+                    "Luôn âm qua các năm",
+                    "Tốc độ tăng trưởng khá cao",
+                    "Hoàn toàn trì trệ, không đổi",
+                    "Thấp hơn nhiều so với các nước phát triển"
+                  ],
+                  "correct": 1,
+                  "explanation": "Nhiều nước đang phát triển có tốc độ tăng trưởng GDP khá cao nhờ đẩy mạnh công nghiệp hóa và thu hút đầu tư."
+                },
+                {
+                  "id": "d11_b1_h_mc6",
+                  "question": "Nhóm nước phát triển thường có đặc điểm dân số nào sau đây?",
+                  "options": [
+                    "Tỉ lệ gia tăng dân số tự nhiên rất cao",
+                    "Cơ cấu dân số trẻ",
+                    "Cơ cấu dân số già",
+                    "Tuổi thọ trung bình thấp"
+                  ],
+                  "correct": 2,
+                  "explanation": "Các nước phát triển có tỉ lệ sinh thấp, tuổi thọ cao nên cơ cấu dân số già."
+                },
+                {
+                  "id": "d11_b1_h_mc7",
+                  "question": "Quá trình đô thị hóa ở các nước phát triển có đặc điểm nào sau đây?",
+                  "options": [
+                    "Diễn ra muộn với tốc độ rất chậm",
+                    "Diễn ra sớm, tỉ lệ dân thành thị cao",
+                    "Chủ yếu là đô thị hóa tự phát",
+                    "Tỉ lệ dân thành thị dưới 30%"
+                  ],
+                  "correct": 1,
+                  "explanation": "Các nước phát triển tiến hành công nghiệp hóa sớm nên đô thị hóa diễn ra sớm và tỉ lệ dân thành thị cao."
+                },
+                {
+                  "id": "d11_b1_h_mc8",
+                  "question": "Chỉ số HDI không phản ánh trực tiếp khía cạnh nào sau đây?",
+                  "options": [
+                    "Sức khỏe (tuổi thọ trung bình)",
+                    "Tri thức (số năm đi học)",
+                    "Thu nhập (GNI/người)",
+                    "Tổng trữ lượng khoáng sản"
+                  ],
+                  "correct": 3,
+                  "explanation": "HDI đo lường 3 khía cạnh: sức khỏe, tri thức và mức sống (thu nhập)."
+                },
+                {
+                  "id": "d11_b1_h_mc9",
+                  "question": "Xu hướng chuyển dịch cơ cấu ngành kinh tế phổ biến ở các nước đang phát triển hiện nay là:",
+                  "options": [
+                    "Tăng tỉ trọng nông nghiệp, giảm dịch vụ",
+                    "Giảm tỉ trọng nông nghiệp, tăng công nghiệp và dịch vụ",
+                    "Chỉ tập trung khai thác tài nguyên thô",
+                    "Xóa bỏ hoàn toàn ngành công nghiệp"
+                  ],
+                  "correct": 1,
+                  "explanation": "Các nước đang phát triển đang đẩy mạnh công nghiệp hóa - hiện đại hóa nên giảm tỉ trọng nông nghiệp, tăng công nghiệp - xây dựng và dịch vụ."
+                },
+                {
+                  "id": "d11_b1_h_mc10",
+                  "question": "Điểm khác biệt rõ nét về giáo dục và y tế giữa nhóm nước phát triển so với nhóm nước đang phát triển là:",
+                  "options": [
+                    "Số năm đi học trung bình và tuổi thọ cao hơn",
+                    "Tỉ lệ biết chữ thấp hơn",
+                    "Chi phí đầu tư cho y tế bằng 0",
+                    "Tỉ lệ tử vong trẻ sơ sinh cao hơn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nước phát triển có hệ thống giáo dục, y tế hiện đại nên tuổi thọ trung bình và số năm đi học cao hơn."
+                },
+                {
+                  "id": "d11_b1_h_mc11",
+                  "question": "Quốc gia nào sau đây thuộc nhóm nước phát triển?",
+                  "options": [
+                    "Hoa Kỳ",
+                    "In-đô-nê-xi-a",
+                    "Bra-xin",
+                    "Ấn Độ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hoa Kỳ thuộc nhóm nước phát triển; các nước còn lại thuộc nhóm nước đang phát triển."
+                },
+                {
+                  "id": "d11_b1_h_mc12",
+                  "question": "Vì sao nhiều nước đang phát triển gặp khó khăn trong việc nâng cao chất lượng cuộc sống người dân?",
+                  "options": [
+                    "Dân số quá ít, thiếu lao động",
+                    "Quy mô kinh tế còn nhỏ, tốc độ tăng dân số từng cao và phân hóa giàu nghèo",
+                    "Không có tài nguyên thiên nhiên",
+                    "Đã hoàn thành công nghiệp hóa từ thế kỉ XVIII"
+                  ],
+                  "correct": 1,
+                  "explanation": "Quy mô kinh tế chưa lớn, dân số đông, bất bình đẳng và hạ tầng hạn chế là thách thức lớn với nước đang phát triển."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b1_h_tf1",
+                  "context": "Cho thông tin về tiêu chí phân loại nhóm nước trên thế giới:",
+                  "statements": [
+                    {
+                      "text": "GNI/người là tổng thu nhập quốc gia chia cho tổng số dân.",
+                      "answer": true,
+                      "explanation": "Đúng theo định nghĩa GNI/người."
+                    },
+                    {
+                      "text": "HDI từ 0,700 đến dưới 0,800 được xếp vào mức trung bình.",
+                      "answer": false,
+                      "explanation": "Từ 0,700 đến dưới 0,800 là mức cao; mức trung bình là 0,550 đến dưới 0,700."
+                    },
+                    {
+                      "text": "Cơ cấu ngành kinh tế gồm 3 khu vực: nông-lâm-thủy sản, công nghiệp-xây dựng và dịch vụ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tất cả các nước có diện tích lớn đều là nước phát triển.",
+                      "answer": false,
+                      "explanation": "Phân loại dựa trên trình độ phát triển kinh tế - xã hội, không dựa vào diện tích."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b1_h_tf2",
+                  "context": "Xét đặc điểm kinh tế của nhóm nước phát triển:",
+                  "statements": [
+                    {
+                      "text": "Ngành dịch vụ đóng góp tỉ trọng lớn nhất trong GDP.",
+                      "answer": true,
+                      "explanation": "Đúng, thường trên 70% GDP."
+                    },
+                    {
+                      "text": "Tỉ trọng ngành nông - lâm - thủy sản rất cao, thường trên 40% GDP.",
+                      "answer": false,
+                      "explanation": "Ở nước phát triển, nông nghiệp chỉ chiếm khoảng 1–3% GDP."
+                    },
+                    {
+                      "text": "Đi đầu trong nghiên cứu khoa học - công nghệ và kinh tế tri thức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Quy mô GDP thường nhỏ và không ổn định.",
+                      "answer": false,
+                      "explanation": "Nước phát triển có quy mô GDP lớn và tương đối ổn định."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b1_h_tf3",
+                  "context": "Xét đặc điểm dân cư và xã hội của các nhóm nước:",
+                  "statements": [
+                    {
+                      "text": "Các nước phát triển thường phải đối mặt với tình trạng già hóa dân số.",
+                      "answer": true,
+                      "explanation": "Đúng, do tỉ suất sinh thấp và tuổi thọ cao."
+                    },
+                    {
+                      "text": "Các nước đang phát triển có tỉ lệ dân thành thị hiện nay đang tăng nhanh.",
+                      "answer": true,
+                      "explanation": "Đúng, quá trình đô thị hóa diễn ra mạnh mẽ."
+                    },
+                    {
+                      "text": "Tuổi thọ trung bình ở các nước đang phát triển luôn cao hơn các nước phát triển.",
+                      "answer": false,
+                      "explanation": "Tuổi thọ trung bình ở nước phát triển cao hơn."
+                    },
+                    {
+                      "text": "Đô thị hóa tự phát ở một số nước đang phát triển gây sức ép lên hạ tầng và môi trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b1_h_tf4",
+                  "context": "Về sự phát triển kinh tế ở nhóm nước đang phát triển:",
+                  "statements": [
+                    {
+                      "text": "Nhiều nước đang có tốc độ tăng trưởng GDP cao hơn mức trung bình thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cơ cấu kinh tế chuyển dịch theo hướng giảm tỉ trọng nông nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng, theo hướng công nghiệp hóa - hiện đại hóa."
+                    },
+                    {
+                      "text": "Các nước đang phát triển hoàn toàn không tham gia vào chuỗi giá trị toàn cầu.",
+                      "answer": false,
+                      "explanation": "Họ tham gia ngày càng sâu vào chuỗi sản xuất và cung ứng toàn cầu."
+                    },
+                    {
+                      "text": "Một số nước đang phát triển đã đạt mức thu nhập trung bình cao hoặc trở thành nước công nghiệp mới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b1_h_s1",
+                  "question": "Năm 2020, một quốc gia có tổng thu nhập quốc gia (GNI) là 27 000 tỉ USD và dân số là 330 triệu người. Tính GNI/người của quốc gia đó theo đơn vị USD/người (làm tròn đến hàng đơn vị).",
+                  "answer": "81818",
+                  "explanation": "GNI/người = (27 000 × 10^9) / (330 × 10^6) = 27 000 000 / 330 ≈ 81818 USD/người."
+                },
+                {
+                  "id": "d11_b1_h_s2",
+                  "question": "Một nước có GDP là 500 tỉ USD, trong đó khu vực dịch vụ đóng góp 360 tỉ USD. Tính tỉ trọng (%) khu vực dịch vụ trong GDP của nước đó (viết số nguyên).",
+                  "answer": "72",
+                  "explanation": "Tỉ trọng = (360 / 500) × 100% = 72%."
+                },
+                {
+                  "id": "d11_b1_h_s3",
+                  "question": "Năm 2021, nước A có GNI/người là 45 000 USD, nước B có GNI/người là 3 600 USD. GNI/người của nước A gấp bao nhiêu lần nước B (viết kết quả dùng dấu phẩy nếu thập phân, ví dụ 12,5)?",
+                  "answer": "12,5",
+                  "explanation": "45 000 / 3 600 = 12,5 lần."
+                },
+                {
+                  "id": "d11_b1_h_s4",
+                  "question": "Một quốc gia có tỉ suất sinh thô là 18‰ và tỉ suất tử thô là 6‰. Tính tỉ suất gia tăng dân số tự nhiên (%) của quốc gia đó (viết kết quả dùng dấu phẩy, ví dụ 1,2).",
+                  "answer": "1,2",
+                  "explanation": "Tỉ suất gia tăng tự nhiên = (18 - 6)‰ = 12‰ = 1,2%."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b1_n_mc1",
+                  "question": "Chỉ số phát triển con người (HDI) do tổ chức nào xây dựng và công bố hằng năm?",
+                  "options": [
+                    "Ngân hàng Thế giới (WB)",
+                    "Chương trình Phát triển Liên hợp quốc (UNDP)",
+                    "Tổ chức Thương mại Thế giới (WTO)",
+                    "Quỹ Tiền tệ Quốc tế (IMF)"
+                  ],
+                  "correct": 1,
+                  "explanation": "HDI do UNDP xây dựng và công bố."
+                },
+                {
+                  "id": "d11_b1_n_mc2",
+                  "question": "Theo thang phân loại HDI của Liên hợp quốc, mức HDI từ 0,550 đến dưới 0,700 thuộc nhóm nào?",
+                  "options": [
+                    "Rất cao",
+                    "Cao",
+                    "Trung bình",
+                    "Thấp"
+                  ],
+                  "correct": 2,
+                  "explanation": "Từ 0,550 đến dưới 0,700 là nhóm HDI trung bình."
+                },
+                {
+                  "id": "d11_b1_n_mc3",
+                  "question": "Theo thang phân loại HDI, mức thấp được quy định là:",
+                  "options": [
+                    "Dưới 0,550",
+                    "Dưới 0,650",
+                    "Dưới 0,700",
+                    "Dưới 0,400"
+                  ],
+                  "correct": 0,
+                  "explanation": "HDI dưới 0,550 thuộc nhóm thấp."
+                },
+                {
+                  "id": "d11_b1_n_mc4",
+                  "question": "Nền kinh tế của các nước phát triển hiện nay gắn liền với đặc trưng nào?",
+                  "options": [
+                    "Nông nghiệp tự cung tự cấp",
+                    "Kinh tế tri thức và công nghệ cao",
+                    "Khai thác khoáng sản thô là chủ yếu",
+                    "Gia công lắp ráp sử dụng lao động giá rẻ"
+                  ],
+                  "correct": 1,
+                  "explanation": "Nước phát triển tập trung vào các ngành có hàm lượng khoa học - công nghệ cao và kinh tế tri thức."
+                },
+                {
+                  "id": "d11_b1_n_mc5",
+                  "question": "Nhóm nước nào thường có tỉ trọng khu vực nông - lâm - thủy sản dưới 3% trong GDP?",
+                  "options": [
+                    "Các nước đang phát triển thu nhập thấp",
+                    "Các nước phát triển",
+                    "Các nước kém phát triển nhất",
+                    "Các nước đang trong giai đoạn đầu công nghiệp hóa"
+                  ],
+                  "correct": 1,
+                  "explanation": "Ở các nước phát triển, tỉ trọng nông - lâm - thủy sản rất nhỏ (thường 1–3%)."
+                },
+                {
+                  "id": "d11_b1_n_mc6",
+                  "question": "Hệ quả trực tiếp của cơ cấu dân số già tại các nước phát triển là:",
+                  "options": [
+                    "Dư thừa lao động phổ thông",
+                    "Thiếu hụt lực lượng lao động và tăng chi phí phúc lợi xã hội",
+                    "Tỉ lệ học sinh tiểu học tăng đột biến",
+                    "Giảm nhu cầu chăm sóc y tế"
+                  ],
+                  "correct": 1,
+                  "explanation": "Dân số già gây thiếu lao động bổ sung và gia tăng áp lực lên quỹ hưu trí, y tế."
+                },
+                {
+                  "id": "d11_b1_n_mc7",
+                  "question": "Ở các nước đang phát triển, quá trình công nghiệp hóa - hiện đại hóa thể hiện rõ nhất qua việc:",
+                  "options": [
+                    "Tăng tỉ trọng khu vực công nghiệp - xây dựng và dịch vụ",
+                    "Tăng tỉ trọng lao động nông nghiệp lên 80%",
+                    "Giảm đầu tư vào hạ tầng giao thông",
+                    "Hạn chế giao thương quốc tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "CNH-HĐH làm tỉ trọng công nghiệp - xây dựng và dịch vụ tăng lên, nông nghiệp giảm xuống."
+                },
+                {
+                  "id": "d11_b1_n_mc8",
+                  "question": "Quốc gia nào sau đây được xếp vào nhóm nước phát triển ở khu vực châu Á - Thái Bình Dương?",
+                  "options": [
+                    "Nhật Bản và Ô-xtrây-li-a",
+                    "Thái Lan và Phi-líp-pin",
+                    "Cam-pu-chia và Lào",
+                    "Ấn Độ và Pa-ki-xtan"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhật Bản và Ô-xtrây-li-a là các nước phát triển điển hình ở khu vực châu Á - Thái Bình Dương."
+                },
+                {
+                  "id": "d11_b1_n_mc9",
+                  "question": "Trong các nước đang phát triển, nhóm nước có nền kinh tế tăng trưởng nhanh và cơ cấu công nghiệp phát triển mạnh được gọi là:",
+                  "options": [
+                    "Các nước công nghiệp mới (NICs)",
+                    "Các nước hậu công nghiệp",
+                    "Các nước kém phát triển",
+                    "Các nước nông nghiệp thuần túy"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các nước công nghiệp mới (NICs) như Hàn Quốc (trước đây), Bra-xin... tăng trưởng nhanh nhờ công nghiệp hóa."
+                },
+                {
+                  "id": "d11_b1_n_mc10",
+                  "question": "Tiêu chí nào của WB phản ánh trực tiếp mức thu nhập bình quân của công dân một nước (kể cả thu nhập từ nước ngoài)?",
+                  "options": [
+                    "GDP",
+                    "GNI/người",
+                    "HDI",
+                    "CPI"
+                  ],
+                  "correct": 1,
+                  "explanation": "GNI/người phản ánh tổng thu nhập quốc gia bình quân đầu người."
+                },
+                {
+                  "id": "d11_b1_n_mc11",
+                  "question": "Tại sao tỉ lệ dân thành thị ở các nước phát triển lại cao (thường trên 75–80%)?",
+                  "options": [
+                    "Do công nghiệp hóa và dịch vụ phát triển từ rất sớm",
+                    "Do không có đất nông nghiệp",
+                    "Do người dân không được phép sống ở nông thôn",
+                    "Do tỉ lệ sinh ở đô thị cực kì cao"
+                  ],
+                  "correct": 0,
+                  "explanation": "Công nghiệp và dịch vụ phát triển sớm đã thu hút dân cư tập trung về đô thị."
+                },
+                {
+                  "id": "d11_b1_n_mc12",
+                  "question": "Khó khăn phổ biến về xã hội tại nhiều nước đang phát triển là:",
+                  "options": [
+                    "Thiếu nguồn lao động trẻ",
+                    "Tỉ lệ nghèo đói, thất nghiệp và chênh lệch giàu nghèo còn cao",
+                    "Dân số giảm sút nghiêm trọng",
+                    "Quá thừa vốn đầu tư cho giáo dục"
+                  ],
+                  "correct": 1,
+                  "explanation": "Nhiều nước đang phát triển còn đối mặt với nghèo đói, chênh lệch giàu nghèo và chất lượng y tế - giáo dục chưa đồng đều."
+                },
+                {
+                  "id": "d11_b1_n_mc13",
+                  "question": "Đặc điểm nào KHÔNG đúng với nhóm nước đang phát triển?",
+                  "options": [
+                    "Phần lớn có lịch sử từng là thuộc địa hoặc phụ thuộc",
+                    "Quy mô GDP bình quân đầu người còn thấp so với nhóm nước phát triển",
+                    "Tất cả đều có tỉ lệ dân thành thị trên 90%",
+                    "Đa số đang đẩy mạnh chuyển dịch cơ cấu kinh tế"
+                  ],
+                  "correct": 2,
+                  "explanation": "Tỉ lệ dân thành thị ở nhiều nước đang phát triển còn chưa cao (trừ một số nước Mỹ La tinh), không phải tất cả đều trên 90%."
+                },
+                {
+                  "id": "d11_b1_n_mc14",
+                  "question": "Chỉ số thành phần nào trong HDI phản ánh trình độ giáo dục của một quốc gia?",
+                  "options": [
+                    "Số năm đi học trung bình và số năm đi học kì vọng",
+                    "Tỉ lệ người có điện thoại thông minh",
+                    "Số lượng trường đại học tư thục",
+                    "Tỉ lệ dân số biết tiếng Anh"
+                  ],
+                  "correct": 0,
+                  "explanation": "HDI đo khía cạnh tri thức bằng số năm đi học trung bình (của người lớn) và số năm đi học kì vọng."
+                },
+                {
+                  "id": "d11_b1_n_mc15",
+                  "question": "Khi so sánh năng suất lao động giữa hai nhóm nước, nhận định nào đúng?",
+                  "options": [
+                    "Nước phát triển có năng suất lao động cao hơn nhờ công nghệ hiện đại và lao động trình độ cao",
+                    "Nước đang phát triển luôn có năng suất cao hơn nhờ dân số đông",
+                    "Hai nhóm nước có năng suất lao động bằng nhau",
+                    "Nước phát triển có năng suất thấp hơn do dân số già"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ứng dụng công nghệ tiên tiến và chất lượng nhân lực cao giúp nước phát triển đạt năng suất lao động vượt trội."
+                },
+                {
+                  "id": "d11_b1_n_mc16",
+                  "question": "Trong giai đoạn hiện nay, nhiều nước đang phát triển đang chú trọng đầu tư vào lĩnh vực nào để rút ngắn khoảng cách với nước phát triển?",
+                  "options": [
+                    "Giáo dục, đào tạo nhân lực và hạ tầng số",
+                    "Chỉ mở rộng diện tích khai thác gỗ rừng tự nhiên",
+                    "Đóng cửa thị trường nội địa",
+                    "Giảm quy mô các khu công nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đầu tư giáo dục, khoa học công nghệ và hạ tầng giúp nâng cao năng lực cạnh tranh."
+                },
+                {
+                  "id": "d11_b1_n_mc17",
+                  "question": "Nước có chỉ số HDI ở mức rất cao thường đi kèm với đặc điểm nào?",
+                  "options": [
+                    "Tuổi thọ trung bình cao, thu nhập cao và giáo dục phát triển",
+                    "Tỉ lệ mù chữ trên 50%",
+                    "Tỉ lệ tử vong mẹ rất cao",
+                    "GNI/người luôn dưới 1 000 USD"
+                  ],
+                  "correct": 0,
+                  "explanation": "HDI rất cao đồng nghĩa cả 3 trụ cột sức khỏe, tri thức và mức sống đều ở mức cao."
+                },
+                {
+                  "id": "d11_b1_n_mc18",
+                  "question": "Tỉ trọng ngành công nghiệp - xây dựng ở các nước phát triển hiện nay có xu hướng:",
+                  "options": [
+                    "Giảm dần tỉ trọng tương đối khi dịch vụ tri thức tăng mạnh",
+                    "Tăng lên chiếm 90% GDP",
+                    "Không có sự thay đổi nào trong 100 năm qua",
+                    "Hoàn toàn biến mất khỏi nền kinh tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ở các nước phát triển, dịch vụ phát triển cực mạnh khiến tỉ trọng công nghiệp - xây dựng ổn định hoặc giảm nhẹ, dù giá trị tuyệt đối vẫn rất lớn."
+                },
+                {
+                  "id": "d11_b1_n_mc19",
+                  "question": "Vấn đề môi trường nổi bật mà các nước đang phát triển dễ gặp phải khi tăng tốc công nghiệp hóa là:",
+                  "options": [
+                    "Ô nhiễm không khí, nguồn nước và suy giảm tài nguyên do công nghệ chưa đồng bộ",
+                    "Thiếu hoàn toàn các nhà máy sản xuất",
+                    "Nhiệt độ Trái Đất giảm xuống dưới 0°C",
+                    "Không phát sinh chất thải công nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Công nghiệp hóa nhanh với công nghệ còn hạn chế dễ gây áp lực ô nhiễm môi trường."
+                },
+                {
+                  "id": "d11_b1_n_mc20",
+                  "question": "Yếu tố nào giúp một số nước đang phát triển thu hút mạnh vốn đầu tư trực tiếp nước ngoài (FDI)?",
+                  "options": [
+                    "Nguồn lao động dồi dào, chi phí hợp lí và thị trường tiêu thụ rộng lớn",
+                    "Thuế suất cao nhất thế giới",
+                    "Hạ tầng hoàn toàn lạc hậu",
+                    "Tỉ lệ gia tăng dân số âm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lao động trẻ, chi phí cạnh tranh và thị trường tiềm năng là lợi thế thu hút FDI."
+                },
+                {
+                  "id": "d11_b1_n_mc21",
+                  "question": "Sự chênh lệch về trình độ phát triển giữa hai nhóm nước thể hiện rõ nhất ở:",
+                  "options": [
+                    "Quy mô GDP/người, trình độ công nghệ và chất lượng cuộc sống",
+                    "Màu da và ngôn ngữ",
+                    "Vị trí bán cầu Đông hay Tây",
+                    "Số lượng múi giờ trên lãnh thổ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chênh lệch phát triển thể hiện ở thu nhập, cơ cấu kinh tế, công nghệ và HDI."
+                },
+                {
+                  "id": "d11_b1_n_mc22",
+                  "question": "Để giải quyết tình trạng thiếu lao động do già hóa dân số, các nước phát triển thường áp dụng giải pháp nào?",
+                  "options": [
+                    "Tự động hóa sản xuất, nâng tuổi nghỉ hưu và thu hút lao động nhập cư có tay nghề",
+                    "Cấm ứng dụng rô-bốt trong nhà máy",
+                    "Giảm tuổi nghỉ hưu xuống 45 tuổi",
+                    "Ngừng chăm sóc y tế cho người cao tuổi"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tự động hóa và nhập cư lao động chất lượng cao là giải pháp phổ biến ở các nước phát triển."
+                },
+                {
+                  "id": "d11_b1_n_mc23",
+                  "question": "Đâu là điểm giống nhau trong mục tiêu phát triển của cả nước phát triển và nước đang phát triển hiện nay?",
+                  "options": [
+                    "Hướng tới tăng trưởng xanh và phát triển bền vững",
+                    "Tăng tỉ trọng nông nghiệp tự cấp tự túc",
+                    "Hạn chế thương mại quốc tế",
+                    "Tăng nhanh tỉ lệ sinh tự nhiên lên 4%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phát triển bền vững và tăng trưởng xanh là mục tiêu chung toàn cầu."
+                },
+                {
+                  "id": "d11_b1_n_mc24",
+                  "question": "Nếu một quốc gia có GNI/người cao nhưng phân hóa giàu nghèo quá lớn, điều gì có thể xảy ra với chỉ số xã hội?",
+                  "options": [
+                    "Chất lượng cuộc sống của bộ phận dân nghèo vẫn thấp, dễ phát sinh bất ổn xã hội",
+                    "Mọi người dân đều có thu nhập bằng nhau",
+                    "Không còn nhu cầu về an sinh xã hội",
+                    "HDI tự động đạt mức 1,000"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thu nhập bình quân cao không đồng nghĩa mọi người dân đều hưởng lợi đồng đều nếu bất bình đẳng lớn."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b1_n_tf1",
+                  "context": "Phân tích 3 chỉ tiêu phân loại nhóm nước:",
+                  "statements": [
+                    {
+                      "text": "GNI/người phản ánh mức thu nhập bình quân của người dân một quốc gia.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "WB chia các nước thành 4 nhóm theo GNI/người: cao, trung bình cao, trung bình thấp, thấp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cơ cấu GDP của nước phát triển có tỉ trọng nông - lâm - thủy sản cao nhất.",
+                      "answer": false,
+                      "explanation": "Dịch vụ cao nhất, nông - lâm - thủy sản rất thấp."
+                    },
+                    {
+                      "text": "HDI có giá trị tối đa bằng 1.",
+                      "answer": true,
+                      "explanation": "Thang đo HDI nằm trong khoảng từ 0 đến 1."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b1_n_tf2",
+                  "context": "So sánh cơ cấu kinh tế hai nhóm nước:",
+                  "statements": [
+                    {
+                      "text": "Nước phát triển tập trung vào các ngành dịch vụ cao cấp như tài chính, ngân hàng, công nghệ thông tin.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nước đang phát triển có xu hướng chuyển dịch từ nông nghiệp sang công nghiệp và dịch vụ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nông nghiệp ở nước phát triển sử dụng chủ yếu lao động thủ công, năng suất thấp.",
+                      "answer": false,
+                      "explanation": "Nông nghiệp nước phát triển cơ giới hóa, công nghệ cao, năng suất rất cao."
+                    },
+                    {
+                      "text": "Hàm lượng khoa học - công nghệ trong sản phẩm của nước phát triển cao hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b1_n_tf3",
+                  "context": "Về dân số và đô thị hóa:",
+                  "statements": [
+                    {
+                      "text": "Dân số già khiến nhiều nước phát triển phải tăng chi phí an sinh xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tốc độ đô thị hóa hiện nay ở các nước đang phát triển diễn ra nhanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tất cả các nước đang phát triển đều đã hoàn thành quá trình già hóa dân số.",
+                      "answer": false,
+                      "explanation": "Phần lớn vẫn có cơ cấu dân số trẻ hoặc đang bước vào giai đoạn già hóa."
+                    },
+                    {
+                      "text": "Trình độ đô thị hóa của nhóm nước phát triển gắn với cơ sở hạ tầng đồng bộ, hiện đại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b1_n_tf4",
+                  "context": "Về chất lượng cuộc sống và giáo dục:",
+                  "statements": [
+                    {
+                      "text": "HDI từ 0,800 trở lên là mức rất cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Số năm đi học trung bình ở nước phát triển thường cao hơn nước đang phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ tử vong trẻ sơ sinh ở nước phát triển cao hơn nước đang phát triển.",
+                      "answer": false,
+                      "explanation": "Y tế tốt giúp tỉ lệ tử vong trẻ sơ sinh ở nước phát triển rất thấp."
+                    },
+                    {
+                      "text": "Tuổi thọ trung bình là một trong các yếu tố tính toán chỉ số HDI.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b1_n_tf5",
+                  "context": "Xét ví dụ về sự chuyển dịch ở nhóm nước đang phát triển:",
+                  "statements": [
+                    {
+                      "text": "Một số nước đang phát triển có tốc độ tăng trưởng GDP cao hơn các nước phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thu hút FDI giúp các nước đang phát triển tiếp cận công nghệ và tạo việc làm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các nước đang phát triển không cần phát triển ngành dịch vụ.",
+                      "answer": false,
+                      "explanation": "Dịch vụ ngày càng đóng vai trò quan trọng trong tăng trưởng GDP."
+                    },
+                    {
+                      "text": "Chênh lệch phát triển giữa các vùng trong một nước đang phát triển vẫn còn tồn tại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b1_n_tf6",
+                  "context": "Về tác động của khoa học - công nghệ:",
+                  "statements": [
+                    {
+                      "text": "Nước phát triển nắm giữ phần lớn bằng sáng chế và công nghệ lõi.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Kinh tế tri thức đóng vai trò chủ đạo ở nhiều nước phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nước đang phát triển không thể ứng dụng công nghệ số vào sản xuất.",
+                      "answer": false,
+                      "explanation": "Nhiều nước đang phát triển ứng dụng mạnh mẽ chuyển đổi số."
+                    },
+                    {
+                      "text": "Đầu tư cho R&D (nghiên cứu và phát triển) ở nước phát triển thường chiếm tỉ lệ cao trong GDP.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b1_n_tf7",
+                  "context": "Về phân loại mức HDI:",
+                  "statements": [
+                    {
+                      "text": "HDI = 0,850 thuộc nhóm rất cao.",
+                      "answer": true,
+                      "explanation": "Vì >= 0,800."
+                    },
+                    {
+                      "text": "HDI = 0,720 thuộc nhóm cao.",
+                      "answer": true,
+                      "explanation": "Vì nằm trong khoảng 0,700 đến < 0,800."
+                    },
+                    {
+                      "text": "HDI = 0,600 thuộc nhóm thấp.",
+                      "answer": false,
+                      "explanation": "0,600 thuộc nhóm trung bình (0,550 đến < 0,700)."
+                    },
+                    {
+                      "text": "HDI = 0,510 thuộc nhóm thấp.",
+                      "answer": true,
+                      "explanation": "Vì < 0,550."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b1_n_tf8",
+                  "context": "Tổng kết bài 1:",
+                  "statements": [
+                    {
+                      "text": "Sự phân chia hai nhóm nước chỉ mang tính tương đối và có sự thay đổi theo thời gian.",
+                      "answer": true,
+                      "explanation": "Đúng, nhiều nước vươn lên nhóm thu nhập cao."
+                    },
+                    {
+                      "text": "Mỗi nhóm nước đều có những cơ hội và thách thức riêng về kinh tế - xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "GNI/người là chỉ số duy nhất để đánh giá sự phát triển toàn diện của con người.",
+                      "answer": false,
+                      "explanation": "Cần kết hợp thêm HDI và cơ cấu kinh tế."
+                    },
+                    {
+                      "text": "Hợp tác quốc tế giúp thu hẹp khoảng cách phát triển giữa các nhóm nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b1_n_s1",
+                  "question": "Nước X có tổng GDP là 1 200 tỉ USD, trong đó nông-lâm-thủy sản là 24 tỉ USD, công nghiệp-xây dựng là 300 tỉ USD, còn lại là dịch vụ. Tính tỉ trọng (%) của ngành dịch vụ trong GDP (viết số nguyên).",
+                  "answer": "73",
+                  "explanation": "Dịch vụ = 1200 - 24 - 300 = 876 tỉ USD. Tỉ trọng = (876 / 1200) × 100% = 73%."
+                },
+                {
+                  "id": "d11_b1_n_s2",
+                  "question": "Năm 2020, một nước có GDP là 2 400 tỉ USD và số dân là 80 triệu người. Tính GDP bình quân đầu người của nước đó theo đơn vị USD/người.",
+                  "answer": "30000",
+                  "explanation": "GDP/người = (2400 × 10^9) / (80 × 10^6) = 30 000 USD/người."
+                },
+                {
+                  "id": "d11_b1_n_s3",
+                  "question": "Nước A có số dân là 100 triệu người, tỉ lệ dân thành thị là 78%. Tính số dân thành thị của nước A (đơn vị: triệu người, viết số nguyên).",
+                  "answer": "78",
+                  "explanation": "Số dân thành thị = 100 × 78% = 78 triệu người."
+                },
+                {
+                  "id": "d11_b1_n_s4",
+                  "question": "Năm 2015, GDP của nước M là 200 tỉ USD; đến năm 2020 đạt 270 tỉ USD. Tính tốc độ tăng trưởng GDP năm 2020 so với năm 2015 (%) nếu lấy năm 2015 = 100% (viết số nguyên).",
+                  "answer": "135",
+                  "explanation": "Tốc độ tăng trưởng = (270 / 200) × 100% = 135%."
+                },
+                {
+                  "id": "d11_b1_n_s5",
+                  "question": "Một quốc gia có diện tích 500 000 km² và dân số 65 triệu người. Tính mật độ dân số của quốc gia đó (đơn vị: người/km², viết số nguyên).",
+                  "answer": "130",
+                  "explanation": "Mật độ dân số = 65 000 000 / 500 000 = 130 người/km²."
+                },
+                {
+                  "id": "d11_b1_n_s6",
+                  "question": "Trong cơ cấu GDP của nước Y, nông nghiệp chiếm 2%, công nghiệp-xây dựng chiếm 26%, còn lại là dịch vụ. Tỉ trọng dịch vụ cao hơn nông nghiệp bao nhiêu phần trăm (% viết số nguyên)?",
+                  "answer": "70",
+                  "explanation": "Dịch vụ = 100 - 2 - 26 = 72%. Hiệu = 72 - 2 = 70%."
+                },
+                {
+                  "id": "d11_b1_n_s7",
+                  "question": "Một nước có dân số trong độ tuổi lao động (15–64 tuổi) là 42 triệu người, chiếm 60% tổng số dân. Tính tổng số dân của nước đó (đơn vị: triệu người, viết số nguyên).",
+                  "answer": "70",
+                  "explanation": "Tổng số dân = 42 / 0,6 = 70 triệu người."
+                },
+                {
+                  "id": "d11_b1_n_s8",
+                  "question": "Năm 2020, nước P có giá trị xuất khẩu hàng hóa đạt 310 tỉ USD, nhập khẩu đạt 285 tỉ USD. Tính cán cân xuất nhập khẩu của nước P (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "25",
+                  "explanation": "Cán cân XNK = Xuất khẩu - Nhập khẩu = 310 - 285 = 25 tỉ USD."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai2",
+          "title": "Bài 2: Toàn cầu hóa và khu vực hóa kinh tế",
+          "summaryHtml": "\n<p><strong>1. Toàn cầu hóa kinh tế:</strong> Là quá trình liên kết các quốc gia trên thế giới về nhiều mặt, trong đó kinh tế tác động mạnh mẽ nhất.</p>\n<ul>\n  <li><strong>Biểu hiện:</strong> Tự do dịch chuyển hàng hóa - dịch vụ, vốn, lao động, tri thức; giao dịch thương mại - đầu tư - tài chính tăng nhanh (thương mại điện tử, đầu tư bền vững); hình thành tổ chức kinh tế toàn cầu (WTO, IMF, WB); công ty đa quốc gia chi phối chuỗi giá trị toàn cầu; áp dụng rộng rãi tiêu chuẩn toàn cầu.</li>\n  <li><strong>Hệ quả &amp; Ảnh hưởng:</strong> Tăng cường chuyên môn hóa, hợp tác, dịch chuyển các yếu tố sản xuất, chuyển dịch cơ cấu theo hướng công nghệ - tri thức - phát triển xanh; nhưng làm gia tăng khoảng cách giàu nghèo, phụ thuộc lẫn nhau giữa các nước và phát sinh vấn đề môi trường (khí nhà kính, rác thải nhựa).</li>\n</ul>\n<p><strong>2. Khu vực hóa kinh tế:</strong> Là quá trình liên kết, hợp tác kinh tế giữa các nước trong khu vực dựa trên sự tương đồng địa lí, văn hóa, xã hội hoặc chung mục tiêu, lợi ích.</p>\n<ul>\n  <li><strong>Biểu hiện:</strong> Hình thành nhiều tổ chức liên kết khu vực (EU, ASEAN, APEC, Thị trường chung Nam Mỹ - MERCOSUR...).</li>\n  <li><strong>Hệ quả &amp; Ý nghĩa:</strong> Tạo thị trường sản xuất - tiêu dùng rộng lớn, thúc đẩy thương mại - đầu tư nội khối, nâng cao vị thế khu vực và thúc đẩy toàn cầu hóa; nhưng cũng tạo rào cản thương mại (thuế, tiêu chuẩn) với các nước ngoài khu vực.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b2_h_mc1",
+                  "question": "Biểu hiện nào sau đây thuộc về toàn cầu hóa kinh tế?",
+                  "options": [
+                    "Các công ty đa quốc gia chi phối các chuỗi giá trị toàn cầu",
+                    "Đóng cửa biên giới, ngừng giao thương",
+                    "Chỉ sử dụng tiền tệ nội địa trong mọi giao dịch",
+                    "Xóa bỏ hoàn toàn các tổ chức quốc tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "Công ty đa quốc gia mở rộng mạng lưới sản xuất và chi phối chuỗi giá trị là biểu hiện rõ nét của toàn cầu hóa."
+                },
+                {
+                  "id": "d11_b2_h_mc2",
+                  "question": "Tổ chức nào sau đây là tổ chức kinh tế toàn cầu tiêu biểu?",
+                  "options": [
+                    "WTO, IMF, WB",
+                    "ASEAN, EU",
+                    "APEC, MERCOSUR",
+                    "Chỉ có duy nhất OPEC"
+                  ],
+                  "correct": 0,
+                  "explanation": "WTO, IMF và WB là các tổ chức kinh tế - tài chính toàn cầu tiêu biểu."
+                },
+                {
+                  "id": "d11_b2_h_mc3",
+                  "question": "Hệ quả tiêu cực nổi bật của toàn cầu hóa kinh tế là:",
+                  "options": [
+                    "Gia tăng khoảng cách giàu nghèo giữa các nước và trong từng nước",
+                    "Làm giảm sự trao đổi hàng hóa quốc tế",
+                    "Ngăn cản sự phát triển của thương mại điện tử",
+                    "Triệt tiêu hoàn toàn chuyên môn hóa sản xuất"
+                  ],
+                  "correct": 0,
+                  "explanation": "Toàn cầu hóa làm gia tăng phân hóa trình độ phát triển và khoảng cách giàu nghèo."
+                },
+                {
+                  "id": "d11_b2_h_mc4",
+                  "question": "Khu vực hóa kinh tế hình thành chủ yếu dựa trên cơ sở nào?",
+                  "options": [
+                    "Sự tương đồng về địa lí, văn hóa, xã hội hoặc chung mục tiêu, lợi ích",
+                    "Sự ép buộc quân sự tuyệt đối",
+                    "Chỉ dựa vào chung một ngôn ngữ duy nhất",
+                    "Không có bất kì điểm tương đồng nào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các nước liên kết khu vực dựa trên tương đồng địa lí, văn hóa, xã hội hoặc lợi ích chung."
+                },
+                {
+                  "id": "d11_b2_h_mc5",
+                  "question": "Tổ chức nào sau đây là tổ chức liên kết kinh tế khu vực?",
+                  "options": [
+                    "Liên minh châu Âu (EU)",
+                    "Liên hợp quốc (UN)",
+                    "Tổ chức Thương mại Thế giới (WTO)",
+                    "Ngân hàng Thế giới (WB)"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU là tổ chức liên kết kinh tế khu vực lớn; UN, WTO, WB mang tính toàn cầu."
+                },
+                {
+                  "id": "d11_b2_h_mc6",
+                  "question": "Đối với các nước thành viên, khu vực hóa kinh tế mang lại lợi ích trực tiếp nào?",
+                  "options": [
+                    "Tạo thị trường rộng lớn, thúc đẩy đầu tư và thương mại nội khối",
+                    "Ngăn cản doanh nghiệp tiếp cận vốn đầu tư",
+                    "Làm tăng thuế quan giữa các nước thành viên",
+                    "Cô lập nền kinh tế khỏi thế giới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khu vực hóa giúp mở rộng thị trường, ưu đãi thuế quan và tăng đầu tư nội khối."
+                },
+                {
+                  "id": "d11_b2_h_mc7",
+                  "question": "Hạn chế của khu vực hóa kinh tế đối với các quốc gia nằm ngoài khối là:",
+                  "options": [
+                    "Phải đối mặt với rào cản thương mại như thuế, tiêu chuẩn chất lượng",
+                    "Được miễn hoàn toàn mọi loại thuế khi xuất khẩu vào khối",
+                    "Không chịu bất kì sự cạnh tranh nào",
+                    "Được hưởng mọi ưu đãi như thành viên chính thức"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khu vực hóa thường tạo ra rào cản thuế quan và tiêu chuẩn kĩ thuật đối với nước ngoài khu vực."
+                },
+                {
+                  "id": "d11_b2_h_mc8",
+                  "question": "Tác động tích cực của toàn cầu hóa kinh tế đối với các quốc gia là:",
+                  "options": [
+                    "Khai thác lợi thế cạnh tranh, tăng cường chuyên môn hóa và phân công lao động quốc tế",
+                    "Làm phụ thuộc hoàn toàn và mất chủ quyền",
+                    "Gây cạn kiệt nhanh chóng mọi tài nguyên",
+                    "Làm giảm tốc độ đổi mới công nghệ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Toàn cầu hóa giúp các nước phát huy lợi thế so sánh, cải cách thể chế và thu hút nguồn lực bên ngoài."
+                },
+                {
+                  "id": "d11_b2_h_mc9",
+                  "question": "Vấn đề môi trường nào sau đây gia tăng do quá trình phân phối và tiêu dùng hàng hóa toàn cầu?",
+                  "options": [
+                    "Phát thải khí nhà kính và rác thải, đặc biệt là rác thải nhựa",
+                    "Giảm hoàn toàn lượng khí CO₂",
+                    "Không còn tình trạng ô nhiễm đại dương",
+                    "Diện tích rừng tự nhiên tăng gấp đôi ngay lập tức"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vận chuyển và tiêu dùng hàng hóa toàn cầu làm tăng khí thải nhà kính và rác thải nhựa."
+                },
+                {
+                  "id": "d11_b2_h_mc10",
+                  "question": "Mối quan hệ giữa khu vực hóa kinh tế và toàn cầu hóa kinh tế là:",
+                  "options": [
+                    "Khu vực hóa thúc đẩy toàn cầu hóa phát triển sâu sắc hơn",
+                    "Khu vực hóa hoàn toàn phủ nhận toàn cầu hóa",
+                    "Hai quá trình này không có liên quan gì đến nhau",
+                    "Khu vực hóa làm chấm dứt thương mại quốc tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khu vực hóa là bước đệm thúc đẩy toàn cầu hóa và làm kinh tế thế giới gắn kết hơn."
+                },
+                {
+                  "id": "d11_b2_h_mc11",
+                  "question": "Hình thức thương mại mới phát triển mạnh mẽ trong xu thế toàn cầu hóa hiện nay là:",
+                  "options": [
+                    "Thương mại điện tử",
+                    "Trao đổi hàng lấy hàng thuần túy",
+                    "Cấm vận thương mại",
+                    "Kinh tế tự cấp tự túc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thương mại điện tử và đầu tư phát triển bền vững là các hình thức mới nổi bật."
+                },
+                {
+                  "id": "d11_b2_h_mc12",
+                  "question": "Vì sao bất kì biến động kinh tế lớn nào trên thế giới hiện nay đều dễ ảnh hưởng tới một quốc gia?",
+                  "options": [
+                    "Do toàn cầu hóa làm gia tăng sự phụ thuộc lẫn nhau về kinh tế giữa các nước",
+                    "Do các nước không có biên giới hành chính",
+                    "Do mọi nước dùng chung một chính phủ",
+                    "Do không còn sản xuất trong nước"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mạng lưới thương mại và tài chính liên kết chặt chẽ khiến rủi ro dễ lan truyền xuyên biên giới."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b2_h_tf1",
+                  "context": "Về biểu hiện của toàn cầu hóa kinh tế:",
+                  "statements": [
+                    {
+                      "text": "Hàng hóa, dịch vụ, vốn, lao động và tri thức ngày càng được tự do dịch chuyển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các tiêu chuẩn toàn cầu được áp dụng ngày càng rộng rãi trong sản xuất kinh doanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các công ty đa quốc gia ngày càng thu hẹp phạm vi hoạt động về một quốc gia.",
+                      "answer": false,
+                      "explanation": "Họ mở rộng phạm vi hoạt động và liên kết thành mạng lưới toàn cầu."
+                    },
+                    {
+                      "text": "Các nước kí kết nhiều hiệp định hợp tác song phương và đa phương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b2_h_tf2",
+                  "context": "Về ảnh hưởng của toàn cầu hóa kinh tế:",
+                  "statements": [
+                    {
+                      "text": "Thúc đẩy các nước cải cách kinh tế, hoàn thiện cơ sở hạ tầng và thể chế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Gia tăng nguồn lực bên ngoài như vốn, công nghệ cho phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Loại bỏ hoàn toàn mọi rủi ro khủng hoảng kinh tế.",
+                      "answer": false,
+                      "explanation": "Ngược lại, biến động toàn cầu dễ lan tỏa nhanh hơn do phụ thuộc lẫn nhau."
+                    },
+                    {
+                      "text": "Gây ra nhiều thách thức về môi trường và rác thải nhựa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b2_h_tf3",
+                  "context": "Về khu vực hóa kinh tế:",
+                  "statements": [
+                    {
+                      "text": "ASEAN, EU, APEC, MERCOSUR là các tổ chức liên kết khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khu vực hóa giúp doanh nghiệp thành viên hưởng ưu đãi theo hiệp định thương mại khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khu vực hóa không tạo ra bất kì rào cản nào với các nước ngoài khối.",
+                      "answer": false,
+                      "explanation": "Nó hình thành rào cản thuế và tiêu chuẩn đối với nước ngoài khu vực."
+                    },
+                    {
+                      "text": "Khu vực hóa góp phần nâng cao vị thế và sức cạnh tranh của khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b2_h_tf4",
+                  "context": "So sánh toàn cầu hóa và khu vực hóa kinh tế:",
+                  "statements": [
+                    {
+                      "text": "Cả hai đều thúc đẩy tự do hóa thương mại và đầu tư.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Toàn cầu hóa có phạm vi toàn thế giới, khu vực hóa có phạm vi từng khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khu vực hóa luôn làm sụp đổ các tổ chức kinh tế toàn cầu.",
+                      "answer": false,
+                      "explanation": "Khu vực hóa bổ trợ và thúc đẩy toàn cầu hóa."
+                    },
+                    {
+                      "text": "Cả hai đều đặt ra vấn đề cạnh tranh kinh tế và bảo vệ bản sắc, chủ quyền kinh tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b2_h_s1",
+                  "question": "Tổng kim ngạch xuất nhập khẩu của một quốc gia năm 2015 là 320 tỉ USD, năm 2020 đạt 544 tỉ USD. Tính tỉ lệ tăng (%) tổng kim ngạch xuất nhập khẩu năm 2020 so với 2015 (viết số nguyên).",
+                  "answer": "70",
+                  "explanation": "Mức tăng = 544 - 320 = 224 tỉ USD. Tỉ lệ tăng = (224 / 320) × 100% = 70%."
+                },
+                {
+                  "id": "d11_b2_h_s2",
+                  "question": "Một khối kinh tế khu vực có tổng GDP năm 2020 là 17 100 tỉ USD, chiếm 19% GDP toàn cầu. Tính tổng GDP toàn cầu năm 2020 theo ước tính đó (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "90000",
+                  "explanation": "GDP toàn cầu = 17 100 / 0,19 = 90 000 tỉ USD."
+                },
+                {
+                  "id": "d11_b2_h_s3",
+                  "question": "Tổng vốn đầu tư trực tiếp nước ngoài (FDI) vào nước K là 25 tỉ USD, trong đó lĩnh vực công nghiệp chế biến chế tạo chiếm 64%. Tính giá trị FDI vào công nghiệp chế biến chế tạo (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "16",
+                  "explanation": "25 × 64% = 16 tỉ USD."
+                },
+                {
+                  "id": "d11_b2_h_s4",
+                  "question": "Kim ngạch thương mại nội khối của một khu vực đạt 480 tỉ USD, chiếm 24% tổng kim ngạch thương mại của khu vực đó. Tính tổng kim ngạch thương mại của khu vực (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "2000",
+                  "explanation": "Tổng kim ngạch = 480 / 0,24 = 2 000 tỉ USD."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b2_n_mc1",
+                  "question": "Viết tắt tiếng Anh của Tổ chức Thương mại Thế giới là gì?",
+                  "options": [
+                    "WTO",
+                    "IMF",
+                    "WB",
+                    "APEC"
+                  ],
+                  "correct": 0,
+                  "explanation": "WTO là World Trade Organization."
+                },
+                {
+                  "id": "d11_b2_n_mc2",
+                  "question": "Viết tắt tiếng Anh của Quỹ Tiền tệ Quốc tế là gì?",
+                  "options": [
+                    "IMF",
+                    "WTO",
+                    "WB",
+                    "UN"
+                  ],
+                  "correct": 0,
+                  "explanation": "IMF là International Monetary Fund."
+                },
+                {
+                  "id": "d11_b2_n_mc3",
+                  "question": "Viết tắt tiếng Anh của Ngân hàng Thế giới là gì?",
+                  "options": [
+                    "WB",
+                    "WTO",
+                    "IMF",
+                    "ADB"
+                  ],
+                  "correct": 0,
+                  "explanation": "WB là World Bank."
+                },
+                {
+                  "id": "d11_b2_n_mc4",
+                  "question": "Trong toàn cầu hóa kinh tế, chủ thể nào giữ vai trò chi phối các chuỗi giá trị toàn cầu?",
+                  "options": [
+                    "Các công ty đa quốc gia (TNCs/MNCs)",
+                    "Các hộ nông dân cá thể",
+                    "Các hợp tác xã địa phương",
+                    "Các cửa hàng bán lẻ truyền thống"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các công ty đa quốc gia nắm vốn, công nghệ và mạng lưới toàn cầu nên chi phối chuỗi giá trị."
+                },
+                {
+                  "id": "d11_b2_n_mc5",
+                  "question": "Chuyển dịch cơ cấu kinh tế dưới tác động của toàn cầu hóa hướng tới mục tiêu nào?",
+                  "options": [
+                    "Phát triển công nghiệp chế biến, chế tạo, dịch vụ công nghệ cao và phát triển xanh, bền vững",
+                    "Quay lại sản xuất thủ công",
+                    "Chỉ tập trung vào nông nghiệp quảng canh",
+                    "Giảm hàm lượng tri thức trong sản phẩm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Toàn cầu hóa thúc đẩy các ngành có hàm lượng công nghệ, tri thức cao và tăng trưởng xanh."
+                },
+                {
+                  "id": "d11_b2_n_mc6",
+                  "question": "Tổ chức liên kết khu vực nào sau đây thuộc khu vực Nam Mỹ?",
+                  "options": [
+                    "Thị trường chung Nam Mỹ (MERCOSUR)",
+                    "EU",
+                    "ASEAN",
+                    "APEC"
+                  ],
+                  "correct": 0,
+                  "explanation": "MERCOSUR là Thị trường chung Nam Mỹ."
+                },
+                {
+                  "id": "d11_b2_n_mc7",
+                  "question": "Một trong những lí do thúc đẩy các nước tham gia khu vực hóa kinh tế là:",
+                  "options": [
+                    "Rút ngắn khoảng cách, tăng sức cạnh tranh của khu vực trong tương quan với các khu vực khác",
+                    "Muốn cắt đứt quan hệ ngoại giao với thế giới",
+                    "Để tăng thuế quan nội khối",
+                    "Để giảm quy mô thị trường tiêu thụ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Liên kết khu vực giúp tăng quy mô thị trường và sức cạnh tranh chung."
+                },
+                {
+                  "id": "d11_b2_n_mc8",
+                  "question": "Khi một quốc gia áp dụng tiêu chuẩn toàn cầu (như ISO, tiêu chuẩn xanh) trong sản xuất, lợi ích mang lại là:",
+                  "options": [
+                    "Hàng hóa dễ dàng thâm nhập thị trường quốc tế và nâng cao chất lượng",
+                    "Không thể xuất khẩu sang bất kì nước nào",
+                    "Làm giảm uy tín thương hiệu",
+                    "Chỉ bán được ở thị trường địa phương"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đáp ứng tiêu chuẩn toàn cầu giúp vượt qua hàng rào kĩ thuật và mở rộng xuất khẩu."
+                },
+                {
+                  "id": "d11_b2_n_mc9",
+                  "question": "Tác động của toàn cầu hóa đến phân công lao động quốc tế là:",
+                  "options": [
+                    "Thúc đẩy chuyên môn hóa và hợp tác hóa sản xuất giữa các nước",
+                    "Làm mỗi nước phải tự sản xuất mọi thứ từ đầu đến cuối",
+                    "Xóa bỏ hoàn toàn sự hợp tác giữa các quốc gia",
+                    "Làm lực lượng sản xuất suy thoái"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mỗi quốc gia chuyên môn hóa vào khâu có lợi thế nhất trong chuỗi giá trị toàn cầu."
+                },
+                {
+                  "id": "d11_b2_n_mc10",
+                  "question": "Đâu là thách thức về xã hội do toàn cầu hóa gây ra ở các nước?",
+                  "options": [
+                    "Gia tăng khoảng cách giàu nghèo và nguy cơ xói mòn bản sắc văn hóa dân tộc",
+                    "Thiếu hụt thông tin liên lạc",
+                    "Không thể di chuyển giữa các nước",
+                    "Giảm số lượng việc làm ở mọi ngành dịch vụ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khoảng cách giàu nghèo và áp lực cạnh tranh, văn hóa là thách thức lớn."
+                },
+                {
+                  "id": "d11_b2_n_mc11",
+                  "question": "Trong khu vực hóa kinh tế, việc giảm hoặc xóa bỏ hàng rào thuế quan nội khối có tác dụng:",
+                  "options": [
+                    "Thúc đẩy lưu thông hàng hóa, dịch vụ và đầu tư giữa các nước thành viên",
+                    "Ngăn cản dòng vốn đầu tư trong khu vực",
+                    "Làm giá hàng hóa nội khối tăng vọt",
+                    "Làm giảm kim ngạch thương mại nội khối"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xóa bỏ thuế quan nội khối làm giảm chi phí và kích thích giao thương nội khối."
+                },
+                {
+                  "id": "d11_b2_n_mc12",
+                  "question": "Vì sao đầu tư phát triển bền vững ngày càng phổ biến trong toàn cầu hóa?",
+                  "options": [
+                    "Do yêu cầu cấp bách về bảo vệ môi trường và ứng phó biến đổi khí hậu toàn cầu",
+                    "Do chi phí năng lượng tái tạo đắt gấp 100 lần",
+                    "Do các nước không cần tăng trưởng kinh tế",
+                    "Do không còn tài nguyên khoáng sản nào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xu thế phát triển xanh buộc các dòng vốn hướng vào dự án bền vững."
+                },
+                {
+                  "id": "d11_b2_n_mc13",
+                  "question": "Đặc điểm nào đúng về sự dịch chuyển các yếu tố sản xuất trong toàn cầu hóa?",
+                  "options": [
+                    "Vốn, lao động, công nghệ và tri thức dịch chuyển nhanh giữa các quốc gia",
+                    "Chỉ có hàng hóa thô được phép dịch chuyển",
+                    "Tri thức bị cấm chia sẻ qua biên giới",
+                    "Vốn đầu tư chỉ nằm yên trong một nước"
+                  ],
+                  "correct": 0,
+                  "explanation": "Toàn cầu hóa tạo sự dịch chuyển mạnh của vốn, lao động, công nghệ và tri thức."
+                },
+                {
+                  "id": "d11_b2_n_mc14",
+                  "question": "Tổ chức nào sau đây trải rộng trên nhiều châu lục ven Thái Bình Dương?",
+                  "options": [
+                    "APEC (Diễn đàn Hợp tác Kinh tế châu Á - Thái Bình Dương)",
+                    "EU",
+                    "ASEAN",
+                    "MERCOSUR"
+                  ],
+                  "correct": 0,
+                  "explanation": "APEC kết nối 21 nền kinh tế thành viên ven Thái Bình Dương."
+                },
+                {
+                  "id": "d11_b2_n_mc15",
+                  "question": "Khi tham gia các tổ chức khu vực, một số nước phải đối mặt với vấn đề nào?",
+                  "options": [
+                    "Cân bằng giữa cam kết khu vực với chủ quyền kinh tế quốc gia và cạnh tranh nội khối",
+                    "Mất hoàn toàn lãnh thổ",
+                    "Không được phép xuất khẩu ra ngoài khu vực",
+                    "Phải từ bỏ ngôn ngữ quốc gia"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vấn đề tự chủ kinh tế và cạnh tranh với các nước có cơ cấu sản phẩm tương đồng là thách thức lớn."
+                },
+                {
+                  "id": "d11_b2_n_mc16",
+                  "question": "Yếu tố nào KHÔNG phải là động lực chính thúc đẩy toàn cầu hóa kinh tế?",
+                  "options": [
+                    "Cuộc cách mạng khoa học - công nghệ và truyền thông hiện đại",
+                    "Sự phát triển của giao thông vận tải quốc tế",
+                    "Chính sách đóng cửa, tự cung tự cấp của các nước",
+                    "Nhu cầu mở rộng thị trường của các công ty đa quốc gia"
+                  ],
+                  "correct": 2,
+                  "explanation": "Chính sách đóng cửa đi ngược lại xu thế toàn cầu hóa."
+                },
+                {
+                  "id": "d11_b2_n_mc17",
+                  "question": "Trong chuỗi giá trị toàn cầu, các nước phát triển thường nắm giữ khâu nào có giá trị gia tăng cao nhất?",
+                  "options": [
+                    "Nghiên cứu phát triển (R&D), thiết kế, thương hiệu và phân phối",
+                    "Lắp ráp thủ công đơn giản",
+                    "Khai thác khoáng sản thô",
+                    "Đóng gói bao bì giản đơn"
+                  ],
+                  "correct": 0,
+                  "explanation": "R&D, thiết kế và thương hiệu mang lại giá trị gia tăng cao nhất."
+                },
+                {
+                  "id": "d11_b2_n_mc18",
+                  "question": "Tác động của toàn cầu hóa đến môi trường thể hiện qua việc:",
+                  "options": [
+                    "Gia tăng phát thải khí nhà kính từ vận tải và sản xuất công nghiệp toàn cầu",
+                    "Làm ngừng hoàn toàn hiện tượng nóng lên toàn cầu",
+                    "Xóa sạch rác thải nhựa đại dương",
+                    "Giảm nhu cầu tiêu thụ năng lượng thế giới về 0"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sản xuất, vận tải và tiêu dùng tăng mạnh gây áp lực lên khí hậu và rác thải."
+                },
+                {
+                  "id": "d11_b2_n_mc19",
+                  "question": "Ý nghĩa lớn nhất của khu vực hóa kinh tế đối với các nước đang phát triển trong một khu vực là:",
+                  "options": [
+                    "Liên kết hỗ trợ nhau phát triển, tăng tiếng nói chung và vị thế trên trường quốc tế",
+                    "Tạo ra xung đột quân sự liên miên",
+                    "Ngăn cản tiếp thu công nghệ mới",
+                    "Giảm thu nhập của người dân"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hợp tác khu vực giúp các nước nhỏ tăng sức mạnh tập thể khi đàm phán toàn cầu."
+                },
+                {
+                  "id": "d11_b2_n_mc20",
+                  "question": "Quá trình toàn cầu hóa tác động đến thể chế kinh tế của các nước như thế nào?",
+                  "options": [
+                    "Thúc đẩy cải cách hành chính, minh bạch hóa và hoàn thiện môi trường đầu tư kinh doanh",
+                    "Làm hệ thống pháp luật ngừng hoạt động",
+                    "Xóa bỏ hoàn toàn vai trò điều tiết của Nhà nước",
+                    "Cấm các doanh nghiệp tư nhân hoạt động"
+                  ],
+                  "correct": 0,
+                  "explanation": "Để hội nhập, các nước phải cải cách thể chế phù hợp thông lệ quốc tế."
+                },
+                {
+                  "id": "d11_b2_n_mc21",
+                  "question": "Ví dụ nào minh họa rõ nhất cho sự phụ thuộc lẫn nhau trong toàn cầu hóa?",
+                  "options": [
+                    "Đứt gãy chuỗi cung ứng chip bán dẫn ở một khu vực làm ngưng trệ sản xuất ô tô toàn cầu",
+                    "Một trận mưa nhỏ làm ướt sân trường",
+                    "Một hộ gia đình tự trồng rau ăn",
+                    "Một cửa hàng tạp hóa bán lẻ trong xóm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đứt gãy chuỗi cung ứng toàn cầu ảnh hưởng dây chuyền tới nhiều quốc gia."
+                },
+                {
+                  "id": "d11_b2_n_mc22",
+                  "question": "Để tận dụng tốt cơ hội từ toàn cầu hóa và hạn chế rủi ro, mỗi quốc gia cần:",
+                  "options": [
+                    "Nâng cao năng lực cạnh tranh nội tại, chất lượng nhân lực và đa dạng hóa thị trường",
+                    "Phụ thuộc hoàn toàn vào một đối tác duy nhất",
+                    "Ngừng đào tạo lao động kĩ thuật cao",
+                    "Bỏ qua các tiêu chuẩn môi trường"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tăng nội lực và đa dạng hóa đối tác giúp nền kinh tế chống chịu tốt hơn."
+                },
+                {
+                  "id": "d11_b2_n_mc23",
+                  "question": "Sự ra đời của các hiệp định thương mại tự do thế hệ mới (FTA) có điểm mới nào?",
+                  "options": [
+                    "Không chỉ giảm thuế mà còn đặt ra tiêu chuẩn cao về lao động, môi trường và sở hữu trí tuệ",
+                    "Chỉ quy định về giá bán lúa gạo",
+                    "Tăng thuế nhập khẩu lên 200%",
+                    "Cấm thanh toán qua ngân hàng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các FTA thế hệ mới bao hàm cả tiêu chuẩn xanh, lao động và sở hữu trí tuệ."
+                },
+                {
+                  "id": "d11_b2_n_mc24",
+                  "question": "Nhận định nào sau đây là ĐÚNG về xu thế toàn cầu hóa và khu vực hóa?",
+                  "options": [
+                    "Là xu thế khách quan, vừa có mặt tích cực vừa đặt ra thách thức cho mọi quốc gia",
+                    "Chỉ diễn ra ở châu Âu",
+                    "Đã chấm dứt hoàn toàn từ năm 2000",
+                    "Chỉ mang lại lợi ích, không có bất kì thách thức nào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Toàn cầu hóa và khu vực hóa là xu thế tất yếu khách quan với cả cơ hội và thách thức."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b2_n_tf1",
+                  "context": "Phân tích vai trò các công ty đa quốc gia trong toàn cầu hóa:",
+                  "statements": [
+                    {
+                      "text": "Mạng lưới sản xuất và kinh doanh của công ty đa quốc gia trải rộng trên nhiều nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công ty đa quốc gia góp phần chuyển giao công nghệ và kết nối chuỗi cung ứng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công ty đa quốc gia chỉ hoạt động trong lĩnh vực nông nghiệp thuần túy.",
+                      "answer": false,
+                      "explanation": "Họ hoạt động mạnh ở công nghiệp, công nghệ cao, tài chính, dịch vụ."
+                    },
+                    {
+                      "text": "Hoạt động của họ làm cho quá trình toàn cầu hóa trở nên sâu sắc hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b2_n_tf2",
+                  "context": "Về hệ quả tích cực của toàn cầu hóa kinh tế:",
+                  "statements": [
+                    {
+                      "text": "Thúc đẩy chuyên môn hóa và hợp tác hóa sản xuất.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phát triển lực lượng sản xuất và nâng cao năng suất lao động.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Làm cho mọi quốc gia trên thế giới có mức GDP/người bằng nhau.",
+                      "answer": false,
+                      "explanation": "Toàn cầu hóa thậm chí có thể làm gia tăng khoảng cách giàu nghèo nếu không có chính sách phù hợp."
+                    },
+                    {
+                      "text": "Thúc đẩy chuyển dịch cơ cấu kinh tế theo hướng hiện đại, xanh và bền vững.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b2_n_tf3",
+                  "context": "Về hệ quả tiêu cực và thách thức của toàn cầu hóa:",
+                  "statements": [
+                    {
+                      "text": "Gia tăng sự phụ thuộc lẫn nhau giữa các nền kinh tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các cú sốc kinh tế bên ngoài dễ tác động tiêu cực tới nền kinh tế trong nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Toàn cầu hóa làm biến mất hoàn toàn vấn đề rác thải nhựa.",
+                      "answer": false,
+                      "explanation": "Phân phối và tiêu dùng toàn cầu làm gia tăng rác thải nhựa."
+                    },
+                    {
+                      "text": "Khoảng cách giàu nghèo trong từng nước và giữa các nước có nguy cơ nới rộng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b2_n_tf4",
+                  "context": "Về biểu hiện của khu vực hóa kinh tế:",
+                  "statements": [
+                    {
+                      "text": "Hình thành nhiều tổ chức liên kết kinh tế khu vực trên thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các tổ chức khu vực chỉ giới hạn ở châu Âu.",
+                      "answer": false,
+                      "explanation": "Có ở hầu hết các châu lục: EU, ASEAN, APEC, MERCOSUR..."
+                    },
+                    {
+                      "text": "Hợp tác khu vực ngày càng đa dạng từ thương mại đến đầu tư, khoa học công nghệ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các doanh nghiệp nội khối thường được hưởng ưu đãi từ hiệp định khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b2_n_tf5",
+                  "context": "Về ý nghĩa của khu vực hóa kinh tế:",
+                  "statements": [
+                    {
+                      "text": "Giúp các nước thành viên rút ngắn khoảng cách phát triển kinh tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tăng vị thế và sức cạnh tranh của khu vực trên trường quốc tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Làm cho nền kinh tế thế giới tách rời hoàn toàn thành các mảng cô lập.",
+                      "answer": false,
+                      "explanation": "Khu vực hóa góp phần thúc đẩy toàn cầu hóa."
+                    },
+                    {
+                      "text": "Tạo cơ hội việc làm và thu hút nhà đầu tư vào khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b2_n_tf6",
+                  "context": "Về rào cản trong khu vực hóa:",
+                  "statements": [
+                    {
+                      "text": "Các nước ngoài khu vực có thể gặp rào cản về thuế quan khi xuất khẩu vào khối.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tiêu chuẩn chất lượng khắt khe của khối cũng là rào cản đối với hàng hóa bên ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các nước trong cùng một khu vực không bao giờ cạnh tranh với nhau.",
+                      "answer": false,
+                      "explanation": "Các nước có cơ cấu tương đồng vẫn cạnh tranh quyết liệt."
+                    },
+                    {
+                      "text": "Việc giải quyết hài hòa lợi ích quốc gia và lợi ích khu vực là rất quan trọng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b2_n_tf7",
+                  "context": "Về các tổ chức kinh tế quốc tế:",
+                  "statements": [
+                    {
+                      "text": "WTO thúc đẩy thương mại toàn cầu tự do và minh bạch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "IMF hỗ trợ ổn định tiền tệ và tài chính quốc tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "WB là tổ chức liên kết khu vực chỉ dành cho Đông Nam Á.",
+                      "answer": false,
+                      "explanation": "WB là Ngân hàng Thế giới, quy mô toàn cầu."
+                    },
+                    {
+                      "text": "ASEAN là tổ chức hợp tác khu vực tại Đông Nam Á.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b2_n_tf8",
+                  "context": "Nhận định tổng hợp về toàn cầu hóa:",
+                  "statements": [
+                    {
+                      "text": "Thương mại điện tử phát triển giúp kết nối người mua và người bán xuyên biên giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đầu tư phát triển bền vững ngày càng được coi trọng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Toàn cầu hóa chỉ tác động đến lĩnh vực kinh tế, không liên quan đến văn hóa hay khoa học.",
+                      "answer": false,
+                      "explanation": "Toàn cầu hóa liên kết nhiều mặt từ kinh tế đến văn hóa, khoa học..."
+                    },
+                    {
+                      "text": "Cải thiện hạ tầng và thể chế giúp quốc gia tận dụng tốt hơn cơ hội toàn cầu hóa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b2_n_s1",
+                  "question": "Tổng giá trị thương mại hàng hóa của một khu vực năm 2020 là 1 500 tỉ USD, trong đó thương mại nội khối đạt 375 tỉ USD. Tính tỉ trọng (%) thương mại nội khối (viết số nguyên).",
+                  "answer": "25",
+                  "explanation": "Tỉ trọng = (375 / 1500) × 100% = 25%."
+                },
+                {
+                  "id": "d11_b2_n_s2",
+                  "question": "Một công ty đa quốc gia có tổng doanh thu 120 tỉ USD, trong đó 75% đến từ các chi nhánh ở nước ngoài. Tính doanh thu từ nước ngoài của công ty (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "90",
+                  "explanation": "Doanh thu nước ngoài = 120 × 75% = 90 tỉ USD."
+                },
+                {
+                  "id": "d11_b2_n_s3",
+                  "question": "Năm 2010, kim ngạch thương mại điện tử của nước A đạt 8 tỉ USD; năm 2020 đạt 64 tỉ USD. Giá trị năm 2020 gấp bao nhiêu lần năm 2010 (viết số nguyên)?",
+                  "answer": "8",
+                  "explanation": "64 / 8 = 8 lần."
+                },
+                {
+                  "id": "d11_b2_n_s4",
+                  "question": "Một khối kinh tế gồm 27 nước thành viên có tổng GDP là 17 100 tỉ USD và tổng dân số 447 triệu người. Tính GDP/người bình quân của khối (đơn vị: USD/người, làm tròn hàng đơn vị).",
+                  "answer": "38255",
+                  "explanation": "GDP/người = (17 100 × 10^9) / (447 × 10^6) = 17 100 000 / 447 ≈ 38255 USD/người."
+                },
+                {
+                  "id": "d11_b2_n_s5",
+                  "question": "Tổng vốn FDI toàn cầu năm X đạt 1 600 tỉ USD, trong đó các nước đang phát triển thu hút được 880 tỉ USD. Tính tỉ trọng (%) FDI vào các nước đang phát triển (viết số nguyên).",
+                  "answer": "55",
+                  "explanation": "(880 / 1600) × 100% = 55%."
+                },
+                {
+                  "id": "d11_b2_n_s6",
+                  "question": "Một quốc gia xuất khẩu sang khối EU đạt 45 tỉ USD và nhập khẩu từ EU 15 tỉ USD. Tính cán cân thương mại của quốc gia đó với EU (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "30",
+                  "explanation": "45 - 15 = 30 tỉ USD."
+                },
+                {
+                  "id": "d11_b2_n_s7",
+                  "question": "Giá trị xuất khẩu của một nước tăng từ 200 tỉ USD lên 290 tỉ USD. Tỉ lệ tăng thêm là bao nhiêu phần trăm (% viết số nguyên)?",
+                  "answer": "45",
+                  "explanation": "((290 - 200) / 200) × 100% = 45%."
+                },
+                {
+                  "id": "d11_b2_n_s8",
+                  "question": "Một khu vực có 10 nước thành viên với tổng diện tích 4,5 triệu km². Diện tích trung bình mỗi nước là bao nhiêu nghìn km² (viết số nguyên)?",
+                  "answer": "450",
+                  "explanation": "4,5 triệu km² = 4 500 nghìn km². Trung bình = 4500 / 10 = 450 nghìn km²."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai3",
+          "title": "Bài 3: Thực hành tìm hiểu về cơ hội và thách thức của toàn cầu hóa và khu vực hóa kinh tế",
+          "summaryHtml": "\n<p><strong>1. Cơ hội đối với các nước đang phát triển:</strong></p>\n<ul>\n  <li><strong>Mở rộng thị trường:</strong> Hàng rào thuế quan giảm giúp hàng hóa, dịch vụ lưu thông rộng rãi; thúc đẩy xuất khẩu và tăng trưởng kinh tế.</li>\n  <li><strong>Tiếp thu nguồn lực bên ngoài:</strong> Thu hút vốn đầu tư (FDI), đón đầu công nghệ hiện đại, kinh nghiệm quản lí tiên tiến để đẩy nhanh công nghiệp hóa (nhiều nước trở thành nước công nghiệp mới).</li>\n  <li><strong>Đa phương hóa quan hệ:</strong> Nâng cao vị thế quốc gia, tạo nhiều việc làm mới cho người lao động.</li>\n</ul>\n<p><strong>2. Thách thức đối với các nước đang phát triển:</strong></p>\n<ul>\n  <li><strong>Áp lực cạnh tranh gay gắt:</strong> Cạnh tranh về giá cả, chất lượng sản phẩm, đặc biệt giữa các nước có lợi thế tương đồng (ví dụ nông sản cùng khu vực).</li>\n  <li><strong>Yêu cầu cao về nội lực:</strong> Đòi hỏi nguồn vốn lớn, nhân lực kĩ thuật cao và làm chủ ngành kinh tế mũi nhọn.</li>\n  <li><strong>Vấn đề tự chủ &amp; văn hóa:</strong> Nguy cơ phụ thuộc kinh tế bên ngoài, thách thức về chủ quyền kinh tế và nguy cơ áp đặt lối sống, xói mòn bản sắc văn hóa.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b3_h_mc1",
+                  "question": "Cơ hội lớn nhất về thương mại mà toàn cầu hóa mang lại cho các nước đang phát triển là:",
+                  "options": [
+                    "Mở rộng thị trường tiêu thụ hàng hóa và dịch vụ nhờ giảm hàng rào thuế quan",
+                    "Được tăng thuế nhập khẩu lên mức tối đa",
+                    "Không cần nâng cao chất lượng hàng hóa vẫn bán được",
+                    "Ngừng hoàn toàn hoạt động xuất khẩu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tự do hóa thương mại giúp các nước đang phát triển tiếp cận thị trường toàn cầu rộng lớn."
+                },
+                {
+                  "id": "d11_b3_h_mc2",
+                  "question": "Việc đón đầu công nghệ hiện đại từ toàn cầu hóa giúp các nước đang phát triển:",
+                  "options": [
+                    "Rút ngắn thời gian công nghiệp hóa - hiện đại hóa đất nước",
+                    "Quay lại nền sản xuất thủ công",
+                    "Giảm năng suất lao động",
+                    "Tăng tỉ lệ mù chữ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tiếp thu công nghệ mới giúp đi tắt đón đầu và nâng cao năng suất."
+                },
+                {
+                  "id": "d11_b3_h_mc3",
+                  "question": "Thách thức lớn nhất về kinh tế khi hàng hóa nước ngoài tràn vào thị trường nội địa là:",
+                  "options": [
+                    "Áp lực cạnh tranh gay gắt về giá cả và chất lượng sản phẩm",
+                    "Người tiêu dùng có ít lựa chọn hơn",
+                    "Doanh nghiệp nội địa không cần đổi mới",
+                    "Giá cả mọi mặt hàng đều tăng vô hạn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Doanh nghiệp trong nước chịu sức ép cạnh tranh trực tiếp từ hàng hóa quốc tế."
+                },
+                {
+                  "id": "d11_b3_h_mc4",
+                  "question": "Trong cùng một khu vực kinh tế, các nước đang phát triển thường gặp phải sự cạnh tranh nào?",
+                  "options": [
+                    "Cạnh tranh giữa các nước có cùng lợi thế sản phẩm (như nông sản nhiệt đới, dệt may)",
+                    "Không bao giờ cạnh tranh với nước láng giềng",
+                    "Chỉ cạnh tranh về số lượng dân số",
+                    "Cạnh tranh xem nước nào đóng cửa biên giới nhanh hơn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các nước trong cùng khu vực thường có cơ cấu hàng xuất khẩu tương đồng nên cạnh tranh mạnh."
+                },
+                {
+                  "id": "d11_b3_h_mc5",
+                  "question": "Về mặt văn hóa - xã hội, thách thức của toàn cầu hóa đối với các nước đang phát triển là:",
+                  "options": [
+                    "Nguy cơ bị áp đặt lối sống và xói mòn bản sắc văn hóa dân tộc",
+                    "Mất hoàn toàn khả năng giao lưu văn hóa",
+                    "Không thể học ngoại ngữ",
+                    "Du lịch quốc tế bị cấm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sự xâm nhập mạnh của văn hóa ngoại lai đặt ra yêu cầu giữ gìn bản sắc dân tộc."
+                },
+                {
+                  "id": "d11_b3_h_mc6",
+                  "question": "Nhờ sớm hội nhập vào xu thế toàn cầu hóa, một số nước đang phát triển đã chuyển mình thành:",
+                  "options": [
+                    "Các nước công nghiệp mới (NICs)",
+                    "Các nước đóng cửa hoàn toàn",
+                    "Các nước chỉ xuất khẩu tài nguyên thô",
+                    "Các nước có dân số bằng 0"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhiều nước như Hàn Quốc, Xin-ga-po, Bra-xin... đã phát triển mạnh nhờ hội nhập."
+                },
+                {
+                  "id": "d11_b3_h_mc7",
+                  "question": "Để viết báo cáo thực hành Bài 3 chuẩn xác, cấu trúc báo cáo hợp lí gồm:",
+                  "options": [
+                    "Mở đầu, Nội dung (Cơ hội và Thách thức của toàn cầu hóa, khu vực hóa), Kết luận/Giải pháp",
+                    "Chỉ viết một câu duy nhất",
+                    "Chỉ chép lại bảng số liệu dân số",
+                    "Không cần phân biệt cơ hội và thách thức"
+                  ],
+                  "correct": 0,
+                  "explanation": "Báo cáo thực hành cần trình bày rõ cơ hội, thách thức và giải pháp ứng phó."
+                },
+                {
+                  "id": "d11_b3_h_mc8",
+                  "question": "Khi tham gia khu vực hóa kinh tế, vấn đề nào đòi hỏi các nước đang phát triển phải khéo léo giải quyết?",
+                  "options": [
+                    "Giữ vững tính tự chủ kinh tế và chủ quyền quốc gia",
+                    "Từ bỏ hoàn toàn chính sách kinh tế đối nội",
+                    "Cắt giảm toàn bộ xuất khẩu nội khối",
+                    "Không tham gia bất kì hiệp định nào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hội nhập sâu đòi hỏi vừa hợp tác vừa bảo đảm độc lập, tự chủ kinh tế."
+                },
+                {
+                  "id": "d11_b3_h_mc9",
+                  "question": "Nguồn nhân lực của các nước đang phát triển cần thay đổi như thế nào để vượt qua thách thức toàn cầu hóa?",
+                  "options": [
+                    "Nâng cao trình độ chuyên môn, kĩ thuật cao và ngoại ngữ",
+                    "Giữ nguyên trình độ lao động phổ thông giản đơn",
+                    "Giảm thời gian đào tạo nghề",
+                    "Hạn chế tiếp cận công nghệ thông tin"
+                  ],
+                  "correct": 0,
+                  "explanation": "Toàn cầu hóa đòi hỏi nhân lực chất lượng cao để làm chủ công nghệ."
+                },
+                {
+                  "id": "d11_b3_h_mc10",
+                  "question": "Ví dụ thực tế của Việt Nam cho thấy cơ hội từ toàn cầu hóa là:",
+                  "options": [
+                    "Kể từ khi gia nhập WTO (2007), kim ngạch xuất nhập khẩu tăng mạnh và mở rộng quan hệ thương mại",
+                    "Ngừng buôn bán với các nước châu Âu",
+                    "Chỉ xuất khẩu sang một quốc gia duy nhất",
+                    "Giảm số lượng mặt hàng xuất khẩu về 1"
+                  ],
+                  "correct": 0,
+                  "explanation": "Gia nhập WTO giúp Việt Nam mở rộng thị trường ra hầu hết các quốc gia và vùng lãnh thổ."
+                },
+                {
+                  "id": "d11_b3_h_mc11",
+                  "question": "Cơ hội của khu vực hóa kinh tế đối với các nước đang phát triển là:",
+                  "options": [
+                    "Vừa hợp tác vừa cạnh tranh thúc đẩy tăng trưởng và thu hút đầu tư vào thị trường chung",
+                    "Tăng thuế xuất khẩu nội khối",
+                    "Thu hẹp quy mô thị trường tiêu dùng",
+                    "Ngăn cản lưu thông hàng hóa trong khu vực"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thị trường khu vực rộng lớn giúp thu hút đầu tư và thúc đẩy tăng trưởng."
+                },
+                {
+                  "id": "d11_b3_h_mc12",
+                  "question": "Thách thức lớn về môi trường khi các nước đang phát triển thu hút các ngành công nghiệp từ nước ngoài là:",
+                  "options": [
+                    "Nguy cơ tiếp nhận công nghệ lạc hậu, gây ô nhiễm môi trường",
+                    "Không khí trở nên hoàn toàn vô trùng",
+                    "Rừng tự nhiên không bao giờ bị tác động",
+                    "Lượng rác thải công nghiệp bằng 0"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nếu không sàng lọc dự án đầu tư, nước đang phát triển dễ thành nơi tiếp nhận công nghệ gây ô nhiễm."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b3_h_tf1",
+                  "context": "Xét cơ hội của toàn cầu hóa đối với các nước đang phát triển:",
+                  "statements": [
+                    {
+                      "text": "Mở rộng thị trường xuất khẩu hàng hóa và dịch vụ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thu hút vốn đầu tư nước ngoài và công nghệ tiên tiến.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đảm bảo mọi doanh nghiệp trong nước đều có lãi mà không cần cạnh tranh.",
+                      "answer": false,
+                      "explanation": "Doanh nghiệp phải cạnh tranh quyết liệt."
+                    },
+                    {
+                      "text": "Tạo thêm nhiều việc làm và thúc đẩy tăng trưởng kinh tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b3_h_tf2",
+                  "context": "Xét thách thức của toàn cầu hóa đối với các nước đang phát triển:",
+                  "statements": [
+                    {
+                      "text": "Áp lực cạnh tranh về giá cả và chất lượng hàng hóa rất lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tính tự chủ kinh tế có nguy cơ bị ảnh hưởng trước biến động toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Không cần nguồn vốn và nhân lực kĩ thuật cao vẫn làm chủ được ngành mũi nhọn.",
+                      "answer": false,
+                      "explanation": "Rất cần vốn và nhân lực chất lượng cao."
+                    },
+                    {
+                      "text": "Nguy cơ xói mòn bản sắc văn hóa dân tộc do ảnh hưởng lối sống ngoại lai.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b3_h_tf3",
+                  "context": "Xét cơ hội và thách thức của khu vực hóa:",
+                  "statements": [
+                    {
+                      "text": "Tạo thị trường khu vực rộng lớn và tăng cường thu hút đầu tư.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bảo vệ lợi ích kinh tế chung của các nước thành viên trước cạnh tranh bên ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các nước cùng khu vực có lợi thế giống nhau sẽ cạnh tranh gay gắt với nhau.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khu vực hóa loại bỏ hoàn toàn vấn đề chủ quyền kinh tế quốc gia.",
+                      "answer": false,
+                      "explanation": "Các nước vẫn phải giải quyết hài hòa vấn đề chủ quyền kinh tế."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b3_h_tf4",
+                  "context": "Liên hệ thực tiễn Việt Nam trong hội nhập:",
+                  "statements": [
+                    {
+                      "text": "Việt Nam gia nhập WTO năm 2007 đã mở rộng quan hệ thương mại toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nông sản Việt Nam chịu sự cạnh tranh từ nông sản của các nước cùng khu vực như Thái Lan.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hội nhập quốc tế không tác động gì đến cơ cấu xuất khẩu của Việt Nam.",
+                      "answer": false,
+                      "explanation": "Tác động mạnh mẽ, tỉ trọng hàng công nghiệp chế biến tăng nhanh."
+                    },
+                    {
+                      "text": "Nâng cao chất lượng sản phẩm và chuyển đổi xanh là hướng đi tất yếu để giữ thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b3_h_s1",
+                  "question": "Năm 2007, tổng kim ngạch xuất nhập khẩu của Việt Nam đạt 111,4 tỉ USD; năm 2022 đạt khoảng 730 tỉ USD. Mức tăng tuyệt đối năm 2022 so với 2007 là bao nhiêu tỉ USD (viết kết quả dùng dấu phẩy, ví dụ 618,6)?",
+                  "answer": "618,6",
+                  "explanation": "730 - 111,4 = 618,6 tỉ USD."
+                },
+                {
+                  "id": "d11_b3_h_s2",
+                  "question": "Một doanh nghiệp xuất khẩu dệt may chịu thuế suất trước khi vào FTA là 12%, sau khi có FTA thuế suất giảm về 0%. Với lô hàng trị giá 500 nghìn USD, doanh nghiệp tiết kiệm được bao nhiêu nghìn USD tiền thuế?",
+                  "answer": "60",
+                  "explanation": "500 × 12% = 60 nghìn USD."
+                },
+                {
+                  "id": "d11_b3_h_s3",
+                  "question": "Trong 1 000 doanh nghiệp khảo sát tại một nước đang phát triển, có 35% doanh nghiệp đã áp dụng tiêu chuẩn sản xuất xanh quốc tế. Có bao nhiêu doanh nghiệp đã áp dụng?",
+                  "answer": "350",
+                  "explanation": "1 000 × 35% = 350 doanh nghiệp."
+                },
+                {
+                  "id": "d11_b3_h_s4",
+                  "question": "Tổng lực lượng lao động của nước A là 50 triệu người, trong đó lao động đã qua đào tạo kĩ thuật chiếm 28%. Tính số lao động đã qua đào tạo kĩ thuật (đơn vị: triệu người, viết số nguyên).",
+                  "answer": "14",
+                  "explanation": "50 × 28% = 14 triệu người."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b3_n_mc1",
+                  "question": "Việt Nam chính thức trở thành thành viên của WTO vào năm nào?",
+                  "options": [
+                    "2007",
+                    "1995",
+                    "2000",
+                    "2015"
+                  ],
+                  "correct": 0,
+                  "explanation": "Việt Nam gia nhập WTO ngày 11/1/2007."
+                },
+                {
+                  "id": "d11_b3_n_mc2",
+                  "question": "Cơ hội nào giúp các nước đang phát triển đẩy nhanh tốc độ hiện đại hóa hạ tầng?",
+                  "options": [
+                    "Thu hút vốn đầu tư nước ngoài (FDI) và vốn vay ưu đãi quốc tế",
+                    "Tự in tiền không giới hạn",
+                    "Cấm các nhà đầu tư nước ngoài",
+                    "Giảm giao thương với các nước khác"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nguồn vốn và công nghệ bên ngoài giúp cải thiện hạ tầng giao thông, viễn thông, năng lượng."
+                },
+                {
+                  "id": "d11_b3_n_mc3",
+                  "question": "Tại sao các nước đang phát triển dễ bị tổn thương trước biến động tài chính toàn cầu?",
+                  "options": [
+                    "Do quy mô nền kinh tế còn nhỏ, phụ thuộc vào vốn và thị trường xuất khẩu bên ngoài",
+                    "Do không có ngân hàng thương mại",
+                    "Do không sử dụng tiền tệ",
+                    "Do xuất khẩu hoàn toàn bằng đường bộ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nền kinh tế mở nhưng quy mô nhỏ dễ chịu tác động khi dòng vốn ngoại rút ra hoặc cầu thế giới giảm."
+                },
+                {
+                  "id": "d11_b3_n_mc4",
+                  "question": "Sự cạnh tranh về nông sản giữa Việt Nam và Thái Lan thể hiện khía cạnh nào của hội nhập?",
+                  "options": [
+                    "Cạnh tranh giữa các quốc gia có cùng lợi thế phát triển trong khu vực",
+                    "Cạnh tranh giữa nước phát triển và nước nghèo ở châu Phi",
+                    "Sự độc quyền tuyệt đối của một nước",
+                    "Không có sự cạnh tranh nào trong ASEAN"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cả hai nước đều mạnh về lúa gạo, trái cây nhiệt đới, thủy sản nên cạnh tranh trực tiếp."
+                },
+                {
+                  "id": "d11_b3_n_mc5",
+                  "question": "Một biểu hiện của nguy cơ mất cân đối khi hội nhập là tình trạng:",
+                  "options": [
+                    "Chảy máu chất xám (lao động trình độ cao di chuyển sang các nước phát triển)",
+                    "Lao động trình độ cao không thể tìm việc",
+                    "Không có trường đại học nào",
+                    "Mọi người dân đều làm nông nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Toàn cầu hóa tự do hóa di chuyển lao động dễ khiến nhân lực giỏi từ nước đang phát triển sang nước phát triển."
+                },
+                {
+                  "id": "d11_b3_n_mc6",
+                  "question": "Việc đa phương hóa, đa dạng hóa quan hệ kinh tế quốc tế giúp nước đang phát triển:",
+                  "options": [
+                    "Giảm rủi ro phụ thuộc vào một thị trường duy nhất",
+                    "Tăng nguy cơ bị cô lập",
+                    "Giảm số lượng đối tác thương mại",
+                    "Hạn chế xuất khẩu hàng hóa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đa dạng hóa thị trường giúp phân tán rủi ro khi một đối tác gặp khủng hoảng."
+                },
+                {
+                  "id": "d11_b3_n_mc7",
+                  "question": "Hàng rào kĩ thuật và tiêu chuẩn xanh từ các thị trường phát triển (như EU, Hoa Kỳ) đặt ra thách thức gì?",
+                  "options": [
+                    "Buộc doanh nghiệp nước đang phát triển phải đầu tư đổi mới công nghệ, quy trình sạch nếu muốn xuất khẩu",
+                    "Cho phép xuất khẩu hàng kém chất lượng thoải mái",
+                    "Xóa bỏ mọi quy định về an toàn thực phẩm",
+                    "Giảm chi phí kiểm định xuống 0"
+                  ],
+                  "correct": 0,
+                  "explanation": "Không đáp ứng tiêu chuẩn môi trường và chất lượng sẽ bị loại khỏi thị trường khó tính."
+                },
+                {
+                  "id": "d11_b3_n_mc8",
+                  "question": "Ý nghĩa của việc các doanh nghiệp nội địa tham gia vào chuỗi cung ứng của tập đoàn đa quốc gia là:",
+                  "options": [
+                    "Nâng cao trình độ quản trị, tiếp nhận chuyển giao công nghệ và mở rộng đầu ra",
+                    "Bị mất toàn bộ nhà xưởng",
+                    "Không được trả tiền gia công",
+                    "Phải đóng cửa doanh nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tham gia chuỗi cung ứng giúp doanh nghiệp nội địa nâng cấp năng lực sản xuất."
+                },
+                {
+                  "id": "d11_b3_n_mc9",
+                  "question": "Nhóm nước công nghiệp mới (NICs) tiêu biểu tận dụng thành công toàn cầu hóa gồm:",
+                  "options": [
+                    "Hàn Quốc, Xin-ga-po, Bra-xin...",
+                    "Các nước không có đường bờ biển ở Trung Phi",
+                    "Các quốc đảo nhỏ hoàn toàn đóng cửa",
+                    "Không có quốc gia nào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hàn Quốc, Xin-ga-po, Bra-xin là những ví dụ điển hình."
+                },
+                {
+                  "id": "d11_b3_n_mc10",
+                  "question": "Khu vực hóa kinh tế tạo thuận lợi gì cho quá trình toàn cầu hóa?",
+                  "options": [
+                    "Từng bước liên kết các nền kinh tế thành thể thống nhất thông qua các khối khu vực",
+                    "Phá vỡ hoàn toàn thương mại toàn cầu",
+                    "Cấm các khối khu vực giao thương với nhau",
+                    "Làm giảm tốc độ tăng trưởng thế giới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các liên kết khu vực là nấc thang quan trọng tiến tới kinh tế toàn cầu thống nhất."
+                },
+                {
+                  "id": "d11_b3_n_mc11",
+                  "question": "Thách thức về lao động của nước đang phát triển trong bối cảnh Cách mạng công nghiệp 4.0 và toàn cầu hóa là:",
+                  "options": [
+                    "Lợi thế lao động giá rẻ giản đơn giảm dần, nguy cơ thất nghiệp nếu không đào tạo lại",
+                    "Thiếu người trong độ tuổi lao động trầm trọng như Tây Âu",
+                    "Tiền lương lao động phổ thông cao nhất thế giới",
+                    "Không cần sử dụng máy móc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tự động hóa và AI khiến lao động giản đơn mất lợi thế cạnh tranh."
+                },
+                {
+                  "id": "d11_b3_n_mc12",
+                  "question": "Trong viết báo cáo thực hành Bài 3, nguồn tư liệu đáng tin cậy nhất nên sử dụng là:",
+                  "options": [
+                    "Số liệu từ Tổng cục Thống kê, WB, WTO, IMF và cổng thông tin chính thống",
+                    "Tin đồn chưa kiểm chứng trên mạng xã hội",
+                    "Số liệu tự bịa đặt cho đẹp bảng",
+                    "Tài liệu từ thế kỉ XIX"
+                  ],
+                  "correct": 0,
+                  "explanation": "Báo cáo địa lí cần số liệu chính thống từ các cơ quan thống kê và tổ chức quốc tế."
+                },
+                {
+                  "id": "d11_b3_n_mc13",
+                  "question": "Để bảo vệ bản sắc văn hóa dân tộc trong toàn cầu hóa, các nước đang phát triển nên:",
+                  "options": [
+                    "Tiếp thu có chọn lọc tinh hoa văn hóa nhân loại kết hợp bảo tồn, phát huy giá trị truyền thống",
+                    "Cấm tuyệt đối mọi phim ảnh, âm nhạc nước ngoài",
+                    "Xóa bỏ hoàn toàn di sản văn hóa truyền thống",
+                    "Sao chép nguyên bản lối sống phương Tây"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hòa nhập nhưng không hòa tan là nguyên tắc giữ gìn bản sắc văn hóa."
+                },
+                {
+                  "id": "d11_b3_n_mc14",
+                  "question": "Tác động tích cực của cạnh tranh quốc tế đối với người tiêu dùng ở các nước đang phát triển là:",
+                  "options": [
+                    "Được tiếp cận hàng hóa đa dạng, chất lượng cao với giá cả hợp lí hơn",
+                    "Phải mua hàng chất lượng kém với giá đắt",
+                    "Không có hàng hóa để mua",
+                    "Bị hạn chế quyền lựa chọn sản phẩm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cạnh tranh thúc đẩy doanh nghiệp cải tiến chất lượng và giảm giá thành."
+                },
+                {
+                  "id": "d11_b3_n_mc15",
+                  "question": "Khi một nước đang phát triển chỉ chú trọng xuất khẩu nguyên liệu thô và gia công giá trị thấp, hệ quả là:",
+                  "options": [
+                    "Giá trị gia tăng thu được thấp và dễ cạn kiệt tài nguyên",
+                    "Thu được lợi nhuận cao nhất trong chuỗi giá trị",
+                    "Nhanh chóng làm chủ công nghệ lõi",
+                    "Không chịu ảnh hưởng bởi biến động giá thế giới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khâu thô và gia công mang lại giá trị gia tăng thấp nhất trong chuỗi sản xuất."
+                },
+                {
+                  "id": "d11_b3_n_mc16",
+                  "question": "Cơ hội nào giúp cải thiện kĩ năng quản trị cho doanh nghiệp nước đang phát triển?",
+                  "options": [
+                    "Học hỏi mô hình quản lí hiện đại từ các công ty đa quốc gia và đối tác quốc tế",
+                    "Giữ nguyên cách quản lí gia đình khép kín",
+                    "Không áp dụng công nghệ số vào quản lí",
+                    "Hạn chế tuyển dụng chuyên gia"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hợp tác quốc tế giúp lan tỏa kinh nghiệm quản trị tiên tiến."
+                },
+                {
+                  "id": "d11_b3_n_mc17",
+                  "question": "Yếu tố nào giúp biến thách thức của toàn cầu hóa thành động lực phát triển?",
+                  "options": [
+                    "Chủ động cải cách thể chế, đầu tư giáo dục và nâng cao năng lực doanh nghiệp",
+                    "Chờ đợi sự viện trợ hoàn toàn từ bên ngoài",
+                    "Đóng cửa thị trường nội địa",
+                    "Phát triển kinh tế bằng mọi giá bất chấp môi trường"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nội lực vững vàng giúp chuyển hóa áp lực cạnh tranh thành động lực đổi mới."
+                },
+                {
+                  "id": "d11_b3_n_mc18",
+                  "question": "Trong khu vực hóa kinh tế, việc hình thành khu vực mậu dịch tự do giúp:",
+                  "options": [
+                    "Giảm chi phí giao dịch và thời gian thông quan hàng hóa giữa các nước thành viên",
+                    "Tăng thủ tục hành chính rườm rà tại cửa khẩu",
+                    "Tăng gấp đôi thuế nhập khẩu nội khối",
+                    "Cấm vận chuyển hàng hóa bằng đường biển"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tự do hóa thương mại khu vực giúp cắt giảm thuế và đơn giản hóa thủ tục hải quan."
+                },
+                {
+                  "id": "d11_b3_n_mc19",
+                  "question": "Thách thức về an ninh mạng trong bối cảnh toàn cầu hóa kinh tế số là:",
+                  "options": [
+                    "Nguy cơ tấn công mạng, rò rỉ dữ liệu tài chính và lừa đảo xuyên quốc gia",
+                    "Không thể kết nối internet giữa các nước",
+                    "Thương mại điện tử không tồn tại",
+                    "Mọi giao dịch đều dùng tiền mặt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Kinh tế số xuyên biên giới đi kèm rủi ro an ninh mạng rất lớn."
+                },
+                {
+                  "id": "d11_b3_n_mc20",
+                  "question": "Phân tích SWOT khi tìm hiểu cơ hội và thách thức của nước đang phát triển, chữ O (Opportunities) tương ứng với:",
+                  "options": [
+                    "Mở rộng thị trường, thu hút vốn và công nghệ từ bên ngoài",
+                    "Sức ép cạnh tranh hàng ngoại",
+                    "Cơ sở hạ tầng còn yếu kém",
+                    "Nguy cơ ô nhiễm môi trường"
+                  ],
+                  "correct": 0,
+                  "explanation": "O là cơ hội (Opportunities) như mở rộng thị trường, thu hút FDI, công nghệ."
+                },
+                {
+                  "id": "d11_b3_n_mc21",
+                  "question": "Cơ hội nào từ toàn cầu hóa giúp ngành du lịch các nước đang phát triển bứt phá?",
+                  "options": [
+                    "Giao lưu quốc tế thuận lợi, quảng bá văn hóa - cảnh quan ra toàn cầu",
+                    "Cấm du khách quốc tế nhập cảnh",
+                    "Đóng cửa các sân bay quốc tế",
+                    "Không kết nối mạng đặt phòng trực tuyến"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hội nhập mở rộng dòng khách quốc tế và quảng bá điểm đến."
+                },
+                {
+                  "id": "d11_b3_n_mc22",
+                  "question": "Để tránh bẫy thu nhập trung bình trong quá trình toàn cầu hóa, nước đang phát triển cần:",
+                  "options": [
+                    "Chuyển từ dựa vào lao động giá rẻ sang dựa vào đổi mới sáng tạo và công nghệ cao",
+                    "Tiếp tục dựa vào khai thác tài nguyên thô mãi mãi",
+                    "Hạn chế đầu tư cho nghiên cứu khoa học",
+                    "Giảm chất lượng giáo dục đại học"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đổi mới sáng tạo và nâng cao năng suất là chìa khóa vượt bẫy thu nhập trung bình."
+                },
+                {
+                  "id": "d11_b3_n_mc23",
+                  "question": "Khu vực hóa kinh tế có thể gây bất lợi cho nước đang phát triển nào?",
+                  "options": [
+                    "Nước nằm ngoài các hiệp định thương mại khu vực lớn nên hàng hóa bị đánh thuế cao hơn",
+                    "Nước tích cực tham gia nhiều FTA",
+                    "Nước có chất lượng hàng hóa vượt trội",
+                    "Nước có hạ tầng cảng biển hiện đại"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đứng ngoài các khối liên kết sẽ bị bất lợi về thuế quan và tiếp cận thị trường."
+                },
+                {
+                  "id": "d11_b3_n_mc24",
+                  "question": "Kết luận quan trọng nhất rút ra từ Bài 3 là gì?",
+                  "options": [
+                    "Toàn cầu hóa và khu vực hóa vừa là cơ hội lớn vừa là thách thức gay gắt, đòi hỏi chủ động nâng cao nội lực",
+                    "Nên đứng hoàn toàn ngoài tiến trình toàn cầu hóa",
+                    "Chỉ có lợi ích tuyệt đối, không cần đề phòng rủi ro",
+                    "Chỉ các nước phát triển mới cần hội nhập"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chủ động hội nhập gắn với nâng cao nội lực là bài học cốt lõi."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b3_n_tf1",
+                  "context": "Đánh giá cơ hội từ toàn cầu hóa đối với các nước đang phát triển:",
+                  "statements": [
+                    {
+                      "text": "Hàng hóa dễ dàng thâm nhập nhiều thị trường quốc tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tiếp nhận vốn FDI và công nghệ hiện đại giúp chuyển dịch cơ cấu kinh tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mọi ngành sản xuất trong nước đều tự động trở thành ngành mũi nhọn thế giới.",
+                      "answer": false,
+                      "explanation": "Cần đầu tư lâu dài và có chiến lược phù hợp."
+                    },
+                    {
+                      "text": "Tạo nhiều việc làm và cải thiện thu nhập cho người lao động.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b3_n_tf2",
+                  "context": "Đánh giá thách thức từ toàn cầu hóa đối với các nước đang phát triển:",
+                  "statements": [
+                    {
+                      "text": "Sức ép cạnh tranh về giá cả, chất lượng và thương hiệu rất lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nguy cơ phụ thuộc vào vốn, công nghệ và thị trường nước ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Không gặp bất kì thách thức nào về giữ gìn bản sắc văn hóa.",
+                      "answer": false,
+                      "explanation": "Có nguy cơ bị áp đặt lối sống và xói mòn văn hóa."
+                    },
+                    {
+                      "text": "Đòi hỏi nguồn nhân lực chất lượng cao để làm chủ công nghệ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b3_n_tf3",
+                  "context": "Về cơ hội và thách thức của khu vực hóa:",
+                  "statements": [
+                    {
+                      "text": "Khu vực hóa giúp bảo vệ tốt hơn lợi ích chung của các nước thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tăng cường trao đổi thương mại và đầu tư nội khối.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Làm biến mất hoàn toàn sự cạnh tranh giữa các nước trong khối.",
+                      "answer": false,
+                      "explanation": "Các nước có thế mạnh tương đồng vẫn cạnh tranh mạnh."
+                    },
+                    {
+                      "text": "Đặt ra bài toán hài hòa giữa lợi ích khu vực và chủ quyền kinh tế quốc gia.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b3_n_tf4",
+                  "context": "Về giải pháp ứng phó của các nước đang phát triển:",
+                  "statements": [
+                    {
+                      "text": "Cần nâng cao năng lực cạnh tranh của doanh nghiệp nội địa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đầu tư cho giáo dục, khoa học công nghệ và chuyển đổi số.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chỉ nên giao thương với một quốc gia duy nhất để dễ quản lí.",
+                      "answer": false,
+                      "explanation": "Cần đa phương hóa, đa dạng hóa đối tác."
+                    },
+                    {
+                      "text": "Chú trọng sàng lọc dự án đầu tư nước ngoài để bảo vệ môi trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b3_n_tf5",
+                  "context": "Về thực tiễn Việt Nam trong quá trình hội nhập:",
+                  "statements": [
+                    {
+                      "text": "Gia nhập WTO năm 2007 là dấu mốc quan trọng của kinh tế đối ngoại Việt Nam.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Kim ngạch xuất nhập khẩu của Việt Nam tăng trưởng mạnh qua các năm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hàng hóa Việt Nam không phải đáp ứng các tiêu chuẩn chất lượng quốc tế.",
+                      "answer": false,
+                      "explanation": "Phải đáp ứng nghiêm ngặt các tiêu chuẩn về an toàn, xuất xứ, môi trường."
+                    },
+                    {
+                      "text": "Tham gia các FTA giúp Việt Nam thu hút nhiều tập đoàn công nghệ lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b3_n_tf6",
+                  "context": "Về cấu trúc chuỗi giá trị và lao động:",
+                  "statements": [
+                    {
+                      "text": "Lao động giá rẻ đang dần mất đi lợi thế tuyệt đối trong thời đại tự động hóa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nước đang phát triển cần hướng tới các khâu có giá trị gia tăng cao hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chảy máu chất xám là hiện tượng lao động phổ thông không biết chữ ra nước ngoài.",
+                      "answer": false,
+                      "explanation": "Chảy máu chất xám là sự dịch chuyển nhân lực trình độ cao ra nước ngoài."
+                    },
+                    {
+                      "text": "Đào tạo lại nguồn nhân lực giúp thích ứng với thị trường lao động toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b3_n_tf7",
+                  "context": "Về tác động môi trường trong hội nhập:",
+                  "statements": [
+                    {
+                      "text": "Áp lực tăng trưởng nhanh có thể dẫn đến khai thác quá mức tài nguyên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các tiêu chuẩn xanh quốc tế thúc đẩy doanh nghiệp giảm phát thải.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công nghệ lạc hậu từ bên ngoài không bao giờ gây hại cho môi trường nước tiếp nhận.",
+                      "answer": false,
+                      "explanation": "Công nghệ cũ tiêu tốn năng lượng và phát thải lớn."
+                    },
+                    {
+                      "text": "Phát triển kinh tế tuần hoàn là hướng đi giúp giảm thách thức môi trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b3_n_tf8",
+                  "context": "Về kĩ năng viết báo cáo thực hành Bài 3:",
+                  "statements": [
+                    {
+                      "text": "Cần phân tách rõ phần cơ hội và phần thách thức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nên đưa dẫn chứng số liệu hoặc ví dụ cụ thể để bài báo cáo thuyết phục.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chỉ cần chép lại tên bài học mà không cần phân tích.",
+                      "answer": false,
+                      "explanation": "Cần phân tích và lấy dẫn chứng cụ thể."
+                    },
+                    {
+                      "text": "Phần kết luận nên nêu định hướng hoặc giải pháp cho các nước đang phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b3_n_s1",
+                  "question": "Giá trị xuất khẩu của nước A tăng từ 150 tỉ USD (năm 2015) lên 240 tỉ USD (năm 2020). Tính tỉ lệ tăng trưởng (%) giá trị xuất khẩu giai đoạn 2015–2020 (viết số nguyên).",
+                  "answer": "60",
+                  "explanation": "((240 - 150) / 150) × 100% = 60%."
+                },
+                {
+                  "id": "d11_b3_n_s2",
+                  "question": "Một nước đang phát triển thu hút được 30 tỉ USD vốn FDI, trong đó 70% tập trung vào lĩnh vực công nghiệp chế biến, chế tạo. Tính số vốn FDI vào lĩnh vực này (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "21",
+                  "explanation": "30 × 70% = 21 tỉ USD."
+                },
+                {
+                  "id": "d11_b3_n_s3",
+                  "question": "Năm 2020, tổng kim ngạch xuất nhập khẩu của nước B là 540 tỉ USD, trong đó xuất khẩu đạt 285 tỉ USD. Tính giá trị nhập khẩu của nước B (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "255",
+                  "explanation": "Nhập khẩu = 540 - 285 = 255 tỉ USD."
+                },
+                {
+                  "id": "d11_b3_n_s4",
+                  "question": "Từ dữ liệu câu trước (xuất khẩu 285 tỉ USD, nhập khẩu 255 tỉ USD), nước B xuất siêu bao nhiêu tỉ USD (viết số nguyên)?",
+                  "answer": "30",
+                  "explanation": "285 - 255 = 30 tỉ USD."
+                },
+                {
+                  "id": "d11_b3_n_s5",
+                  "question": "Một mặt hàng nông sản xuất khẩu có giá 2 000 USD/tấn. Nếu bị áp thuế chống bán phá giá 15%, mức thuế phải nộp thêm cho mỗi tấn là bao nhiêu USD?",
+                  "answer": "300",
+                  "explanation": "2 000 × 15% = 300 USD."
+                },
+                {
+                  "id": "d11_b3_n_s6",
+                  "question": "Một khu công nghiệp có 400 doanh nghiệp, trong đó 45% là doanh nghiệp có vốn đầu tư nước ngoài (FDI). Có bao nhiêu doanh nghiệp FDI?",
+                  "answer": "180",
+                  "explanation": "400 × 45% = 180 doanh nghiệp."
+                },
+                {
+                  "id": "d11_b3_n_s7",
+                  "question": "Doanh thu xuất khẩu phần mềm của nước C tăng từ 4 tỉ USD lên 10 tỉ USD. Doanh thu mới gấp bao nhiêu lần doanh thu cũ (viết kết quả dùng dấu phẩy, ví dụ 2,5)?",
+                  "answer": "2,5",
+                  "explanation": "10 / 4 = 2,5 lần."
+                },
+                {
+                  "id": "d11_b3_n_s8",
+                  "question": "Một quốc gia có 25% số lao động làm việc trong các doanh nghiệp liên kết chuỗi cung ứng toàn cầu. Nếu tổng số lao động là 48 triệu người, số lao động tham gia chuỗi cung ứng là bao nhiêu triệu người?",
+                  "answer": "12",
+                  "explanation": "48 × 25% = 12 triệu người."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai4",
+          "title": "Bài 4: Một số tổ chức quốc tế và khu vực, an ninh toàn cầu",
+          "summaryHtml": "\n<p><strong>1. Một số tổ chức quốc tế và khu vực (tính đến 2021):</strong></p>\n<ul>\n  <li><strong>Liên hợp quốc (UN):</strong> Thành lập 1945, 193 thành viên (Việt Nam gia nhập 1977), trụ sở tại Niu Oóc (Hoa Kỳ). Mục tiêu: duy trì hòa bình - an ninh quốc tế, thúc đẩy quan hệ hữu nghị, hợp tác quốc tế, trung tâm điều hòa nỗ lực chung.</li>\n  <li><strong>Tổ chức Thương mại Thế giới (WTO):</strong> Hoạt động từ 1995, 164 thành viên (Việt Nam là thành viên thứ 150 từ 2007), trụ sở tại Giơ-ne-vơ (Thụy Sĩ). Mục tiêu: thương mại toàn cầu tự do, thuận lợi, minh bạch; giải quyết tranh chấp thương mại.</li>\n  <li><strong>Quỹ Tiền tệ Quốc tế (IMF):</strong> Thành lập 1944, 190 thành viên (Việt Nam gia nhập 1976). Mục tiêu: thúc đẩy hợp tác tiền tệ toàn cầu, ổn định tỉ giá và hệ thống thanh toán quốc tế, hỗ trợ tài chính tạm thời cho các nước gặp khó khăn.</li>\n  <li><strong>Diễn đàn Hợp tác Kinh tế châu Á - Thái Bình Dương (APEC):</strong> Thành lập 1989, 21 nền kinh tế thành viên (Việt Nam gia nhập 1998). Mục tiêu: tự do thương mại - đầu tư mở, giữ vững tăng trưởng khu vực châu Á - Thái Bình Dương.</li>\n</ul>\n<p><strong>2. An ninh toàn cầu và bảo vệ hòa bình:</strong></p>\n<ul>\n  <li><strong>An ninh toàn cầu:</strong> Gồm an ninh truyền thống và phi truyền thống, nhân tố cốt lõi là an ninh con người. Các vấn đề cấp bách: <em>An ninh lương thực</em>, <em>An ninh năng lượng</em>, <em>An ninh nguồn nước</em> và <em>An ninh mạng</em>.</li>\n  <li><strong>Bảo vệ hòa bình:</strong> Hòa bình là điều kiện tiên quyết để giải quyết các vấn đề an ninh toàn cầu, ngăn chặn chiến tranh và hướng tới phát triển thịnh vượng, bền vững.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b4_h_mc1",
+                  "question": "Liên hợp quốc (UN) được thành lập vào năm nào và đến năm 2021 có bao nhiêu thành viên?",
+                  "options": [
+                    "Năm 1945, 193 thành viên",
+                    "Năm 1995, 164 thành viên",
+                    "Năm 1944, 190 thành viên",
+                    "Năm 1989, 21 thành viên"
+                  ],
+                  "correct": 0,
+                  "explanation": "UN thành lập năm 1945, có 193 thành viên (năm 2021)."
+                },
+                {
+                  "id": "d11_b4_h_mc2",
+                  "question": "Việt Nam chính thức gia nhập Liên hợp quốc vào năm nào?",
+                  "options": [
+                    "1977",
+                    "1976",
+                    "1998",
+                    "2007"
+                  ],
+                  "correct": 0,
+                  "explanation": "Việt Nam gia nhập Liên hợp quốc năm 1977."
+                },
+                {
+                  "id": "d11_b4_h_mc3",
+                  "question": "Tổ chức Thương mại Thế giới (WTO) hoạt động từ năm 1995 với tôn chỉ nào?",
+                  "options": [
+                    "Thiết lập và duy trì nền thương mại toàn cầu tự do, thuận lợi và minh bạch",
+                    "Cung cấp vũ khí quân sự cho các nước",
+                    "Quản lí dự trữ dầu mỏ thế giới",
+                    "Điều hành các giải bóng đá thế giới"
+                  ],
+                  "correct": 0,
+                  "explanation": "WTO thúc đẩy tự do thương mại hàng hóa, dịch vụ và giải quyết tranh chấp thương mại."
+                },
+                {
+                  "id": "d11_b4_h_mc4",
+                  "question": "Quỹ Tiền tệ Quốc tế (IMF) được thành lập năm nào?",
+                  "options": [
+                    "1944",
+                    "1945",
+                    "1989",
+                    "1995"
+                  ],
+                  "correct": 0,
+                  "explanation": "IMF thành lập năm 1944 (190 thành viên năm 2021)."
+                },
+                {
+                  "id": "d11_b4_h_mc5",
+                  "question": "Việt Nam trở thành thành viên thứ 150 của WTO vào năm nào?",
+                  "options": [
+                    "2007",
+                    "1977",
+                    "1998",
+                    "2010"
+                  ],
+                  "correct": 0,
+                  "explanation": "Việt Nam gia nhập WTO năm 2007."
+                },
+                {
+                  "id": "d11_b4_h_mc6",
+                  "question": "Diễn đàn Hợp tác Kinh tế châu Á - Thái Bình Dương (APEC) có bao nhiêu nền kinh tế thành viên?",
+                  "options": [
+                    "21 nền kinh tế",
+                    "27 nền kinh tế",
+                    "164 nền kinh tế",
+                    "193 nền kinh tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "APEC gồm 21 nền kinh tế thành viên (Việt Nam gia nhập năm 1998)."
+                },
+                {
+                  "id": "d11_b4_h_mc7",
+                  "question": "Nhân tố quan trọng nhất để bảo đảm an ninh toàn cầu là gì?",
+                  "options": [
+                    "Đảm bảo an ninh con người",
+                    "Phát triển vũ khí hạt nhân",
+                    "Tăng số lượng biên giới khép kín",
+                    "Cắt đứt mạng internet toàn cầu"
+                  ],
+                  "correct": 0,
+                  "explanation": "An ninh con người là nhân tố trọng tâm để bảo đảm an ninh toàn cầu."
+                },
+                {
+                  "id": "d11_b4_h_mc8",
+                  "question": "Vấn đề an ninh toàn cầu nào sau đây KHÔNG thuộc 4 vấn đề trọng tâm trong bài học?",
+                  "options": [
+                    "An ninh lương thực",
+                    "An ninh năng lượng",
+                    "An ninh nguồn nước",
+                    "An ninh giải trí truyền hình"
+                  ],
+                  "correct": 3,
+                  "explanation": "4 vấn đề trọng tâm trong bài là an ninh lương thực, năng lượng, nguồn nước và an ninh mạng."
+                },
+                {
+                  "id": "d11_b4_h_mc9",
+                  "question": "Giải pháp bền vững hàng đầu để đảm bảo an ninh năng lượng hiện nay là:",
+                  "options": [
+                    "Tiết kiệm năng lượng, phát triển năng lượng tái tạo và tìm kiếm nguồn năng lượng mới",
+                    "Đốt thật nhiều than đá bằng mọi giá",
+                    "Ngừng sử dụng điện trên toàn cầu",
+                    "Phá rừng làm chất đốt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tiết kiệm năng lượng và phát triển năng lượng tái tạo là giải pháp cốt lõi."
+                },
+                {
+                  "id": "d11_b4_h_mc10",
+                  "question": "Nguyên nhân chủ yếu gây mất an ninh lương thực ở nhiều khu vực hiện nay là:",
+                  "options": [
+                    "Xung đột vũ trang, biến đổi khí hậu và dịch bệnh làm đứt gãy sản xuất, cung ứng",
+                    "Sản lượng lương thực dư thừa quá mức",
+                    "Mọi người dân đều không cần ăn",
+                    "Giá lương thực bằng 0"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chiến tranh, thiên tai biến đổi khí hậu và dịch bệnh đe dọa trực tiếp an ninh lương thực."
+                },
+                {
+                  "id": "d11_b4_h_mc11",
+                  "question": "Tổ chức nào giữ vai trò hỗ trợ tài chính tạm thời và ổn định hệ thống tỉ giá toàn cầu?",
+                  "options": [
+                    "IMF",
+                    "APEC",
+                    "WTO",
+                    "OPEC"
+                  ],
+                  "correct": 0,
+                  "explanation": "IMF thúc đẩy hợp tác tiền tệ, ổn định tỉ giá và hỗ trợ tài chính tạm thời."
+                },
+                {
+                  "id": "d11_b4_h_mc12",
+                  "question": "Vì sao bảo vệ hòa bình thế giới là nhiệm vụ cấp thiết của mọi quốc gia?",
+                  "options": [
+                    "Hòa bình là nền tảng để ngăn chặn chiến tranh, giải quyết các vấn đề an ninh toàn cầu và phát triển thịnh vượng",
+                    "Vì chiến tranh giúp tăng GDP cho mọi nước",
+                    "Vì không cần hợp tác quốc tế",
+                    "Để ngừng sản xuất lương thực"
+                  ],
+                  "correct": 0,
+                  "explanation": "Không có hòa bình sẽ không thể giải quyết các thách thức an ninh và phát triển bền vững."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b4_h_tf1",
+                  "context": "Về Liên hợp quốc (UN) và WTO:",
+                  "statements": [
+                    {
+                      "text": "Liên hợp quốc thành lập năm 1945, đặt trụ sở tại Niu Oóc (Hoa Kỳ).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việt Nam gia nhập Liên hợp quốc năm 1977.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "WTO thành lập năm 1944 và có trụ sở tại Tokyo.",
+                      "answer": false,
+                      "explanation": "WTO hoạt động từ 1995, trụ sở tại Giơ-ne-vơ (Thụy Sĩ)."
+                    },
+                    {
+                      "text": "Việt Nam là thành viên thứ 150 của WTO từ năm 2007.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b4_h_tf2",
+                  "context": "Về IMF và APEC:",
+                  "statements": [
+                    {
+                      "text": "IMF được thành lập năm 1944, đến năm 2021 có 190 thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việt Nam gia nhập IMF năm 1976.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "APEC là tổ chức thương mại toàn cầu có 193 quốc gia thành viên.",
+                      "answer": false,
+                      "explanation": "APEC là diễn đàn khu vực châu Á - Thái Bình Dương gồm 21 nền kinh tế thành viên."
+                    },
+                    {
+                      "text": "Việt Nam gia nhập APEC năm 1998.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b4_h_tf3",
+                  "context": "Về các vấn đề an ninh toàn cầu:",
+                  "statements": [
+                    {
+                      "text": "An ninh toàn cầu được chia thành an ninh truyền thống và an ninh phi truyền thống.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "An ninh mạng đòi hỏi sự hợp tác giữa các quốc gia, tổ chức và hãng công nghệ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "An ninh nguồn nước chỉ là chuyện riêng của từng hộ gia đình, không liên quan đến quốc tế.",
+                      "answer": false,
+                      "explanation": "Nhiều dòng sông chảy qua nhiều quốc gia nên an ninh nguồn nước mang tính xuyên biên giới."
+                    },
+                    {
+                      "text": "Biến đổi khí hậu tác động tiêu cực đến cả an ninh lương thực và an ninh nguồn nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b4_h_tf4",
+                  "context": "Về bảo vệ hòa bình thế giới:",
+                  "statements": [
+                    {
+                      "text": "Hòa bình mang lại cuộc sống ấm no, ổn định cho mỗi quốc gia.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Xung đột vũ trang hiện nay đã chấm dứt hoàn toàn ở mọi châu lục.",
+                      "answer": false,
+                      "explanation": "Xung đột vẫn xảy ra ở nhiều nơi, đe dọa hòa bình thế giới."
+                    },
+                    {
+                      "text": "Các tổ chức quốc tế góp phần điều hòa nỗ lực chung vì hòa bình.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mỗi quốc gia đều có trách nhiệm giữ gìn hòa bình tại quốc gia, khu vực và toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b4_h_s1",
+                  "question": "Tính đến năm 2021, Liên hợp quốc có 193 thành viên, WTO có 164 thành viên. Số thành viên của Liên hợp quốc nhiều hơn WTO bao nhiêu thành viên?",
+                  "answer": "29",
+                  "explanation": "193 - 164 = 29 thành viên."
+                },
+                {
+                  "id": "d11_b4_h_s2",
+                  "question": "Việt Nam gia nhập IMF năm 1976 và gia nhập WTO năm 2007. Hai mốc thời gian này cách nhau bao nhiêu năm?",
+                  "answer": "31",
+                  "explanation": "2007 - 1976 = 31 năm."
+                },
+                {
+                  "id": "d11_b4_h_s3",
+                  "question": "Trên thế giới có khoảng 800 triệu người thiếu ăn trong tổng số 8 000 triệu dân. Tỉ lệ người thiếu ăn chiếm bao nhiêu phần trăm (% viết số nguyên)?",
+                  "answer": "10",
+                  "explanation": "(800 / 8 000) × 100% = 10%."
+                },
+                {
+                  "id": "d11_b4_h_s4",
+                  "question": "Một quốc gia có tổng sản lượng điện là 250 tỉ kWh, trong đó năng lượng tái tạo (gió, mặt trời) chiếm 18%. Tính sản lượng điện tái tạo của quốc gia đó (đơn vị: tỉ kWh, viết số nguyên).",
+                  "answer": "45",
+                  "explanation": "250 × 18% = 45 tỉ kWh."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b4_n_mc1",
+                  "question": "Trụ sở chính của Liên hợp quốc (UN) đặt tại thành phố nào?",
+                  "options": [
+                    "Niu Oóc (Hoa Kỳ)",
+                    "Giơ-ne-vơ (Thụy Sĩ)",
+                    "Luân Đôn (Anh)",
+                    "Pa-ri (Pháp)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trụ sở UN đặt tại Niu Oóc (Hoa Kỳ)."
+                },
+                {
+                  "id": "d11_b4_n_mc2",
+                  "question": "Trụ sở chính của Tổ chức Thương mại Thế giới (WTO) đặt tại thành phố nào?",
+                  "options": [
+                    "Giơ-ne-vơ (Thụy Sĩ)",
+                    "Niu Oóc (Hoa Kỳ)",
+                    "Bắc Kinh (Trung Quốc)",
+                    "Xin-ga-po"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trụ sở WTO đặt tại Giơ-ne-vơ (Thụy Sĩ)."
+                },
+                {
+                  "id": "d11_b4_n_mc3",
+                  "question": "Cơ quan nào của Liên hợp quốc giữ vai trò trọng yếu trong duy trì hòa bình và an ninh quốc tế?",
+                  "options": [
+                    "Hội đồng Bảo an",
+                    "Tòa án Quốc tế",
+                    "Hội đồng Quản thác",
+                    "Ban Thư kí"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hội đồng Bảo an chịu trách nhiệm chính về duy trì hòa bình và an ninh quốc tế."
+                },
+                {
+                  "id": "d11_b4_n_mc4",
+                  "question": "Một trong những nhiệm vụ quan trọng của WTO là:",
+                  "options": [
+                    "Giải quyết các tranh chấp thương mại phát sinh giữa các thành viên và rà soát chính sách thương mại",
+                    "In tiền cho các nước đang phát triển",
+                    "Tổ chức lực lượng gìn giữ hòa bình quân sự",
+                    "Cấp học bổng tiểu học"
+                  ],
+                  "correct": 0,
+                  "explanation": "WTO giải quyết tranh chấp thương mại và tạo diễn đàn đàm phán tự do hóa thương mại."
+                },
+                {
+                  "id": "d11_b4_n_mc5",
+                  "question": "Việt Nam trở thành thành viên của IMF, UN, APEC, WTO lần lượt theo thứ tự thời gian nào?",
+                  "options": [
+                    "IMF (1976) → UN (1977) → APEC (1998) → WTO (2007)",
+                    "UN (1945) → WTO (1995) → IMF (1976) → APEC (1998)",
+                    "APEC (1989) → IMF (1976) → UN (1977) → WTO (2007)",
+                    "WTO (2007) → APEC (1998) → UN (1977) → IMF (1976)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thứ tự đúng: IMF (1976), UN (1977), APEC (1998), WTO (2007)."
+                },
+                {
+                  "id": "d11_b4_n_mc6",
+                  "question": "Thành viên của WTO bao gồm những chủ thể nào?",
+                  "options": [
+                    "Các quốc gia và các vùng lãnh thổ tự trị về quan hệ ngoại thương",
+                    "Chỉ các nước ở châu Âu",
+                    "Chỉ các công ty tư nhân",
+                    "Chỉ các nước có dân số trên 100 triệu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thành viên WTO gồm các quốc gia hoặc vùng lãnh thổ thuế quan độc lập."
+                },
+                {
+                  "id": "d11_b4_n_mc7",
+                  "question": "Mục tiêu cốt lõi của APEC được thể hiện qua:",
+                  "options": [
+                    "Giữ vững tăng trưởng, phát triển khu vực và tăng cường hệ thống đa phương mở châu Á - Thái Bình Dương",
+                    "Xây dựng liên minh quân sự chung",
+                    "Phát hành đồng tiền chung APEC",
+                    "Đóng cửa thị trường với ngoài khối"
+                  ],
+                  "correct": 0,
+                  "explanation": "APEC thúc đẩy tự do thương mại, đầu tư mở trong khu vực."
+                },
+                {
+                  "id": "d11_b4_n_mc8",
+                  "question": "An ninh phi truyền thống bao gồm các vấn đề nào sau đây?",
+                  "options": [
+                    "Biến đổi khí hậu, dịch bệnh, khủng bố, an ninh mạng, an ninh nguồn nước",
+                    "Chiến tranh quy ước giữa hai quân đội",
+                    "Chạy đua vũ trang hạt nhân",
+                    "Tranh chấp biên giới bằng xe tăng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các mối đe dọa phi quân sự xuyên quốc gia thuộc an ninh phi truyền thống."
+                },
+                {
+                  "id": "d11_b4_n_mc9",
+                  "question": "Tổ chức nào có vai trò quan trọng trong đàm phán, phân phối và điều tiết nguồn cung dầu mỏ thế giới?",
+                  "options": [
+                    "OPEC (Tổ chức các nước xuất khẩu dầu mỏ)",
+                    "UNESCO",
+                    "UNICEF",
+                    "FIFA"
+                  ],
+                  "correct": 0,
+                  "explanation": "OPEC đóng vai trò lớn trong thị trường dầu mỏ toàn cầu."
+                },
+                {
+                  "id": "d11_b4_n_mc10",
+                  "question": "Giải pháp bảo đảm an ninh nguồn nước ở các lưu vực sông quốc tế là:",
+                  "options": [
+                    "Hợp tác chia sẻ công bằng nguồn nước giữa các quốc gia thượng nguồn và hạ nguồn, chống ô nhiễm",
+                    "Xây đập chặn hết nước ở thượng nguồn",
+                    "Xả thẳng nước thải công nghiệp xuống sông",
+                    "Ngừng sử dụng nước trong nông nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hợp tác xuyên biên giới và bảo vệ nguồn nước ngọt là giải pháp then chốt."
+                },
+                {
+                  "id": "d11_b4_n_mc11",
+                  "question": "Vấn đề an ninh mạng trở nên cấp thiết toàn cầu vì:",
+                  "options": [
+                    "Kinh tế số, tài chính và hạ tầng trọng yếu đều vận hành trên không gian mạng dễ bị tấn công xuyên biên giới",
+                    "Mạng internet chỉ dùng để chơi game",
+                    "Không có tội phạm mạng",
+                    "Các nước không dùng máy tính"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tấn công mạng có thể làm tê liệt ngân hàng, lưới điện, dữ liệu quốc gia."
+                },
+                {
+                  "id": "d11_b4_n_mc12",
+                  "question": "Nguyên tắc hoạt động cơ bản của Liên hợp quốc là:",
+                  "options": [
+                    "Bình đẳng chủ quyền giữa các quốc gia, tôn trọng toàn vẹn lãnh thổ và giải quyết tranh chấp bằng hòa bình",
+                    "Nước lớn quyết định thay toàn bộ các nước nhỏ",
+                    "Dùng vũ lực giải quyết mọi bất đồng",
+                    "Can thiệp vào công việc nội bộ của mọi nước"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tôn trọng bình đẳng chủ quyền và giải quyết hòa bình là nguyên tắc nền tảng của Hiến chương UN."
+                },
+                {
+                  "id": "d11_b4_n_mc13",
+                  "question": "Vì sao an ninh lương thực gắn chặt với ổn định xã hội?",
+                  "options": [
+                    "Thiếu lương thực gây đói nghèo, suy dinh dưỡng và có thể bùng phát bất ổn, xung đột xã hội",
+                    "Vì lương thực không cần thiết cho con người",
+                    "Vì giá lương thực giảm luôn gây chiến tranh",
+                    "Vì chỉ nước giàu mới cần lương thực"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lương thực là nhu cầu thiết yếu bậc nhất của con người."
+                },
+                {
+                  "id": "d11_b4_n_mc14",
+                  "question": "Mục đích hỗ trợ tài chính tạm thời của IMF cho các nước thành viên khi gặp khủng hoảng là:",
+                  "options": [
+                    "Giúp ổn định cán cân thanh toán, tỉ giá và phục hồi tăng trưởng kinh tế",
+                    "Mua sắm vũ khí tấn công nước khác",
+                    "Thay thế hoàn toàn ngân sách quốc gia mãi mãi",
+                    "Xóa bỏ đồng nội tệ của nước đó"
+                  ],
+                  "correct": 0,
+                  "explanation": "IMF cho vay ngắn và trung hạn để ổn định kinh tế vĩ mô."
+                },
+                {
+                  "id": "d11_b4_n_mc15",
+                  "question": "Thách thức lớn nhất đối với an ninh năng lượng hiện nay là:",
+                  "options": [
+                    "Cạn kiệt dần nhiên liệu hóa thạch, biến động giá năng lượng và yêu cầu chuyển dịch xanh",
+                    "Năng lượng mặt trời chỉ có vào ban đêm",
+                    "Thế giới không còn nhu cầu sử dụng điện",
+                    "Dầu mỏ có trữ lượng vô hạn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhu cầu năng lượng tăng cao trong khi nhiên liệu hóa thạch hữu hạn và gây phát thải."
+                },
+                {
+                  "id": "d11_b4_n_mc16",
+                  "question": "Việt Nam đã có đóng góp nổi bật nào tại Liên hợp quốc trong những năm gần đây?",
+                  "options": [
+                    "Hai lần làm Ủy viên không thường trực Hội đồng Bảo an và tham gia lực lượng gìn giữ hòa bình UN",
+                    "Chưa từng tham gia hoạt động nào của UN",
+                    "Rút khỏi Liên hợp quốc",
+                    "Đề nghị giải tán WTO"
+                  ],
+                  "correct": 0,
+                  "explanation": "Việt Nam tích cực tham gia Hội đồng Bảo an và các phái bộ gìn giữ hòa bình UN."
+                },
+                {
+                  "id": "d11_b4_n_mc17",
+                  "question": "Trong 4 tổ chức (UN, WTO, IMF, APEC), tổ chức nào được thành lập sớm nhất?",
+                  "options": [
+                    "IMF (năm 1944)",
+                    "UN (năm 1945)",
+                    "APEC (năm 1989)",
+                    "WTO (năm 1995)"
+                  ],
+                  "correct": 0,
+                  "explanation": "IMF thành lập năm 1944 (Hội nghị Bretton Woods)."
+                },
+                {
+                  "id": "d11_b4_n_mc18",
+                  "question": "Trong 4 tổ chức (UN, WTO, IMF, APEC), tổ chức nào được thành lập muộn nhất?",
+                  "options": [
+                    "WTO (năm 1995)",
+                    "APEC (năm 1989)",
+                    "UN (năm 1945)",
+                    "IMF (năm 1944)"
+                  ],
+                  "correct": 0,
+                  "explanation": "WTO chính thức hoạt động từ 1/1/1995."
+                },
+                {
+                  "id": "d11_b4_n_mc19",
+                  "question": "Biện pháp nào góp phần đảm bảo an ninh lương thực bền vững?",
+                  "options": [
+                    "Ứng dụng nông nghiệp công nghệ cao thích ứng biến đổi khí hậu và giảm thất thoát sau thu hoạch",
+                    "Chuyển toàn bộ đất nông nghiệp sang làm khu công nghiệp",
+                    "Độc canh một giống cây dễ sâu bệnh",
+                    "Cấm xuất nhập khẩu lương thực toàn cầu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nông nghiệp bền vững và chuỗi cung ứng ổn định giúp đảm bảo an ninh lương thực."
+                },
+                {
+                  "id": "d11_b4_n_mc20",
+                  "question": "Mối liên hệ giữa an ninh toàn cầu và bảo vệ hòa bình thế giới là:",
+                  "options": [
+                    "Hòa bình là điều kiện tiên quyết để hợp tác giải quyết các vấn đề an ninh phi truyền thống",
+                    "Chiến tranh giúp giải quyết nhanh an ninh lương thực",
+                    "Hai vấn đề này hoàn toàn đối lập nhau",
+                    "Bảo vệ hòa bình làm gia tăng khủng bố"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chỉ trong môi trường hòa bình, các nước mới tập trung nguồn lực giải quyết biến đổi khí hậu, đói nghèo."
+                },
+                {
+                  "id": "d11_b4_n_mc21",
+                  "question": "APEC hoạt động dựa trên nguyên tắc nào?",
+                  "options": [
+                    "Tự nguyện, đồng thuận, cùng có lợi và không ràng buộc pháp lí cứng nhắc",
+                    "Cưỡng chế quân sự",
+                    "Áp thuế trừng phạt nội khối",
+                    "Chỉ họp 50 năm một lần"
+                  ],
+                  "correct": 0,
+                  "explanation": "APEC là diễn đàn hợp tác mở dựa trên tự nguyện và đồng thuận."
+                },
+                {
+                  "id": "d11_b4_n_mc22",
+                  "question": "Để phòng chống tội phạm mạng hiệu quả, người dân và doanh nghiệp cần:",
+                  "options": [
+                    "Nâng cao nhận thức bảo mật thông tin và tuân thủ luật an ninh mạng",
+                    "Chia sẻ mật khẩu công khai",
+                    "Tắt hoàn toàn hệ thống tường lửa",
+                    "Không cập nhật phần mềm bảo mật"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ý thức bảo mật và hợp tác công - tư giúp giảm thiểu rủi ro tấn công mạng."
+                },
+                {
+                  "id": "d11_b4_n_mc23",
+                  "question": "Việt Nam từng đăng cai tổ chức thành công Hội nghị Cấp cao APEC vào các năm nào?",
+                  "options": [
+                    "2006 và 2017",
+                    "1990 và 1995",
+                    "2000 và 2001",
+                    "1989 và 1991"
+                  ],
+                  "correct": 0,
+                  "explanation": "Việt Nam tổ chức thành công Năm APEC 2006 (Hà Nội) và 2017 (Đà Nẵng)."
+                },
+                {
+                  "id": "d11_b4_n_mc24",
+                  "question": "Ý nghĩa của việc Việt Nam tham gia tích cực các tổ chức quốc tế và khu vực là:",
+                  "options": [
+                    "Nâng cao vị thế đất nước, mở rộng thị trường và đóng góp vào hòa bình, phát triển chung",
+                    "Làm giảm uy tín quốc gia",
+                    "Thu hẹp quan hệ ngoại giao",
+                    "Gây mất ổn định khu vực"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hội nhập đa phương giúp Việt Nam khẳng định vai trò thành viên có trách nhiệm."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b4_n_tf1",
+                  "context": "Về Liên hợp quốc (UN):",
+                  "statements": [
+                    {
+                      "text": "Được thành lập ngày 24/10/1945.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việt Nam là thành viên thứ 149 của UN từ năm 1977.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mục tiêu duy nhất của UN là tài trợ vốn vay thương mại.",
+                      "answer": false,
+                      "explanation": "Mục tiêu chính là hòa bình, an ninh quốc tế, hợp tác phát triển và nhân quyền."
+                    },
+                    {
+                      "text": "UN có 6 cơ quan chính, trong đó có Đại hội đồng và Hội đồng Bảo an.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b4_n_tf2",
+                  "context": "Về Tổ chức Thương mại Thế giới (WTO):",
+                  "statements": [
+                    {
+                      "text": "Chính thức hoạt động từ 01/01/1995.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tính đến năm 2021 có 164 thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "WTO không có cơ chế giải quyết tranh chấp thương mại.",
+                      "answer": false,
+                      "explanation": "Giải quyết tranh chấp thương mại là một trong những nhiệm vụ cốt lõi của WTO."
+                    },
+                    {
+                      "text": "Thúc đẩy thương mại hàng hóa, dịch vụ và bảo hộ sở hữu trí tuệ liên quan thương mại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b4_n_tf3",
+                  "context": "Về Quỹ Tiền tệ Quốc tế (IMF):",
+                  "statements": [
+                    {
+                      "text": "IMF thành lập năm 1944, đến năm 2021 có 190 thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "IMF góp phần bảo đảm sự ổn định của hệ thống tỉ giá và thanh toán toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việt Nam chưa gia nhập tổ chức IMF.",
+                      "answer": false,
+                      "explanation": "Việt Nam gia nhập IMF từ năm 1976."
+                    },
+                    {
+                      "text": "IMF hỗ trợ tài chính tạm thời cho nước thành viên gặp khó khăn cán cân thanh toán.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b4_n_tf4",
+                  "context": "Về Diễn đàn APEC:",
+                  "statements": [
+                    {
+                      "text": "APEC thành lập năm 1989 với 21 nền kinh tế thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "APEC thúc đẩy tự do thương mại và đầu tư mở trong khu vực châu Á - Thái Bình Dương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "APEC chỉ bao gồm các nước ở khu vực Đông Nam Á.",
+                      "answer": false,
+                      "explanation": "Bao gồm nhiều nền kinh tế hai bờ Thái Bình Dương như Hoa Kỳ, Nhật Bản, Trung Quốc, Ô-xtrây-li-a..."
+                    },
+                    {
+                      "text": "Việt Nam gia nhập APEC năm 1998.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b4_n_tf5",
+                  "context": "Về an ninh lương thực và nguồn nước:",
+                  "statements": [
+                    {
+                      "text": "Xung đột vũ trang và biến đổi khí hậu đe dọa nghiêm trọng an ninh lương thực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ô nhiễm nguồn nước và tranh chấp lưu vực sông xuyên biên giới ảnh hưởng đến an ninh nguồn nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nước ngọt trên Trái Đất phân bố hoàn toàn đồng đều ở mọi quốc gia.",
+                      "answer": false,
+                      "explanation": "Phân bố rất không đều, nhiều khu vực thiếu nước trầm trọng."
+                    },
+                    {
+                      "text": "Hợp tác quốc tế là giải pháp quan trọng để bảo vệ nguồn nước và cung ứng lương thực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b4_n_tf6",
+                  "context": "Về an ninh năng lượng:",
+                  "statements": [
+                    {
+                      "text": "Năng lượng là tiền đề quan trọng cho phát triển kinh tế - xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phát triển năng lượng tái tạo giúp vừa đảm bảo năng lượng vừa giảm phát thải.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tiết kiệm năng lượng không có tác dụng gì đối với an ninh năng lượng.",
+                      "answer": false,
+                      "explanation": "Tiết kiệm và sử dụng hiệu quả là giải pháp quan trọng hàng đầu."
+                    },
+                    {
+                      "text": "Các tổ chức như OPEC, UN có vai trò trong đàm phán và hợp tác năng lượng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b4_n_tf7",
+                  "context": "Về an ninh mạng:",
+                  "statements": [
+                    {
+                      "text": "Tấn công mạng có thể gây thiệt hại lớn cho kinh tế, quốc phòng và đời sống xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cần sự phối hợp chặt chẽ giữa các quốc gia và hãng công nghệ trong phòng chống tội phạm mạng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "An ninh mạng chỉ liên quan đến các nước phát triển, nước đang phát triển không bị ảnh hưởng.",
+                      "answer": false,
+                      "explanation": "Mọi quốc gia kết nối mạng đều có nguy cơ bị tấn công."
+                    },
+                    {
+                      "text": "Xây dựng không gian mạng an toàn, lành mạnh là trách nhiệm chung toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b4_n_tf8",
+                  "context": "Về bảo vệ hòa bình thế giới:",
+                  "statements": [
+                    {
+                      "text": "Hòa bình là nền tảng cho sự thịnh vượng của các dân tộc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bảo vệ hòa bình giúp tập trung nguồn lực giải quyết các vấn đề an ninh toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giải quyết tranh chấp bằng vũ lực là phương thức được Hiến chương Liên hợp quốc khuyến khích.",
+                      "answer": false,
+                      "explanation": "Hiến chương UN yêu cầu giải quyết tranh chấp bằng biện pháp hòa bình."
+                    },
+                    {
+                      "text": "Giáo dục ý thức yêu chuộng hòa bình cho thế hệ trẻ rất cần thiết.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b4_n_s1",
+                  "question": "Tính đến năm 2021, IMF có 190 thành viên và WTO có 164 thành viên. Số thành viên IMF nhiều hơn WTO bao nhiêu thành viên?",
+                  "answer": "26",
+                  "explanation": "190 - 164 = 26 thành viên."
+                },
+                {
+                  "id": "d11_b4_n_s2",
+                  "question": "Việt Nam gia nhập APEC năm 1998. Tính đến năm 2023, Việt Nam đã là thành viên APEC được bao nhiêu năm?",
+                  "answer": "25",
+                  "explanation": "2023 - 1998 = 25 năm."
+                },
+                {
+                  "id": "d11_b4_n_s3",
+                  "question": "Tổng trữ lượng nước ngọt dễ tiếp cận trên Trái Đất chỉ chiếm khoảng 1% tổng lượng nước. Nếu tổng lượng nước là 1 400 triệu km³, lượng nước ngọt dễ tiếp cận khoảng bao nhiêu triệu km³?",
+                  "answer": "14",
+                  "explanation": "1 400 × 1% = 14 triệu km³."
+                },
+                {
+                  "id": "d11_b4_n_s4",
+                  "question": "21 nền kinh tế APEC chiếm khoảng 60% GDP thế giới. Nếu GDP thế giới là 95 000 tỉ USD, tổng GDP của APEC khoảng bao nhiêu tỉ USD?",
+                  "answer": "57000",
+                  "explanation": "95 000 × 60% = 57 000 tỉ USD."
+                },
+                {
+                  "id": "d11_b4_n_s5",
+                  "question": "Một quốc gia tiêu thụ 120 triệu tấn dầu quy đổi mỗi năm, trong đó nhập khẩu 35%. Tính lượng năng lượng phải nhập khẩu (đơn vị: triệu tấn, viết số nguyên).",
+                  "answer": "42",
+                  "explanation": "120 × 35% = 42 triệu tấn."
+                },
+                {
+                  "id": "d11_b4_n_s6",
+                  "question": "Sản lượng ngũ cốc thế giới đạt 2 800 triệu tấn, trong đó thất thoát và lãng phí chiếm khoảng 14%. Tính lượng ngũ cốc bị thất thoát (đơn vị: triệu tấn, viết số nguyên).",
+                  "answer": "392",
+                  "explanation": "2 800 × 14% = 392 triệu tấn."
+                },
+                {
+                  "id": "d11_b4_n_s7",
+                  "question": "Từ năm 1945 (thành lập UN) đến năm 1995 (WTO hoạt động) cách nhau đúng bao nhiêu năm?",
+                  "answer": "50",
+                  "explanation": "1995 - 1945 = 50 năm."
+                },
+                {
+                  "id": "d11_b4_n_s8",
+                  "question": "Một công ty công nghệ đầu tư 200 triệu USD cho an ninh mạng, trong đó 40% dành cho hệ thống phòng thủ AI. Số tiền đầu tư cho hệ thống phòng thủ AI là bao nhiêu triệu USD?",
+                  "answer": "80",
+                  "explanation": "200 × 40% = 80 triệu USD."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai5",
+          "title": "Bài 5: Thực hành viết báo cáo về đặc điểm và biểu hiện của nền kinh tế tri thức",
+          "summaryHtml": "\n<p><strong>1. Khái niệm và đặc trưng của nền kinh tế tri thức:</strong></p>\n<ul>\n  <li><strong>Lực lượng sản xuất trực tiếp:</strong> Tri thức, khoa học - công nghệ và thông tin trở thành nguồn vốn cơ bản, giữ vai trò quyết định sự tăng trưởng (thay cho tài nguyên thô hay lao động giản đơn).</li>\n  <li><strong>Ngành sản xuất tiêu biểu:</strong> Sản xuất công nghệ cao, công nghiệp phần mềm, trí tuệ nhân tạo (AI), dữ liệu lớn, công nghệ sinh học, dịch vụ tài chính - nghiên cứu.</li>\n  <li><strong>Lao động tri thức:</strong> Chiếm tỉ trọng cao trong cơ cấu lao động.</li>\n</ul>\n<p><strong>2. Lợi thế và biểu hiện của nền kinh tế tri thức:</strong></p>\n<ul>\n  <li><strong>Phát triển bền vững:</strong> Tiết kiệm tài nguyên thiên nhiên, giảm ô nhiễm môi trường, tạo ra sản phẩm sạch và giá trị gia tăng rất cao.</li>\n  <li><strong>Ứng dụng công nghệ số:</strong> Thực tế ảo (VR/AR), tự động hóa, thương mại điện tử, học tập - làm việc từ xa giúp tiết kiệm thời gian, chi phí và nâng cao vượt bậc năng suất lao động.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b5_h_mc1",
+                  "question": "Trong nền kinh tế tri thức, yếu tố nào trở thành lực lượng sản xuất trực tiếp và nguồn vốn cơ bản nhất?",
+                  "options": [
+                    "Tri thức và công nghệ",
+                    "Than đá và dầu mỏ",
+                    "Lao động thủ công giản đơn",
+                    "Đất đai canh tác truyền thống"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tri thức trở thành lực lượng sản xuất trực tiếp, quyết định năng lực cạnh tranh và tăng trưởng."
+                },
+                {
+                  "id": "d11_b5_h_mc2",
+                  "question": "Hình thức sản xuất nào giữ vai trò quan trọng và tiêu biểu nhất trong nền kinh tế tri thức?",
+                  "options": [
+                    "Sản xuất công nghệ cao dựa trên tri thức",
+                    "Khai thác gỗ rừng tự nhiên",
+                    "Đánh bắt thủy sản gần bờ thủ công",
+                    "Canh tác nương rẫy"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sản xuất công nghệ (CNTT, sinh học, tự động hóa...) là tiêu biểu cho kinh tế tri thức."
+                },
+                {
+                  "id": "d11_b5_h_mc3",
+                  "question": "Cơ cấu lao động trong nền kinh tế tri thức có đặc điểm nổi bật là:",
+                  "options": [
+                    "Lao động tri thức (trình độ cao, sáng tạo) chiếm tỉ trọng rất cao",
+                    "Lao động mù chữ chiếm đa số",
+                    "Không cần lao động nghiên cứu",
+                    "Chỉ có lao động nông nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lao động tri thức là lực lượng nòng cốt của nền kinh tế tri thức."
+                },
+                {
+                  "id": "d11_b5_h_mc4",
+                  "question": "Vì sao nền kinh tế tri thức tạo tiền đề cho phát triển bền vững?",
+                  "options": [
+                    "Giảm phụ thuộc vào tài nguyên hữu hạn, tạo sản phẩm sạch và ít gây ô nhiễm môi trường",
+                    "Khai thác cạn kiệt khoáng sản nhanh hơn",
+                    "Tăng lượng khí thải độc hại",
+                    "Không cần bảo vệ môi trường"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sử dụng tri thức thay thế bớt nguyên liệu thô giúp tiết kiệm tài nguyên và giảm phát thải."
+                },
+                {
+                  "id": "d11_b5_h_mc5",
+                  "question": "Biểu hiện nào sau đây thuộc về ứng dụng công nghệ của nền kinh tế tri thức?",
+                  "options": [
+                    "Ứng dụng trí tuệ nhân tạo (AI), thực tế ảo trong thiết kế, giáo dục và sản xuất",
+                    "Viết thư tay gửi bưu điện đi bộ",
+                    "Cày ruộng bằng sức kéo động vật hoàn toàn",
+                    "Đo đạc thủ công bằng thước dây"
+                  ],
+                  "correct": 0,
+                  "explanation": "AI, thực tế ảo, dữ liệu lớn là những biểu hiện điển hình của kinh tế tri thức."
+                },
+                {
+                  "id": "d11_b5_h_mc6",
+                  "question": "Nhóm nước nào hiện nay đi đầu trong phát triển nền kinh tế tri thức?",
+                  "options": [
+                    "Các nước phát triển (Hoa Kỳ, Nhật Bản, Đức...)",
+                    "Các nước kém phát triển nhất",
+                    "Các nước chỉ xuất khẩu dầu thô",
+                    "Không có nước nào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nước phát triển có nền tảng R&D, giáo dục và vốn mạnh mẽ nên dẫn đầu kinh tế tri thức."
+                },
+                {
+                  "id": "d11_b5_h_mc7",
+                  "question": "Tác động của nền kinh tế tri thức đến năng suất lao động là:",
+                  "options": [
+                    "Nâng cao vượt bậc năng suất lao động và tiết kiệm thời gian, chi phí",
+                    "Làm giảm năng suất lao động",
+                    "Làm tăng thời gian làm việc thủ công",
+                    "Không ảnh hưởng gì đến năng suất"
+                  ],
+                  "correct": 0,
+                  "explanation": "Công nghệ và tri thức giúp tối ưu quy trình và tăng năng suất gấp nhiều lần."
+                },
+                {
+                  "id": "d11_b5_h_mc8",
+                  "question": "Khi tìm tư liệu khoa học cho bài báo cáo thực hành Bài 5, học sinh có thể tra cứu ở:",
+                  "options": [
+                    "Google Scholar (https://scholar.google.com) và báo cáo của các tổ chức uy tín",
+                    "Các trang tin giả mạo",
+                    "Truyện cổ tích",
+                    "Sách nấu ăn"
+                  ],
+                  "correct": 0,
+                  "explanation": "SGK KNTT gợi ý sử dụng Google Scholar và các báo cáo khoa học tin cậy."
+                },
+                {
+                  "id": "d11_b5_h_mc9",
+                  "question": "Ngành dịch vụ nào phát triển mạnh mẽ nhất trong nền kinh tế tri thức?",
+                  "options": [
+                    "Dịch vụ tài chính, công nghệ thông tin, nghiên cứu khoa học, giáo dục - đào tạo",
+                    "Bốc vác thủ công",
+                    "Bán hàng rong tự phát",
+                    "Chăn thả du mục"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các dịch vụ chứa hàm lượng tri thức cao phát triển bùng nổ."
+                },
+                {
+                  "id": "d11_b5_h_mc10",
+                  "question": "Nền kinh tế tri thức có mối quan hệ như thế nào với xu thế toàn cầu hóa?",
+                  "options": [
+                    "Là hệ quả tất yếu và động lực thúc đẩy toàn cầu hóa",
+                    "Hoàn toàn đối lập với toàn cầu hóa",
+                    "Chỉ tồn tại khi đóng cửa biên giới",
+                    "Không liên quan đến thương mại quốc tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tri thức và công nghệ lan tỏa xuyên biên giới vừa là kết quả vừa thúc đẩy toàn cầu hóa."
+                },
+                {
+                  "id": "d11_b5_h_mc11",
+                  "question": "Sản phẩm của nền kinh tế tri thức có đặc điểm giá trị như thế nào?",
+                  "options": [
+                    "Hàm lượng chất xám và giá trị gia tăng rất cao",
+                    "Chi phí nguyên liệu thô chiếm 99% giá thành",
+                    "Không có bản quyền sở hữu trí tuệ",
+                    "Giá trị rất thấp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Giá trị nằm chủ yếu ở phần mềm, thiết kế, sáng chế và thương hiệu."
+                },
+                {
+                  "id": "d11_b5_h_mc12",
+                  "question": "Để xây dựng nền kinh tế tri thức, một quốc gia cần ưu tiên hàng đầu lĩnh vực nào?",
+                  "options": [
+                    "Giáo dục - đào tạo, nghiên cứu khoa học (R&D) và hạ tầng số",
+                    "Chỉ mở rộng khai thác than đá",
+                    "Giảm chi tiêu cho đại học",
+                    "Hạn chế kết nối internet"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhân lực sáng tạo và hạ tầng công nghệ là nền móng của kinh tế tri thức."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b5_h_tf1",
+                  "context": "Về đặc trưng của nền kinh tế tri thức:",
+                  "statements": [
+                    {
+                      "text": "Tri thức trở thành lực lượng sản xuất trực tiếp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Lao động tri thức chiếm tỉ trọng ngày càng cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tài nguyên khoáng sản thô giữ vai trò quyết định duy nhất.",
+                      "answer": false,
+                      "explanation": "Tri thức và công nghệ mới là nguồn vốn quyết định."
+                    },
+                    {
+                      "text": "Sản xuất công nghệ cao là hình thức sản xuất tiêu biểu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b5_h_tf2",
+                  "context": "Về lợi thế của nền kinh tế tri thức:",
+                  "statements": [
+                    {
+                      "text": "Góp phần tạo ra các sản phẩm sạch, thân thiện môi trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tiết kiệm thời gian, công sức và nâng cao năng suất lao động.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công nghệ thực tế ảo không có ứng dụng nào trong thiết kế và học tập.",
+                      "answer": false,
+                      "explanation": "Thực tế ảo được ứng dụng rộng rãi trong học tập, thiết kế, xây dựng, y học."
+                    },
+                    {
+                      "text": "Tạo tiền đề quan trọng cho phát triển bền vững.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b5_h_tf3",
+                  "context": "Về biểu hiện trong đời sống và sản xuất:",
+                  "statements": [
+                    {
+                      "text": "Thương mại điện tử và thanh toán không tiền mặt phổ biến.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các tập đoàn công nghệ lớn dẫn đầu về giá trị vốn hóa toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bản quyền sở hữu trí tuệ không còn giá trị trong kinh tế tri thức.",
+                      "answer": false,
+                      "explanation": "Sở hữu trí tuệ được bảo hộ rất nghiêm ngặt."
+                    },
+                    {
+                      "text": "Học tập suốt đời là yêu cầu bắt buộc đối với người lao động.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b5_h_tf4",
+                  "context": "Về thực hành viết báo cáo Bài 5:",
+                  "statements": [
+                    {
+                      "text": "Cần nêu rõ khái niệm, đặc điểm và các biểu hiện cụ thể của kinh tế tri thức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Có thể tham khảo tài liệu từ Google Scholar và các báo cáo của WB, UNESCO.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Không cần dẫn chứng thực tế trong báo cáo.",
+                      "answer": false,
+                      "explanation": "Dẫn chứng thực tế (AI, phần mềm, y tế thông minh...) giúp báo cáo sinh động."
+                    },
+                    {
+                      "text": "Việt Nam cũng đang đẩy mạnh chuyển đổi số để tiếp cận kinh tế tri thức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b5_h_s1",
+                  "question": "Một quốc gia có GDP 4 000 tỉ USD, trong đó chi cho nghiên cứu và phát triển (R&D) chiếm 3,2% GDP. Tính số tiền chi cho R&D của nước đó (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "128",
+                  "explanation": "4 000 × 3,2% = 128 tỉ USD."
+                },
+                {
+                  "id": "d11_b5_h_s2",
+                  "question": "Một chiếc điện thoại thông minh có giá bán 1 000 USD, trong đó giá trị thiết kế, phần mềm và thương hiệu chiếm 65%. Giá trị phần tri thức trong chiếc điện thoại là bao nhiêu USD?",
+                  "answer": "650",
+                  "explanation": "1 000 × 65% = 650 USD."
+                },
+                {
+                  "id": "d11_b5_h_s3",
+                  "question": "Một công ty phần mềm có 500 nhân viên, trong đó 84% là kĩ sư và chuyên gia công nghệ. Công ty có bao nhiêu kĩ sư và chuyên gia công nghệ?",
+                  "answer": "420",
+                  "explanation": "500 × 84% = 420 người."
+                },
+                {
+                  "id": "d11_b5_h_s4",
+                  "question": "Doanh thu kinh tế số của một nước đạt 45 tỉ USD trong tổng GDP 450 tỉ USD. Kinh tế số đóng góp bao nhiêu phần trăm (%) vào GDP (viết số nguyên)?",
+                  "answer": "10",
+                  "explanation": "(45 / 450) × 100% = 10%."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b5_n_mc1",
+                  "question": "Thuật ngữ 'Kinh tế tri thức' dùng để chỉ nền kinh tế dựa trực tiếp vào yếu tố nào?",
+                  "options": [
+                    "Việc sản xuất, phân phối và sử dụng tri thức, thông tin",
+                    "Chỉ dựa vào sức cơ bắp",
+                    "Chỉ dựa vào khai thác mỏ than",
+                    "Chỉ dựa vào nông nghiệp tự nhiên"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tri thức và thông tin là động lực trực tiếp tạo ra của cải."
+                },
+                {
+                  "id": "d11_b5_n_mc2",
+                  "question": "Tỉ trọng chi tiêu cho R&D (Nghiên cứu và Phát triển) trong GDP của các nước dẫn đầu kinh tế tri thức thường ở mức nào?",
+                  "options": [
+                    "Cao, thường từ 2% đến trên 4% GDP",
+                    "Dưới 0,01% GDP",
+                    "Bằng 0%",
+                    "Trên 90% GDP"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các nước như Hoa Kỳ, Nhật Bản, Đức, Hàn Quốc chi khoảng 2,5%–4,5% GDP cho R&D."
+                },
+                {
+                  "id": "d11_b5_n_mc3",
+                  "question": "Ngành công nghiệp nào sau đây là trụ cột của nền kinh tế tri thức?",
+                  "options": [
+                    "Công nghệ thông tin, bán dẫn, AI và công nghệ sinh học",
+                    "Khai thác cát sỏi thủ công",
+                    "Đan lát mây tre truyền thống",
+                    "Chăn nuôi du mục"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các ngành hàm lượng khoa học cao là trụ cột của kinh tế tri thức."
+                },
+                {
+                  "id": "d11_b5_n_mc4",
+                  "question": "Ứng dụng công nghệ thực tế ảo (VR/AR) trong xây dựng và y tế giúp ích gì?",
+                  "options": [
+                    "Mô phỏng chính xác trước khi thi công/phẫu thuật, giảm sai sót và chi phí",
+                    "Làm tăng tỉ lệ tai nạn lao động",
+                    "Kéo dài thời gian thiết kế gấp 10 lần",
+                    "Không có tác dụng thực tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mô phỏng số giúp kiểm thử an toàn và tiết kiệm chi phí."
+                },
+                {
+                  "id": "d11_b5_n_mc5",
+                  "question": "Đặc điểm của tài sản vô hình trong nền kinh tế tri thức là:",
+                  "options": [
+                    "Bằng sáng chế, bản quyền phần mềm, dữ liệu và thương hiệu có giá trị rất lớn",
+                    "Chỉ tính bằng số tấn thép trong kho",
+                    "Không thể định giá bằng tiền",
+                    "Mất hết giá trị sau 1 ngày"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tài sản trí tuệ chiếm tỉ trọng lớn trong giá trị doanh nghiệp công nghệ."
+                },
+                {
+                  "id": "d11_b5_n_mc6",
+                  "question": "Sự thay đổi trong phương thức làm việc của nền kinh tế tri thức là:",
+                  "options": [
+                    "Làm việc từ xa, cộng tác trực tuyến qua nền tảng số trở nên phổ biến",
+                    "Mọi người phải làm việc ngoài đồng ruộng",
+                    "Cấm sử dụng máy tính cá nhân",
+                    "Chỉ làm việc vào ban đêm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hạ tầng số cho phép làm việc linh hoạt xuyên không gian."
+                },
+                {
+                  "id": "d11_b5_n_mc7",
+                  "question": "Vì sao kinh tế tri thức giúp giảm áp lực lên tài nguyên thiên nhiên?",
+                  "options": [
+                    "Vì giá trị sản phẩm chủ yếu đến từ chất xám, thiết kế và vật liệu mới tiết kiệm nguyên liệu",
+                    "Vì con người ngừng ăn uống",
+                    "Vì không cần sử dụng điện",
+                    "Vì các nhà máy đều đóng cửa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Giảm tiêu hao vật chất trên một đơn vị GDP."
+                },
+                {
+                  "id": "d11_b5_n_mc8",
+                  "question": "Quốc gia nào ở Đông Nam Á phát triển mạnh nền kinh tế tri thức?",
+                  "options": [
+                    "Xin-ga-po",
+                    "Lào",
+                    "Cam-pu-chia",
+                    "Mi-an-ma"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xin-ga-po là trung tâm tài chính, công nghệ và kinh tế tri thức hàng đầu khu vực."
+                },
+                {
+                  "id": "d11_b5_n_mc9",
+                  "question": "Trong nông nghiệp hiện đại gắn với kinh tế tri thức, nông dân sử dụng:",
+                  "options": [
+                    "Cảm biến IoT, máy bay không người lái và dữ liệu thời tiết để tối ưu tưới tiêu, bón phân",
+                    "Hoàn toàn dựa vào kinh nghiệm truyền miệng",
+                    "Chỉ dùng cuốc xẻng thủ công",
+                    "Không sử dụng giống cây mới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nông nghiệp thông minh là biểu hiện của tri thức hóa sản xuất."
+                },
+                {
+                  "id": "d11_b5_n_mc10",
+                  "question": "Tốc độ đổi mới công nghệ trong nền kinh tế tri thức diễn ra như thế nào?",
+                  "options": [
+                    "Rất nhanh, vòng đời công nghệ ngày càng rút ngắn",
+                    "Rất chậm, 100 năm mới đổi một lần",
+                    "Hoàn toàn đứng yên",
+                    "Quay ngược về quá khứ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Công nghệ mới liên tục thay thế công nghệ cũ trong thời gian ngắn."
+                },
+                {
+                  "id": "d11_b5_n_mc11",
+                  "question": "Yếu tố 'tác động lan tỏa' của tri thức có nghĩa là:",
+                  "options": [
+                    "Một phát minh tri thức có thể được sử dụng đồng thời cho nhiều người và nhiều ngành mà không bị cạn kiệt",
+                    "Tri thức dùng một lần là biến mất",
+                    "Chỉ một người duy nhất được phép biết",
+                    "Không thể truyền đạt qua giáo dục"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khác với tài nguyên hữu hạn, tri thức càng chia sẻ và ứng dụng càng sinh sôi giá trị."
+                },
+                {
+                  "id": "d11_b5_n_mc12",
+                  "question": "Vai trò của trường đại học và viện nghiên cứu trong nền kinh tế tri thức là:",
+                  "options": [
+                    "Trung tâm sáng tạo tri thức, đào tạo nhân lực cao và chuyển giao công nghệ cho doanh nghiệp",
+                    "Chỉ dạy học sinh tiểu học",
+                    "Không liên quan đến doanh nghiệp",
+                    "Ngừng nghiên cứu khoa học"
+                  ],
+                  "correct": 0,
+                  "explanation": "Liên kết Nhà nước - Nhà trường - Doanh nghiệp thúc đẩy đổi mới sáng tạo."
+                },
+                {
+                  "id": "d11_b5_n_mc13",
+                  "question": "Chỉ số nào thường dùng để phản ánh mức độ chuyển đổi số và tri thức hóa của xã hội?",
+                  "options": [
+                    "Tỉ lệ người sử dụng internet, số bằng sáng chế và đóng góp của kinh tế số vào GDP",
+                    "Tổng chiều dài đường đất",
+                    "Số lượng trâu bò",
+                    "Lượng than đá đốt hằng năm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hạ tầng internet, sáng chế và kinh tế số phản ánh mức độ phát triển kinh tế tri thức."
+                },
+                {
+                  "id": "d11_b5_n_mc14",
+                  "question": "Thách thức lớn khi chuyển sang nền kinh tế tri thức là:",
+                  "options": [
+                    "Khoảng cách số giữa các vùng, nguy cơ mất việc làm với lao động kĩ năng thấp và vấn đề bản quyền",
+                    "Quá nhiều lao động trình độ cao",
+                    "Không có ai sử dụng điện thoại",
+                    "Giá máy tính quá đắt nên không ai học"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khoảng cách số và chênh lệch kĩ năng lao động là thách thức cần giải quyết."
+                },
+                {
+                  "id": "d11_b5_n_mc15",
+                  "question": "Trong y học, biểu hiện của kinh tế tri thức là:",
+                  "options": [
+                    "Khám chữa bệnh từ xa, hồ sơ bệnh án điện tử, phẫu thuật bằng rô-bốt và giải mã gen",
+                    "Chữa bệnh bằng mê tín dị đoan",
+                    "Không dùng thiết bị xét nghiệm",
+                    "Ghi chép hoàn toàn bằng giấy viết tay"
+                  ],
+                  "correct": 0,
+                  "explanation": "Y tế thông minh ứng dụng mạnh mẽ AI, dữ liệu và công nghệ sinh học."
+                },
+                {
+                  "id": "d11_b5_n_mc16",
+                  "question": "Trong giáo dục, nền kinh tế tri thức thúc đẩy hình thức nào?",
+                  "options": [
+                    "Học tập trực tuyến (E-learning), kho học liệu mở và cá nhân hóa lộ trình học bằng AI",
+                    "Cấm sử dụng máy tính trong trường học",
+                    "Chỉ học thuộc lòng không cần thực hành",
+                    "Hạn chế tiếp cận tri thức mới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Công nghệ số giúp việc học trở nên linh hoạt và suốt đời."
+                },
+                {
+                  "id": "d11_b5_n_mc17",
+                  "question": "Tại sao các công ty công nghệ lớn thường đặt trung tâm R&D gần các đại học danh tiếng?",
+                  "options": [
+                    "Để tiếp cận nguồn nhân lực chất lượng cao và các kết quả nghiên cứu mới nhất",
+                    "Vì giá thuê đất ở đó luôn bằng 0",
+                    "Vì không cần kĩ sư",
+                    "Để tránh xa internet"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thung lũng Silicon hay các khu công nghệ cao đều gắn chặt với đại học lớn."
+                },
+                {
+                  "id": "d11_b5_n_mc18",
+                  "question": "Đóng góp của nền kinh tế tri thức vào tăng trưởng GDP được thực hiện chủ yếu thông qua:",
+                  "options": [
+                    "Năng suất các nhân tố tổng hợp (TFP) nhờ công nghệ và quản trị",
+                    "Tăng số giờ lao động cơ bắp lên 20 giờ/ngày",
+                    "Phá hủy toàn bộ rừng phòng hộ",
+                    "In thêm tiền giấy"
+                  ],
+                  "correct": 0,
+                  "explanation": "TFP (khoa học công nghệ, quản lí) đóng góp phần lớn vào tăng trưởng kinh tế hiện đại."
+                },
+                {
+                  "id": "d11_b5_n_mc19",
+                  "question": "Xu hướng tiêu dùng trong nền kinh tế tri thức là:",
+                  "options": [
+                    "Tiêu dùng thông minh qua thương mại điện tử, cá nhân hóa và ưu tiên sản phẩm xanh",
+                    "Chỉ mua hàng bằng trao đổi hiện vật",
+                    "Không quan tâm đến nguồn gốc sản phẩm",
+                    "Chỉ mua vào một ngày trong năm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Người tiêu dùng số chú trọng tiện lợi, cá nhân hóa và tính bền vững."
+                },
+                {
+                  "id": "d11_b5_n_mc20",
+                  "question": "Quản trị đô thị thông minh (Smart City) dựa trên nền tảng nào?",
+                  "options": [
+                    "Dữ liệu lớn (Big Data), cảm biến IoT và trí tuệ nhân tạo để điều hành giao thông, năng lượng",
+                    "Chỉ dựa vào sức người ghi chép thủ công",
+                    "Tắt toàn bộ đèn đường",
+                    "Cấm xe buýt công cộng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đô thị thông minh tối ưu hóa hạ tầng bằng công nghệ số."
+                },
+                {
+                  "id": "d11_b5_n_mc21",
+                  "question": "Sự khác biệt cơ bản giữa kinh tế công nghiệp truyền thống và kinh tế tri thức là:",
+                  "options": [
+                    "Kinh tế công nghiệp dựa nhiều vào vốn vật chất và tài nguyên; kinh tế tri thức dựa vào sáng tạo và thông tin",
+                    "Kinh tế tri thức không sản xuất hàng hóa nào",
+                    "Kinh tế công nghiệp không dùng máy móc",
+                    "Không có sự khác biệt nào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trọng tâm chuyển từ tài nguyên - vốn vật chất sang tri thức - sáng tạo."
+                },
+                {
+                  "id": "d11_b5_n_mc22",
+                  "question": "Để không bị tụt hậu trong nền kinh tế tri thức, học sinh lớp 11 cần rèn luyện kĩ năng gì?",
+                  "options": [
+                    "Tư duy phản biện, năng lực số, ngoại ngữ và tinh thần học tập suốt đời",
+                    "Chỉ học vẹt để đối phó kiểm tra",
+                    "Tránh xa công nghệ thông tin",
+                    "Không cần giao tiếp hợp tác"
+                  ],
+                  "correct": 0,
+                  "explanation": "Kĩ năng số, ngoại ngữ và tự học là hành trang thiết yếu."
+                },
+                {
+                  "id": "d11_b5_n_mc23",
+                  "question": "Chính phủ số đóng vai trò gì trong nền kinh tế tri thức?",
+                  "options": [
+                    "Cung cấp dịch vụ công trực tuyến minh bạch, nhanh chóng và tạo hành lang pháp lí cho đổi mới sáng tạo",
+                    "Cấm doanh nghiệp khởi nghiệp công nghệ",
+                    "Thu hồi toàn bộ máy chủ dữ liệu",
+                    "Quay lại xử lí hồ sơ giấy 100%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chính phủ số nâng cao hiệu quả quản lí và hỗ trợ hệ sinh thái đổi mới."
+                },
+                {
+                  "id": "d11_b5_n_mc24",
+                  "question": "Thông điệp cốt lõi của Bài 5 là:",
+                  "options": [
+                    "Kinh tế tri thức là xu thế phát triển tất yếu, giúp tăng trưởng nhanh và bền vững dựa trên chất xám",
+                    "Kinh tế tri thức chỉ là trào lưu ngắn hạn",
+                    "Không cần đầu tư cho giáo dục",
+                    "Tài nguyên khoáng sản là nguồn lực vô tận"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tri thức là chìa khóa của phát triển nhanh và bền vững."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b5_n_tf1",
+                  "context": "Phân tích bản chất nền kinh tế tri thức:",
+                  "statements": [
+                    {
+                      "text": "Tri thức là nguồn vốn cơ bản và lực lượng sản xuất trực tiếp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ trọng lao động có trình độ chuyên môn cao chiếm ưu thế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vòng đời của công nghệ mới ngày càng kéo dài hàng thế kỉ.",
+                      "answer": false,
+                      "explanation": "Công nghệ đổi mới rất nhanh, vòng đời rút ngắn."
+                    },
+                    {
+                      "text": "Sản phẩm có hàm lượng chất xám và giá trị gia tăng cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b5_n_tf2",
+                  "context": "Về vai trò của công nghệ số và thực tế ảo:",
+                  "statements": [
+                    {
+                      "text": "Giúp nâng cao năng suất lao động và tiết kiệm chi phí thử nghiệm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hỗ trợ thiết kế, kiến trúc, y tế và giáo dục từ xa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Làm cho toàn bộ người lao động không cần học tập nâng cao trình độ nữa.",
+                      "answer": false,
+                      "explanation": "Ngược lại, đòi hỏi học tập suốt đời."
+                    },
+                    {
+                      "text": "Thúc đẩy sự ra đời của nhiều mô hình kinh doanh mới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b5_n_tf3",
+                  "context": "Về tính bền vững của kinh tế tri thức:",
+                  "statements": [
+                    {
+                      "text": "Giảm tiêu hao nguyên liệu thô và năng lượng hóa thạch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Góp phần bảo vệ môi trường nhờ tạo ra sản phẩm sạch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Kinh tế tri thức hoàn toàn không tiêu thụ điện năng.",
+                      "answer": false,
+                      "explanation": "Các trung tâm dữ liệu vẫn cần điện, nên phải gắn với năng lượng sạch."
+                    },
+                    {
+                      "text": "Là nền tảng quan trọng để thực hiện mục tiêu tăng trưởng xanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b5_n_tf4",
+                  "context": "Về sự phân hóa và thách thức:",
+                  "statements": [
+                    {
+                      "text": "Các nước phát triển hiện có lợi thế lớn hơn nhờ nền tảng R&D mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các nước đang phát triển có thể tận dụng chuyển đổi số để bứt phá.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khoảng cách số không ảnh hưởng gì đến cơ hội phát triển của người dân.",
+                      "answer": false,
+                      "explanation": "Thiếu hạ tầng số và kĩ năng số sẽ gây tụt hậu."
+                    },
+                    {
+                      "text": "Bảo vệ quyền sở hữu trí tuệ rất quan trọng để khuyến khích sáng tạo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b5_n_tf5",
+                  "context": "Biểu hiện kinh tế tri thức trong nông nghiệp và công nghiệp:",
+                  "statements": [
+                    {
+                      "text": "Nông nghiệp chính xác dùng cảm biến và dữ liệu lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nhà máy thông minh ứng dụng tự động hóa và rô-bốt.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sản xuất công nghiệp công nghệ cao luôn gây ô nhiễm nặng hơn công nghiệp khai khoáng truyền thống.",
+                      "answer": false,
+                      "explanation": "Công nghệ cao ít tiêu tốn tài nguyên và sạch hơn."
+                    },
+                    {
+                      "text": "Thiết kế và phần mềm chiếm tỉ trọng lớn trong giá trị sản phẩm công nghệ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b5_n_tf6",
+                  "context": "Về nguồn lực phát triển kinh tế tri thức:",
+                  "statements": [
+                    {
+                      "text": "Đầu tư cho giáo dục - đào tạo là đầu tư cho phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chi tiêu cho R&D phản ánh mức độ chú trọng đổi mới sáng tạo của quốc gia.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tài nguyên thiên nhiên phong phú tự động tạo nên nền kinh tế tri thức.",
+                      "answer": false,
+                      "explanation": "Nhiều nước giàu tài nguyên nhưng thiếu nhân lực chất lượng cao vẫn chưa có kinh tế tri thức."
+                    },
+                    {
+                      "text": "Hệ sinh thái khởi nghiệp sáng tạo là động lực mới của tăng trưởng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b5_n_tf7",
+                  "context": "Về liên kết với toàn cầu hóa:",
+                  "statements": [
+                    {
+                      "text": "Kinh tế tri thức là hệ quả tất yếu của toàn cầu hóa và cách mạng khoa học công nghệ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mạng lưới tri thức toàn cầu giúp chia sẻ nhanh các thành tựu khoa học.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các công ty đa quốc gia không đầu tư vào R&D.",
+                      "answer": false,
+                      "explanation": "Họ đầu tư cực lớn vào R&D."
+                    },
+                    {
+                      "text": "Thương mại dịch vụ số xuyên biên giới tăng trưởng nhanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b5_n_tf8",
+                  "context": "Về phương pháp thực hiện báo cáo Bài 5:",
+                  "statements": [
+                    {
+                      "text": "Có thể sử dụng Google Scholar để tìm bài báo khoa học uy tín.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cần tổng hợp ngắn gọn đặc điểm, biểu hiện và ví dụ minh họa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Có thể sao chép hoàn toàn bài của một chủ đề khác không liên quan.",
+                      "answer": false,
+                      "explanation": "Phải bám sát nội dung kinh tế tri thức."
+                    },
+                    {
+                      "text": "Nên đề cập vai trò của chuyển đổi số đối với Việt Nam.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b5_n_s1",
+                  "question": "Một tập đoàn công nghệ có doanh thu 200 tỉ USD và chi 15% doanh thu cho nghiên cứu phát triển (R&D). Tính chi phí R&D của tập đoàn (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "30",
+                  "explanation": "200 × 15% = 30 tỉ USD."
+                },
+                {
+                  "id": "d11_b5_n_s2",
+                  "question": "Một quốc gia có 60 triệu lao động, trong đó lao động trong các ngành tri thức cao chiếm 35%. Tính số lao động trong ngành tri thức cao (đơn vị: triệu người, viết số nguyên).",
+                  "answer": "21",
+                  "explanation": "60 × 35% = 21 triệu người."
+                },
+                {
+                  "id": "d11_b5_n_s3",
+                  "question": "Nhờ ứng dụng tự động hóa và AI, năng suất của một dây chuyền tăng từ 120 sản phẩm/giờ lên 180 sản phẩm/giờ. Năng suất tăng thêm bao nhiêu phần trăm (% viết số nguyên)?",
+                  "answer": "50",
+                  "explanation": "((180 - 120) / 120) × 100% = 50%."
+                },
+                {
+                  "id": "d11_b5_n_s4",
+                  "question": "Tổng giá trị xuất khẩu của nước A đạt 300 tỉ USD, trong đó sản phẩm công nghệ cao chiếm 42%. Tính giá trị xuất khẩu sản phẩm công nghệ cao (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "126",
+                  "explanation": "300 × 42% = 126 tỉ USD."
+                },
+                {
+                  "id": "d11_b5_n_s5",
+                  "question": "Số lượng bằng sáng chế đăng kí của nước X tăng từ 12 000 lên 15 000 bằng. Tỉ lệ tăng thêm là bao nhiêu phần trăm (% viết số nguyên)?",
+                  "answer": "25",
+                  "explanation": "((15 000 - 12 000) / 12 000) × 100% = 25%."
+                },
+                {
+                  "id": "d11_b5_n_s6",
+                  "question": "Một thành phố có 10 triệu dân và có 8,5 triệu người sử dụng dịch vụ công trực tuyến. Tỉ lệ người dân sử dụng dịch vụ công trực tuyến là bao nhiêu phần trăm (% viết số nguyên)?",
+                  "answer": "85",
+                  "explanation": "(8,5 / 10) × 100% = 85%."
+                },
+                {
+                  "id": "d11_b5_n_s7",
+                  "question": "Doanh thu thương mại điện tử tăng từ 15 tỉ USD năm 2018 lên 39 tỉ USD năm 2022. Trung bình mỗi năm trong giai đoạn 4 năm đó tăng thêm bao nhiêu tỉ USD (viết số nguyên)?",
+                  "answer": "6",
+                  "explanation": "(39 - 15) / 4 = 6 tỉ USD/năm."
+                },
+                {
+                  "id": "d11_b5_n_s8",
+                  "question": "Một doanh nghiệp tiết kiệm được 20% chi phí vận hành nhờ chuyển đổi số. Nếu chi phí ban đầu là 50 tỉ đồng/năm, số tiền tiết kiệm được là bao nhiêu tỉ đồng/năm?",
+                  "answer": "10",
+                  "explanation": "50 × 20% = 10 tỉ đồng."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai6",
+          "title": "Bài 6: Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Mỹ La tinh",
+          "summaryHtml": "\n<p><strong>1. Vị trí địa lí:</strong> Trải dài từ khoảng vĩ độ 33°B đến gần 54°N, nằm hoàn toàn ở bán cầu Tây; tiếp giáp 3 đại dương (Đại Tây Dương, Thái Bình Dương, Nam Đại Dương); phía bắc giáp Bắc Mỹ (thị trường và nguồn đầu tư lớn). Kênh đào Pa-na-ma có vai trò đặc biệt quan trọng trong giao thương hàng hải.</p>\n<p><strong>2. Điều kiện tự nhiên và tài nguyên:</strong></p>\n<ul>\n  <li><strong>Địa hình - đất:</strong> Phía tây là miền núi cao (sơn nguyên Mê-hi-cô, núi trẻ Trung Mỹ, dãy An-đét đồ sộ). Phía đông là sơn nguyên (Guy-a-na, Bra-xin có đất feralit từ dung nham núi lửa) và đồng bằng rộng lớn (A-ma-dôn, La Pla-ta, La-nốt...).</li>\n  <li><strong>Khí hậu &amp; Sinh vật:</strong> Phần lớn nóng, ẩm (xích đạo, nhiệt đới); rừng mưa nhiệt đới A-ma-dôn giàu đa dạng sinh học, điều hòa khí hậu nhưng diện tích rừng tự nhiên đang suy giảm.</li>\n  <li><strong>Biển &amp; Khoáng sản:</strong> Giàu dầu mỏ, đồng, sắt, bạc, thiếc...; vùng biển rộng giàu hải sản, thuận lợi xây dựng cảng biển và du lịch biển (Ca-ri-bê).</li>\n</ul>\n<p><strong>3. Dân cư và xã hội (2020):</strong></p>\n<ul>\n  <li><strong>Dân số:</strong> 652 triệu người, tỉ lệ tăng dân số giảm còn 0,94%; đang trong thời kì dân số vàng và chuyển dần sang già hóa (15–64 tuổi chiếm 67,2%; &ge;65 tuổi chiếm 8,9%).</li>\n  <li><strong>Phân bố &amp; Đô thị hóa:</strong> Mật độ trung bình thấp (~33 người/km²), phân bố không đều. Đa dạng chủng tộc. Tỉ lệ dân đô thị rất cao (~80%, U-ru-goay và Ác-hen-ti-na &gt;90%), nhưng đô thị hóa tự phát gây thất nghiệp, ô nhiễm, tệ nạn.</li>\n  <li><strong>Xã hội:</strong> Vẫn còn tình trạng chênh lệch giàu nghèo lớn và xung đột xã hội ở một số nước.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b6_h_mc1",
+                  "question": "Khu vực Mỹ La tinh nằm hoàn toàn ở bán cầu nào và tiếp giáp với các đại dương nào?",
+                  "options": [
+                    "Bán cầu Tây; giáp Đại Tây Dương, Thái Bình Dương và Nam Đại Dương",
+                    "Bán cầu Đông; giáp Ấn Độ Dương và Bắc Băng Dương",
+                    "Bán cầu Bắc; chỉ giáp Đại Tây Dương",
+                    "Bán cầu Nam; chỉ giáp Thái Bình Dương"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mỹ La tinh nằm hoàn toàn ở bán cầu Tây, giáp 3 đại dương: Đại Tây Dương, Thái Bình Dương và Nam Đại Dương."
+                },
+                {
+                  "id": "d11_b6_h_mc2",
+                  "question": "Công trình giao thông đường biển nào ở Mỹ La tinh có vai trò đặc biệt quan trọng nối Đại Tây Dương và Thái Bình Dương?",
+                  "options": [
+                    "Kênh đào Pa-na-ma",
+                    "Kênh đào Xuy-ê",
+                    "Eo biển Ma-lắc-ca",
+                    "Kênh đào Ki-en"
+                  ],
+                  "correct": 0,
+                  "explanation": "Kênh đào Pa-na-ma rút ngắn đáng kể tuyến hàng hải giữa hai đại dương."
+                },
+                {
+                  "id": "d11_b6_h_mc3",
+                  "question": "Phía tây khu vực Mỹ La tinh có dạng địa hình chủ yếu nào?",
+                  "options": [
+                    "Miền núi cao (sơn nguyên Mê-hi-cô, núi trẻ Trung Mỹ, hệ thống núi An-đét)",
+                    "Đồng bằng phù sa thấp phẳng hoàn toàn",
+                    "Chỉ có đầm lầy ven biển",
+                    "Sơn nguyên cổ thấp dưới 200m"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phía tây là miền núi trẻ An-đét cao đồ sộ và sơn nguyên Mê-hi-cô."
+                },
+                {
+                  "id": "d11_b6_h_mc4",
+                  "question": "Sơn nguyên Guy-a-na và sơn nguyên Bra-xin ở phía đông Mỹ La tinh có loại đất màu mỡ nào thuận lợi trồng cây công nghiệp?",
+                  "options": [
+                    "Đất feralit hình thành từ dung nham núi lửa",
+                    "Đất băng hà",
+                    "Đất mặn ven biển",
+                    "Đất xám hoang mạc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đất feralit trên đá badan/dung nham núi lửa rất thích hợp trồng cà phê, ca cao, cây ăn quả."
+                },
+                {
+                  "id": "d11_b6_h_mc5",
+                  "question": "Khí hậu của phần lớn lãnh thổ Mỹ La tinh có tính chất nổi bật là:",
+                  "options": [
+                    "Nóng và ẩm",
+                    "Lạnh giá quanh năm",
+                    "Ôn đới lục địa khô hạn toàn bộ",
+                    "Cận cực khắc nghiệt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phần lớn lãnh thổ nằm trong đới xích đạo và nhiệt đới nên khí hậu nóng ẩm."
+                },
+                {
+                  "id": "d11_b6_h_mc6",
+                  "question": "Năm 2020, số dân và mật độ dân số trung bình của Mỹ La tinh lần lượt là:",
+                  "options": [
+                    "652 triệu người và khoảng 33 người/km²",
+                    "150 triệu người và 200 người/km²",
+                    "1,4 tỉ người và 150 người/km²",
+                    "402 triệu người và 58 người/km²"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mỹ La tinh năm 2020 có 652 triệu dân, mật độ TB ~33 người/km²."
+                },
+                {
+                  "id": "d11_b6_h_mc7",
+                  "question": "Đặc điểm nổi bật của quá trình đô thị hóa ở khu vực Mỹ La tinh là:",
+                  "options": [
+                    "Tỉ lệ dân thành thị rất cao (~80% năm 2020) nhưng nhiều nơi mang tính tự phát",
+                    "Tỉ lệ dân thành thị thấp nhất thế giới (dưới 20%)",
+                    "Đô thị hóa diễn ra hoàn toàn có quy hoạch đồng bộ, không có khu ổ chuột",
+                    "Không có thành phố nào trên 1 triệu dân"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tỉ lệ dân đô thị đạt khoảng 80% (nhiều nước >90%) nhưng đô thị hóa tự phát gây nhiều hệ lụy."
+                },
+                {
+                  "id": "d11_b6_h_mc8",
+                  "question": "Dân cư Mỹ La tinh tập trung thưa thớt nhất ở khu vực nào?",
+                  "options": [
+                    "Vùng núi cao, rừng mưa nhiệt đới A-ma-dôn và vùng khô hạn",
+                    "Các đảo lớn vùng Ca-ri-bê",
+                    "Vùng ven biển và đồng bằng màu mỡ",
+                    "Các đô thị lớn ven Đại Tây Dương"
+                  ],
+                  "correct": 0,
+                  "explanation": "Địa hình hiểm trở, rừng rậm và khí hậu khắc nghiệt khiến dân cư thưa thớt."
+                },
+                {
+                  "id": "d11_b6_h_mc9",
+                  "question": "Khu vực Bắc Mỹ (Hoa Kỳ và Ca-na-đa) ở phía bắc có vai trò gì đối với Mỹ La tinh?",
+                  "options": [
+                    "Là thị trường tiêu thụ rộng lớn và nơi cung cấp nguồn đầu tư quan trọng",
+                    "Không có bất kì giao thương nào",
+                    "Ngăn cản Mỹ La tinh tiếp giáp biển",
+                    "Là nguồn nhập khẩu lúa gạo duy nhất"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vị trí liền kề Bắc Mỹ tạo thuận lợi thu hút đầu tư và xuất khẩu."
+                },
+                {
+                  "id": "d11_b6_h_mc10",
+                  "question": "Tình trạng rừng tự nhiên ở Mỹ La tinh hiện nay đang đối mặt với vấn đề gì?",
+                  "options": [
+                    "Diện tích rừng tự nhiên có xu hướng giảm do khai thác gỗ, lấy đất canh tác và làm giao thông",
+                    "Diện tích rừng tăng gấp đôi mỗi năm",
+                    "Không có rừng nhiệt đới",
+                    "Rừng bị đóng băng hoàn toàn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phá rừng A-ma-dôn là vấn đề môi trường nghiêm trọng toàn cầu."
+                },
+                {
+                  "id": "d11_b6_h_mc11",
+                  "question": "Đặc điểm thành phần dân tộc của khu vực Mỹ La tinh là:",
+                  "options": [
+                    "Đa dạng về chủng tộc bậc nhất thế giới, tạo nên nền văn hóa đặc sắc thu hút du lịch",
+                    "Chỉ có một dân tộc duy nhất",
+                    "Hoàn toàn không có người nhập cư",
+                    "Không có bản sắc văn hóa riêng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sự hòa huyết giữa người bản địa, người gốc Âu, gốc Phi và gốc Á tạo nên văn hóa đa dạng."
+                },
+                {
+                  "id": "d11_b6_h_mc12",
+                  "question": "Vấn đề xã hội nổi bật còn tồn tại ở nhiều quốc gia Mỹ La tinh là:",
+                  "options": [
+                    "Chênh lệch giàu nghèo lớn và xung đột xã hội ở một số nước",
+                    "Tình trạng thiếu đất ở do mật độ 1 000 người/km²",
+                    "Không có người nghèo",
+                    "Dân số giảm âm 5%/năm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bất bình đẳng thu nhập sâu sắc là tồn tại lớn ở Mỹ La tinh."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b6_h_tf1",
+                  "context": "Về vị trí địa lí và phạm vi Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Trải dài từ khoảng 33°B đến gần 54°N.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nằm hoàn toàn ở bán cầu Tây, tách biệt với các châu lục khác.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phía nam giáp khu vực Bắc Mỹ.",
+                      "answer": false,
+                      "explanation": "Phía bắc giáp Bắc Mỹ; phía nam giáp Nam Đại Dương."
+                    },
+                    {
+                      "text": "Kênh đào Pa-na-ma có vai trò đặc biệt quan trọng đối với giao thương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b6_h_tf2",
+                  "context": "Về điều kiện tự nhiên Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Phía tây là hệ thống núi An-đét cao và đồ sộ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đồng bằng A-ma-dôn là đồng bằng rộng lớn ở phía đông.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Toàn bộ lãnh thổ Mỹ La tinh có khí hậu hàn đới băng giá.",
+                      "answer": false,
+                      "explanation": "Phần lớn có khí hậu nóng ẩm."
+                    },
+                    {
+                      "text": "Vùng biển Ca-ri-bê có nhiều bãi biển đẹp thuận lợi phát triển du lịch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b6_h_tf3",
+                  "context": "Về dân cư Mỹ La tinh năm 2020:",
+                  "statements": [
+                    {
+                      "text": "Số dân đạt 652 triệu người, tỉ lệ tăng dân số là 0,94%.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nhóm tuổi 15–64 chiếm 67,2%, đang trong thời kì dân số vàng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mật độ dân số trung bình rất cao, trên 200 người/km².",
+                      "answer": false,
+                      "explanation": "Mật độ TB khá thấp, khoảng 33 người/km²."
+                    },
+                    {
+                      "text": "Dân cư phân bố rất không đều giữa các vùng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b6_h_tf4",
+                  "context": "Về đô thị hóa và xã hội Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Tỉ lệ dân thành thị năm 2020 đạt khoảng 80%.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "U-ru-goay và Ác-hen-ti-na có tỉ lệ dân đô thị trên 90%.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đô thị hóa tự phát không gây ra vấn đề gì cho môi trường và việc làm.",
+                      "answer": false,
+                      "explanation": "Gây thất nghiệp, ô nhiễm môi trường, tệ nạn xã hội, khu ổ chuột."
+                    },
+                    {
+                      "text": "Chênh lệch giàu nghèo vẫn là vấn đề xã hội nổi cộm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b6_h_s1",
+                  "question": "Năm 2020, Mỹ La tinh có dân số 652 triệu người và tỉ lệ dân thành thị là 80%. Tính số dân thành thị của khu vực (đơn vị: triệu người, viết kết quả dùng dấu phẩy, ví dụ 521,6).",
+                  "answer": "521,6",
+                  "explanation": "652 × 80% = 521,6 triệu người."
+                },
+                {
+                  "id": "d11_b6_h_s2",
+                  "question": "Năm 2020, dân số Mỹ La tinh là 652 triệu người, nhóm tuổi 15–64 chiếm 67,2%, nhóm từ 65 tuổi trở lên chiếm 8,9%. Nhóm tuổi dưới 15 tuổi chiếm bao nhiêu phần trăm (dùng dấu phẩy, ví dụ 23,9)?",
+                  "answer": "23,9",
+                  "explanation": "100 - 67,2 - 8,9 = 23,9%."
+                },
+                {
+                  "id": "d11_b6_h_s3",
+                  "question": "Khu vực Mỹ La tinh có diện tích khoảng 20 triệu km² và dân số 660 triệu người. Tính mật độ dân số trung bình (đơn vị: người/km², viết số nguyên).",
+                  "answer": "33",
+                  "explanation": "660 / 20 = 33 người/km²."
+                },
+                {
+                  "id": "d11_b6_h_s4",
+                  "question": "Với dân số 652 triệu người và tỉ lệ gia tăng dân số là 0,94%/năm, ước tính trong năm đó dân số tăng thêm bao nhiêu triệu người (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 6,1)?",
+                  "answer": "6,1",
+                  "explanation": "652 × 0,94% = 6,1288 ≈ 6,1 triệu người."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b6_n_mc1",
+                  "question": "Mỹ La tinh trải dài theo chiều bắc - nam qua khoảng bao nhiêu vĩ độ?",
+                  "options": [
+                    "Khoảng 87 vĩ độ (từ 33°B đến gần 54°N)",
+                    "Khoảng 20 vĩ độ",
+                    "Khoảng 10 vĩ độ",
+                    "Khoảng 150 vĩ độ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Từ 33°B đến 54°N là 33 + 54 = 87 vĩ độ."
+                },
+                {
+                  "id": "d11_b6_n_mc2",
+                  "question": "Vị trí trải dài qua nhiều vĩ độ kết hợp địa hình đa dạng tạo nên đặc điểm gì cho tự nhiên Mỹ La tinh?",
+                  "options": [
+                    "Thiên nhiên phân hóa đa dạng với nhiều đới và kiểu khí hậu khác nhau",
+                    "Khí hậu đồng nhất một kiểu duy nhất",
+                    "Không có sự phân hóa theo đai cao",
+                    "Chỉ có cảnh quan hoang mạc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trải dài nhiều vĩ độ và có dãy An-đét cao tạo nên sự đa dạng sinh thái và khí hậu."
+                },
+                {
+                  "id": "d11_b6_n_mc3",
+                  "question": "Hai đồng bằng lớn thuận lợi cho phát triển nông nghiệp và chăn nuôi ở Mỹ La tinh là:",
+                  "options": [
+                    "Đồng bằng A-ma-dôn và đồng bằng La Pla-ta",
+                    "Đồng bằng sông Hồng và Cửu Long",
+                    "Đồng bằng Tây Xi-bia và Đông Âu",
+                    "Đồng bằng Ấn - Hằng và Hoa Bắc"
+                  ],
+                  "correct": 0,
+                  "explanation": "A-ma-dôn, La Pla-ta, La-nốt là những đồng bằng lớn ở Nam Mỹ."
+                },
+                {
+                  "id": "d11_b6_n_mc4",
+                  "question": "Hệ thống núi trẻ An-đét nằm dọc theo bờ biển phía nào của Nam Mỹ?",
+                  "options": [
+                    "Phía tây, ven Thái Bình Dương",
+                    "Phía đông, ven Đại Tây Dương",
+                    "Ở trung tâm đồng bằng A-ma-dôn",
+                    "Trên các đảo vùng Ca-ri-bê"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dãy An-đét chạy dọc bờ tây Nam Mỹ."
+                },
+                {
+                  "id": "d11_b6_n_mc5",
+                  "question": "Vùng núi cao An-đét gây khó khăn gì cho giao thông và sản xuất?",
+                  "options": [
+                    "Địa hình hiểm trở, chia cắt mạnh, nhiều thiên tai động đất, núi lửa",
+                    "Bị ngập lụt quanh năm dưới mực nước biển",
+                    "Không có khoáng sản",
+                    "Quá bằng phẳng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Địa hình cao và chia cắt gây trở ngại lớn cho giao thông đông - tây."
+                },
+                {
+                  "id": "d11_b6_n_mc6",
+                  "question": "Tỉ lệ người từ 65 tuổi trở lên ở Mỹ La tinh năm 2020 là bao nhiêu?",
+                  "options": [
+                    "8,9%",
+                    "67,2%",
+                    "25,0%",
+                    "2,1%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhóm >= 65 tuổi chiếm 8,9%, báo hiệu xu hướng già hóa dần."
+                },
+                {
+                  "id": "d11_b6_n_mc7",
+                  "question": "Tỉ lệ người trong độ tuổi lao động (15–64 tuổi) của Mỹ La tinh năm 2020 là:",
+                  "options": [
+                    "67,2%",
+                    "8,9%",
+                    "45,0%",
+                    "80,0%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chiếm 67,2% tổng số dân, mang lại nguồn lao động dồi dào."
+                },
+                {
+                  "id": "d11_b6_n_mc8",
+                  "question": "Nguyên nhân chính dẫn đến tỉ lệ dân đô thị ở Mỹ La tinh cao bất thường so với trình độ công nghiệp hóa là:",
+                  "options": [
+                    "Quá trình nhập cư và dân nông thôn di cư ồ ạt ra thành thị tìm việc làm (đô thị hóa tự phát)",
+                    "Công nghiệp chế tạo phát triển vượt xa Bắc Mỹ và Tây Âu",
+                    "Chính sách cấm sống ở nông thôn",
+                    "Nông thôn không có đất canh tác"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lịch sử nhập cư, sở hữu ruộng đất tập trung và di dân tự phát đẩy dân dồn về đô thị lớn."
+                },
+                {
+                  "id": "d11_b6_n_mc9",
+                  "question": "Hệ quả xã hội điển hình của đô thị hóa tự phát ở các siêu đô thị Mỹ La tinh là:",
+                  "options": [
+                    "Hình thành các khu 'ổ chuột', thất nghiệp, ô nhiễm và mất an ninh trật tự",
+                    "Tất cả người dân đều có biệt thự hiện đại",
+                    "Không còn kẹt xe hay ô nhiễm",
+                    "Tỉ lệ thất nghiệp bằng 0"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hạ tầng không theo kịp tốc độ tăng dân đô thị gây nhiều tệ nạn và khu ổ chuột."
+                },
+                {
+                  "id": "d11_b6_n_mc10",
+                  "question": "Đảo lớn nào và vùng biển nào ở Mỹ La tinh tập trung đông dân cư?",
+                  "options": [
+                    "Các đảo lớn trong vùng biển Ca-ri-bê, vùng ven biển và đồng bằng màu mỡ",
+                    "Đỉnh núi cao An-đét trên 5 000m",
+                    "Trung tâm rừng rậm A-ma-dôn",
+                    "Vùng hoang mạc A-ta-ca-ma"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dân cư tập trung ở vùng ven biển, đảo Ca-ri-bê, đồng bằng màu mỡ và một số cao nguyên mát mẻ."
+                },
+                {
+                  "id": "d11_b6_n_mc11",
+                  "question": "Sông lớn nào chảy qua đồng bằng rộng lớn nhất Nam Mỹ và đổ ra Đại Tây Dương?",
+                  "options": [
+                    "Sông A-ma-dôn",
+                    "Sông Mê Công",
+                    "Sông Nin",
+                    "Sông Đa-nuýp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sông A-ma-dôn có lưu vực lớn nhất thế giới."
+                },
+                {
+                  "id": "d11_b6_n_mc12",
+                  "question": "Vì sao rừng nhiệt đới A-ma-dôn được coi là tài nguyên đặc biệt quan trọng?",
+                  "options": [
+                    "Cung cấp gỗ, bảo tồn đa dạng sinh học hàng đầu và điều hòa khí hậu toàn cầu",
+                    "Là nơi khai thác than đá lớn nhất",
+                    "Giúp tăng hiệu ứng nhà kính",
+                    "Không có loài sinh vật nào sinh sống"
+                  ],
+                  "correct": 0,
+                  "explanation": "Rừng A-ma-dôn là 'lá phổi xanh' của Trái Đất."
+                },
+                {
+                  "id": "d11_b6_n_mc13",
+                  "question": "Quốc gia nào sau đây có tỉ lệ dân đô thị trên 90% ở Mỹ La tinh?",
+                  "options": [
+                    "U-ru-goay và Ác-hen-ti-na",
+                    "Ha-i-ti",
+                    "Goa-tê-ma-la",
+                    "Bô-li-vi-a"
+                  ],
+                  "correct": 0,
+                  "explanation": "U-ru-goay và Ác-hen-ti-na có tỉ lệ dân thành thị rất cao (>90%)."
+                },
+                {
+                  "id": "d11_b6_n_mc14",
+                  "question": "Khoáng sản nổi bật của khu vực Mỹ La tinh phân bố nhiều ở vùng núi An-đét và sơn nguyên là:",
+                  "options": [
+                    "Đồng, bạc, vàng, sắt, thiếc, dầu mỏ",
+                    "Không có bất kì loại khoáng sản nào",
+                    "Chỉ có muối mỏ",
+                    "Chỉ có đá vôi"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mỹ La tinh rất giàu tài nguyên khoáng sản kim loại và dầu mỏ."
+                },
+                {
+                  "id": "d11_b6_n_mc15",
+                  "question": "Khu vực nào có nhiều cao nguyên thuận lợi trồng cây công nghiệp và chăn nuôi gia súc ở Mỹ La tinh?",
+                  "options": [
+                    "Sơn nguyên Bra-xin, sơn nguyên Guy-a-na và sơn nguyên Mê-hi-cô",
+                    "Đáy biển Ca-ri-bê",
+                    "Các đỉnh băng tuyết cực Nam",
+                    "Hoang mạc khô cằn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các sơn nguyên có đất tốt và đồng cỏ rộng thích hợp trồng trọt và chăn nuôi."
+                },
+                {
+                  "id": "d11_b6_n_mc16",
+                  "question": "Tỉ lệ gia tăng dân số của Mỹ La tinh năm 2020 đạt 0,94% cho thấy xu hướng nào?",
+                  "options": [
+                    "Đã giảm nhiều so với trước đây",
+                    "Đang tăng vọt lên mức cao nhất thế giới",
+                    "Đạt mức 5%/năm",
+                    "Không thay đổi trong 100 năm qua"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trước đây tỉ lệ tăng dân số rất cao, nay đã giảm xuống mức trung bình thấp (0,94%)."
+                },
+                {
+                  "id": "d11_b6_n_mc17",
+                  "question": "Ngôn ngữ phổ biến nhất tại khu vực Mỹ La tinh là:",
+                  "options": [
+                    "Tiếng Tây Ban Nha và tiếng Bồ Đào Nha (thuộc ngữ hệ La-tinh)",
+                    "Tiếng Ả Rập",
+                    "Tiếng Nhật",
+                    "Tiếng Nga"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tên gọi Mỹ La tinh gắn liền với ảnh hưởng văn hóa và ngôn ngữ La-tinh (Tây Ban Nha, Bồ Đào Nha)."
+                },
+                {
+                  "id": "d11_b6_n_mc18",
+                  "question": "Khó khăn của việc dân cư tập trung quá ít ở nhiều vùng rộng lớn (như nội địa A-ma-dôn) là:",
+                  "options": [
+                    "Gây khó khăn cho khai thác tài nguyên và phát triển kinh tế vùng sâu",
+                    "Gây quá tải hạ tầng đô thị tại vùng núi cao",
+                    "Làm thiếu đất ở vùng đồng bằng A-ma-dôn",
+                    "Không ảnh hưởng gì"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhiều vùng rộng lớn vắng dân khiến việc khai thác tiềm năng và xây dựng hạ tầng gặp trở ngại."
+                },
+                {
+                  "id": "d11_b6_n_mc19",
+                  "question": "Lợi thế về biển của Mỹ La tinh đến từ việc:",
+                  "options": [
+                    "Giáp ba đại dương lớn, đường bờ biển dài với nhiều vịnh biển thuận lợi làm cảng",
+                    "Nằm sâu trong lục địa, không giáp biển",
+                    "Biển bị đóng băng quanh năm",
+                    "Không có sinh vật biển"
+                  ],
+                  "correct": 0,
+                  "explanation": "Giáp 3 đại dương giúp phát triển hàng hải, đánh bắt hải sản và du lịch."
+                },
+                {
+                  "id": "d11_b6_n_mc20",
+                  "question": "Tác động của văn hóa đa dạng ở Mỹ La tinh đối với phát triển kinh tế là:",
+                  "options": [
+                    "Tạo sức hấp dẫn lớn cho ngành du lịch văn hóa - lễ hội",
+                    "Ngăn cản khách du lịch đến tham quan",
+                    "Làm mất khả năng giao tiếp",
+                    "Không có giá trị kinh tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các lễ hội đặc sắc (như Carnival) và di sản văn hóa thu hút hàng triệu du khách."
+                },
+                {
+                  "id": "d11_b6_n_mc21",
+                  "question": "Kênh đào Pa-na-ma nằm trên lãnh thổ quốc gia nào?",
+                  "options": [
+                    "Pa-na-ma (khu vực Trung Mỹ)",
+                    "Bra-xin",
+                    "Ác-hen-ti-na",
+                    "Chi-lê"
+                  ],
+                  "correct": 0,
+                  "explanation": "Kênh đào Pa-na-ma thuộc eo đất Pa-na-ma ở Trung Mỹ."
+                },
+                {
+                  "id": "d11_b6_n_mc22",
+                  "question": "Sự đa dạng chủng tộc ở Mỹ La tinh hình thành chủ yếu do:",
+                  "options": [
+                    "Sự hòa huyết giữa người bản địa Anh-điêng, người gốc Âu nhập cư, người gốc Phi và gốc Á",
+                    "Chỉ có một bộ tộc bản địa duy nhất",
+                    "Không có người châu Âu nào từng đặt chân tới",
+                    "Chỉ có người gốc Úc di cư sang"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lịch sử di cư và thuộc địa hóa tạo nên cộng đồng đa chủng tộc đặc trưng."
+                },
+                {
+                  "id": "d11_b6_n_mc23",
+                  "question": "Ở Mỹ La tinh, vùng nào thuận lợi cho chăn nuôi gia súc lớn quy mô trang trại?",
+                  "options": [
+                    "Các đồng bằng có đồng cỏ rộng như La Pla-ta, La-nốt và các cao nguyên",
+                    "Các đỉnh núi băng tuyết",
+                    "Lòng kênh đào Pa-na-ma",
+                    "Khu vực nội thành các siêu đô thị"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đồng cỏ rộng lớn là cơ sở phát triển chăn nuôi bò thịt và cừu."
+                },
+                {
+                  "id": "d11_b6_n_mc24",
+                  "question": "Yếu tố tự nhiên nào ảnh hưởng lớn đến việc xuất hiện thiên tai động đất, núi lửa ở phía tây Mỹ La tinh?",
+                  "options": [
+                    "Nằm trên vành đai lửa Thái Bình Dương (nơi tiếp xúc các mảng kiến tạo)",
+                    "Nằm ở trung tâm mảng kiến tạo cổ ổn định",
+                    "Do có quá nhiều rừng rậm",
+                    "Do dòng hải lưu nóng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bờ tây nằm trên vành đai lửa Thái Bình Dương nên thường có động đất, núi lửa."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b6_n_tf1",
+                  "context": "Về vị trí địa lí khu vực Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Bao gồm Mê-hi-cô, eo đất Trung Mỹ, các đảo vùng Ca-ri-bê và toàn bộ Nam Mỹ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tiếp giáp Thái Bình Dương ở phía tây và Đại Tây Dương ở phía đông.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bắc Mỹ là thị trường tiêu thụ và nguồn đầu tư quan trọng cho Mỹ La tinh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mỹ La tinh nằm hoàn toàn ở bán cầu Đông.",
+                      "answer": false,
+                      "explanation": "Mỹ La tinh nằm hoàn toàn ở bán cầu Tây."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b6_n_tf2",
+                  "context": "Về địa hình và đất đai Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Phía tây là miền núi cao, phía đông chủ yếu là sơn nguyên và đồng bằng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đất feralit từ dung nham núi lửa ở sơn nguyên Bra-xin thuận lợi trồng cây công nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đồng bằng A-ma-dôn có đất đai nghèo dinh dưỡng hoàn toàn, không có rừng.",
+                      "answer": false,
+                      "explanation": "Đồng bằng A-ma-dôn là vùng rừng mưa nhiệt đới lớn nhất thế giới."
+                    },
+                    {
+                      "text": "Địa hình đa dạng tạo điều kiện phát triển nhiều ngành nông - lâm - công nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b6_n_tf3",
+                  "context": "Về khí hậu và tài nguyên rừng, biển:",
+                  "statements": [
+                    {
+                      "text": "Phần lớn lãnh thổ có khí hậu nóng, ẩm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Rừng nhiệt đới có ý nghĩa lớn về đa dạng sinh học và điều hòa khí hậu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Diện tích rừng tự nhiên ở Mỹ La tinh hiện nay đang tăng nhanh chóng.",
+                      "answer": false,
+                      "explanation": "Đang có xu hướng giảm do khai phá lấy gỗ, đất canh tác."
+                    },
+                    {
+                      "text": "Vùng biển rộng giàu sinh vật biển và thuận lợi xây dựng cảng biển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b6_n_tf4",
+                  "context": "Về quy mô và cơ cấu dân số Mỹ La tinh (2020):",
+                  "statements": [
+                    {
+                      "text": "Số dân 652 triệu người là thị trường tiêu thụ và nguồn lao động lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ tăng dân số năm 2020 giảm còn 0,94%.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cơ cấu dân số đang bước vào giai đoạn già hóa nhanh với người >=65 tuổi chiếm 40%.",
+                      "answer": false,
+                      "explanation": "Người >=65 tuổi mới chiếm 8,9%; vẫn đang trong thời kì dân số vàng."
+                    },
+                    {
+                      "text": "Nhóm 15–64 tuổi chiếm 67,2% tổng dân số.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b6_n_tf5",
+                  "context": "Về phân bố dân cư Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Mật độ dân số trung bình khoảng 33 người/km², thuộc loại thấp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Dân cư tập trung đông ở các đảo Ca-ri-bê, ven biển và đồng bằng màu mỡ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vùng núi cao An-đét và rừng sâu A-ma-dôn có mật độ dân số cao nhất khu vực.",
+                      "answer": false,
+                      "explanation": "Những vùng này dân cư rất thưa thớt."
+                    },
+                    {
+                      "text": "Phân bố dân cư không đều gây khó khăn cho khai thác tài nguyên ở vùng thưa dân.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b6_n_tf6",
+                  "context": "Về đô thị hóa ở Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Gắn liền với quá trình nhập cư và lịch sử khai thác lãnh thổ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ dân thành thị năm 2020 lên tới khoảng 80%.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đô thị hóa thúc đẩy công nghiệp, dịch vụ và lan tỏa lối sống đô thị.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mọi đô thị ở Mỹ La tinh đều không có người thất nghiệp.",
+                      "answer": false,
+                      "explanation": "Đô thị hóa tự phát gây thất nghiệp, ô nhiễm và tệ nạn xã hội."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b6_n_tf7",
+                  "context": "Về xã hội và văn hóa Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Là khu vực đa dạng chủng tộc bậc nhất thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Văn hóa đặc sắc là lợi thế thu hút khách du lịch quốc tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khoảng cách giàu nghèo ở Mỹ La tinh đã được xóa bỏ hoàn toàn.",
+                      "answer": false,
+                      "explanation": "Chênh lệch giàu nghèo vẫn rất lớn."
+                    },
+                    {
+                      "text": "Xung đột xã hội còn xuất hiện ở một số quốc gia.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b6_n_tf8",
+                  "context": "Đánh giá tổng hợp điều kiện phát triển của Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Tài nguyên thiên nhiên phong phú là cơ sở phát triển nông nghiệp, khai khoáng và du lịch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vị trí gần Bắc Mỹ thuận lợi mở rộng xuất khẩu và thu hút đầu tư.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khí hậu nóng ẩm khiến Mỹ La tinh không thể trồng cây nhiệt đới.",
+                      "answer": false,
+                      "explanation": "Nóng ẩm rất thuận lợi trồng cây công nghiệp, ăn quả nhiệt đới."
+                    },
+                    {
+                      "text": "Giải quyết bất bình đẳng xã hội và bảo vệ rừng là thách thức lớn của khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b6_n_s1",
+                  "question": "Năm 2020, Mỹ La tinh có dân số 652 triệu người, nhóm tuổi 15–64 chiếm 67,2%. Tính số người trong độ tuổi 15–64 (đơn vị: triệu người, làm tròn đến hàng đơn vị).",
+                  "answer": "438",
+                  "explanation": "652 × 67,2% = 438,144 ≈ 438 triệu người."
+                },
+                {
+                  "id": "d11_b6_n_s2",
+                  "question": "Với dân số 652 triệu người năm 2020 và nhóm tuổi từ 65 trở lên chiếm 8,9%. Tính số người từ 65 tuổi trở lên (đơn vị: triệu người, làm tròn đến hàng đơn vị).",
+                  "answer": "58",
+                  "explanation": "652 × 8,9% = 58,028 ≈ 58 triệu người."
+                },
+                {
+                  "id": "d11_b6_n_s3",
+                  "question": "Ác-hen-ti-na có dân số khoảng 45 triệu người, tỉ lệ dân thành thị đạt 92%. Tính số dân thành thị của Ác-hen-ti-na (đơn vị: triệu người, viết kết quả dùng dấu phẩy, ví dụ 41,4).",
+                  "answer": "41,4",
+                  "explanation": "45 × 92% = 41,4 triệu người."
+                },
+                {
+                  "id": "d11_b6_n_s4",
+                  "question": "Từ vĩ độ 33°B đến vĩ độ 54°N, lãnh thổ Mỹ La tinh trải dài qua bao nhiêu vĩ độ?",
+                  "answer": "87",
+                  "explanation": "33 + 54 = 87 vĩ độ."
+                },
+                {
+                  "id": "d11_b6_n_s5",
+                  "question": "Một quốc gia Nam Mỹ có diện tích 1 140 000 km² và dân số 51,3 triệu người. Tính mật độ dân số của quốc gia đó (đơn vị: người/km², viết số nguyên).",
+                  "answer": "45",
+                  "explanation": "51 300 000 / 1 140 000 = 45 người/km²."
+                },
+                {
+                  "id": "d11_b6_n_s6",
+                  "question": "Số dân nông thôn của Mỹ La tinh năm 2020 chiếm khoảng 20% trong tổng số 652 triệu dân. Tính số dân nông thôn (đơn vị: triệu người, dùng dấu phẩy, ví dụ 130,4).",
+                  "answer": "130,4",
+                  "explanation": "652 × 20% = 130,4 triệu người."
+                },
+                {
+                  "id": "d11_b6_n_s7",
+                  "question": "Diện tích rừng A-ma-dôn ban đầu là 5,5 triệu km², giả sử bị suy giảm 16%. Diện tích rừng còn lại là bao nhiêu triệu km² (viết dùng dấu phẩy, ví dụ 4,62)?",
+                  "answer": "4,62",
+                  "explanation": "5,5 × (1 - 0,16) = 4,62 triệu km²."
+                },
+                {
+                  "id": "d11_b6_n_s8",
+                  "question": "Tỉ lệ dân thành thị ở Mỹ La tinh là 80% và ở nông thôn là 20%. Tỉ lệ dân thành thị gấp bao nhiêu lần tỉ lệ dân nông thôn (viết số nguyên)?",
+                  "answer": "4",
+                  "explanation": "80 / 20 = 4 lần."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai7",
+          "title": "Bài 7: Kinh tế khu vực Mỹ La tinh",
+          "summaryHtml": "\n<p><strong>1. Tình hình phát triển kinh tế chung:</strong></p>\n<ul>\n  <li><strong>Quy mô GDP:</strong> Năm 2020 đóng góp khoảng <strong>6% GDP thế giới</strong>, nhưng có sự chênh lệch lớn giữa các nước (Bra-xin 1 448,7 tỉ USD; Chi-lê 252,9 tỉ USD).</li>\n  <li><strong>Tốc độ tăng trưởng:</strong> Khá nhanh ở một số nước giai đoạn 2000–2020 nhưng <em>luôn biến động</em> do phụ thuộc vốn, công nghệ, thị trường nước ngoài và bất ổn chính trị - xã hội.</li>\n  <li><strong>Cơ cấu kinh tế:</strong> Chuyển dần sang kinh tế thị trường, tăng tỉ trọng ngành <strong>dịch vụ</strong>.</li>\n</ul>\n<p><strong>2. Các ngành kinh tế nổi bật:</strong></p>\n<ul>\n  <li><strong>Nông nghiệp:</strong> Thế mạnh cây công nghiệp nhiệt đới (cà phê, ca cao, mía, đậu tương, bông, thuốc lá) và cây ăn quả; chăn nuôi bò, gia cầm trên đồng cỏ rộng. Bra-xin, Ác-hen-ti-na, Cô-lôm-bi-a dẫn đầu xuất khẩu nông sản.</li>\n  <li><strong>Công nghiệp:</strong> Khai khoáng phát triển mạnh (đồng ở Chi-lê, bạc ở Mê-hi-cô, dầu khí); công nghiệp chế tạo (ô tô, máy bay, cơ khí, luyện kim) tập trung ở Bra-xin, Mê-hi-cô, Ác-hen-ti-na.</li>\n  <li><strong>Dịch vụ:</strong> Đóng góp nhiều nhất vào GDP. Ngoại thương quan trọng (đối tác chính: Hoa Kỳ, EU, Trung Quốc); xuất khẩu khoáng sản, dầu thô, nông sản nhiệt đới, thịt, sữa. Du lịch phát triển mạnh (2019 đón gần 202 triệu lượt khách quốc tế, doanh thu &gt;75,6 tỉ USD).</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b7_h_mc1",
+                  "question": "Năm 2020, khu vực Mỹ La tinh đóng góp khoảng bao nhiêu phần trăm vào GDP toàn cầu?",
+                  "options": [
+                    "Khoảng 6%",
+                    "Khoảng 25%",
+                    "Khoảng 17,8%",
+                    "Khoảng 40%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 2020, Mỹ La tinh đóng góp khoảng 6% GDP thế giới."
+                },
+                {
+                  "id": "d11_b7_h_mc2",
+                  "question": "Nguyên nhân chủ yếu làm cho tốc độ tăng trưởng GDP của nhiều nước Mỹ La tinh thường biến động là:",
+                  "options": [
+                    "Phụ thuộc nhiều vào vốn, công nghệ, thị trường nước ngoài và bất ổn chính trị - xã hội",
+                    "Không có bất kì tài nguyên thiên nhiên nào",
+                    "Dân số quá ít",
+                    "Không có đường bờ biển"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phụ thuộc ngoại lực và bất ổn nội tại khiến tăng trưởng thiếu ổn định."
+                },
+                {
+                  "id": "d11_b7_h_mc3",
+                  "question": "Ngành kinh tế nào đóng góp tỉ trọng nhiều nhất vào GDP của khu vực Mỹ La tinh hiện nay?",
+                  "options": [
+                    "Dịch vụ",
+                    "Nông nghiệp",
+                    "Khai khoáng",
+                    "Lâm nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cơ cấu kinh tế Mỹ La tinh đang chuyển dịch theo hướng tăng tỉ trọng ngành dịch vụ."
+                },
+                {
+                  "id": "d11_b7_h_mc4",
+                  "question": "Các sản phẩm cây công nghiệp xuất khẩu nổi bật của khu vực Mỹ La tinh là:",
+                  "options": [
+                    "Cà phê, ca cao, mía, đậu tương, thuốc lá",
+                    "Chè tuyết và lúa mạch hàn đới",
+                    "Cây cọ dầu là duy nhất",
+                    "Không trồng cây công nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khí hậu nhiệt đới ẩm và đất badan thuận lợi trồng cà phê (nhất là Arabica), ca cao, mía, đậu tương."
+                },
+                {
+                  "id": "d11_b7_h_mc5",
+                  "question": "Quốc gia nào ở Mỹ La tinh có quy mô GDP lớn nhất khu vực (1 448,7 tỉ USD năm 2020)?",
+                  "options": [
+                    "Bra-xin",
+                    "Chi-lê",
+                    "U-ru-goay",
+                    "Pa-na-ma"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin là nền kinh tế lớn nhất Mỹ La tinh."
+                },
+                {
+                  "id": "d11_b7_h_mc6",
+                  "question": "Quốc gia nào nổi tiếng hàng đầu về khai thác đồng và quốc gia nào nổi tiếng về bạc ở Mỹ La tinh?",
+                  "options": [
+                    "Đồng ở Chi-lê; bạc ở Mê-hi-cô",
+                    "Đồng ở U-ru-goay; bạc ở Ha-i-ti",
+                    "Cả hai đều ở Pa-ra-goay",
+                    "Không nước nào khai thác kim loại"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chi-lê dẫn đầu về khai khoáng đồng, Mê-hi-cô nổi bật về khai khoáng bạc."
+                },
+                {
+                  "id": "d11_b7_h_mc7",
+                  "question": "Các đối tác thương mại chính của khu vực Mỹ La tinh hiện nay là:",
+                  "options": [
+                    "Hoa Kỳ, EU, Trung Quốc",
+                    "Chỉ có châu Phi",
+                    "Chỉ có Liên bang Nga",
+                    "Không giao thương với nước ngoài"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hoa Kỳ, EU và Trung Quốc là 3 đối tác thương mại lớn nhất của Mỹ La tinh."
+                },
+                {
+                  "id": "d11_b7_h_mc8",
+                  "question": "Sản phẩm công nghiệp chế tạo hiện đại (ô tô, máy bay, cơ khí) ở Mỹ La tinh phát triển mạnh nhất tại:",
+                  "options": [
+                    "Bra-xin, Mê-hi-cô, Ác-hen-ti-na",
+                    "Ha-i-ti và Xanh Lu-xi-a",
+                    "Các đảo nhỏ vùng Ca-ri-bê",
+                    "Không có ngành chế tạo"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin, Mê-hi-cô và Ác-hen-ti-na là các nước công nghiệp phát triển nhất khu vực."
+                },
+                {
+                  "id": "d11_b7_h_mc9",
+                  "question": "Hoạt động chăn nuôi bò thịt và gia cầm ở Mỹ La tinh phát triển mạnh nhờ:",
+                  "options": [
+                    "Có nhiều đồng cỏ rộng lớn trên các đồng bằng và sơn nguyên",
+                    "Khí hậu băng giá quanh năm",
+                    "Không có đất trồng cỏ",
+                    "Chỉ nuôi trong các tòa nhà cao tầng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đồng bằng La Pla-ta, La-nốt và sơn nguyên Bra-xin có đồng cỏ rộng lớn."
+                },
+                {
+                  "id": "d11_b7_h_mc10",
+                  "question": "Mặt hàng xuất khẩu chủ yếu của Mỹ La tinh gồm:",
+                  "options": [
+                    "Quặng khoáng sản, dầu thô, nông sản nhiệt đới, thịt, sữa",
+                    "Chỉ có chip bán dẫn lượng tử",
+                    "Chỉ có tàu vũ trụ",
+                    "Gạo nếp và tơ tằm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nông sản nhiệt đới, thịt sữa, dầu thô và khoáng sản là hàng xuất khẩu chủ lực."
+                },
+                {
+                  "id": "d11_b7_h_mc11",
+                  "question": "Năm 2019, ngành du lịch Mỹ La tinh đón khoảng bao nhiêu lượt khách quốc tế?",
+                  "options": [
+                    "Gần 202 triệu lượt khách",
+                    "Khoảng 5 triệu lượt khách",
+                    "Khoảng 10 triệu lượt khách",
+                    "Khoảng 900 triệu lượt khách"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 2019, Mỹ La tinh đón gần 202 triệu lượt khách quốc tế, doanh thu hơn 75,6 tỉ USD."
+                },
+                {
+                  "id": "d11_b7_h_mc12",
+                  "question": "Vì sao giữa các nước Mỹ La tinh có sự chênh lệch rất lớn về quy mô GDP?",
+                  "options": [
+                    "Do khác biệt về quy mô lãnh thổ, dân số, tài nguyên và trình độ phát triển kinh tế",
+                    "Do tất cả các nước đều có diện tích bằng nhau",
+                    "Do dùng chung một đồng tiền duy nhất",
+                    "Do không có nước nào phát triển công nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quy mô giữa Bra-xin, Mê-hi-cô với các nước nhỏ Trung Mỹ hay Ca-ri-bê chênh lệch rất lớn."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b7_h_tf1",
+                  "context": "Về quy mô và tăng trưởng kinh tế Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Năm 2020, Mỹ La tinh đóng góp khoảng 6% GDP thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Có sự chênh lệch lớn về quy mô GDP giữa các quốc gia (ví dụ Bra-xin so với Chi-lê).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tốc độ tăng trưởng GDP của Mỹ La tinh luôn ổn định tuyệt đối qua mọi năm.",
+                      "answer": false,
+                      "explanation": "Tăng trưởng thường biến động do phụ thuộc bên ngoài và bất ổn nội tại."
+                    },
+                    {
+                      "text": "Cơ cấu kinh tế chuyển dịch theo hướng tăng tỉ trọng ngành dịch vụ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b7_h_tf2",
+                  "context": "Về nông nghiệp khu vực Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Thế mạnh nổi bật là cây công nghiệp nhiệt đới như cà phê, ca cao, mía, đậu tương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Arabica là loại cà phê được trồng nhiều nhất ở Mỹ La tinh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chăn nuôi bò không thể phát triển ở Mỹ La tinh do thiếu đồng cỏ.",
+                      "answer": false,
+                      "explanation": "Chăn nuôi bò phát triển mạnh trên các đồng cỏ rộng lớn."
+                    },
+                    {
+                      "text": "Bra-xin, Cô-lôm-bi-a, Pê-ru, Mê-hi-cô là những nước xuất khẩu cà phê lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b7_h_tf3",
+                  "context": "Về công nghiệp khu vực Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Công nghiệp khai khoáng giữ vai trò quan trọng ở nhiều nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bra-xin và Mê-hi-cô phát triển cả công nghiệp chế tạo ô tô, máy bay, cơ khí.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tất cả các nước Mỹ La tinh đều chỉ làm công nghiệp khai thác thô, không có chế tạo.",
+                      "answer": false,
+                      "explanation": "Một số nước lớn có công nghiệp chế tạo rất phát triển."
+                    },
+                    {
+                      "text": "Ứng dụng khoa học công nghệ đang được chú trọng để nâng cao giá trị sản phẩm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b7_h_tf4",
+                  "context": "Về dịch vụ và ngoại thương Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Ngoại thương có vai trò quan trọng hàng đầu trong ngành dịch vụ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đối tác thương mại chính là Hoa Kỳ, EU và Trung Quốc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ngành du lịch Mỹ La tinh kém phát triển, doanh thu dưới 1 tỉ USD.",
+                      "answer": false,
+                      "explanation": "Năm 2019 doanh thu từ khách quốc tế đạt hơn 75,6 tỉ USD."
+                    },
+                    {
+                      "text": "Cảnh quan đa dạng và văn hóa đặc sắc là lợi thế lớn cho du lịch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b7_h_s1",
+                  "question": "Năm 2020, GDP của Bra-xin là 1 448,7 tỉ USD và của Chi-lê là 252,9 tỉ USD. GDP của Bra-xin gấp bao nhiêu lần GDP của Chi-lê (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 5,7)?",
+                  "answer": "5,7",
+                  "explanation": "1448,7 / 252,9 ≈ 5,728 ≈ 5,7 lần."
+                },
+                {
+                  "id": "d11_b7_h_s2",
+                  "question": "Từ năm 2000 đến 2020, quy mô GDP của Bra-xin tăng thêm 793,2 tỉ USD để đạt 1 448,7 tỉ USD. Tính quy mô GDP của Bra-xin năm 2000 (đơn vị: tỉ USD, dùng dấu phẩy, ví dụ 655,5).",
+                  "answer": "655,5",
+                  "explanation": "1 448,7 - 793,2 = 655,5 tỉ USD."
+                },
+                {
+                  "id": "d11_b7_h_s3",
+                  "question": "Năm 2019, Mỹ La tinh đón 202 triệu lượt khách quốc tế và đạt doanh thu 75,6 tỉ USD. Tính mức chi tiêu trung bình của mỗi lượt khách quốc tế (đơn vị: USD/lượt, làm tròn hàng đơn vị).",
+                  "answer": "374",
+                  "explanation": "(75,6 × 10^9) / (202 × 10^6) = 75 600 / 202 ≈ 374 USD/lượt."
+                },
+                {
+                  "id": "d11_b7_h_s4",
+                  "question": "Một nước Mỹ La tinh có GDP 400 tỉ USD, trong đó dịch vụ chiếm 63%, công nghiệp-xây dựng chiếm 29%. Tính giá trị sản xuất của khu vực nông nghiệp nước đó (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "32",
+                  "explanation": "Tỉ trọng nông nghiệp = 100 - 63 - 29 = 8%. Giá trị = 400 × 8% = 32 tỉ USD."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b7_n_mc1",
+                  "question": "Từ năm 2000 đến năm 2020, GDP của Bra-xin và Mê-hi-cô tăng thêm lần lượt khoảng:",
+                  "options": [
+                    "Bra-xin tăng 793,2 tỉ USD; Mê-hi-cô tăng 366 tỉ USD",
+                    "Bra-xin tăng 50 tỉ USD; Mê-hi-cô tăng 10 tỉ USD",
+                    "Cả hai đều giảm 200 tỉ USD",
+                    "Không thay đổi"
+                  ],
+                  "correct": 0,
+                  "explanation": "Giai đoạn 2000–2020, Bra-xin tăng 793,2 tỉ USD và Mê-hi-cô tăng 366 tỉ USD."
+                },
+                {
+                  "id": "d11_b7_n_mc2",
+                  "question": "Thể chế kinh tế của hầu hết các nước Mỹ La tinh đang chuyển dịch theo hướng nào?",
+                  "options": [
+                    "Chuyển dần sang nền kinh tế thị trường, mở cửa hội nhập",
+                    "Quay lại kinh tế bao cấp khép kín",
+                    "Xóa bỏ thương mại tư nhân",
+                    "Cấm đầu tư nước ngoài"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các nước chuyển sang kinh tế thị trường và tham gia các tổ chức như MERCOSUR."
+                },
+                {
+                  "id": "d11_b7_n_mc3",
+                  "question": "Giống cà phê được trồng phổ biến nhất ở Mỹ La tinh là:",
+                  "options": [
+                    "Arabica",
+                    "Robusta là duy nhất",
+                    "Liberica",
+                    "Cà phê chồn nhân tạo"
+                  ],
+                  "correct": 0,
+                  "explanation": "Arabica là loại cà phê chủ lực ở Mỹ La tinh."
+                },
+                {
+                  "id": "d11_b7_n_mc4",
+                  "question": "Nước nào ở Mỹ La tinh nổi tiếng thế giới về xuất khẩu thịt bò và sữa từ đồng bằng La Pla-ta?",
+                  "options": [
+                    "Ác-hen-ti-na (cùng với Bra-xin, U-ru-goay)",
+                    "Ha-i-ti",
+                    "Bê-li-xê",
+                    "Xanh Kít và Nê-vít"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đồng cỏ La Pla-ta giúp Ác-hen-ti-na và U-ru-goay phát triển mạnh chăn nuôi bò."
+                },
+                {
+                  "id": "d11_b7_n_mc5",
+                  "question": "Vùng phân bố chính của cây công nghiệp và cây lương thực ở Mỹ La tinh là:",
+                  "options": [
+                    "Đồng bằng A-ma-dôn, La Pla-ta, La-nốt, duyên hải Mê-hi-cô và các sơn nguyên",
+                    "Đỉnh núi cao trên 6 000m",
+                    "Hoang mạc A-ta-ca-ma",
+                    "Vùng cực Nam"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các đồng bằng, duyên hải và sơn nguyên đất badan là vùng nông nghiệp trọng điểm."
+                },
+                {
+                  "id": "d11_b7_n_mc6",
+                  "question": "Xu hướng phát triển nông nghiệp hiện nay ở các nước Mỹ La tinh lớn là:",
+                  "options": [
+                    "Chuyên môn hóa và ứng dụng khoa học - công nghệ vào sản xuất",
+                    "Canh tác du canh du cư hoàn toàn",
+                    "Không sử dụng phân bón hay máy móc",
+                    "Chỉ sản xuất tự cung tự cấp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin, Ác-hen-ti-na đẩy mạnh nông nghiệp hàng hóa công nghệ cao."
+                },
+                {
+                  "id": "d11_b7_n_mc7",
+                  "question": "Ngành công nghiệp nào ở Bra-xin nổi tiếng trên toàn cầu trong lĩnh vực hàng không?",
+                  "options": [
+                    "Chế tạo máy bay (hãng Embraer)",
+                    "Sản xuất tàu ngầm hạt nhân dân dụng",
+                    "Chế tạo tên lửa liên hành tinh thương mại",
+                    "Không có ngành hàng không"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin có ngành sản xuất máy bay thương mại rất phát triển."
+                },
+                {
+                  "id": "d11_b7_n_mc8",
+                  "question": "Khó khăn trong phát triển kinh tế của nhiều nước Mỹ La tinh liên quan đến nợ nước ngoài và lạm phát là:",
+                  "options": [
+                    "Từng trải qua khủng hoảng nợ, lạm phát cao và bất ổn chính trị làm giảm niềm tin nhà đầu tư",
+                    "Thừa vốn cho cả thế giới vay",
+                    "Không bao giờ có lạm phát",
+                    "Giá hàng hóa luôn đứng yên 50 năm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bất ổn vĩ mô và chính trị từng kìm hãm đà tăng trưởng khu vực."
+                },
+                {
+                  "id": "d11_b7_n_mc9",
+                  "question": "Kênh đào Pa-na-ma mang lại nguồn thu dịch vụ lớn nào cho Pa-na-ma và khu vực?",
+                  "options": [
+                    "Thu phí qua kênh và phát triển dịch vụ logistics, cảng biển, tài chính quốc tế",
+                    "Khai thác dầu mỏ dưới đáy kênh",
+                    "Đánh bắt cá voi trong kênh",
+                    "Trồng lúa nước trên kênh"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vận tải biển qua kênh đào Pa-na-ma là nguồn thu dịch vụ khổng lồ."
+                },
+                {
+                  "id": "d11_b7_n_mc10",
+                  "question": "Thị trường chung Nam Mỹ viết tắt là gì?",
+                  "options": [
+                    "MERCOSUR",
+                    "ASEAN",
+                    "NAFTA",
+                    "OPEC"
+                  ],
+                  "correct": 0,
+                  "explanation": "MERCOSUR là khối liên kết kinh tế khu vực quan trọng ở Nam Mỹ."
+                },
+                {
+                  "id": "d11_b7_n_mc11",
+                  "question": "Mặt hàng xuất khẩu nông sản chủ lực mang lại ngoại tệ lớn cho Bra-xin ngoài cà phê còn có:",
+                  "options": [
+                    "Đậu tương, mía đường, cam, thịt bò, gia cầm",
+                    "Lúa mì ôn đới là duy nhất",
+                    "Gỗ thông xứ lạnh",
+                    "Táo tây và lê"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin là cường quốc xuất khẩu đậu tương, đường, cà phê, nước cam và thịt."
+                },
+                {
+                  "id": "d11_b7_n_mc12",
+                  "question": "Vùng nào ở Mỹ La tinh có thế mạnh khai thác dầu mỏ và khí tự nhiên lớn?",
+                  "options": [
+                    "Vùng vịnh Mê-hi-cô, Vê-nê-xu-ê-la và thềm lục địa Bra-xin",
+                    "Đỉnh núi An-đét phía nam Chi-lê",
+                    "Sa mạc A-ta-ca-ma",
+                    "Đảo Phục Sinh"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vê-nê-xu-ê-la, Mê-hi-cô và Bra-xin có trữ lượng dầu khí lớn."
+                },
+                {
+                  "id": "d11_b7_n_mc13",
+                  "question": "Vì sao nhiều nước Mỹ La tinh vẫn còn phụ thuộc vào xuất khẩu nguyên liệu thô và nông sản?",
+                  "options": [
+                    "Do công nghiệp chế biến sâu và công nghệ lõi ở nhiều nước còn hạn chế",
+                    "Do không có nhu cầu công nghiệp hóa",
+                    "Do thế giới cấm bán hàng công nghiệp",
+                    "Do không có cảng biển"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ngoại trừ một số nước lớn, nhiều nước nhỏ vẫn dựa vào khai khoáng và nông sản."
+                },
+                {
+                  "id": "d11_b7_n_mc14",
+                  "question": "Trong cơ cấu ngành dịch vụ Mỹ La tinh, hai phân ngành nổi bật nhất đóng góp ngoại tệ là:",
+                  "options": [
+                    "Ngoại thương và du lịch",
+                    "Dịch vụ vũ trụ",
+                    "Dịch vụ phá dỡ tàu biển",
+                    "Chăn thả du mục"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ngoại thương và du lịch đóng vai trò trụ cột trong dịch vụ khu vực."
+                },
+                {
+                  "id": "d11_b7_n_mc15",
+                  "question": "Sự hiện diện của Trung Quốc trong quan hệ thương mại với Mỹ La tinh thời gian gần đây có xu hướng:",
+                  "options": [
+                    "Tăng nhanh, trở thành một trong các đối tác thương mại và đầu tư hàng đầu",
+                    "Giảm về 0",
+                    "Bị cấm hoàn toàn",
+                    "Chỉ trao đổi hàng thủ công mỹ nghệ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trung Quốc cùng Hoa Kỳ và EU là 3 đối tác chính của Mỹ La tinh."
+                },
+                {
+                  "id": "d11_b7_n_mc16",
+                  "question": "Cơ cấu cây trồng nhiệt đới đa dạng ở Mỹ La tinh bắt nguồn trực tiếp từ:",
+                  "options": [
+                    "Khí hậu nóng ẩm, đất feralit badan, đất phù sa màu mỡ và nguồn nước dồi dào",
+                    "Khí hậu hoang mạc khô hạn 100%",
+                    "Băng tuyết bao phủ quanh năm",
+                    "Không có mùa mưa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Điều kiện tự nhiên nhiệt đới thuận lợi cao cho nông nghiệp."
+                },
+                {
+                  "id": "d11_b7_n_mc17",
+                  "question": "Ngành luyện kim màu ở Pê-ru, Chi-lê gắn liền với nguồn khoáng sản nào?",
+                  "options": [
+                    "Đồng, chì, kẽm, bạc, thiếc ở vùng núi An-đét",
+                    "Than bùn ở đồng bằng",
+                    "Muối kali ở biển",
+                    "Đá hoa cương"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dãy An-đét rất giàu quặng kim loại màu."
+                },
+                {
+                  "id": "d11_b7_n_mc18",
+                  "question": "Đâu là yếu tố xã hội tích cực thúc đẩy ngành dịch vụ - du lịch Mỹ La tinh phát triển?",
+                  "options": [
+                    "Tỉ lệ dân đô thị cao (~80%) và di sản văn hóa đa sắc màu (Maya, Inca, lễ hội Carnival)",
+                    "Mật độ dân số ở rừng rậm cực cao",
+                    "Không có thành phố lớn",
+                    "Giá vé máy bay miễn phí"
+                  ],
+                  "correct": 0,
+                  "explanation": "Di sản văn hóa cổ đại và lễ hội sôi động thu hút du khách toàn cầu."
+                },
+                {
+                  "id": "d11_b7_n_mc19",
+                  "question": "Thách thức môi trường trong phát triển nông nghiệp quy mô lớn tại Mỹ La tinh là:",
+                  "options": [
+                    "Phá rừng lấy đất trồng đậu tương và chăn nuôi bò làm suy giảm rừng A-ma-dôn",
+                    "Thiếu ánh nắng mặt trời",
+                    "Đất đai bị đóng băng",
+                    "Không có mưa suốt 10 năm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mở rộng trang trại là một nguyên nhân chính gây mất rừng A-ma-dôn."
+                },
+                {
+                  "id": "d11_b7_n_mc20",
+                  "question": "Quốc gia nào có nền công nghiệp lắp ráp ô tô, điện tử phát triển mạnh gắn với thị trường Bắc Mỹ?",
+                  "options": [
+                    "Mê-hi-cô",
+                    "Ha-i-ti",
+                    "Xu-ri-nam",
+                    "Guy-a-na"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mê-hi-cô giáp Hoa Kỳ nên thu hút nhiều nhà máy ô tô, điện tử."
+                },
+                {
+                  "id": "d11_b7_n_mc21",
+                  "question": "Năm 2019, doanh thu từ khách du lịch quốc tế của Mỹ La tinh đạt hơn:",
+                  "options": [
+                    "75,6 tỉ USD",
+                    "5 tỉ USD",
+                    "500 tỉ USD",
+                    "12 tỉ USD"
+                  ],
+                  "correct": 0,
+                  "explanation": "Doanh thu khách quốc tế năm 2019 đạt hơn 75,6 tỉ USD."
+                },
+                {
+                  "id": "d11_b7_n_mc22",
+                  "question": "Để giảm sự phụ thuộc vào biến động giá nguyên liệu thô, các nước Mỹ La tinh cần:",
+                  "options": [
+                    "Đẩy mạnh công nghiệp chế biến sâu, đa dạng hóa mặt hàng xuất khẩu và ổn định chính trị",
+                    "Ngừng xuất khẩu mọi mặt hàng",
+                    "Giảm đầu tư giáo dục",
+                    "Tăng tỉ trọng khai thác thô"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chế biến sâu và ổn định vĩ mô giúp tăng giá trị gia tăng và bền vững."
+                },
+                {
+                  "id": "d11_b7_n_mc23",
+                  "question": "Chăn nuôi gia cầm phát triển mạnh nhất ở quốc gia nào thuộc Mỹ La tinh?",
+                  "options": [
+                    "Bra-xin và Mê-hi-cô",
+                    "Bô-li-vi-a",
+                    "Ha-i-ti",
+                    "Ba-ha-mat"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin là một trong những nước xuất khẩu thịt gia cầm hàng đầu thế giới."
+                },
+                {
+                  "id": "d11_b7_n_mc24",
+                  "question": "Nhận định chung chính xác nhất về kinh tế khu vực Mỹ La tinh hiện nay là:",
+                  "options": [
+                    "Tiềm năng tự nhiên và nông - khoáng sản rất lớn, quy mô GDP đạt 6% thế giới nhưng phát triển chưa đồng đều và còn phụ thuộc bên ngoài",
+                    "Là khu vực có GDP lớn nhất thế giới (chiếm 50%)",
+                    "Hoàn toàn không có công nghiệp chế tạo",
+                    "Tốc độ tăng trưởng luôn đứng đầu thế giới không đổi"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phản ánh đúng cả tiềm năng, quy mô 6% GDP và hạn chế biến động, chênh lệch."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b7_n_tf1",
+                  "context": "Về quy mô và tăng trưởng GDP Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Năm 2020, quy mô GDP của khu vực chiếm khoảng 6% GDP thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "GDP của Bra-xin năm 2020 đạt 1 448,7 tỉ USD, gấp nhiều lần Chi-lê (252,9 tỉ USD).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Từ 2000 đến 2020, Mê-hi-cô có quy mô GDP giảm sút liên tục.",
+                      "answer": false,
+                      "explanation": "Từ 2000 đến 2020, GDP của Mê-hi-cô tăng 366 tỉ USD."
+                    },
+                    {
+                      "text": "Bất ổn chính trị - xã hội là một nguyên nhân khiến tăng trưởng kinh tế biến động.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b7_n_tf2",
+                  "context": "Về chuyển dịch cơ cấu kinh tế Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Cơ cấu kinh tế chuyển dần sang kinh tế thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ trọng ngành dịch vụ trong GDP có xu hướng tăng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ngành nông nghiệp chiếm trên 60% GDP toàn khu vực.",
+                      "answer": false,
+                      "explanation": "Dịch vụ đóng góp nhiều nhất, nông nghiệp chiếm tỉ trọng nhỏ hơn nhiều."
+                    },
+                    {
+                      "text": "Công nghiệp chế tạo tập trung chủ yếu ở một số nước lớn như Bra-xin, Mê-hi-cô, Ác-hen-ti-na.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b7_n_tf3",
+                  "context": "Về ngành trồng trọt ở Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Phát triển mạnh cây công nghiệp nhiệt đới như cà phê, ca cao, mía, đậu tương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đất badan màu mỡ và khí hậu nóng ẩm là điều kiện thuận lợi tự nhiên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mỹ La tinh không xuất khẩu được nông sản sang châu Âu hay Bắc Mỹ.",
+                      "answer": false,
+                      "explanation": "Nông sản là mặt hàng xuất khẩu chủ lực sang Hoa Kỳ, EU, Trung Quốc."
+                    },
+                    {
+                      "text": "Nông nghiệp đang hướng tới chuyên môn hóa và ứng dụng công nghệ cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b7_n_tf4",
+                  "context": "Về ngành chăn nuôi ở Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Chăn nuôi bò phát triển mạnh trên các đồng cỏ rộng lớn ở Nam Mỹ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thịt và sữa là mặt hàng xuất khẩu quan trọng của khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Gia cầm hoàn toàn không được nuôi ở Mỹ La tinh.",
+                      "answer": false,
+                      "explanation": "Gia cầm (đặc biệt ở Bra-xin, Mê-hi-cô) phát triển rất mạnh."
+                    },
+                    {
+                      "text": "Độ ẩm cao và đồng cỏ tự nhiên hỗ trợ tốt cho chăn nuôi quy mô trang trại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b7_n_tf5",
+                  "context": "Về ngành công nghiệp Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Công nghiệp khai khoáng phát triển mạnh nhờ tài nguyên khoáng sản phong phú.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chi-lê nổi tiếng về đồng, Mê-hi-cô nổi tiếng về bạc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mỹ La tinh không có bất kì nhà máy sản xuất ô tô hay máy bay nào.",
+                      "answer": false,
+                      "explanation": "Bra-xin, Mê-hi-cô, Ác-hen-ti-na có sản xuất ô tô, máy bay, cơ khí."
+                    },
+                    {
+                      "text": "Phụ thuộc vốn và công nghệ nước ngoài là hạn chế của công nghiệp khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b7_n_tf6",
+                  "context": "Về ngành ngoại thương Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Ngoại thương là ngành quan trọng nhất trong khu vực dịch vụ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các mặt hàng xuất khẩu chủ yếu là quặng khoáng sản, dầu thô, nông sản, thịt, sữa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đối tác thương mại lớn nhất của Mỹ La tinh chỉ gồm các nước châu Đại Dương.",
+                      "answer": false,
+                      "explanation": "Đối tác chính là Hoa Kỳ, EU, Trung Quốc."
+                    },
+                    {
+                      "text": "Cán cân thương mại của nhiều nước chịu ảnh hưởng mạnh bởi giá hàng hóa thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b7_n_tf7",
+                  "context": "Về ngành du lịch Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Năm 2019, khu vực đón gần 202 triệu lượt khách quốc tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Doanh thu từ khách quốc tế năm 2019 đạt hơn 75,6 tỉ USD.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cảnh quan thiên nhiên đơn điệu là trở ngại của du lịch Mỹ La tinh.",
+                      "answer": false,
+                      "explanation": "Cảnh quan rất đa dạng (biển Ca-ri-bê, rừng A-ma-dôn, núi An-đét) và văn hóa đặc sắc."
+                    },
+                    {
+                      "text": "Các bãi biển vùng Ca-ri-bê là điểm đến hấp dẫn hàng đầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b7_n_tf8",
+                  "context": "Về giải pháp phát triển kinh tế bền vững ở Mỹ La tinh:",
+                  "statements": [
+                    {
+                      "text": "Cần ổn định tình hình chính trị - xã hội để thu hút đầu tư dài hạn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đẩy mạnh chế biến sâu để tăng giá trị xuất khẩu thay vì xuất thô.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nên phá hết rừng A-ma-dôn để mở rộng diện tích trồng đậu tương.",
+                      "answer": false,
+                      "explanation": "Phải cân bằng phát triển nông nghiệp với bảo vệ rừng A-ma-dôn."
+                    },
+                    {
+                      "text": "Tăng cường hợp tác nội khối (MERCOSUR) và đa dạng hóa đối tác.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b7_n_s1",
+                  "question": "Năm 2020, tổng GDP thế giới ước đạt 85 000 tỉ USD và Mỹ La tinh đóng góp 6%. Tính tổng GDP của khu vực Mỹ La tinh (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "5100",
+                  "explanation": "85 000 × 6% = 5 100 tỉ USD."
+                },
+                {
+                  "id": "d11_b7_n_s2",
+                  "question": "Từ 2000 đến 2020, GDP của Bra-xin tăng thêm 793,2 tỉ USD, của Mê-hi-cô tăng thêm 366 tỉ USD. Mức tăng của Bra-xin nhiều hơn Mê-hi-cô bao nhiêu tỉ USD (viết dùng dấu phẩy, ví dụ 427,2)?",
+                  "answer": "427,2",
+                  "explanation": "793,2 - 366 = 427,2 tỉ USD."
+                },
+                {
+                  "id": "d11_b7_n_s3",
+                  "question": "Sản lượng cà phê của Bra-xin đạt 3,6 triệu tấn, chiếm 30% sản lượng cà phê thế giới. Tính sản lượng cà phê thế giới (đơn vị: triệu tấn, viết số nguyên).",
+                  "answer": "12",
+                  "explanation": "3,6 / 0,3 = 12 triệu tấn."
+                },
+                {
+                  "id": "d11_b7_n_s4",
+                  "question": "Một nước Mỹ La tinh xuất khẩu đạt 180 tỉ USD, trong đó khoáng sản và dầu thô chiếm 45%. Tính giá trị xuất khẩu khoáng sản và dầu thô (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "81",
+                  "explanation": "180 × 45% = 81 tỉ USD."
+                },
+                {
+                  "id": "d11_b7_n_s5",
+                  "question": "Năm 2019, doanh thu du lịch quốc tế của Mỹ La tinh đạt 75,6 tỉ USD. Nếu một quốc gia trong khu vực chiếm 25% doanh thu đó, doanh thu của quốc gia đó là bao nhiêu tỉ USD (dùng dấu phẩy, ví dụ 18,9)?",
+                  "answer": "18,9",
+                  "explanation": "75,6 × 25% = 18,9 tỉ USD."
+                },
+                {
+                  "id": "d11_b7_n_s6",
+                  "question": "Giá trị xuất khẩu hàng hóa của nước A là 95 tỉ USD, nhập khẩu là 82 tỉ USD. Tính tổng kim ngạch xuất nhập khẩu của nước A (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "177",
+                  "explanation": "95 + 82 = 177 tỉ USD."
+                },
+                {
+                  "id": "d11_b7_n_s7",
+                  "question": "GDP của nước B năm 2020 đạt 252,9 tỉ USD với dân số 19 triệu người. Tính GDP/người của nước B (đơn vị: USD/người, làm tròn hàng đơn vị).",
+                  "answer": "13311",
+                  "explanation": "252 900 / 19 ≈ 13 310,53 ≈ 13311 USD/người."
+                },
+                {
+                  "id": "d11_b7_n_s8",
+                  "question": "Một trang trại nuôi bò ở Ác-hen-ti-na có diện tích 2 500 ha với mật độ 2 con/ha. Trang trại nuôi tổng cộng bao nhiêu con bò?",
+                  "answer": "5000",
+                  "explanation": "2 500 × 2 = 5 000 con."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai8",
+          "title": "Bài 8: Thực hành viết báo cáo về tình hình phát triển kinh tế - xã hội ở Cộng hoà liên bang Bra-xin",
+          "summaryHtml": "\n<p><strong>1. Đặc điểm kinh tế nổi bật của Bra-xin:</strong></p>\n<ul>\n  <li>Là nền kinh tế lớn nhất Mỹ La tinh (GDP năm 2020 đạt 1 448,7 tỉ USD), thuộc nhóm nước công nghiệp mới (NICs).</li>\n  <li>Công nghiệp đa dạng (khai khoáng, luyện kim, chế tạo ô tô, máy bay, hóa chất); nông nghiệp hàng hóa lớn (dẫn đầu về cà phê, đường, đậu tương, thịt bò).</li>\n</ul>\n<p><strong>2. Vấn đề xã hội và phân hóa lãnh thổ ở Bra-xin:</strong></p>\n<ul>\n  <li><strong>Chênh lệch thu nhập lớn:</strong> 10% dân số giàu nhất chiếm hơn <strong>40% GDP</strong>, trong khi 10% dân số nghèo nhất chỉ chiếm khoảng <strong>1% GDP</strong>.</li>\n  <li><strong>Phân hóa theo vùng:</strong> Vùng Đông Nam tập trung hơn <strong>40% dân số</strong> và đóng góp hơn <strong>60% GDP</strong> cả nước; trong khi vùng Trung Tây và Bắc chỉ chiếm khoảng <strong>10% dân số</strong> và <strong>10% GDP</strong>.</li>\n  <li><strong>Đô thị hóa:</strong> Tỉ lệ dân thành thị rất cao, đạt <strong>87% (năm 2020)</strong>; đô thị hóa tự phát gây thất nghiệp, quá tải hạ tầng và hình thành các khu \"ổ chuột\" (favela) ở ngoại ô các siêu đô thị (Xao Pao-lô, Ri-ô đê Gia-nê-rô).</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b8_h_mc1",
+                  "question": "Trong khu vực Mỹ La tinh, Cộng hòa liên bang Bra-xin có vị thế kinh tế như thế nào?",
+                  "options": [
+                    "Nền kinh tế có quy mô GDP lớn nhất khu vực",
+                    "Nền kinh tế nhỏ nhất khu vực",
+                    "Chỉ có nông nghiệp du canh",
+                    "Không có ngành công nghiệp chế tạo"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin có quy mô GDP lớn nhất Mỹ La tinh (1 448,7 tỉ USD năm 2020)."
+                },
+                {
+                  "id": "d11_b8_h_mc2",
+                  "question": "Tỉ lệ dân thành thị của Bra-xin năm 2020 đạt mức nào sau đây?",
+                  "options": [
+                    "87%",
+                    "45%",
+                    "30%",
+                    "99%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 2020, tỉ lệ dân thành thị của Bra-xin đạt 87%."
+                },
+                {
+                  "id": "d11_b8_h_mc3",
+                  "question": "Sự chênh lệch thu nhập lớn ở Bra-xin thể hiện rõ qua số liệu nào?",
+                  "options": [
+                    "10% giàu nhất chiếm hơn 40% GDP, còn 10% nghèo nhất chỉ chiếm khoảng 1% GDP",
+                    "Mọi người dân có thu nhập hoàn toàn bằng nhau",
+                    "10% nghèo nhất chiếm 50% GDP",
+                    "Không có người nghèo ở Bra-xin"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khoảng cách giàu nghèo ở Bra-xin thuộc hàng lớn trên thế giới."
+                },
+                {
+                  "id": "d11_b8_h_mc4",
+                  "question": "Vùng nào của Bra-xin tập trung hơn 40% dân số và đóng góp hơn 60% GDP cả nước?",
+                  "options": [
+                    "Vùng Đông Nam",
+                    "Vùng Bắc (lưu vực A-ma-dôn)",
+                    "Vùng Trung Tây",
+                    "Vùng cực Nam"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vùng Đông Nam (với Xao Pao-lô, Ri-ô đê Gia-nê-rô) là trung tâm kinh tế - dân cư lớn nhất."
+                },
+                {
+                  "id": "d11_b8_h_mc5",
+                  "question": "Vùng Trung Tây và vùng Bắc của Bra-xin chiếm tỉ trọng khoảng bao nhiêu dân số và GDP?",
+                  "options": [
+                    "Khoảng 10% dân số và 10% GDP",
+                    "Khoảng 70% dân số và 80% GDP",
+                    "Khoảng 50% dân số và 5% GDP",
+                    "0% dân số"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hai vùng này rộng lớn nhưng dân thưa và kinh tế đóng góp còn khiêm tốn (~10%)."
+                },
+                {
+                  "id": "d11_b8_h_mc6",
+                  "question": "Hệ quả tiêu cực của quá trình đô thị hóa tự phát tại các thành phố lớn ở Bra-xin là:",
+                  "options": [
+                    "Tỉ lệ thất nghiệp cao và xuất hiện nhiều khu 'ổ chuột'",
+                    "Thiếu hụt hoàn toàn nhà ở cao tầng",
+                    "Không còn người sống ở thành phố",
+                    "Mọi khu phố đều sạch đẹp tuyệt đối"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dân nghèo di cư ra thành thị làm nảy sinh các khu ổ chuột và thất nghiệp."
+                },
+                {
+                  "id": "d11_b8_h_mc7",
+                  "question": "Hai siêu đô thị lớn và nổi tiếng nhất nằm ở vùng Đông Nam Bra-xin là:",
+                  "options": [
+                    "Xao Pao-lô và Ri-ô đê Gia-nê-rô",
+                    "Bra-xi-li-a và Ma-na-út",
+                    "Bu-ê-nốt Ai-rét và Xan-ti-a-gô",
+                    "Li-ma và Bô-gô-ta"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xao Pao-lô và Ri-ô đê Gia-nê-rô là hai đô thị cực lớn vùng Đông Nam."
+                },
+                {
+                  "id": "d11_b8_h_mc8",
+                  "question": "Bra-xin là cường quốc hàng đầu thế giới về xuất khẩu mặt hàng nông sản nào?",
+                  "options": [
+                    "Cà phê, đường mía, đậu tương, nước cam và thịt bò",
+                    "Lúa mạch và táo tây",
+                    "Chè xanh và hoa tu-líp",
+                    "Dầu ô-liu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin đứng top đầu thế giới về cà phê, đậu tương, đường, nước cam."
+                },
+                {
+                  "id": "d11_b8_h_mc9",
+                  "question": "Ngành công nghiệp công nghệ cao tiêu biểu khẳng định năng lực chế tạo của Bra-xin là:",
+                  "options": [
+                    "Sản xuất máy bay, ô tô, cơ khí và hóa chất",
+                    "Sản xuất tơ lụa thủ công là duy nhất",
+                    "Không có công nghiệp nặng",
+                    "Chỉ sản xuất đồ gốm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin có ngành sản xuất máy bay thương mại và ô tô phát triển."
+                },
+                {
+                  "id": "d11_b8_h_mc10",
+                  "question": "Thủ đô của Bra-xin (Bra-xi-li-a) được xây dựng ở vùng nội địa nhằm mục đích chính gì?",
+                  "options": [
+                    "Thúc đẩy phát triển kinh tế - xã hội vào vùng nội địa, giảm tập trung quá mức ở ven biển Đông Nam",
+                    "Để gần băng tuyết",
+                    "Để tránh xa đường bộ",
+                    "Vì vùng Đông Nam không có người ở"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chuyển thủ đô vào nội địa giúp giãn dân và phát triển vùng Trung Tây."
+                },
+                {
+                  "id": "d11_b8_h_mc11",
+                  "question": "Vấn đề môi trường lớn ở vùng Bắc Bra-xin được thế giới đặc biệt quan tâm là:",
+                  "options": [
+                    "Suy giảm diện tích rừng nhiệt đới A-ma-dôn",
+                    "Băng tan ở đỉnh núi cao",
+                    "Nước biển dâng nhấn chìm thủ đô",
+                    "Thiếu mưa quanh năm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Rừng A-ma-dôn ở phía Bắc Bra-xin chịu áp lực khai phá đất nông nghiệp và gỗ."
+                },
+                {
+                  "id": "d11_b8_h_mc12",
+                  "question": "Khi viết báo cáo thực hành Bài 8 về Bra-xin, nội dung trọng tâm cần làm rõ là:",
+                  "options": [
+                    "Tình hình phát triển kinh tế và các vấn đề xã hội (phân hóa giàu nghèo, phân hóa vùng, đô thị hóa)",
+                    "Chỉ liệt kê tên các cầu thủ bóng đá",
+                    "Chỉ mô tả khí hậu Bắc Mỹ",
+                    "Chỉ vẽ bản đồ châu Âu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Báo cáo tập trung vào bức tranh kinh tế năng động đi kèm thách thức xã hội và phân hóa lãnh thổ."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b8_h_tf1",
+                  "context": "Về kinh tế Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "Bra-xin là nền kinh tế lớn nhất khu vực Mỹ La tinh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công nghiệp và nông nghiệp hàng hóa đều phát triển mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bra-xin không có ngành công nghiệp chế tạo máy bay hay ô tô.",
+                      "answer": false,
+                      "explanation": "Bra-xin rất phát triển sản xuất ô tô và máy bay."
+                    },
+                    {
+                      "text": "Tốc độ tăng trưởng kinh tế của Bra-xin đôi khi biến động do tác động thị trường thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b8_h_tf2",
+                  "context": "Về chênh lệch thu nhập và phân hóa vùng ở Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "10% dân số giàu nhất chiếm hơn 40% GDP.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "10% dân số nghèo nhất chiếm khoảng 1% GDP.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vùng Bắc và Trung Tây đóng góp hơn 60% GDP cả nước.",
+                      "answer": false,
+                      "explanation": "Vùng Đông Nam mới đóng góp hơn 60% GDP; Bắc và Trung Tây chỉ khoảng 10%."
+                    },
+                    {
+                      "text": "Sự phân hóa giàu nghèo giữa các tầng lớp và vùng lãnh thổ rất sâu sắc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b8_h_tf3",
+                  "context": "Về đô thị hóa ở Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "Tỉ lệ dân thành thị đạt 87% vào năm 2020.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đô thị hóa tự phát kéo theo thất nghiệp và khu 'ổ chuột'.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Dân cư đô thị phân bố đồng đều trên toàn bộ lãnh thổ Bra-xin.",
+                      "answer": false,
+                      "explanation": "Tập trung rất đông ở vùng ven biển Đông Nam."
+                    },
+                    {
+                      "text": "Cải thiện hạ tầng đô thị và an sinh xã hội là nhiệm vụ cấp thiết của Bra-xin.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b8_h_tf4",
+                  "context": "Về vai trò và thách thức của Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "Bra-xin là thành viên quan trọng của khối MERCOSUR và nhóm BRICS.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bảo vệ rừng A-ma-dôn gắn với phát triển bền vững là thách thức lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bra-xin là quốc gia có mật độ dân số cao nhất thế giới.",
+                      "answer": false,
+                      "explanation": "Diện tích Bra-xin rất lớn (~8,5 triệu km²) nên mật độ dân số khá thấp (~25 người/km²)."
+                    },
+                    {
+                      "text": "Nâng cao phúc lợi xã hội giúp giảm bất ổn và tệ nạn ở đô thị.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b8_h_s1",
+                  "question": "Năm 2020, GDP của Bra-xin là 1 448,7 tỉ USD và tỉ lệ dân thành thị là 87%. Nếu dân số Bra-xin là 212 triệu người, số dân thành thị của Bra-xin là bao nhiêu triệu người (làm tròn hàng đơn vị)?",
+                  "answer": "184",
+                  "explanation": "212 × 87% = 184,44 ≈ 184 triệu người."
+                },
+                {
+                  "id": "d11_b8_h_s2",
+                  "question": "Ở Bra-xin, 10% dân số giàu nhất chiếm 40% GDP, còn 10% dân số nghèo nhất chiếm 1% GDP. Tổng thu nhập của nhóm 10% giàu nhất gấp bao nhiêu lần nhóm 10% nghèo nhất (viết số nguyên)?",
+                  "answer": "40",
+                  "explanation": "40 / 1 = 40 lần."
+                },
+                {
+                  "id": "d11_b8_h_s3",
+                  "question": "Vùng Đông Nam Bra-xin đóng góp 60% GDP cả nước. Với GDP năm 2020 là 1 448,7 tỉ USD, giá trị GDP của vùng Đông Nam ước đạt bao nhiêu tỉ USD (làm tròn hàng đơn vị)?",
+                  "answer": "869",
+                  "explanation": "1 448,7 × 60% = 869,22 ≈ 869 tỉ USD."
+                },
+                {
+                  "id": "d11_b8_h_s4",
+                  "question": "Diện tích Bra-xin khoảng 8,5 triệu km² và dân số năm 2020 khoảng 212,5 triệu người. Tính mật độ dân số của Bra-xin (đơn vị: người/km², viết số nguyên).",
+                  "answer": "25",
+                  "explanation": "212,5 / 8,5 = 25 người/km²."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b8_n_mc1",
+                  "question": "Bra-xin là quốc gia có diện tích lớn thứ mấy trên thế giới và lớn thứ mấy ở Mỹ La tinh?",
+                  "options": [
+                    "Lớn thứ 5 thế giới và lớn nhất Mỹ La tinh",
+                    "Lớn nhất thế giới",
+                    "Lớn thứ 20 thế giới",
+                    "Nhỏ nhất Nam Mỹ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin rộng khoảng 8,5 triệu km², đứng thứ 5 thế giới và số 1 Mỹ La tinh."
+                },
+                {
+                  "id": "d11_b8_n_mc2",
+                  "question": "Tỉ trọng đóng góp của vùng Đông Nam Bra-xin vào dân số và GDP cả nước là:",
+                  "options": [
+                    "Hơn 40% dân số và hơn 60% GDP",
+                    "10% dân số và 10% GDP",
+                    "5% dân số và 90% GDP",
+                    "80% dân số và 20% GDP"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam là vùng đầu tàu kinh tế của Bra-xin."
+                },
+                {
+                  "id": "d11_b8_n_mc3",
+                  "question": "Hai vùng có đóng góp còn thấp (~10% dân số và ~10% GDP) của Bra-xin là:",
+                  "options": [
+                    "Vùng Bắc và vùng Trung Tây",
+                    "Vùng Đông Nam và vùng Nam",
+                    "Vùng Đông Bắc và vùng Đông Nam",
+                    "Chỉ có thủ đô"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vùng Bắc (rừng A-ma-dôn) và Trung Tây thưa dân, kinh tế chưa phát triển mạnh."
+                },
+                {
+                  "id": "d11_b8_n_mc4",
+                  "question": "Biện pháp quy hoạch lãnh thổ nổi tiếng của Bra-xin vào năm 1960 để phát triển vùng nội địa là:",
+                  "options": [
+                    "Xây dựng và dời thủ đô từ Ri-ô đê Gia-nê-rô vào Bra-xi-li-a ở vùng Trung Tây",
+                    "Xây dựng thủ đô trên đảo nhân tạo ngoài Đại Tây Dương",
+                    "Xóa bỏ tất cả các thành phố ven biển",
+                    "Sáp nhập vào Ác-hen-ti-na"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thủ đô Bra-xi-li-a được xây dựng giữa cao nguyên nội địa."
+                },
+                {
+                  "id": "d11_b8_n_mc5",
+                  "question": "Vấn đề an ninh trật tự và môi trường tại các đô thị lớn ở Bra-xin bắt nguồn trực tiếp từ:",
+                  "options": [
+                    "Đô thị hóa tự phát nhanh hơn tốc độ phát triển hạ tầng và tạo việc làm",
+                    "Dân số đô thị quá ít",
+                    "Không có giao thông công cộng",
+                    "Giá điện quá rẻ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Di dân nông thôn ra thành phố không kiểm soát tạo ra các khu ổ chuột."
+                },
+                {
+                  "id": "d11_b8_n_mc6",
+                  "question": "Ngoài cây công nghiệp, Bra-xin còn dẫn đầu thế giới về sản xuất nhiên liệu sinh học từ cây gì?",
+                  "options": [
+                    "Cây mía (sản xuất cồn sinh học ethanol)",
+                    "Cây xương rồng",
+                    "Cây thông đỏ",
+                    "Cây lúa nước"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin là nước tiên phong dùng mía sản xuất nhiên liệu sinh học ethanol."
+                },
+                {
+                  "id": "d11_b8_n_mc7",
+                  "question": "Khoáng sản chiến lược rất dồi dào ở Bra-xin phục vụ ngành luyện kim đen là:",
+                  "options": [
+                    "Quặng sắt (thuộc nhóm trữ lượng và xuất khẩu hàng đầu thế giới)",
+                    "Kim cương nhân tạo",
+                    "Than bùn là duy nhất",
+                    "Không có quặng sắt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin có trữ lượng quặng sắt khổng lồ."
+                },
+                {
+                  "id": "d11_b8_n_mc8",
+                  "question": "Tỉ lệ 10% dân số giàu nhất chiếm >40% GDP so với 10% nghèo nhất chiếm ~1% GDP phản ánh điều gì?",
+                  "options": [
+                    "Sự phân hóa giàu nghèo cực kì sâu sắc",
+                    "Thu nhập phân phối hoàn toàn công bằng",
+                    "Người nghèo chiếm tỉ lệ GDP cao hơn người giàu",
+                    "Không có người giàu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đây là chỉ báo rõ rệt về bất bình đẳng thu nhập."
+                },
+                {
+                  "id": "d11_b8_n_mc9",
+                  "question": "Sông ngòi Bra-xin có tiềm năng lớn nhất cho ngành năng lượng nào?",
+                  "options": [
+                    "Thủy điện (nhờ lưu lượng nước lớn trên các cao nguyên và sông lớn như Pa-ra-na)",
+                    "Năng lượng địa nhiệt núi lửa",
+                    "Năng lượng thủy triều băng hà",
+                    "Không có tiềm năng thủy điện"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thủy điện chiếm tỉ trọng rất cao trong cơ cấu điện năng của Bra-xin."
+                },
+                {
+                  "id": "d11_b8_n_mc10",
+                  "question": "Động lực thu hút du lịch lớn của Bra-xin (đặc biệt tại Ri-ô đê Gia-nê-rô) là:",
+                  "options": [
+                    "Bãi biển đẹp, tượng Chúa Cứu Thế, lễ hội Carnival và du lịch sinh thái A-ma-dôn",
+                    "Các khu trượt tuyết băng giá quanh năm",
+                    "Di tích kim tự tháp Ai Cập",
+                    "Thành cổ La Mã"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thiên nhiên nhiệt đới và văn hóa Samba/Carnival rất hấp dẫn du khách."
+                },
+                {
+                  "id": "d11_b8_n_mc11",
+                  "question": "Vùng Đông Bắc Bra-xin thường gặp khó khăn tự nhiên nào trong nông nghiệp?",
+                  "options": [
+                    "Khí hậu khô hạn hơn ở phần nội địa vùng Đông Bắc",
+                    "Ngập băng tuyết vĩnh cửu",
+                    "Núi lửa phun trào hằng ngày",
+                    "Không có đất canh tác"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phần nội địa Đông Bắc Bra-xin có khí hậu bán khô hạn."
+                },
+                {
+                  "id": "d11_b8_n_mc12",
+                  "question": "Vì sao Bra-xin được xếp vào nhóm các nước công nghiệp mới (NICs)?",
+                  "options": [
+                    "Có tốc độ công nghiệp hóa nhanh, cơ cấu công nghiệp đa dạng từ luyện kim đến hàng không",
+                    "Chỉ làm nông nghiệp thô sơ",
+                    "Không có nhà máy nào",
+                    "Dân số dưới 1 triệu người"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin đã xây dựng được nền công nghiệp hiện đại quy mô lớn."
+                },
+                {
+                  "id": "d11_b8_n_mc13",
+                  "question": "Đối tác xuất khẩu nông sản và khoáng sản hàng đầu của Bra-xin hiện nay là:",
+                  "options": [
+                    "Trung Quốc, Hoa Kỳ, EU và các nước MERCOSUR",
+                    "Chỉ có Lào và Cam-pu-chia",
+                    "Chỉ có Nam Cực",
+                    "Không xuất khẩu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trung Quốc, Hoa Kỳ, EU là các thị trường lớn của Bra-xin."
+                },
+                {
+                  "id": "d11_b8_n_mc14",
+                  "question": "Mối liên hệ giữa chênh lệch giàu nghèo và tình trạng khu 'ổ chuột' ở Bra-xin là:",
+                  "options": [
+                    "Người nghèo không đủ khả năng chi trả nhà ở chính thức nên tập trung vào các khu tự phát ven đồi, ngoại ô",
+                    "Người giàu thích sống trong khu ổ chuột",
+                    "Chính phủ xây khu ổ chuột cho khách du lịch",
+                    "Không có mối liên hệ nào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bất bình đẳng thu nhập và thiếu nhà ở giá rẻ dẫn đến favela."
+                },
+                {
+                  "id": "d11_b8_n_mc15",
+                  "question": "Trong báo cáo thực hành Bài 8, biểu đồ phù hợp nhất để thể hiện tỉ trọng dân số và GDP giữa các vùng của Bra-xin là:",
+                  "options": [
+                    "Biểu đồ cột ghép hoặc biểu đồ tròn",
+                    "Biểu đồ đường biểu diễn nhiệt độ",
+                    "Biểu đồ hoa gió",
+                    "Không thể vẽ biểu đồ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cột ghép giúp so sánh trực quan tỉ trọng dân số và GDP từng vùng."
+                },
+                {
+                  "id": "d11_b8_n_mc16",
+                  "question": "Thách thức lớn khi khai thác vùng Bắc Bra-xin (A-ma-dôn) là:",
+                  "options": [
+                    "Làm thế nào phát triển kinh tế mà không phá hủy 'lá phổi xanh' của Trái Đất",
+                    "Vùng Bắc không có sông ngòi",
+                    "Vùng Bắc quá lạnh giá",
+                    "Vùng Bắc có mật độ dân số 1 000 người/km²"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cân bằng phát triển và bảo tồn rừng A-ma-dôn là bài toán toàn cầu."
+                },
+                {
+                  "id": "d11_b8_n_mc17",
+                  "question": "Thành phố nào là trung tâm công nghiệp, tài chính lớn nhất của Bra-xin?",
+                  "options": [
+                    "Xao Pao-lô",
+                    "Ma-na-út",
+                    "Rê-xi-phê",
+                    "Cu-ri-ti-ba"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xao Pao-lô là đầu tàu công nghiệp - tài chính số 1 Nam Mỹ."
+                },
+                {
+                  "id": "d11_b8_n_mc18",
+                  "question": "Đặc điểm dân cư vùng nông thôn Bra-xin từ năm 1960 đến 2020 có xu hướng:",
+                  "options": [
+                    "Giảm mạnh tỉ trọng do dân di cư ra thành thị (chỉ còn 13% năm 2020)",
+                    "Tăng lên 90%",
+                    "Không thay đổi",
+                    "Chiếm 50% dân số"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dân thành thị chiếm 87% nên dân nông thôn chỉ còn 13%."
+                },
+                {
+                  "id": "d11_b8_n_mc19",
+                  "question": "Để giảm bất bình đẳng xã hội, chính phủ Bra-xin cần ưu tiên chính sách nào?",
+                  "options": [
+                    "Đầu tư giáo dục, y tế, tạo việc làm và mở rộng an sinh xã hội cho người nghèo",
+                    "Tăng thuế đối với người nghèo",
+                    "Đóng cửa các trường học vùng sâu",
+                    "Cấm người dân nông thôn lên thành phố học đại học"
+                  ],
+                  "correct": 0,
+                  "explanation": "Giáo dục và an sinh xã hội là chìa khóa thu hẹp khoảng cách giàu nghèo."
+                },
+                {
+                  "id": "d11_b8_n_mc20",
+                  "question": "Ngành chăn nuôi của Bra-xin phát triển mạnh nhất các vật nuôi nào?",
+                  "options": [
+                    "Bò, lợn và gia cầm",
+                    "Tuần lộc và lạc đà",
+                    "Cừu Bắc Cực",
+                    "Voi và tê giác"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bra-xin là nước xuất khẩu thịt bò và thịt gia cầm hàng đầu thế giới."
+                },
+                {
+                  "id": "d11_b8_n_mc21",
+                  "question": "Yếu tố lịch sử nào góp phần tạo nên sự phân bố dân cư tập trung ở vùng duyên hải phía đông Bra-xin?",
+                  "options": [
+                    "Quá trình khai thác thuộc địa, buôn bán đường biển và lập đồn điền từ thế kỉ XVI bắt đầu từ bờ biển Đại Tây Dương",
+                    "Vì bờ biển phía tây giáp Đại Tây Dương",
+                    "Vì vùng Đông Nam không có rừng cây nào từ cổ đại",
+                    "Do người dân không biết đi thuyền"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lịch sử khai thác thuộc địa từ bờ Đại Tây Dương định hình phân bố dân cư."
+                },
+                {
+                  "id": "d11_b8_n_mc22",
+                  "question": "Khi đánh giá nền kinh tế Bra-xin giai đoạn 2000–2020, điểm tích cực nhất là:",
+                  "options": [
+                    "Quy mô GDP tăng gần gấp đôi (tăng thêm 793,2 tỉ USD), khẳng định vị thế cường quốc nông - công nghiệp mới nổi",
+                    "GDP giảm 50%",
+                    "Không còn bất kì ngành công nghiệp nào",
+                    "Tỉ lệ biết chữ về 0"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quy mô kinh tế mở rộng mạnh mẽ dù có biến động theo chu kì."
+                },
+                {
+                  "id": "d11_b8_n_mc23",
+                  "question": "Khu vực kinh tế nào đóng góp tỉ trọng lớn nhất trong GDP hiện nay của Bra-xin?",
+                  "options": [
+                    "Dịch vụ (chiếm trên 60% GDP)",
+                    "Khai thác gỗ",
+                    "Đánh bắt cá nước ngọt",
+                    "Săn bắt hái lượm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Giống xu hướng chung, dịch vụ đóng góp tỉ trọng lớn nhất."
+                },
+                {
+                  "id": "d11_b8_n_mc24",
+                  "question": "Bài học kinh nghiệm rút ra từ quá trình phát triển của Bra-xin là:",
+                  "options": [
+                    "Tăng trưởng kinh tế nhanh cần đi đôi với công bằng xã hội, quy hoạch đô thị đồng bộ và bảo vệ môi trường rừng",
+                    "Chỉ cần tăng GDP vùng thủ đô, bỏ mặc các vùng khác",
+                    "Phát triển đô thị hóa tự phát càng nhanh càng tốt",
+                    "Khai thác cạn kiệt rừng tự nhiên để xuất khẩu gỗ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phát triển hài hòa kinh tế - xã hội - môi trường là bài học cốt lõi."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b8_n_tf1",
+                  "context": "Về vị thế kinh tế Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "Là nền kinh tế lớn nhất Mỹ La tinh với GDP 1 448,7 tỉ USD (2020).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thuộc nhóm các nước công nghiệp mới (NICs).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bra-xin chỉ phát triển nông nghiệp, không có công nghiệp chế tạo.",
+                      "answer": false,
+                      "explanation": "Bra-xin có công nghiệp ô tô, máy bay, luyện kim rất phát triển."
+                    },
+                    {
+                      "text": "Là nước xuất khẩu hàng đầu thế giới về cà phê, đậu tương, mía đường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b8_n_tf2",
+                  "context": "Về bất bình đẳng thu nhập ở Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "10% dân số giàu nhất chiếm hơn 40% GDP.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "10% dân số nghèo nhất chỉ chiếm khoảng 1% GDP.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khoảng cách giàu nghèo ở Bra-xin thuộc mức thấp nhất thế giới.",
+                      "answer": false,
+                      "explanation": "Thuộc nhóm có chênh lệch giàu nghèo lớn."
+                    },
+                    {
+                      "text": "Chênh lệch thu nhập ảnh hưởng đến cơ hội tiếp cận giáo dục và y tế của người nghèo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b8_n_tf3",
+                  "context": "Về phân hóa kinh tế - xã hội theo vùng ở Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "Vùng Đông Nam chiếm hơn 40% dân số và hơn 60% GDP.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vùng Bắc và Trung Tây chiếm khoảng 10% dân số và 10% GDP.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vùng Bắc là nơi tập trung nhiều siêu đô thị công nghiệp nhất Bra-xin.",
+                      "answer": false,
+                      "explanation": "Vùng Đông Nam mới tập trung các siêu đô thị như Xao Pao-lô, Ri-ô đê Gia-nê-rô."
+                    },
+                    {
+                      "text": "Việc dời thủ đô về Bra-xi-li-a nhằm thúc đẩy phát triển vùng nội địa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b8_n_tf4",
+                  "context": "Về đô thị hóa ở Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "Năm 2020, tỉ lệ dân thành thị đạt 87%.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ dân nông thôn của Bra-xin năm 2020 chỉ còn khoảng 13%.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đô thị hóa tự phát dẫn đến thiếu việc làm và các khu 'ổ chuột'.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các khu ổ chuột không gây ảnh hưởng gì đến an ninh trật tự đô thị.",
+                      "answer": false,
+                      "explanation": "Gây nhiều vấn đề về an ninh, vệ sinh và phúc lợi."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b8_n_tf5",
+                  "context": "Về nông nghiệp và lâm nghiệp Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "Đất feralit trên sơn nguyên Bra-xin rất thuận lợi trồng cà phê.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bra-xin phát triển mạnh công nghiệp sản xuất nhiên liệu sinh học từ mía.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Rừng A-ma-dôn ở phía bắc hoàn toàn không bị tác động bởi hoạt động kinh tế.",
+                      "answer": false,
+                      "explanation": "Đang bị suy giảm do lấy gỗ, làm trang trại và đường giao thông."
+                    },
+                    {
+                      "text": "Chăn nuôi bò và gia cầm mang lại nguồn thu xuất khẩu lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b8_n_tf6",
+                  "context": "Về công nghiệp và năng lượng Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "Có trữ lượng quặng sắt lớn phục vụ luyện kim và xuất khẩu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hãng Embraer của Bra-xin nổi tiếng thế giới về chế tạo máy bay.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bra-xin không sản xuất được ô tô.",
+                      "answer": false,
+                      "explanation": "Sản xuất ô tô là ngành công nghiệp quan trọng ở vùng Đông Nam."
+                    },
+                    {
+                      "text": "Thủy điện đóng vai trò lớn trong cơ cấu sản xuất điện.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b8_n_tf7",
+                  "context": "Về quan hệ quốc tế và du lịch Bra-xin:",
+                  "statements": [
+                    {
+                      "text": "Bra-xin là thành viên chủ chốt của Thị trường chung Nam Mỹ (MERCOSUR).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Lễ hội Carnival và các bãi biển thu hút đông đảo khách du lịch quốc tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bra-xin không có quan hệ thương mại với Trung Quốc và Hoa Kỳ.",
+                      "answer": false,
+                      "explanation": "Đây là hai đối tác thương mại lớn nhất của Bra-xin."
+                    },
+                    {
+                      "text": "Du lịch sinh thái tại lưu vực A-ma-dôn có tiềm năng lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b8_n_tf8",
+                  "context": "Về cấu trúc báo cáo thực hành Bài 8:",
+                  "statements": [
+                    {
+                      "text": "Cần trình bày cả thành tựu kinh tế lẫn các vấn đề xã hội nổi cộm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nên sử dụng số liệu dẫn chứng chính xác về tỉ lệ đô thị hóa, phân hóa vùng và thu nhập.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chỉ cần viết về rừng A-ma-dôn, bỏ qua toàn bộ phần kinh tế và đô thị.",
+                      "answer": false,
+                      "explanation": "Báo cáo cần bao quát tình hình phát triển kinh tế - xã hội."
+                    },
+                    {
+                      "text": "Có thể đề xuất giải pháp thu hẹp khoảng cách giàu nghèo và phát triển bền vững.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b8_n_s1",
+                  "question": "Năm 2020, tỉ lệ dân thành thị của Bra-xin là 87%. Tỉ lệ dân nông thôn chiếm bao nhiêu phần trăm (% viết số nguyên)?",
+                  "answer": "13",
+                  "explanation": "100 - 87 = 13%."
+                },
+                {
+                  "id": "d11_b8_n_s2",
+                  "question": "Vùng Đông Nam chiếm 42% dân số Bra-xin, vùng Trung Tây và Bắc chiếm 10%. Phần còn lại của Bra-xin (Đông Bắc và Nam) chiếm bao nhiêu phần trăm dân số (% viết số nguyên)?",
+                  "answer": "48",
+                  "explanation": "100 - 42 - 10 = 48%."
+                },
+                {
+                  "id": "d11_b8_n_s3",
+                  "question": "GDP của Bra-xin là 1 448,7 tỉ USD. Nếu 10% dân số giàu nhất chiếm 40% GDP, giá trị GDP nhóm này nắm giữ là bao nhiêu tỉ USD (làm tròn hàng đơn vị)?",
+                  "answer": "579",
+                  "explanation": "1 448,7 × 40% = 579,48 ≈ 579 tỉ USD."
+                },
+                {
+                  "id": "d11_b8_n_s4",
+                  "question": "Nếu 10% dân số nghèo nhất của Bra-xin chỉ chiếm 1% trong tổng GDP 1 448,7 tỉ USD, giá trị GDP của nhóm này là bao nhiêu tỉ USD (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 14,5)?",
+                  "answer": "14,5",
+                  "explanation": "1 448,7 × 1% = 14,487 ≈ 14,5 tỉ USD."
+                },
+                {
+                  "id": "d11_b8_n_s5",
+                  "question": "Thành phố Xao Pao-lô có khoảng 22 triệu dân, chiếm khoảng 10,4% tổng số dân Bra-xin. Ước tính tổng dân số Bra-xin khi đó (đơn vị: triệu người, làm tròn hàng đơn vị).",
+                  "answer": "212",
+                  "explanation": "22 / 0,104 = 211,54 ≈ 212 triệu người."
+                },
+                {
+                  "id": "d11_b8_n_s6",
+                  "question": "Vùng Đông Nam Bra-xin đóng góp 60% GDP, vùng Trung Tây và Bắc đóng góp 10% GDP. Tỉ trọng GDP của vùng Đông Nam gấp mấy lần tổng tỉ trọng GDP của vùng Trung Tây và Bắc?",
+                  "answer": "6",
+                  "explanation": "60 / 10 = 6 lần."
+                },
+                {
+                  "id": "d11_b8_n_s7",
+                  "question": "Một năm Bra-xin xuất khẩu 120 triệu tấn đậu tương với giá trung bình 450 USD/tấn. Tổng giá trị xuất khẩu đậu tương đạt bao nhiêu tỉ USD (viết số nguyên)?",
+                  "answer": "54",
+                  "explanation": "120 × 10^6 × 450 = 54 × 10^9 USD = 54 tỉ USD."
+                },
+                {
+                  "id": "d11_b8_n_s8",
+                  "question": "Trong một khu đô thị 2 triệu dân ở Bra-xin, có 18% dân số sống tại các khu nhà tự phát (favela). Tính số người sống tại các khu vực này (đơn vị: nghìn người, viết số nguyên).",
+                  "answer": "360",
+                  "explanation": "2 000 nghìn × 18% = 360 nghìn người."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai9",
+          "title": "Bài 9: Liên minh Châu Âu một liên kết kinh tế khu vực lớn",
+          "summaryHtml": "\n<p><strong>1. Quy mô và vị thế kinh tế của EU (2021):</strong></p>\n<ul>\n  <li>Tiền thân là Cộng đồng kinh tế châu Âu; Hiệp ước Ma-xtrích có hiệu lực từ <strong>1/11/1993</strong> lập nên Liên minh châu Âu (EU). Năm 2021 có <strong>27 quốc gia thành viên</strong>.</li>\n  <li>EU là trung tâm kinh tế hàng đầu: năm 2021 chiếm <strong>17,8% GDP toàn cầu</strong> (lớn thứ 3 thế giới sau Hoa Kỳ và Trung Quốc); GDP/người đạt <strong>38 234 USD</strong> (gấp 3,1 lần trung bình thế giới). 3 nền kinh tế lớn nhất thuộc nhóm G7: <strong>Đức, Pháp, I-ta-li-a</strong>.</li>\n  <li>Trung tâm tài chính lớn: Phrăng-phuốc (Đức), Pa-ri (Pháp), Am-xtéc-đam (Hà Lan).</li>\n</ul>\n<p><strong>2. Biểu hiện của một liên kết kinh tế khu vực lớn:</strong></p>\n<ul>\n  <li><strong>Thị trường chung châu Âu (4 quyền tự do lưu thông):</strong> Tự do di chuyển, tự do lưu thông dịch vụ, tự do lưu thông hàng hóa, tự do lưu thông tiền vốn.</li>\n  <li><strong>Đồng tiền chung Ơ-rô (Euro):</strong> Tạo thuận lợi chuyển giao vốn, đơn giản hóa kế toán và tăng sức cạnh tranh.</li>\n  <li><strong>Cơ quan điều hành:</strong> Nghị viện châu Âu (lập pháp, giám sát, tài chính), Ủy ban châu Âu (điều hành), Hội đồng Liên minh châu Âu.</li>\n  <li><strong>Hợp tác đa lĩnh vực:</strong> Hợp tác phát triển khoa học - công nghệ số (AI, điện toán đám mây, máy tính lượng tử) và hợp tác phát triển vùng (tạo việc làm, tăng thu nhập các vùng khó khăn).</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b9_h_mc1",
+                  "question": "Hiệp ước Ma-xtrích chính thức có hiệu lực thành lập Liên minh châu Âu (EU) vào thời gian nào?",
+                  "options": [
+                    "Ngày 1/11/1993",
+                    "Ngày 1/1/1957",
+                    "Ngày 24/10/1945",
+                    "Ngày 11/1/2007"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hiệp ước Ma-xtrích có hiệu lực từ 1/11/1993."
+                },
+                {
+                  "id": "d11_b9_h_mc2",
+                  "question": "Tính đến năm 2021, Liên minh châu Âu (EU) có bao nhiêu quốc gia thành viên?",
+                  "options": [
+                    "27 thành viên",
+                    "28 thành viên",
+                    "15 thành viên",
+                    "21 thành viên"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sau khi Anh rời EU (Brexit), đến năm 2021 EU còn 27 thành viên."
+                },
+                {
+                  "id": "d11_b9_h_mc3",
+                  "question": "Năm 2021, EU chiếm khoảng bao nhiêu phần trăm GDP toàn cầu và đứng thứ mấy thế giới?",
+                  "options": [
+                    "17,8% GDP toàn cầu, lớn thứ 3 sau Hoa Kỳ và Trung Quốc",
+                    "5% GDP toàn cầu, đứng thứ 10",
+                    "45% GDP toàn cầu, đứng thứ 1",
+                    "10% GDP toàn cầu, đứng thứ 5"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU chiếm 17,8% GDP thế giới, xếp sau Hoa Kỳ và Trung Quốc."
+                },
+                {
+                  "id": "d11_b9_h_mc4",
+                  "question": "GDP/người của EU năm 2021 đạt 38 234 USD, gấp bao nhiêu lần mức trung bình thế giới?",
+                  "options": [
+                    "Gấp 3,1 lần",
+                    "Gấp 1,2 lần",
+                    "Bằng 0,8 lần",
+                    "Gấp 10 lần"
+                  ],
+                  "correct": 0,
+                  "explanation": "GDP/người của EU đạt 38 234 USD, gấp 3,1 lần trung bình thế giới."
+                },
+                {
+                  "id": "d11_b9_h_mc5",
+                  "question": "Ba nền kinh tế lớn nhất của EU hiện nay đều thuộc nhóm G7 là:",
+                  "options": [
+                    "Đức, Pháp, I-ta-li-a",
+                    "Đức, Ba Lan, Hy Lạp",
+                    "Pháp, Bồ Đào Nha, Bỉ",
+                    "Tây Ban Nha, Thụy Điển, Phần Lan"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đức, Pháp và I-ta-li-a là 3 nền kinh tế lớn nhất EU thuộc nhóm G7."
+                },
+                {
+                  "id": "d11_b9_h_mc6",
+                  "question": "Bốn quyền tự do lưu thông trong Thị trường chung châu Âu gồm:",
+                  "options": [
+                    "Tự do di chuyển, tự do lưu thông dịch vụ, hàng hóa và tiền vốn",
+                    "Tự do quân sự, tự do vũ khí, tự do khai thác gỗ, tự do đánh bắt",
+                    "Chỉ tự do đi du lịch",
+                    "Chỉ tự do lưu thông hàng hóa nông sản"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thị trường chung đảm bảo 4 tự do: người (di chuyển), dịch vụ, hàng hóa, tiền vốn."
+                },
+                {
+                  "id": "d11_b9_h_mc7",
+                  "question": "Đồng tiền chung của khu vực đồng Ơ-rô trong EU có tên gọi là:",
+                  "options": [
+                    "Ơ-rô (Euro)",
+                    "Bảng Anh",
+                    "Đô la Mỹ",
+                    "Yên Nhật"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đồng tiền chung Ơ-rô (EUR) thúc đẩy liên kết tài chính và thương mại."
+                },
+                {
+                  "id": "d11_b9_h_mc8",
+                  "question": "Các trung tâm tài chính lớn hàng đầu của EU hiện nay nằm ở:",
+                  "options": [
+                    "Phrăng-phuốc (Đức), Pa-ri (Pháp), Am-xtéc-đam (Hà Lan)",
+                    "Ma-đrít, Li-xbon, A-ten",
+                    "Vác-sa-va, Bu-đa-pét, Pra-ha",
+                    "Chỉ có duy nhất ở Lúc-xăm-bua"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phrăng-phuốc, Pa-ri và Am-xtéc-đam là các trung tâm tài chính lớn của EU."
+                },
+                {
+                  "id": "d11_b9_h_mc9",
+                  "question": "Cơ quan nào của EU giữ vai trò lập pháp, giám sát và quyết định tài chính?",
+                  "options": [
+                    "Nghị viện châu Âu",
+                    "Ngân hàng Thế giới",
+                    "Tòa án Quốc tế La Hay",
+                    "Hội đồng Bảo an"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nghị viện châu Âu thực hiện quyền lập pháp, giám sát và ngân sách."
+                },
+                {
+                  "id": "d11_b9_h_mc10",
+                  "question": "Cơ quan hành pháp (điều hành) của Liên minh châu Âu là:",
+                  "options": [
+                    "Ủy ban châu Âu",
+                    "Quỹ Tiền tệ Quốc tế",
+                    "Ban Thư kí ASEAN",
+                    "Hội đồng Môi trường"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ủy ban châu Âu là cơ quan điều hành chính sách của EU."
+                },
+                {
+                  "id": "d11_b9_h_mc11",
+                  "question": "Trong lĩnh vực khoa học công nghệ mới, EU đang đẩy mạnh hợp tác phát triển:",
+                  "options": [
+                    "Trí tuệ nhân tạo (AI), điện toán đám mây và công nghệ lượng tử",
+                    "Chỉ sản xuất máy đánh chữ cơ học",
+                    "Ngừng nghiên cứu công nghệ số",
+                    "Chỉ tập trung khai thác than đá"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU đầu tư mạnh vào AI, điện toán đám mây và công nghệ lượng tử."
+                },
+                {
+                  "id": "d11_b9_h_mc12",
+                  "question": "Mục đích của chính sách hợp tác phát triển vùng trong EU là:",
+                  "options": [
+                    "Tạo việc làm, tăng thu nhập và thu hẹp khoảng cách phát triển cho các vùng khó khăn",
+                    "Chỉ tập trung vốn vào thủ đô các nước lớn",
+                    "Bỏ rơi các vùng nông thôn",
+                    "Tăng thuế ở các vùng nghèo"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hợp tác phát triển vùng nhằm phát triển đồng đều và gắn kết toàn khối."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b9_h_tf1",
+                  "context": "Về quy mô và vị thế của EU năm 2021:",
+                  "statements": [
+                    {
+                      "text": "EU gồm 27 quốc gia thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chiếm 17,8% GDP toàn cầu, là nền kinh tế lớn thứ 3 thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng, sau Hoa Kỳ và Trung Quốc."
+                    },
+                    {
+                      "text": "GDP/người của EU thấp hơn mức trung bình thế giới.",
+                      "answer": false,
+                      "explanation": "Đạt 38 234 USD, gấp 3,1 lần trung bình thế giới."
+                    },
+                    {
+                      "text": "Đức, Pháp, I-ta-li-a là 3 nền kinh tế lớn nhất EU thuộc G7.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b9_h_tf2",
+                  "context": "Về Thị trường chung và đồng Ơ-rô:",
+                  "statements": [
+                    {
+                      "text": "Thị trường chung thực hiện 4 quyền tự do: di chuyển, dịch vụ, hàng hóa và tiền vốn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công dân EU có thể đi lại, học tập và làm việc thuận lợi giữa các nước thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tất cả 27 nước EU đều bắt buộc bỏ đồng tiền riêng từ năm 1993.",
+                      "answer": false,
+                      "explanation": "Đồng Ơ-rô lưu hành từ 1999/2002 và không phải toàn bộ 27 nước đều dùng đồng Ơ-rô."
+                    },
+                    {
+                      "text": "Đồng Ơ-rô giúp xóa bỏ rủi ro chuyển đổi tiền tệ và đơn giản hóa kế toán.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b9_h_tf3",
+                  "context": "Về các cơ quan và trung tâm của EU:",
+                  "statements": [
+                    {
+                      "text": "Nghị viện châu Âu có chức năng lập pháp, giám sát và tài chính.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ủy ban châu Âu là cơ quan điều hành của EU.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phrăng-phuốc, Pa-ri, Am-xtéc-đam là các trung tâm tài chính lớn của EU.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "EU chỉ có một cơ quan duy nhất là Hội đồng Bảo an.",
+                      "answer": false,
+                      "explanation": "EU có Nghị viện châu Âu, Ủy ban châu Âu, Hội đồng..."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b9_h_tf4",
+                  "context": "Về hợp tác đa lĩnh vực trong EU:",
+                  "statements": [
+                    {
+                      "text": "EU đẩy mạnh hợp tác trong AI, điện toán đám mây và máy tính lượng tử.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hợp tác phát triển vùng giúp các vùng kém phát triển vươn lên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "EU không có mối quan hệ thương mại nào với các nước ngoài châu Âu.",
+                      "answer": false,
+                      "explanation": "EU là một trong những trung tâm thương mại lớn nhất thế giới."
+                    },
+                    {
+                      "text": "Liên kết khu vực của EU đạt mức độ sâu sắc và toàn diện hàng đầu thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b9_h_s1",
+                  "question": "Năm 2021, GDP/người của EU đạt 38 234 USD và gấp 3,1 lần mức trung bình thế giới. Ước tính GDP/người trung bình thế giới năm 2021 là bao nhiêu USD (làm tròn hàng đơn vị)?",
+                  "answer": "12334",
+                  "explanation": "38 234 / 3,1 = 12 333,55 ≈ 12334 USD."
+                },
+                {
+                  "id": "d11_b9_h_s2",
+                  "question": "Từ ngày Hiệp ước Ma-xtrích có hiệu lực (1993) đến năm 2021, Liên minh châu Âu (EU) đã phát triển được bao nhiêu năm?",
+                  "answer": "28",
+                  "explanation": "2021 - 1993 = 28 năm."
+                },
+                {
+                  "id": "d11_b9_h_s3",
+                  "question": "Năm 2021, GDP toàn cầu khoảng 96 000 tỉ USD và EU chiếm 17,8%. Tính quy mô GDP của EU (đơn vị: tỉ USD, làm tròn hàng đơn vị).",
+                  "answer": "17088",
+                  "explanation": "96 000 × 17,8% = 17 088 tỉ USD."
+                },
+                {
+                  "id": "d11_b9_h_s4",
+                  "question": "Trong 27 nước thành viên EU năm 2021, có 19 nước sử dụng đồng Ơ-rô. Số nước EU chưa sử dụng đồng Ơ-rô là bao nhiêu nước?",
+                  "answer": "8",
+                  "explanation": "27 - 19 = 8 nước."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b9_n_mc1",
+                  "question": "Tiền thân trực tiếp của Liên minh châu Âu (EU) trước Hiệp ước Ma-xtrích (1993) là:",
+                  "options": [
+                    "Cộng đồng châu Âu (EC) / Cộng đồng Kinh tế châu Âu (EEC)",
+                    "Khối NATO",
+                    "Liên hợp quốc",
+                    "Hội đồng Tương trợ Kinh tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU phát triển từ Cộng đồng Than Thép, Cộng đồng Kinh tế châu Âu (1957)."
+                },
+                {
+                  "id": "d11_b9_n_mc2",
+                  "question": "Sự kiện nào làm số thành viên EU giảm từ 28 xuống còn 27 nước vào đầu năm 2020?",
+                  "options": [
+                    "Vương quốc Anh chính thức rời khỏi EU (Brexit)",
+                    "Đức rời khỏi EU",
+                    "Pháp rời khỏi EU",
+                    "Thụy Sĩ gia nhập EU"
+                  ],
+                  "correct": 0,
+                  "explanation": "Anh rời EU năm 2020 để lại 27 thành viên."
+                },
+                {
+                  "id": "d11_b9_n_mc3",
+                  "question": "Trong 4 quyền tự do lưu thông của EU, quyền nào cho phép công dân EU tự do chọn nơi sinh sống, học tập và làm việc ở nước thành viên khác?",
+                  "options": [
+                    "Tự do di chuyển",
+                    "Tự do lưu thông hàng hóa",
+                    "Tự do lưu thông tiền vốn",
+                    "Tự do lưu thông dịch vụ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tự do di chuyển áp dụng cho công dân và người lao động trong khối."
+                },
+                {
+                  "id": "d11_b9_n_mc4",
+                  "question": "Trong 4 quyền tự do lưu thông của EU, việc xóa bỏ thuế quan và kiểm soát biên giới đối với hàng hóa nội khối thuộc quyền nào?",
+                  "options": [
+                    "Tự do lưu thông hàng hóa",
+                    "Tự do di chuyển",
+                    "Tự do lưu thông tiền vốn",
+                    "Tự do tín ngưỡng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hàng hóa di chuyển tự do không chịu thuế hải quan nội khối."
+                },
+                {
+                  "id": "d11_b9_n_mc5",
+                  "question": "Lợi ích kinh tế trực tiếp của đồng tiền chung Ơ-rô đối với doanh nghiệp EU là:",
+                  "options": [
+                    "Không tốn chi phí chuyển đổi ngoại tệ, tránh rủi ro tỉ giá và dễ so sánh giá cả",
+                    "Tăng chi phí kế toán gấp đôi",
+                    "Làm giảm thương mại nội khối",
+                    "Ngăn cản du lịch giữa các nước"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sử dụng một đồng tiền chung giúp giao dịch minh bạch và tiết kiệm chi phí."
+                },
+                {
+                  "id": "d11_b9_n_mc6",
+                  "question": "Ngân hàng Trung ương châu Âu (ECB) đặt trụ sở tại trung tâm tài chính nào của Đức?",
+                  "options": [
+                    "Phrăng-phuốc",
+                    "Béc-lin",
+                    "Muy-ních",
+                    "Ham-buốc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phrăng-phuốc là trụ sở của ECB và trung tâm tài chính hàng đầu EU."
+                },
+                {
+                  "id": "d11_b9_n_mc7",
+                  "question": "Hợp tác sản xuất máy bay Airbus là biểu tượng thành công của sự liên kết công nghiệp giữa các nước nào ở EU?",
+                  "options": [
+                    "Pháp, Đức, Tây Ban Nha (và trước đây có Anh)",
+                    "Hy Lạp và Bồ Đào Nha",
+                    "Ba Lan và Ru-ma-ni",
+                    "Phần Lan và Ai-len"
+                  ],
+                  "correct": 0,
+                  "explanation": "Airbus là dự án hợp tác công nghiệp hàng không xuyên quốc gia tiêu biểu của châu Âu."
+                },
+                {
+                  "id": "d11_b9_n_mc8",
+                  "question": "Đường hầm giao thông nổi tiếng nối liền đảo Anh với lục địa châu Âu (Pháp) qua eo biển Măng-sơ là:",
+                  "options": [
+                    "Đường hầm eo biển Măng-sơ (Eurotunnel)",
+                    "Đường hầm An-pơ",
+                    "Cầu vượt Địa Trung Hải",
+                    "Kênh đào Pa-na-ma"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đường hầm dưới biển Măng-sơ kết nối trực tiếp đường sắt Pháp - Anh."
+                },
+                {
+                  "id": "d11_b9_n_mc9",
+                  "question": "Vì sao EU được coi là liên kết kinh tế khu vực có trình độ cao nhất thế giới hiện nay?",
+                  "options": [
+                    "Có thị trường chung thống nhất, đồng tiền chung, thể chế siêu quốc gia (Nghị viện, Ủy ban) và chính sách chung sâu rộng",
+                    "Vì có diện tích lớn nhất thế giới",
+                    "Vì có dân số đông nhất thế giới",
+                    "Vì chỉ hợp tác về du lịch"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU đạt tới mức độ liên kết toàn diện nhất từ kinh tế, tiền tệ đến thể chế chính trị."
+                },
+                {
+                  "id": "d11_b9_n_mc10",
+                  "question": "Thách thức lớn về dân cư - xã hội mà EU đang phải đối mặt hiện nay là:",
+                  "options": [
+                    "Già hóa dân số, thiếu lao động và áp lực từ người nhập cư",
+                    "Tỉ lệ gia tăng dân số tự nhiên quá cao (trên 3%)",
+                    "Thiếu hoàn toàn thành phố lớn",
+                    "Tỉ lệ biết chữ dưới 50%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dân số già và vấn đề người nhập cư là thách thức lớn của EU."
+                },
+                {
+                  "id": "d11_b9_n_mc11",
+                  "question": "Thách thức nội khối về kinh tế giữa các thành viên EU là:",
+                  "options": [
+                    "Sự chênh lệch trình độ phát triển giữa nhóm nước Tây Âu - Bắc Âu với Đông Âu - Nam Âu",
+                    "Tất cả 27 nước đều có GDP bằng nhau",
+                    "Không có sự cạnh tranh nào",
+                    "Thiếu hoàn toàn ngành dịch vụ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khoảng cách phát triển giữa các nước cũ (Tây Âu) và mới (Đông Âu) vẫn tồn tại."
+                },
+                {
+                  "id": "d11_b9_n_mc12",
+                  "question": "Quốc gia nào ở châu Âu nằm ở trung tâm lục địa nhưng KHÔNG phải thành viên EU?",
+                  "options": [
+                    "Thụy Sĩ và Na Uy",
+                    "Đức và Pháp",
+                    "I-ta-li-a và Tây Ban Nha",
+                    "Hà Lan và Bỉ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thụy Sĩ và Na Uy không gia nhập EU (nhưng có nhiều thỏa thuận hợp tác kinh tế)."
+                },
+                {
+                  "id": "d11_b9_n_mc13",
+                  "question": "EU thực hiện chiến lược 'Thỏa thuận Xanh châu Âu' nhằm mục tiêu:",
+                  "options": [
+                    "Chuyển đổi sang kinh tế xanh, giảm phát thải ròng về 0 vào năm 2050",
+                    "Tăng sử dụng than đá lên 80%",
+                    "Xóa bỏ năng lượng gió và mặt trời",
+                    "Ngừng tái chế rác thải"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU đi đầu thế giới về chính sách khí hậu và kinh tế tuần hoàn."
+                },
+                {
+                  "id": "d11_b9_n_mc14",
+                  "question": "Trong quan hệ thương mại quốc tế, Việt Nam và EU đã kí kết hiệp định quan trọng nào?",
+                  "options": [
+                    "Hiệp định Thương mại Tự do Việt Nam - EU (EVFTA)",
+                    "Hiệp định MERCOSUR",
+                    "Hiệp định NAFTA",
+                    "Hiệp định OPEC"
+                  ],
+                  "correct": 0,
+                  "explanation": "EVFTA có hiệu lực từ 2020 mở rộng mạnh mẽ thương mại Việt Nam - EU."
+                },
+                {
+                  "id": "d11_b9_n_mc15",
+                  "question": "Vai trò của Hội đồng Liên minh châu Âu là:",
+                  "options": [
+                    "Cùng Nghị viện châu Âu thông qua luật và điều phối chính sách của các nước thành viên",
+                    "Chỉ quản lí giải bóng đá Champions League",
+                    "In tiền cho châu Phi",
+                    "Chỉ giải quyết tranh chấp đất đai"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hội đồng đại diện cho chính phủ các nước thành viên trong quy trình lập pháp EU."
+                },
+                {
+                  "id": "d11_b9_n_mc16",
+                  "question": "Dự án hợp tác vùng ở EU tập trung đầu tư nhiều nhất vào:",
+                  "options": [
+                    "Hạ tầng giao thông, năng lượng, giáo dục và chuyển đổi số ở các vùng kém phát triển hơn",
+                    "Xây dựng tường thành ngăn cách các nước",
+                    "Giảm đường sắt cao tốc",
+                    "Đóng cửa các cảng biển"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quỹ phát triển vùng giúp nâng cấp hạ tầng và tạo việc làm cho vùng khó khăn."
+                },
+                {
+                  "id": "d11_b9_n_mc17",
+                  "question": "Thành phố Pa-ri (Pháp) và Am-xtéc-đam (Hà Lan) có vai trò nổi bật nào trong EU?",
+                  "options": [
+                    "Trung tâm tài chính, thương mại, dịch vụ và đổi mới sáng tạo hàng đầu",
+                    "Chỉ là làng chài nhỏ",
+                    "Vùng khai thác than đá duy nhất",
+                    "Khu bảo tồn hoang dã không dân cư"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đây là các đô thị toàn cầu và trung tâm tài chính lớn của EU."
+                },
+                {
+                  "id": "d11_b9_n_mc18",
+                  "question": "Việc tự do lưu thông tiền vốn trong EU có ý nghĩa gì?",
+                  "options": [
+                    "Giúp các nhà đầu tư dễ dàng mở chi nhánh, chuyển vốn và tiếp cận dịch vụ ngân hàng khắp khối",
+                    "Cấm chuyển tiền qua biên giới",
+                    "Bắt buộc dùng vàng thỏi để thanh toán",
+                    "Tăng thuế chuyển tiền lên 50%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tự do lưu thông vốn tối ưu hóa phân bổ nguồn lực tài chính trong toàn khối."
+                },
+                {
+                  "id": "d11_b9_n_mc19",
+                  "question": "Trong số 27 thành viên EU, ba nước Đức, Pháp, I-ta-li-a chiếm tỉ trọng rất lớn vì:",
+                  "options": [
+                    "Có quy mô dân số đông, công nghiệp hiện đại và dịch vụ phát triển lâu đời",
+                    "Là 3 nước duy nhất có biển",
+                    "Là 3 nước duy nhất dùng tiếng Anh",
+                    "Có diện tích nhỏ nhất EU"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ba nền kinh tế G7 này là trụ cột kinh tế của toàn khối EU."
+                },
+                {
+                  "id": "d11_b9_n_mc20",
+                  "question": "Hợp tác công nghệ lượng tử và điện toán đám mây của EU nhằm:",
+                  "options": [
+                    "Tăng tính tự chủ công nghệ và sức cạnh tranh số của châu Âu trước Hoa Kỳ và Trung Quốc",
+                    "Ngừng sử dụng internet",
+                    "Quay lại máy tính thế hệ thứ nhất",
+                    "Giảm tốc độ truyền dữ liệu"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU đầu tư công nghệ lõi để giữ vị thế cường quốc công nghệ."
+                },
+                {
+                  "id": "d11_b9_n_mc21",
+                  "question": "Thị trường chung châu Âu (Single Market) chính thức hoàn thành vào thời điểm nào cùng Hiệp ước Ma-xtrích?",
+                  "options": [
+                    "Năm 1993",
+                    "Năm 1945",
+                    "Năm 2015",
+                    "Năm 1975"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thị trường chung hoàn thành vào năm 1993."
+                },
+                {
+                  "id": "d11_b9_n_mc22",
+                  "question": "Khi hàng hóa từ ngoài EU nhập khẩu vào thị trường chung EU, chúng phải đối mặt với:",
+                  "options": [
+                    "Hàng rào thuế quan chung và các tiêu chuẩn chất lượng, môi trường rất nghiêm ngặt",
+                    "Miễn kiểm tra hoàn toàn",
+                    "Không có bất kì quy định nào",
+                    "Được bán tự do không cần giấy tờ"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU áp dụng tiêu chuẩn an toàn, xuất xứ và môi trường rất cao."
+                },
+                {
+                  "id": "d11_b9_n_mc23",
+                  "question": "Điểm khác biệt lớn giữa EU và ASEAN về cơ chế hợp tác là:",
+                  "options": [
+                    "EU có thể chế siêu quốc gia (Nghị viện, đồng tiền chung), còn ASEAN hợp tác liên chính phủ theo nguyên tắc đồng thuận",
+                    "ASEAN có đồng tiền chung còn EU thì không",
+                    "EU không có nước thành viên nào ở châu Âu",
+                    "ASEAN lớn hơn EU về GDP"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU liên kết sâu tới mức siêu quốc gia; ASEAN tôn trọng đồng thuận và không can thiệp nội bộ."
+                },
+                {
+                  "id": "d11_b9_n_mc24",
+                  "question": "Tác động của việc mở rộng EU sang phía Đông (các nước Đông Âu) là:",
+                  "options": [
+                    "Mở rộng thị trường tiêu dùng và nguồn lao động, nhưng tăng áp lực hỗ trợ chênh lệch phát triển",
+                    "Làm diện tích EU thu hẹp lại",
+                    "Làm giảm số thành viên xuống còn 5",
+                    "Không ảnh hưởng gì đến kinh tế EU"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mở rộng EU tăng quy mô thị trường nhưng đòi hỏi nguồn lực lớn để thu hẹp khoảng cách Đông - Tây."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b9_n_tf1",
+                  "context": "Về lịch sử hình thành và quy mô EU:",
+                  "statements": [
+                    {
+                      "text": "Hiệp ước Ma-xtrích có hiệu lực từ ngày 1/11/1993.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Năm 2021, EU có 27 quốc gia thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "EU chiếm 17,8% GDP toàn cầu năm 2021, đứng đầu thế giới vượt qua Hoa Kỳ.",
+                      "answer": false,
+                      "explanation": "Đứng thứ 3 thế giới sau Hoa Kỳ và Trung Quốc."
+                    },
+                    {
+                      "text": "GDP/người đạt 38 234 USD, gấp 3,1 lần trung bình thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b9_n_tf2",
+                  "context": "Về 4 quyền tự do lưu thông trong EU:",
+                  "statements": [
+                    {
+                      "text": "Tự do di chuyển cho phép công dân EU đi lại, cư trú và làm việc trong khối.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tự do lưu thông hàng hóa xóa bỏ thuế quan nội khối.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tự do lưu thông dịch vụ áp dụng cho tài chính, vận tải, viễn thông, du lịch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tự do lưu thông tiền vốn cấm các ngân hàng cho vay xuyên biên giới trong EU.",
+                      "answer": false,
+                      "explanation": "Cho phép tự do chuyển vốn và đầu tư trong khối."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b9_n_tf3",
+                  "context": "Về đồng tiền chung Ơ-rô:",
+                  "statements": [
+                    {
+                      "text": "Giúp tăng cường sự gắn kết thị trường tài chính EU.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đơn giản hóa công tác kế toán và loại bỏ chi phí đổi tiền.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đồng Ơ-rô hiện là đồng tiền có giá trị thấp nhất thế giới.",
+                      "answer": false,
+                      "explanation": "Là một trong những đồng tiền mạnh và dự trữ quan trọng hàng đầu thế giới."
+                    },
+                    {
+                      "text": "Làm tăng sức cạnh tranh của thị trường chung châu Âu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b9_n_tf4",
+                  "context": "Về bộ máy tổ chức của EU:",
+                  "statements": [
+                    {
+                      "text": "Nghị viện châu Âu có chức năng lập pháp, giám sát và tài chính.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ủy ban châu Âu là cơ quan điều hành.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hội đồng Liên minh châu Âu phối hợp chính sách giữa các nước thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các cơ quan này chỉ phục vụ riêng cho nước Đức.",
+                      "answer": false,
+                      "explanation": "Phục vụ lợi ích chung của toàn Liên minh châu Âu."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b9_n_tf5",
+                  "context": "Về các trung tâm kinh tế và tài chính của EU:",
+                  "statements": [
+                    {
+                      "text": "Đức, Pháp, I-ta-li-a là 3 nền kinh tế lớn nhất EU thuộc G7.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phrăng-phuốc, Pa-ri, Am-xtéc-đam là các trung tâm tài chính lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việt Nam không có hiệp định thương mại nào với EU.",
+                      "answer": false,
+                      "explanation": "Việt Nam và EU đã có Hiệp định EVFTA."
+                    },
+                    {
+                      "text": "Các tập đoàn công nghiệp châu Âu hợp tác chặt chẽ trong nhiều dự án lớn (như Airbus).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b9_n_tf6",
+                  "context": "Về hợp tác công nghệ và phát triển vùng của EU:",
+                  "statements": [
+                    {
+                      "text": "EU hợp tác nghiên cứu AI, điện toán đám mây và công nghệ lượng tử.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hợp tác phát triển vùng giúp tạo việc làm và tăng thu nhập cho các vùng khó khăn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chính sách vùng của EU nhằm tăng thêm khoảng cách giàu nghèo giữa các vùng.",
+                      "answer": false,
+                      "explanation": "Nhằm thu hẹp khoảng cách phát triển."
+                    },
+                    {
+                      "text": "Chuyển đổi số và chuyển đổi xanh là hai ưu tiên kép của EU.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b9_n_tf7",
+                  "context": "Về thách thức của EU hiện nay:",
+                  "statements": [
+                    {
+                      "text": "Tình trạng già hóa dân số gây thiếu hụt lao động.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sự kiện Anh rời EU (Brexit) đặt ra nhiều điều chỉnh về kinh tế - thương mại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tất cả các nước thành viên EU đều có trình độ phát triển kinh tế ngang bằng nhau.",
+                      "answer": false,
+                      "explanation": "Vẫn có chênh lệch giữa Tây/Bắc Âu và Đông/Nam Âu."
+                    },
+                    {
+                      "text": "Vấn đề người nhập cư và an ninh năng lượng là thách thức lớn của EU.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b9_n_tf8",
+                  "context": "So sánh EU với thế giới:",
+                  "statements": [
+                    {
+                      "text": "EU là một trong ba trung tâm kinh tế lớn nhất thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mức sống bình quân (GDP/người) ở EU cao gấp hơn 3 lần trung bình thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "EU có quy mô dân số lớn hơn Trung Quốc và Ấn Độ cộng lại.",
+                      "answer": false,
+                      "explanation": "Dân số EU khoảng 447 triệu người, nhỏ hơn nhiều so với Trung Quốc hay Ấn Độ."
+                    },
+                    {
+                      "text": "EU là hình mẫu thành công nổi bật về liên kết kinh tế khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b9_n_s1",
+                  "question": "Năm 2021, dân số EU khoảng 447 triệu người và GDP/người đạt 38 234 USD. Tính tổng quy mô GDP của EU năm 2021 (đơn vị: tỉ USD, làm tròn hàng đơn vị).",
+                  "answer": "17091",
+                  "explanation": "447 × 10^6 × 38 234 ≈ 17 090,6 × 10^9 USD ≈ 17091 tỉ USD."
+                },
+                {
+                  "id": "d11_b9_n_s2",
+                  "question": "Nếu tổng GDP của 3 nước Đức, Pháp, I-ta-li-a đạt 9 180 tỉ USD, chiếm 54% tổng GDP của EU. Tính tổng GDP của toàn khối EU (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "17000",
+                  "explanation": "9 180 / 0,54 = 17 000 tỉ USD."
+                },
+                {
+                  "id": "d11_b9_n_s3",
+                  "question": "EU có 27 thành viên với tổng diện tích khoảng 4,23 triệu km² và dân số 447 triệu người. Tính mật độ dân số trung bình của EU (đơn vị: người/km², làm tròn hàng đơn vị).",
+                  "answer": "106",
+                  "explanation": "447 / 4,23 = 105,67 ≈ 106 người/km²."
+                },
+                {
+                  "id": "d11_b9_n_s4",
+                  "question": "GDP của EU năm 2021 là 17 100 tỉ USD, trong đó khu vực dịch vụ chiếm 73%. Tính giá trị khu vực dịch vụ của EU (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "12483",
+                  "explanation": "17 100 × 73% = 12 483 tỉ USD."
+                },
+                {
+                  "id": "d11_b9_n_s5",
+                  "question": "Kim ngạch thương mại giữa Việt Nam và EU năm 2021 đạt khoảng 57 tỉ USD, trong đó Việt Nam xuất khẩu sang EU 40 tỉ USD. Việt Nam xuất siêu sang EU bao nhiêu tỉ USD?",
+                  "answer": "23",
+                  "explanation": "Nhập khẩu = 57 - 40 = 17 tỉ USD. Xuất siêu = 40 - 17 = 23 tỉ USD."
+                },
+                {
+                  "id": "d11_b9_n_s6",
+                  "question": "Một quỹ phát triển vùng của EU có ngân sách 300 tỉ Ơ-rô, dành 35% cho chuyển đổi xanh. Số tiền dành cho chuyển đổi xanh là bao nhiêu tỉ Ơ-rô (viết số nguyên)?",
+                  "answer": "105",
+                  "explanation": "300 × 35% = 105 tỉ Ơ-rô."
+                },
+                {
+                  "id": "d11_b9_n_s7",
+                  "question": "Số ghế tại Nghị viện châu Âu là 705 ghế, trong đó Đức có 96 ghế. Tỉ lệ số ghế của Đức chiếm bao nhiêu phần trăm (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 13,6)?",
+                  "answer": "13,6",
+                  "explanation": "(96 / 705) × 100% ≈ 13,617% ≈ 13,6%."
+                },
+                {
+                  "id": "d11_b9_n_s8",
+                  "question": "Một nước thành viên EU có 16 triệu lao động, tỉ lệ thất nghiệp là 5%. Số người thất nghiệp ở nước đó là bao nhiêu nghìn người (viết số nguyên)?",
+                  "answer": "800",
+                  "explanation": "16 000 nghìn × 5% = 800 nghìn người."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai10",
+          "title": "Bài 10: Thực hành viết báo cáo về sự phát triển công nghiệp của Cộng hoà liên bang Đức",
+          "summaryHtml": "\n<p><strong>1. Vai trò của công nghiệp đối với kinh tế Đức:</strong></p>\n<ul>\n  <li>Đức là cường quốc công nghiệp hàng đầu châu Âu và thế giới.</li>\n  <li>Ngành <strong>công nghiệp và xây dựng</strong> chiếm khoảng <strong>30% GDP</strong> và sử dụng khoảng <strong>24% lực lượng lao động</strong> của Đức.</li>\n</ul>\n<p><strong>2. Các ngành công nghiệp nổi bật:</strong></p>\n<ul>\n  <li><strong>Cơ khí chế tạo (ô tô, máy móc, thiết bị):</strong> Là động lực tăng trưởng quan trọng nhất. Năm 2021, giá trị sản xuất đạt <strong>260 tỉ Ơ-rô</strong>, trong đó <strong>81% máy móc được xuất khẩu</strong> (thương hiệu nổi tiếng: Mercedes-Benz, BMW, Volkswagen, Bosch, Siemens...).</li>\n  <li><strong>Điện tử - tin học:</strong> Đóng vai trò trụ cột trong nền kinh tế 4.0, thúc đẩy R&amp;D, đóng góp khoảng <strong>3% GDP</strong> và <strong>10% tổng trị giá xuất khẩu</strong> của Đức.</li>\n  <li><strong>Hóa chất &amp; Năng lượng sạch:</strong> Hóa chất (dược phẩm, hóa chất cơ bản) thuộc hàng đầu thế giới; Đức đi đầu chuyển đổi sang năng lượng tái tạo (gió, mặt trời) và công nghiệp xanh.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b10_h_mc1",
+                  "question": "Ngành công nghiệp và xây dựng chiếm khoảng bao nhiêu phần trăm GDP và sử dụng bao nhiêu phần trăm lao động của Đức?",
+                  "options": [
+                    "Khoảng 30% GDP và 24% lực lượng lao động",
+                    "Khoảng 5% GDP và 5% lao động",
+                    "Khoảng 80% GDP và 70% lao động",
+                    "Khoảng 10% GDP và 60% lao động"
+                  ],
+                  "correct": 0,
+                  "explanation": "Công nghiệp và xây dựng đóng góp ~30% GDP và ~24% lực lượng lao động của Đức."
+                },
+                {
+                  "id": "d11_b10_h_mc2",
+                  "question": "Ngành nào là động lực tăng trưởng quan trọng nhất trong công nghiệp của Cộng hòa liên bang Đức?",
+                  "options": [
+                    "Công nghiệp cơ khí chế tạo (ô tô, máy móc...)",
+                    "Khai thác gỗ rừng tự nhiên",
+                    "Dệt may gia công thủ công",
+                    "Chế biến thủy sản"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cơ khí chế tạo là trụ cột và động lực tăng trưởng lớn nhất của công nghiệp Đức."
+                },
+                {
+                  "id": "d11_b10_h_mc3",
+                  "question": "Năm 2021, giá trị sản xuất của ngành cơ khí chế tạo Đức đạt bao nhiêu và tỉ lệ xuất khẩu máy móc là bao nhiêu?",
+                  "options": [
+                    "260 tỉ Ơ-rô và 81% máy móc được xuất khẩu",
+                    "50 tỉ Ơ-rô và 10% xuất khẩu",
+                    "900 tỉ Ơ-rô và 5% xuất khẩu",
+                    "10 tỉ Ơ-rô và 100% tiêu dùng nội địa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 2021 đạt 260 tỉ Ơ-rô, xuất khẩu tới 81% máy móc."
+                },
+                {
+                  "id": "d11_b10_h_mc4",
+                  "question": "Ngành công nghiệp điện tử - tin học đóng góp khoảng bao nhiêu vào GDP và tổng trị giá xuất khẩu của Đức?",
+                  "options": [
+                    "Khoảng 3% GDP và 10% tổng trị giá xuất khẩu",
+                    "Khoảng 50% GDP và 90% xuất khẩu",
+                    "Khoảng 0,1% GDP và 0,5% xuất khẩu",
+                    "Khoảng 30% GDP và 80% xuất khẩu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Điện tử - tin học đóng góp ~3% GDP và ~10% xuất khẩu, thúc đẩy kinh tế 4.0."
+                },
+                {
+                  "id": "d11_b10_h_mc5",
+                  "question": "Ba nhóm ngành công nghiệp nổi bật nhất của Cộng hòa liên bang Đức là:",
+                  "options": [
+                    "Cơ khí chế tạo, điện tử - tin học và hóa chất",
+                    "Khai thác cao su, dệt lụa và làm gốm",
+                    "Chế biến gạo, cà phê và thủy sản",
+                    "Khai thác kim cương, vàng và bạc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cơ khí chế tạo, điện tử - tin học và hóa chất là 3 thế mạnh hàng đầu của Đức."
+                },
+                {
+                  "id": "d11_b10_h_mc6",
+                  "question": "Thương hiệu ô tô nổi tiếng nào sau đây có nguồn gốc từ Cộng hòa liên bang Đức?",
+                  "options": [
+                    "Mercedes-Benz, BMW, Volkswagen, Audi, Porsche",
+                    "Toyota, Honda",
+                    "Hyundai, Kia",
+                    "Ford, Chevrolet"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đức là quê hương của hàng loạt hãng xe danh tiếng toàn cầu."
+                },
+                {
+                  "id": "d11_b10_h_mc7",
+                  "question": "Vai trò chính của ngành công nghiệp điện tử - tin học Đức hiện nay là:",
+                  "options": [
+                    "Thúc đẩy nghiên cứu phát triển (R&D) và chuyển đổi công nghiệp 4.0",
+                    "Thay thế hoàn toàn ngành nông nghiệp",
+                    "Chỉ sản xuất radio cổ điển",
+                    "Giảm mức độ tự động hóa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đức là nước khởi xướng khái niệm Công nghiệp 4.0 (Industrie 4.0)."
+                },
+                {
+                  "id": "d11_b10_h_mc8",
+                  "question": "Trong EU, vị thế của nền kinh tế và công nghiệp Đức đứng thứ mấy?",
+                  "options": [
+                    "Đứng thứ nhất (nền kinh tế lớn nhất EU)",
+                    "Đứng thứ 10",
+                    "Đứng cuối cùng",
+                    "Đứng thứ 5"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đức là nền kinh tế và cường quốc công nghiệp số 1 của EU."
+                },
+                {
+                  "id": "d11_b10_h_mc9",
+                  "question": "Vùng công nghiệp truyền thống nổi tiếng của Đức từng dựa vào than đá và luyện kim nay đã chuyển đổi mạnh sang công nghệ cao và dịch vụ là:",
+                  "options": [
+                    "Vùng Rua (Ruhr)",
+                    "Vùng đồng bằng A-ma-dôn",
+                    "Vùng Ca-ri-bê",
+                    "Vùng vịnh Mê-hi-cô"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vùng công nghiệp Rua ở phía tây Đức nổi tiếng về chuyển đổi cơ cấu thành công."
+                },
+                {
+                  "id": "d11_b10_h_mc10",
+                  "question": "Xu hướng chuyển dịch năng lượng của công nghiệp Đức hiện nay là:",
+                  "options": [
+                    "Phát triển mạnh năng lượng tái tạo (điện gió, điện mặt trời) và sản xuất xanh",
+                    "Quay lại đốt than nâu 100%",
+                    "Cấm sử dụng điện gió",
+                    "Ngừng tiết kiệm năng lượng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đức đẩy mạnh chuyển đổi năng lượng sạch (Energiewende)."
+                },
+                {
+                  "id": "d11_b10_h_mc11",
+                  "question": "Yếu tố con người giúp công nghiệp Đức giữ vững chất lượng hàng đầu thế giới là:",
+                  "options": [
+                    "Đội ngũ kĩ sư và công nhân kĩ thuật lành nghề, kỉ luật cao (mô hình đào tạo nghề kép)",
+                    "Lao động phổ thông chưa qua đào tạo giá rẻ",
+                    "Không cần đào tạo nghề",
+                    "Chỉ thuê lao động thời vụ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hệ thống đào tạo nghề kép của Đức nổi tiếng toàn cầu về chất lượng tay nghề."
+                },
+                {
+                  "id": "d11_b10_h_mc12",
+                  "question": "Khi viết báo cáo thực hành Bài 10 về công nghiệp Đức, cần làm rõ nội dung nào?",
+                  "options": [
+                    "Vai trò công nghiệp trong GDP/lao động, các ngành mũi nhọn và xu hướng phát triển (4.0, xanh)",
+                    "Chỉ viết về lịch sử bóng đá Đức",
+                    "Chỉ mô tả khí hậu Đông Nam Á",
+                    "Chỉ thống kê diện tích rừng Bra-xin"
+                  ],
+                  "correct": 0,
+                  "explanation": "Báo cáo tập trung vào vai trò, cơ cấu ngành mũi nhọn và định hướng công nghiệp 4.0 của Đức."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b10_h_tf1",
+                  "context": "Về vai trò công nghiệp của Đức:",
+                  "statements": [
+                    {
+                      "text": "Công nghiệp và xây dựng chiếm khoảng 30% GDP của Đức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sử dụng khoảng 24% lực lượng lao động cả nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đức là nền kinh tế lớn nhất trong Liên minh châu Âu (EU).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công nghiệp Đức chỉ phục vụ tiêu dùng nội địa, không xuất khẩu.",
+                      "answer": false,
+                      "explanation": "Đức là cường quốc xuất khẩu hàng công nghiệp hàng đầu thế giới."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b10_h_tf2",
+                  "context": "Về ngành cơ khí chế tạo của Đức:",
+                  "statements": [
+                    {
+                      "text": "Là động lực tăng trưởng quan trọng nhất của công nghiệp Đức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Năm 2021, giá trị sản xuất đạt 260 tỉ Ơ-rô.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chỉ có 10% máy móc của Đức được xuất khẩu.",
+                      "answer": false,
+                      "explanation": "Tới 81% máy móc được xuất khẩu."
+                    },
+                    {
+                      "text": "Sản phẩm tiêu biểu gồm ô tô, máy móc công nghiệp, thiết bị chính xác.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b10_h_tf3",
+                  "context": "Về ngành điện tử - tin học và hóa chất của Đức:",
+                  "statements": [
+                    {
+                      "text": "Điện tử - tin học đóng góp khoảng 3% GDP và 10% tổng trị giá xuất khẩu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Có vai trò quan trọng trong nền kinh tế 4.0 và thúc đẩy R&D.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đức không có ngành công nghiệp hóa chất và dược phẩm.",
+                      "answer": false,
+                      "explanation": "Hóa chất là một trong 3 ngành nổi bật nhất của Đức."
+                    },
+                    {
+                      "text": "Các tập đoàn như Siemens, Bosch, Bayer góp phần định hình công nghiệp Đức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b10_h_tf4",
+                  "context": "Về xu hướng và bài học từ công nghiệp Đức:",
+                  "statements": [
+                    {
+                      "text": "Đức chú trọng tự động hóa, số hóa quy trình sản xuất (Công nghiệp 4.0).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chuyển đổi sang năng lượng tái tạo và sản xuất giảm phát thải.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chất lượng sản phẩm 'Made in Germany' gắn với độ bền và độ chính xác cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đức hoàn toàn không đầu tư cho đào tạo nghề kĩ thuật.",
+                      "answer": false,
+                      "explanation": "Đào tạo nghề kép là điểm mạnh cốt lõi của Đức."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b10_h_s1",
+                  "question": "Năm 2021, giá trị sản xuất ngành cơ khí chế tạo của Đức đạt 260 tỉ Ơ-rô và 81% máy móc được xuất khẩu. Nếu tỉ lệ xuất khẩu chung của ngành cũng là 81%, giá trị xuất khẩu ước đạt bao nhiêu tỉ Ơ-rô (dùng dấu phẩy, ví dụ 210,6)?",
+                  "answer": "210,6",
+                  "explanation": "260 × 81% = 210,6 tỉ Ơ-rô."
+                },
+                {
+                  "id": "d11_b10_h_s2",
+                  "question": "Nếu GDP của Đức đạt 4 200 tỉ USD và công nghiệp - xây dựng chiếm 30% GDP. Tính giá trị đóng góp của công nghiệp - xây dựng vào GDP (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "1260",
+                  "explanation": "4 200 × 30% = 1 260 tỉ USD."
+                },
+                {
+                  "id": "d11_b10_h_s3",
+                  "question": "Lực lượng lao động của Đức khoảng 45 triệu người, trong đó công nghiệp - xây dựng sử dụng 24%. Tính số lao động trong ngành này (đơn vị: triệu người, dùng dấu phẩy, ví dụ 10,8).",
+                  "answer": "10,8",
+                  "explanation": "45 × 24% = 10,8 triệu người."
+                },
+                {
+                  "id": "d11_b10_h_s4",
+                  "question": "Tổng kim ngạch xuất khẩu của Đức đạt 1 600 tỉ USD, trong đó ngành điện tử - tin học chiếm 10%. Tính trị giá xuất khẩu của ngành điện tử - tin học (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "160",
+                  "explanation": "1 600 × 10% = 160 tỉ USD."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b10_n_mc1",
+                  "question": "Khái niệm 'Công nghiệp 4.0' (Industrie 4.0) lần đầu tiên được khởi xướng và thúc đẩy mạnh mẽ tại quốc gia nào?",
+                  "options": [
+                    "Cộng hòa liên bang Đức",
+                    "Bra-xin",
+                    "Ai Cập",
+                    "Thái Lan"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đức là nước tiên phong khởi xướng chiến lược Công nghiệp 4.0."
+                },
+                {
+                  "id": "d11_b10_n_mc2",
+                  "question": "Tập đoàn công nghệ và kĩ thuật điện hàng đầu của Đức nổi tiếng toàn cầu về tự động hóa là:",
+                  "options": [
+                    "Siemens và Bosch",
+                    "Samsung và LG",
+                    "Sony và Toshiba",
+                    "Apple và Microsoft"
+                  ],
+                  "correct": 0,
+                  "explanation": "Siemens và Bosch là những tập đoàn công nghiệp biểu tượng của Đức."
+                },
+                {
+                  "id": "d11_b10_n_mc3",
+                  "question": "Thành phố nào ở miền nam nước Đức là trung tâm lớn về sản xuất ô tô (BMW), điện tử và hàng không vũ trụ?",
+                  "options": [
+                    "Muy-ních (Munich) và Xtút-gát (Stuttgart)",
+                    "Bắc Kinh",
+                    "Pa-ri",
+                    "Mi-lan"
+                  ],
+                  "correct": 0,
+                  "explanation": "Muy-ních (BMW) và Xtút-gát (Mercedes-Benz, Porsche, Bosch) là trung tâm công nghệ miền nam Đức."
+                },
+                {
+                  "id": "d11_b10_n_mc4",
+                  "question": "Vì sao tỉ trọng lao động công nghiệp - xây dựng của Đức (24%) thấp hơn tỉ trọng đóng góp GDP (30%)?",
+                  "options": [
+                    "Do năng suất lao động công nghiệp của Đức rất cao nhờ tự động hóa và công nghệ hiện đại",
+                    "Do công nhân làm việc thủ công năng suất thấp",
+                    "Do ngành công nghiệp bị thua lỗ",
+                    "Do không sử dụng máy móc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năng suất cao giúp 24% lao động tạo ra tới 30% GDP."
+                },
+                {
+                  "id": "d11_b10_n_mc5",
+                  "question": "Vai trò của các doanh nghiệp vừa và nhỏ (Mittelstand) trong công nghiệp Đức là:",
+                  "options": [
+                    "Rất quan trọng, nhiều doanh nghiệp dẫn đầu thị trường ngách toàn cầu về thiết bị chính xác và máy móc chuyên dụng",
+                    "Không tồn tại ở Đức",
+                    "Chỉ bán lẻ tạp hóa",
+                    "Không tham gia xuất khẩu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các doanh nghiệp vừa và nhỏ chuyên sâu là xương sống của công nghiệp Đức."
+                },
+                {
+                  "id": "d11_b10_n_mc6",
+                  "question": "Hệ thống giao thông nào hỗ trợ đắc lực cho vận chuyển hàng công nghiệp nặng và xuất khẩu của Đức?",
+                  "options": [
+                    "Mạng lưới đường cao tốc (Autobahn), đường sắt, đường sông (sông Rai-nơ) và cảng biển (Ham-buốc)",
+                    "Chỉ có đường mòn đất đỏ",
+                    "Chỉ có vận chuyển bằng lạc đà",
+                    "Không có đường sắt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hạ tầng logistics đa phương thức của Đức thuộc hàng hiện đại nhất thế giới."
+                },
+                {
+                  "id": "d11_b10_n_mc7",
+                  "question": "Ngành hóa chất - dược phẩm của Đức có tên tuổi tập đoàn lớn nào?",
+                  "options": [
+                    "BASF và Bayer",
+                    "Shell",
+                    "ExxonMobil",
+                    "Gazprom"
+                  ],
+                  "correct": 0,
+                  "explanation": "BASF là tập đoàn hóa chất lớn nhất thế giới; Bayer nổi tiếng về dược phẩm."
+                },
+                {
+                  "id": "d11_b10_n_mc8",
+                  "question": "Khó khăn về tài nguyên khoáng sản đối với công nghiệp chế tạo của Đức là:",
+                  "options": [
+                    "Nghèo tài nguyên kim loại và dầu khí, phải nhập khẩu phần lớn nguyên - nhiên liệu từ bên ngoài",
+                    "Quá thừa dầu mỏ và quặng đồng",
+                    "Không có đường biên giới giao thương",
+                    "Không có điện sử dụng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đức thiếu nhiều khoáng sản công nghiệp nên phụ thuộc nhập khẩu nguyên liệu và năng lượng."
+                },
+                {
+                  "id": "d11_b10_n_mc9",
+                  "question": "Để khắc phục tình trạng thiếu lao động kĩ thuật do dân số già, công nghiệp Đức đang:",
+                  "options": [
+                    "Đẩy mạnh ứng dụng rô-bốt, AI và thu hút kĩ sư quốc tế",
+                    "Giảm số lượng nhà máy xuống một nửa",
+                    "Cấm sử dụng máy tính",
+                    "Đóng cửa trường dạy nghề"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tự động hóa và nhập cư nhân lực chất lượng cao giúp bù đắp thiếu hụt lao động."
+                },
+                {
+                  "id": "d11_b10_n_mc10",
+                  "question": "Cảng biển lớn nhất nước Đức đóng vai trò cửa ngõ xuất nhập khẩu hàng công nghiệp ra thế giới là:",
+                  "options": [
+                    "Cảng Ham-buốc (Hamburg)",
+                    "Cảng Rốt-téc-đam",
+                    "Cảng Mác-xây",
+                    "Cảng Giơ-ne-vơ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ham-buốc là cảng biển lớn nhất của Đức bên sông En-bơ."
+                },
+                {
+                  "id": "d11_b10_n_mc11",
+                  "question": "Sông Rai-nơ (Rhine) có ý nghĩa như thế nào với công nghiệp miền tây nước Đức?",
+                  "options": [
+                    "Là tuyến giao thông đường thủy nội địa huyết mạch vận chuyển nguyên liệu và hàng hóa tới cảng biển Bắc",
+                    "Là dòng sông hoàn toàn khô cạn",
+                    "Không cho tàu thuyền đi lại",
+                    "Chỉ dùng để câu cá giải trí"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sông Rai-nơ kết nối vùng công nghiệp Rua trực tiếp với biển Bắc."
+                },
+                {
+                  "id": "d11_b10_n_mc12",
+                  "question": "Xu hướng sản xuất ô tô của Đức hiện nay đang chuyển dịch mạnh sang:",
+                  "options": [
+                    "Xe điện (EV), xe tự lái và công nghệ pin sạch",
+                    "Xe chạy bằng hơi nước than đá",
+                    "Ngừng sản xuất ô tô hoàn toàn",
+                    "Chỉ sản xuất xe đạp thô sơ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các hãng xe Đức đầu tư mạnh vào xe điện để đáp ứng mục tiêu khí hậu EU."
+                },
+                {
+                  "id": "d11_b10_n_mc13",
+                  "question": "Tỉ trọng 3% GDP của ngành điện tử - tin học tuy nhỏ hơn cơ khí nhưng có ý nghĩa chiến lược vì:",
+                  "options": [
+                    "Cung cấp bộ não số (chip, phần mềm, cảm biến) nâng cấp toàn bộ các ngành công nghiệp khác",
+                    "Thay thế hoàn toàn thực phẩm",
+                    "Không cần kĩ sư",
+                    "Chỉ sản xuất tivi đen trắng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Điện tử - tin học là nền tảng của chuyển đổi số công nghiệp."
+                },
+                {
+                  "id": "d11_b10_n_mc14",
+                  "question": "Chất lượng nguồn nhân lực công nghiệp Đức được đảm bảo nhờ mô hình:",
+                  "options": [
+                    "Đào tạo nghề kép (kết hợp học lí thuyết ở trường với thực hành trực tiếp tại doanh nghiệp)",
+                    "Chỉ học lí thuyết suông không thực hành",
+                    "Không cần bằng cấp hay chứng chỉ nghề",
+                    "Chỉ học trực tuyến 1 tuần"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mô hình đào tạo nghề kép tạo ra đội ngũ công nhân lành nghề bậc nhất."
+                },
+                {
+                  "id": "d11_b10_n_mc15",
+                  "question": "Trong cơ cấu GDP của Đức, 70% còn lại ngoài công nghiệp - xây dựng (30%) chủ yếu thuộc về ngành nào?",
+                  "options": [
+                    "Dịch vụ (chiếm khoảng 69%, nông-lâm-thủy sản chỉ khoảng 1%)",
+                    "Nông nghiệp chiếm 65%",
+                    "Khai thác rừng tự nhiên chiếm 50%",
+                    "Không có ngành dịch vụ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đức là nước phát triển nên dịch vụ chiếm ~69%, nông nghiệp chỉ ~1%."
+                },
+                {
+                  "id": "d11_b10_n_mc16",
+                  "question": "Thách thức lớn gần đây đối với công nghiệp nặng của Đức (hóa chất, luyện kim) là:",
+                  "options": [
+                    "Chi phí năng lượng tăng cao khi chuyển đổi nguồn cung khí đốt và đầu tư năng lượng sạch",
+                    "Không có nhà máy hóa chất nào",
+                    "Thừa quá nhiều dầu mỏ giá rẻ",
+                    "Không có nhu cầu tiêu thụ sản phẩm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Giá năng lượng ảnh hưởng trực tiếp tới chi phí sản xuất công nghiệp nặng."
+                },
+                {
+                  "id": "d11_b10_n_mc17",
+                  "question": "Tỉ lệ 81% máy móc cơ khí Đức được xuất khẩu chứng tỏ điều gì?",
+                  "options": [
+                    "Năng lực cạnh tranh và uy tín toàn cầu rất cao của thiết bị công nghiệp Đức",
+                    "Người dân Đức không biết dùng máy móc",
+                    "Máy móc Đức không bán được trong nước",
+                    "Giá trị sản xuất quá nhỏ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Máy móc Đức được các nhà máy trên toàn thế giới tin dùng."
+                },
+                {
+                  "id": "d11_b10_n_mc18",
+                  "question": "Đâu là yếu tố chính giúp vùng công nghiệp Rua chuyển đổi thành công từ 'vùng đen' (than - thép) sang 'vùng xanh'?",
+                  "options": [
+                    "Đóng cửa dần mỏ than gây ô nhiễm, tái tạo cảnh quan và thu hút công nghệ thông tin, dịch vụ, đại học",
+                    "Tăng gấp đôi sản lượng đốt than",
+                    "Phá bỏ toàn bộ cây xanh",
+                    "Di dời toàn bộ dân cư khỏi vùng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chuyển đổi cơ cấu gắn với phục hồi môi trường là bài học kinh điển của vùng Rua."
+                },
+                {
+                  "id": "d11_b10_n_mc19",
+                  "question": "Thành phố nào của Đức là trung tâm tài chính - ngân hàng hỗ trợ vốn mạnh mẽ cho các tập đoàn công nghiệp?",
+                  "options": [
+                    "Phrăng-phuốc (Frankfurt)",
+                    "Bôn (Bonn)",
+                    "Đréc-xđen",
+                    "Lai-xích"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phrăng-phuốc là trung tâm tài chính lớn nhất Đức và EU."
+                },
+                {
+                  "id": "d11_b10_n_mc20",
+                  "question": "Mức chi tiêu cho nghiên cứu và phát triển (R&D) của Đức luôn nằm ở mức:",
+                  "options": [
+                    "Cao (trên 3% GDP), đứng nhóm đầu thế giới",
+                    "Dưới 0,2% GDP",
+                    "Bằng 0%",
+                    "Thấp nhất EU"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đức đầu tư >3% GDP cho R&D để duy trì lợi thế công nghệ."
+                },
+                {
+                  "id": "d11_b10_n_mc21",
+                  "question": "Sản phẩm công nghiệp của Đức xuất khẩu mạnh nhất sang những thị trường nào?",
+                  "options": [
+                    "Các nước trong EU, Hoa Kỳ và Trung Quốc",
+                    "Chỉ xuất khẩu sang Bắc Cực",
+                    "Chỉ bán cho các nước không có đường bộ",
+                    "Không xuất khẩu ra ngoài châu Âu"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU, Hoa Kỳ và Trung Quốc là 3 thị trường xuất khẩu lớn nhất của Đức."
+                },
+                {
+                  "id": "d11_b10_n_mc22",
+                  "question": "Trong viết báo cáo thực hành Bài 10, nguồn tư liệu nên khai thác gồm:",
+                  "options": [
+                    "Số liệu thống kê công nghiệp Đức, tài liệu trên internet và sách báo khoa học uy tín",
+                    "Tin đồn không rõ nguồn gốc",
+                    "Truyện tranh hư cấu",
+                    "Chỉ dựa vào trí nhớ không cần số liệu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Báo cáo thực hành cần dẫn chứng số liệu xác thực."
+                },
+                {
+                  "id": "d11_b10_n_mc23",
+                  "question": "Ngành công nghiệp nào của Đức đóng góp 10% tổng trị giá xuất khẩu?",
+                  "options": [
+                    "Công nghiệp điện tử - tin học",
+                    "Khai thác thủy sản",
+                    "Trồng lúa mì",
+                    "Chăn nuôi bò sữa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Điện tử - tin học đóng góp ~10% tổng kim ngạch xuất khẩu Đức."
+                },
+                {
+                  "id": "d11_b10_n_mc24",
+                  "question": "Bài học lớn nhất mà Việt Nam có thể tham khảo từ sự phát triển công nghiệp của Đức là:",
+                  "options": [
+                    "Đầu tư đào tạo nhân lực kĩ thuật chất lượng cao, phát triển công nghiệp hỗ trợ và chuyển đổi xanh, công nghiệp 4.0",
+                    "Chỉ tập trung khai thác than đá thô",
+                    "Không cần liên kết trường nghề với doanh nghiệp",
+                    "Giảm tỉ trọng công nghiệp chế tạo"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đào tạo nghề chất lượng cao và công nghiệp chế tạo - công nghệ 4.0 là bài học quý."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b10_n_tf1",
+                  "context": "Về vị trí và vai trò công nghiệp Đức:",
+                  "statements": [
+                    {
+                      "text": "Công nghiệp và xây dựng chiếm khoảng 30% GDP của Đức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sử dụng khoảng 24% lực lượng lao động của Đức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ trọng lao động (24%) nhỏ hơn tỉ trọng GDP (30%) phản ánh năng suất lao động cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đức là nước có nền công nghiệp nhỏ nhất trong EU.",
+                      "answer": false,
+                      "explanation": "Đức là cường quốc công nghiệp số 1 EU."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b10_n_tf2",
+                  "context": "Về ngành cơ khí chế tạo của Đức:",
+                  "statements": [
+                    {
+                      "text": "Là động lực tăng trưởng quan trọng nhất của công nghiệp Đức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Năm 2021 đạt giá trị sản xuất 260 tỉ Ơ-rô.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Có tới 81% máy móc được xuất khẩu ra thị trường quốc tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đức chỉ sản xuất máy móc nông nghiệp đơn giản, không sản xuất ô tô.",
+                      "answer": false,
+                      "explanation": "Đức nổi tiếng hàng đầu về ô tô và thiết bị công nghiệp chính xác."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b10_n_tf3",
+                  "context": "Về ngành điện tử - tin học và hóa chất:",
+                  "statements": [
+                    {
+                      "text": "Điện tử - tin học đóng góp khoảng 3% GDP và 10% tổng trị giá xuất khẩu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thúc đẩy mạnh mẽ hoạt động nghiên cứu và phát triển (R&D).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công nghiệp hóa chất không nằm trong nhóm ngành nổi bật của Đức.",
+                      "answer": false,
+                      "explanation": "Hóa chất là một trong 3 ngành nổi bật nhất cùng cơ khí và điện tử."
+                    },
+                    {
+                      "text": "Là nền tảng quan trọng cho chiến lược Công nghiệp 4.0.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b10_n_tf4",
+                  "context": "Về các yếu tố tạo nên sức mạnh công nghiệp Đức:",
+                  "statements": [
+                    {
+                      "text": "Nguồn lao động kĩ thuật lành nghề nhờ hệ thống đào tạo nghề kép.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đầu tư lớn cho nghiên cứu và phát triển (R&D).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đức có nguồn dầu mỏ và quặng kim loại dồi dào nhất thế giới nên không cần nhập khẩu.",
+                      "answer": false,
+                      "explanation": "Đức phải nhập khẩu phần lớn nguyên - nhiên liệu thô."
+                    },
+                    {
+                      "text": "Hệ thống giao thông vận tải và logistics rất hiện đại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b10_n_tf5",
+                  "context": "Về chuyển đổi công nghiệp xanh và năng lượng ở Đức:",
+                  "statements": [
+                    {
+                      "text": "Đức chú trọng phát triển năng lượng tái tạo (gió, mặt trời).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ngành ô tô Đức đang chuyển dịch mạnh sang sản xuất xe điện.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vùng công nghiệp Rua vẫn giữ nguyên 100% các nhà máy than gây ô nhiễm như thế kỉ XIX.",
+                      "answer": false,
+                      "explanation": "Vùng Rua đã chuyển đổi mạnh sang công nghệ cao, dịch vụ và phục hồi môi trường."
+                    },
+                    {
+                      "text": "Giảm phát thải khí nhà kính là mục tiêu quan trọng trong sản xuất công nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b10_n_tf6",
+                  "context": "Về thị trường và xuất khẩu công nghiệp Đức:",
+                  "statements": [
+                    {
+                      "text": "Sản phẩm 'Made in Germany' có uy tín cao về chất lượng và độ bền.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thị trường tiêu thụ lớn của hàng công nghiệp Đức là EU, Hoa Kỳ, Trung Quốc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đức không tham gia vào thị trường chung châu Âu.",
+                      "answer": false,
+                      "explanation": "Đức là thành viên sáng lập và trụ cột của thị trường chung EU."
+                    },
+                    {
+                      "text": "Các doanh nghiệp vừa và nhỏ đóng góp lớn vào xuất khẩu thiết bị chuyên dụng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b10_n_tf7",
+                  "context": "Về thách thức của công nghiệp Đức:",
+                  "statements": [
+                    {
+                      "text": "Già hóa dân số gây thiếu hụt lao động kĩ thuật.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chi phí năng lượng và cạnh tranh từ các nền kinh tế mới nổi đặt ra sức ép đổi mới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công nghiệp Đức không chịu bất kì tác động nào từ chuỗi cung ứng toàn cầu.",
+                      "answer": false,
+                      "explanation": "Đứt gãy chuỗi cung ứng chip hay nguyên liệu ảnh hưởng mạnh đến sản xuất ô tô Đức."
+                    },
+                    {
+                      "text": "Đức cần tiếp tục tự động hóa và chuyển đổi số để giữ vững vị thế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b10_n_tf8",
+                  "context": "Về cấu trúc báo cáo thực hành Bài 10:",
+                  "statements": [
+                    {
+                      "text": "Cần nêu rõ vai trò, tình hình phát triển các ngành nổi bật của công nghiệp Đức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Có thể minh họa bằng số liệu cụ thể như 30% GDP, 260 tỉ Ơ-rô, 81% xuất khẩu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chỉ cần chép lại bài về kinh tế Bra-xin.",
+                      "answer": false,
+                      "explanation": "Phải viết đúng đối tượng là công nghiệp Cộng hòa liên bang Đức."
+                    },
+                    {
+                      "text": "Nêu được các yếu tố dẫn tới thành công của công nghiệp Đức giúp bài viết sâu sắc hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b10_n_s1",
+                  "question": "Năm 2021, giá trị sản xuất ngành cơ khí chế tạo Đức đạt 260 tỉ Ơ-rô. Nếu ngành này tăng trưởng 5% trong năm tiếp theo, giá trị sản xuất mới đạt bao nhiêu tỉ Ơ-rô (viết số nguyên)?",
+                  "answer": "273",
+                  "explanation": "260 × 1,05 = 273 tỉ Ơ-rô."
+                },
+                {
+                  "id": "d11_b10_n_s2",
+                  "question": "Công nghiệp và xây dựng chiếm 30% GDP của Đức, nông - lâm - thủy sản chiếm 1%. Ngành dịch vụ chiếm bao nhiêu phần trăm GDP của Đức (viết số nguyên)?",
+                  "answer": "69",
+                  "explanation": "100 - 30 - 1 = 69%."
+                },
+                {
+                  "id": "d11_b10_n_s3",
+                  "question": "Ngành điện tử - tin học đóng góp 3% GDP của Đức. Với GDP ước tính 4 000 tỉ Ơ-rô, giá trị đóng góp của ngành này là bao nhiêu tỉ Ơ-rô (viết số nguyên)?",
+                  "answer": "120",
+                  "explanation": "4 000 × 3% = 120 tỉ Ơ-rô."
+                },
+                {
+                  "id": "d11_b10_n_s4",
+                  "question": "Một nhà máy ô tô ở Đức sản xuất 500 000 xe/năm và xuất khẩu 76% số xe đó. Tính số xe tiêu thụ trong thị trường nội địa Đức (đơn vị: nghìn xe, viết số nguyên).",
+                  "answer": "120",
+                  "explanation": "Tỉ lệ nội địa = 100 - 76 = 24%. 500 nghìn × 24% = 120 nghìn xe."
+                },
+                {
+                  "id": "d11_b10_n_s5",
+                  "question": "Tổng sản lượng điện của Đức là 580 tỉ kWh, trong đó năng lượng tái tạo chiếm 45%. Tính sản lượng điện tái tạo của Đức (đơn vị: tỉ kWh, viết số nguyên).",
+                  "answer": "261",
+                  "explanation": "580 × 45% = 261 tỉ kWh."
+                },
+                {
+                  "id": "d11_b10_n_s6",
+                  "question": "Một doanh nghiệp cơ khí Đức đạt doanh thu 400 triệu Ơ-rô và dành 4,5% doanh thu cho nghiên cứu phát triển (R&D). Tính chi phí R&D (đơn vị: triệu Ơ-rô, viết số nguyên).",
+                  "answer": "18",
+                  "explanation": "400 × 4,5% = 18 triệu Ơ-rô."
+                },
+                {
+                  "id": "d11_b10_n_s7",
+                  "question": "Lực lượng lao động của Đức là 45 triệu người, tỉ lệ lao động công nghiệp - xây dựng là 24% và nông nghiệp là 1%. Số lao động làm trong ngành dịch vụ là bao nhiêu triệu người (dùng dấu phẩy, ví dụ 33,75)?",
+                  "answer": "33,75",
+                  "explanation": "Tỉ lệ dịch vụ = 100 - 24 - 1 = 75%. 45 × 75% = 33,75 triệu người."
+                },
+                {
+                  "id": "d11_b10_n_s8",
+                  "question": "Trong 81% máy móc cơ khí được Đức xuất khẩu, thị trường EU chiếm 45% tổng lượng máy móc sản xuất. Thị trường ngoài EU chiếm bao nhiêu phần trăm tổng lượng máy móc sản xuất (viết số nguyên)?",
+                  "answer": "36",
+                  "explanation": "81 - 45 = 36%."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai11",
+          "title": "Bài 11: Vị trí địa lý, điều kiện tự nhiên, dân cư và xã hội khu vực Đông Nam Á",
+          "summaryHtml": "\n<p><strong>1. Vị trí địa lí và phạm vi lãnh thổ:</strong></p>\n<ul>\n  <li>Gồm <strong>11 quốc gia</strong>, diện tích khoảng <strong>4,5 triệu km²</strong>, chia 2 bộ phận: <em>Đông Nam Á lục địa</em> và <em>Đông Nam Á hải đảo</em>.</li>\n  <li>Nằm ở phía đông nam châu Á (28°B – 10°N; 92°Đ – 152°Đ), nơi tiếp giáp Thái Bình Dương và Ấn Độ Dương, cầu nối lục địa Á - Âu với Ô-xtrây-li-a.</li>\n  <li><strong>Ảnh hưởng:</strong> Thuận lợi giao thương biển, giao thoa văn hóa; nhưng nhiều thiên tai (bão, động đất, núi lửa, sóng thần) và vị trí địa - chính trị nhạy cảm.</li>\n</ul>\n<p><strong>2. Điều kiện tự nhiên và tài nguyên:</strong></p>\n<ul>\n  <li><strong>Địa hình - đất:</strong> Lục địa có núi chạy hướng TB-ĐN, B-N xen thung lũng và đồng bằng phù sa màu mỡ (feralit ở đồi núi). Hải đảo nhiều núi trẻ, núi lửa (đất badan màu mỡ), đồng bằng nhỏ hẹp ven biển.</li>\n  <li><strong>Khí hậu:</strong> Nhiệt độ TB 21°C–27°C, ẩm &gt;80%, mưa 1000–2000 mm. Lục địa và phần lớn Phi-líp-pin: nhiệt đới gió mùa; Hải đảo: xích đạo, cận xích đạo và nhiệt đới gió mùa.</li>\n  <li><strong>Sông, hồ, sinh vật, biển:</strong> Mạng lưới sông dày (Mê Công, Hồng, I-ra-oa-đi, Mê Nam), nhiều hồ (Tôn-lê Sáp, Tô-ba...); rừng nhiệt đới ~2 triệu km²; vùng biển rộng giàu hải sản, dầu khí, nhiều vũng vịnh sâu.</li>\n</ul>\n<p><strong>3. Dân cư và xã hội (2020):</strong></p>\n<ul>\n  <li><strong>Dân số:</strong> 668,4 triệu người (~8% thế giới); mật độ TB cao (148 người/km²; cao nhất Xin-ga-po 8 019, thấp nhất Lào 32). Cơ cấu dân số trẻ (đang già hóa ở một số nước), giới tính cân bằng (nam 49,98%, nữ 50,02%).</li>\n  <li><strong>Đô thị hóa &amp; Xã hội:</strong> Tỉ lệ dân thành thị còn chưa cao (49% năm 2020) nhưng tăng nhanh. Đa dạng dân tộc, tôn giáo, văn hóa; chính trị tương đối ổn định.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b11_h_mc1",
+                  "question": "Khu vực Đông Nam Á gồm bao nhiêu quốc gia và diện tích khoảng bao nhiêu?",
+                  "options": [
+                    "11 quốc gia, khoảng 4,5 triệu km²",
+                    "27 quốc gia, khoảng 4,2 triệu km²",
+                    "20 quốc gia, khoảng 7 triệu km²",
+                    "10 quốc gia, khoảng 20 triệu km²"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam Á gồm 11 quốc gia, diện tích khoảng 4,5 triệu km²."
+                },
+                {
+                  "id": "d11_b11_h_mc2",
+                  "question": "Vị trí địa lí của Đông Nam Á có đặc điểm cầu nối giữa hai lục địa và hai đại dương nào?",
+                  "options": [
+                    "Cầu nối lục địa Á - Âu với Ô-xtrây-li-a; tiếp giáp Thái Bình Dương và Ấn Độ Dương",
+                    "Cầu nối châu Phi với Nam Mỹ; giáp Đại Tây Dương",
+                    "Cầu nối Bắc Mỹ với châu Âu; giáp Bắc Băng Dương",
+                    "Nằm sâu trong nội địa châu Á"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam Á nằm ở ngã tư đường hàng hải giữa Thái Bình Dương và Ấn Độ Dương."
+                },
+                {
+                  "id": "d11_b11_h_mc3",
+                  "question": "Kiểu khí hậu chủ yếu của Đông Nam Á lục địa là:",
+                  "options": [
+                    "Nhiệt đới gió mùa",
+                    "Ôn đới lục địa",
+                    "Cận cực",
+                    "Hoang mạc khô hạn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam Á lục địa và phần lớn Phi-líp-pin có khí hậu nhiệt đới gió mùa."
+                },
+                {
+                  "id": "d11_b11_h_mc4",
+                  "question": "Vì sao khu vực Đông Nam Á hải đảo thường xuyên xảy ra động đất, núi lửa và sóng thần?",
+                  "options": [
+                    "Nằm kế sát vành đai lửa Thái Bình Dương (nơi tiếp xúc các mảng kiến tạo)",
+                    "Do nằm ở vùng cực lạnh giá",
+                    "Do có nhiều sông lớn",
+                    "Do trồng nhiều lúa nước"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vùng biển đảo nằm trên vành đai lửa Thái Bình Dương năng động."
+                },
+                {
+                  "id": "d11_b11_h_mc5",
+                  "question": "Năm 2020, dân số và mật độ dân số trung bình của Đông Nam Á là:",
+                  "options": [
+                    "668,4 triệu người và 148 người/km²",
+                    "652 triệu người và 33 người/km²",
+                    "402,5 triệu người và 58 người/km²",
+                    "447 triệu người và 106 người/km²"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 2020, Đông Nam Á đạt 668,4 triệu dân, mật độ TB 148 người/km²."
+                },
+                {
+                  "id": "d11_b11_h_mc6",
+                  "question": "Quốc gia nào có mật độ dân số cao nhất và thấp nhất ở Đông Nam Á (năm 2020)?",
+                  "options": [
+                    "Cao nhất: Xin-ga-po (8 019 người/km²); thấp nhất: Lào (32 người/km²)",
+                    "Cao nhất: Lào; thấp nhất: Xin-ga-po",
+                    "Cao nhất: Bru-nây; thấp nhất: Việt Nam",
+                    "Cao nhất: In-đô-nê-xi-a; thấp nhất: Thái Lan"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xin-ga-po là quốc đảo đô thị nên mật độ rất cao; Lào địa hình núi nên mật độ thấp."
+                },
+                {
+                  "id": "d11_b11_h_mc7",
+                  "question": "Tỉ lệ dân thành thị của khu vực Đông Nam Á năm 2020 đạt mức nào?",
+                  "options": [
+                    "49%",
+                    "87%",
+                    "80%",
+                    "15%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tỉ lệ dân thành thị Đông Nam Á năm 2020 đạt 49%, chưa cao nhưng đang tăng nhanh."
+                },
+                {
+                  "id": "d11_b11_h_mc8",
+                  "question": "Dân cư Đông Nam Á tập trung đông đúc nhất ở đâu?",
+                  "options": [
+                    "Các đồng bằng châu thổ màu mỡ và vùng ven biển",
+                    "Vùng núi cao hiểm trở phía bắc Mianma",
+                    "Rừng rậm nội địa đảo Ca-li-man-tan",
+                    "Các đỉnh núi lửa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đồng bằng phù sa (sông Hồng, Cửu Long, Mê Nam...) và ven biển tập trung đông dân."
+                },
+                {
+                  "id": "d11_b11_h_mc9",
+                  "question": "Hệ thống sông lớn nổi bật ở Đông Nam Á lục địa gồm:",
+                  "options": [
+                    "Sông Mê Công, sông Hồng, sông I-ra-oa-đi, sông Mê Nam",
+                    "Sông A-ma-dôn, sông La Pla-ta",
+                    "Sông Nin, sông Công-gô",
+                    "Sông Rai-nơ, sông Đa-nuýp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các con sông lớn bồi đắp đồng bằng châu thổ phì nhiêu cho ĐNÁ lục địa."
+                },
+                {
+                  "id": "d11_b11_h_mc10",
+                  "question": "Tỉ lệ giới tính của dân số Đông Nam Á năm 2020 có đặc điểm:",
+                  "options": [
+                    "Tương đối cân bằng (nam 49,98%, nữ 50,02%)",
+                    "Nam nhiều hơn nữ tới 20%",
+                    "Nữ chiếm 80%",
+                    "Rất mất cân bằng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cơ cấu giới tính toàn khu vực năm 2020 khá cân bằng."
+                },
+                {
+                  "id": "d11_b11_h_mc11",
+                  "question": "Quốc gia nào ở Đông Nam Á không có đường bờ biển (nằm hoàn toàn trong lục địa)?",
+                  "options": [
+                    "Lào",
+                    "Việt Nam",
+                    "Thái Lan",
+                    "Cam-pu-chia"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lào là quốc gia duy nhất ở Đông Nam Á không giáp biển."
+                },
+                {
+                  "id": "d11_b11_h_mc12",
+                  "question": "Nền văn hóa của Đông Nam Á có nét đặc trưng nào do vị trí địa lí mang lại?",
+                  "options": [
+                    "Đa dạng, đặc sắc do là nơi giao thoa của nhiều nền văn hóa lớn trên thế giới",
+                    "Hoàn toàn đơn điệu, khép kín",
+                    "Không có sự đa dạng tôn giáo",
+                    "Chỉ có một dân tộc duy nhất"
+                  ],
+                  "correct": 0,
+                  "explanation": "Là nơi giao thoa văn hóa Ấn Độ, Trung Hoa, phương Tây cùng văn hóa bản địa."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b11_h_tf1",
+                  "context": "Về vị trí địa lí và phạm vi Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Bao gồm 11 quốc gia, chia thành Đông Nam Á lục địa và Đông Nam Á hải đảo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nằm hoàn toàn trong khu vực nội chí tuyến, tiếp giáp Thái Bình Dương và Ấn Độ Dương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Diện tích toàn khu vực khoảng 4,5 triệu km².",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vị trí địa lí giúp Đông Nam Á tránh được hoàn toàn mọi thiên tai bão, động đất.",
+                      "answer": false,
+                      "explanation": "Khu vực chịu nhiều thiên tai bão, lũ, động đất, núi lửa, sóng thần."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b11_h_tf2",
+                  "context": "Về tự nhiên Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Đông Nam Á lục địa có đồng bằng phù sa màu mỡ và đất feralit ở đồi núi.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đông Nam Á hải đảo có khí hậu nhiệt đới gió mùa, xích đạo và cận xích đạo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Diện tích rừng nhiệt đới Đông Nam Á rất nhỏ, dưới 100 nghìn km².",
+                      "answer": false,
+                      "explanation": "Diện tích rừng nhiệt đới khoảng 2 triệu km²."
+                    },
+                    {
+                      "text": "Biển Đông Nam Á giàu hải sản, khoáng sản và thuận lợi xây cảng nước sâu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b11_h_tf3",
+                  "context": "Về dân cư Đông Nam Á (2020):",
+                  "statements": [
+                    {
+                      "text": "Số dân đạt 668,4 triệu người, chiếm khoảng 8% dân số thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mật độ dân số trung bình cao (148 người/km²).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ gia tăng dân số tự nhiên hiện nay đang tăng vọt lên mức 4%/năm.",
+                      "answer": false,
+                      "explanation": "Có xu hướng giảm nhưng vẫn còn ở mức khá cao."
+                    },
+                    {
+                      "text": "Nhìn chung có cơ cấu dân số trẻ, một số nước đang bước vào quá trình già hóa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b11_h_tf4",
+                  "context": "Về xã hội và đô thị hóa Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Tỉ lệ dân thành thị năm 2020 là 49%, có sự phân hóa giữa các nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người Mã Lai là nhóm dân tộc lớn nhất ở Đông Nam Á hải đảo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tình hình chính trị của khu vực hiện nay nhìn chung tương đối ổn định.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Xin-ga-po là quốc gia có mật độ dân số thấp nhất khu vực.",
+                      "answer": false,
+                      "explanation": "Xin-ga-po cao nhất (8 019 người/km²); Lào thấp nhất (32 người/km²)."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b11_h_s1",
+                  "question": "Năm 2020, dân số Đông Nam Á là 668,4 triệu người và tỉ lệ dân thành thị là 49%. Tính số dân thành thị của khu vực (đơn vị: triệu người, làm tròn hàng đơn vị).",
+                  "answer": "328",
+                  "explanation": "668,4 × 49% = 327,516 ≈ 328 triệu người."
+                },
+                {
+                  "id": "d11_b11_h_s2",
+                  "question": "Diện tích Đông Nam Á khoảng 4,5 triệu km², trong đó rừng nhiệt đới chiếm khoảng 2 triệu km². Rừng nhiệt đới chiếm khoảng bao nhiêu phần trăm diện tích khu vực (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 44,4)?",
+                  "answer": "44,4",
+                  "explanation": "(2 / 4,5) × 100% = 44,44% ≈ 44,4%."
+                },
+                {
+                  "id": "d11_b11_h_s3",
+                  "question": "Năm 2020, mật độ dân số của Xin-ga-po là 8 019 người/km², của Lào là 32 người/km². Mật độ dân số Xin-ga-po gấp khoảng bao nhiêu lần của Lào (làm tròn hàng đơn vị)?",
+                  "answer": "251",
+                  "explanation": "8 019 / 32 = 250,59 ≈ 251 lần."
+                },
+                {
+                  "id": "d11_b11_h_s4",
+                  "question": "Với dân số 668,4 triệu người (năm 2020), tỉ lệ nữ chiếm 50,02%. Tính số dân nữ của Đông Nam Á (đơn vị: triệu người, làm tròn hàng đơn vị).",
+                  "answer": "334",
+                  "explanation": "668,4 × 50,02% = 334,33 ≈ 334 triệu người."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b11_n_mc1",
+                  "question": "Phạm vi lãnh thổ Đông Nam Á trải dài trong khoảng vĩ độ và kinh độ nào?",
+                  "options": [
+                    "Từ 28°B đến 10°N và từ 92°Đ đến 152°Đ",
+                    "Từ 33°B đến 54°N",
+                    "Từ 12°B đến 42°B",
+                    "Từ 60°B đến 80°B"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam Á nằm từ 28°B đến 10°N, 92°Đ đến 152°Đ."
+                },
+                {
+                  "id": "d11_b11_n_mc2",
+                  "question": "Quốc gia có diện tích lớn nhất và dân số đông nhất ở khu vực Đông Nam Á là:",
+                  "options": [
+                    "In-đô-nê-xi-a",
+                    "Thái Lan",
+                    "Việt Nam",
+                    "Ma-lai-xi-a"
+                  ],
+                  "correct": 0,
+                  "explanation": "In-đô-nê-xi-a là quốc gia quần đảo lớn nhất khu vực và thế giới."
+                },
+                {
+                  "id": "d11_b11_n_mc3",
+                  "question": "Quốc gia có diện tích nhỏ nhất ở khu vực Đông Nam Á là:",
+                  "options": [
+                    "Xin-ga-po",
+                    "Bru-nây",
+                    "Đông Ti-mo",
+                    "Lào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xin-ga-po có diện tích chỉ khoảng 728 km²."
+                },
+                {
+                  "id": "d11_b11_n_mc4",
+                  "question": "Hồ nước tự nhiên lớn ở Cam-pu-chia có vai trò điều tiết dòng chảy sông Mê Công và giàu thủy sản là:",
+                  "options": [
+                    "Hồ Tôn-lê Sáp (Biển Hồ)",
+                    "Hồ Tô-ba",
+                    "Hồ In-lê",
+                    "Hồ Mê-ra"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hồ Tôn-lê Sáp ở Cam-pu-chia, hồ Tô-ba ở In-đô-nê-xi-a, hồ In-lê ở Mi-an-ma."
+                },
+                {
+                  "id": "d11_b11_n_mc5",
+                  "question": "Đảo nào sau đây ở Đông Nam Á hải đảo là đảo lớn thứ ba trên thế giới và lớn nhất châu Á?",
+                  "options": [
+                    "Đảo Ca-li-man-tan (Borneo)",
+                    "Đảo Phu-quốc",
+                    "Đảo Lu-dông",
+                    "Đảo Xin-ga-po"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ca-li-man-tan là đảo lớn nhất châu Á."
+                },
+                {
+                  "id": "d11_b11_n_mc6",
+                  "question": "Nhiệt độ trung bình và độ ẩm không khí trung bình của khu vực Đông Nam Á thường ở mức:",
+                  "options": [
+                    "21°C – 27°C, độ ẩm trên 80%, lượng mưa 1 000 – 2 000 mm",
+                    "0°C – 10°C, độ ẩm 30%",
+                    "Trên 40°C, mưa dưới 100 mm",
+                    "-5°C – 5°C"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khí hậu nóng ẩm mưa nhiều quanh năm hoặc theo mùa."
+                },
+                {
+                  "id": "d11_b11_n_mc7",
+                  "question": "Khó khăn của khí hậu nhiệt đới gió mùa đối với sản xuất nông nghiệp ở Đông Nam Á là:",
+                  "options": [
+                    "Phân mùa mưa - khô gây lũ lụt và khô hạn; nóng ẩm dễ phát sinh sâu bệnh",
+                    "Thiếu ánh sáng mặt trời quanh năm",
+                    "Đất đai đóng băng 9 tháng/năm",
+                    "Không có nước mưa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thiên tai bão, lũ lụt, hạn hán và sâu bệnh là trở ngại lớn."
+                },
+                {
+                  "id": "d11_b11_n_mc8",
+                  "question": "Khoáng sản chủ yếu ở Đông Nam Á lục địa gồm:",
+                  "options": [
+                    "Than đá, dầu mỏ, sắt, thiếc...",
+                    "Không có bất kì khoáng sản nào",
+                    "Chỉ có băng tuyết",
+                    "Chỉ có muối kali"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam Á giàu than, dầu khí, thiếc, sắt, bô-xít..."
+                },
+                {
+                  "id": "d11_b11_n_mc9",
+                  "question": "Tác động tích cực lâu dài của tro bụi núi lửa đối với đất đai ở Đông Nam Á hải đảo là:",
+                  "options": [
+                    "Tạo nên đất badan giàu khoáng chất, màu mỡ thuận lợi trồng cây công nghiệp",
+                    "Làm đất biến thành cát sa mạc",
+                    "Làm nước biển đóng băng",
+                    "Không có tác dụng gì"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tro núi lửa phong hóa tạo đất đỏ badan rất phì nhiêu (như đảo Gia-va)."
+                },
+                {
+                  "id": "d11_b11_n_mc10",
+                  "question": "Các nước Đông Nam Á chịu tác động nghiêm trọng của biến đổi khí hậu và nước biển dâng nhất ở khu vực nào?",
+                  "options": [
+                    "Các đồng bằng châu thổ thấp và vùng ven biển, hải đảo",
+                    "Các đỉnh núi cao trên 3 000m",
+                    "Vùng cao nguyên đá vôi",
+                    "Nội địa nước Lào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đồng bằng sông Cửu Long, đồng bằng sông Hồng và các đảo thấp rất dễ bị ngập mặn."
+                },
+                {
+                  "id": "d11_b11_n_mc11",
+                  "question": "Hồ tự nhiên nổi tiếng nằm trên miệng núi lửa cổ ở đảo Xu-ma-tra (In-đô-nê-xi-a) là:",
+                  "options": [
+                    "Hồ Tô-ba",
+                    "Hồ Tôn-lê Sáp",
+                    "Hồ In-lê",
+                    "Hồ Ba Bể"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hồ Tô-ba ở In-đô-nê-xi-a, hồ In-lê ở Mi-an-ma, hồ Mê-ra ở Ma-lai-xi-a."
+                },
+                {
+                  "id": "d11_b11_n_mc12",
+                  "question": "Vùng biển Đông Nam Á có hai hệ sinh thái đặc trưng nào ở ven biển rất giàu đa dạng sinh học?",
+                  "options": [
+                    "Rừng ngập mặn và rạn san hô",
+                    "Rừng lá kim phương Bắc",
+                    "Đài nguyên băng giá",
+                    "Thảo nguyên ôn đới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Rừng ngập mặn và rạn san hô bảo vệ bờ biển và nuôi dưỡng nguồn hải sản."
+                },
+                {
+                  "id": "d11_b11_n_mc13",
+                  "question": "Ngôn ngữ phổ biến được sử dụng rộng rãi trong giao tiếp và thương mại ở Đông Nam Á gồm:",
+                  "options": [
+                    "Tiếng Anh, tiếng Hoa và tiếng Mã Lai (bên cạnh ngôn ngữ quốc gia)",
+                    "Tiếng Tây Ban Nha",
+                    "Tiếng Ả Rập là duy nhất",
+                    "Tiếng Nga"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tiếng Anh, Hoa và Mã Lai phổ biến bên cạnh tiếng bản địa."
+                },
+                {
+                  "id": "d11_b11_n_mc14",
+                  "question": "Hai chủng tộc chính sinh sống lâu đời và hòa huyết ở Đông Nam Á là:",
+                  "options": [
+                    "Môn-gô-lô-ít và Ô-xtra-lô-ít",
+                    "Nê-grô-ít và Ơ-rô-pê-ô-ít",
+                    "Chỉ có Ơ-rô-pê-ô-ít",
+                    "Chỉ có Nê-grô-ít"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cư dân ĐNÁ chủ yếu thuộc chủng tộc Môn-gô-lô-ít và Ô-xtra-lô-ít."
+                },
+                {
+                  "id": "d11_b11_n_mc15",
+                  "question": "Quốc gia nào ở Đông Nam Á đang bước vào giai đoạn già hóa dân số nhanh nhất?",
+                  "options": [
+                    "Xin-ga-po và Thái Lan",
+                    "Đông Ti-mo",
+                    "Lào",
+                    "Cam-pu-chia"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xin-ga-po và Thái Lan có tỉ lệ sinh thấp và tuổi thọ cao nên già hóa nhanh."
+                },
+                {
+                  "id": "d11_b11_n_mc16",
+                  "question": "Ý nghĩa của các dãy núi hướng Tây Bắc - Đông Nam và Bắc - Nam ở ĐNÁ lục địa đối với khí hậu là:",
+                  "options": [
+                    "Tạo sự phân hóa khí hậu theo sườn đón gió - khuất gió và theo đai cao",
+                    "Chắn hoàn toàn gió mùa không cho vào khu vực",
+                    "Làm nhiệt độ giảm xuống 0°C quanh năm",
+                    "Không ảnh hưởng gì"
+                  ],
+                  "correct": 0,
+                  "explanation": "Địa hình chia cắt tạo nên các tiểu vùng khí hậu đa dạng."
+                },
+                {
+                  "id": "d11_b11_n_mc17",
+                  "question": "Một số nước có tốc độ đô thị hóa tăng nhanh gần đây trong khu vực là:",
+                  "options": [
+                    "Phi-líp-pin, In-đô-nê-xi-a, Việt Nam",
+                    "Chỉ có Xin-ga-po (vốn đã 100%)",
+                    "Không có nước nào tăng",
+                    "Chỉ có Bru-nây"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quá trình công nghiệp hóa thúc đẩy tăng nhanh dân đô thị ở Phi-líp-pin, In-đô-nê-xi-a, Việt Nam."
+                },
+                {
+                  "id": "d11_b11_n_mc18",
+                  "question": "Vị trí địa - chính trị quan trọng của Đông Nam Á đặt ra vấn đề gì cho các quốc gia trong khu vực?",
+                  "options": [
+                    "Cần hợp tác chặt chẽ để bảo vệ chủ quyền, an ninh biển và ổn định khu vực",
+                    "Không cần quan tâm đến an ninh quốc phòng",
+                    "Đóng cửa Biển Đông và eo biển Ma-lắc-ca",
+                    "Tách rời khỏi thương mại thế giới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tuyến hàng hải huyết mạch khiến ĐNÁ có tầm quan trọng chiến lược về an ninh."
+                },
+                {
+                  "id": "d11_b11_n_mc19",
+                  "question": "Sông ngòi ở Đông Nam Á hải đảo có đặc điểm chung là:",
+                  "options": [
+                    "Thường ngắn, dốc và có nhiều nước quanh năm (do mưa lớn trên đảo hẹp)",
+                    "Dài hàng nghìn km như sông Nin",
+                    "Bị đóng băng vào mùa đông",
+                    "Khô cạn hoàn toàn suốt 10 tháng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lãnh thổ đảo hẹp nên sông ngắn nhưng lưu lượng nước dồi dào."
+                },
+                {
+                  "id": "d11_b11_n_mc20",
+                  "question": "Quốc gia trẻ nhất ở khu vực Đông Nam Á (độc lập năm 2002) là:",
+                  "options": [
+                    "Đông Ti-mo (Timor-Leste)",
+                    "Bru-nây",
+                    "Xin-ga-po",
+                    "Ma-lai-xi-a"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Ti-mo là quốc gia thứ 11 ở khu vực Đông Nam Á."
+                },
+                {
+                  "id": "d11_b11_n_mc21",
+                  "question": "Sông nào chảy qua 6 quốc gia từ Trung Quốc xuống đồng bằng châu thổ ở Việt Nam?",
+                  "options": [
+                    "Sông Mê Công",
+                    "Sông Hồng",
+                    "Sông Mê Nam",
+                    "Sông I-ra-oa-đi"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sông Mê Công là dòng sông xuyên biên giới quan trọng bậc nhất ĐNÁ lục địa."
+                },
+                {
+                  "id": "d11_b11_n_mc22",
+                  "question": "Lợi thế của cơ cấu dân số trẻ ở nhiều nước Đông Nam Á đối với kinh tế là:",
+                  "options": [
+                    "Nguồn lao động dồi dào, năng động và thị trường tiêu thụ rộng lớn",
+                    "Thiếu người làm việc nghiêm trọng",
+                    "Chi phí lương hưu chiếm 50% GDP",
+                    "Không có người đi học"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dân số trẻ mang lại lợi thế nhân lực và sức mua nội địa."
+                },
+                {
+                  "id": "d11_b11_n_mc23",
+                  "question": "Vấn đề hợp tác xuyên biên giới về sông ngòi ở Đông Nam Á lục địa hiện nay tập trung vào:",
+                  "options": [
+                    "Sử dụng bền vững và chia sẻ công bằng nguồn nước sông Mê Công trước tác động thủy điện và biến đổi khí hậu",
+                    "Xây tường ngăn sông",
+                    "Làm cạn kiệt dòng sông",
+                    "Cấm đánh bắt cá"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quản lí nguồn nước sông Mê Công đòi hỏi hợp tác chặt chẽ giữa các nước."
+                },
+                {
+                  "id": "d11_b11_n_mc24",
+                  "question": "Hai hệ sinh thái rừng chính cấu thành nên 2 triệu km² rừng nhiệt đới Đông Nam Á là:",
+                  "options": [
+                    "Rừng mưa nhiệt đới và rừng nhiệt đới gió mùa",
+                    "Rừng lá kim và đài nguyên",
+                    "Rừng sồi ôn đới và thảo nguyên",
+                    "Rừng cây bụi hoang mạc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam Á nổi bật với rừng mưa nhiệt đới (hải đảo) và rừng nhiệt đới gió mùa (lục địa)."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b11_n_tf1",
+                  "context": "Về vị trí địa lí Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Nằm ở phía đông nam châu Á, trong khu vực nội chí tuyến.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tiếp giáp Thái Bình Dương và Ấn Độ Dương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vị trí cầu nối giữa lục địa Á - Âu và Ô-xtrây-li-a.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tất cả 11 nước Đông Nam Á đều là quốc đảo.",
+                      "answer": false,
+                      "explanation": "Gồm cả bộ phận lục địa và bộ phận hải đảo."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b11_n_tf2",
+                  "context": "Về địa hình và đất đai Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Đông Nam Á lục địa có địa hình chia cắt bởi các dãy núi TB-ĐN, B-N xen thung lũng và đồng bằng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đông Nam Á hải đảo có nhiều núi lửa nên đất khá màu mỡ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đồng bằng ở Đông Nam Á hải đảo đều rộng lớn hơn đồng bằng A-ma-dôn.",
+                      "answer": false,
+                      "explanation": "Các đồng bằng ở ĐNÁ hải đảo phần lớn nhỏ hẹp ven biển."
+                    },
+                    {
+                      "text": "Đất phù sa tập trung ở hạ lưu các sông lớn thuận lợi trồng lúa nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b11_n_tf3",
+                  "context": "Về khí hậu, sông hồ Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Nhiệt độ trung bình cao (21°C–27°C), độ ẩm trên 80%, mưa nhiều.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sông ngòi ở Đông Nam Á lục địa có chế độ nước theo mùa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hồ Tôn-lê Sáp ở Cam-pu-chia không có vai trò điều tiết nước.",
+                      "answer": false,
+                      "explanation": "Hồ Tôn-lê Sáp có vai trò rất lớn trong điều tiết dòng chảy và thủy sản."
+                    },
+                    {
+                      "text": "Mực nước biển dâng do biến đổi khí hậu đe dọa vùng đồng bằng ven biển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b11_n_tf4",
+                  "context": "Về sinh vật và biển Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Có mức độ đa dạng sinh học phong phú bậc nhất thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Diện tích rừng nhiệt đới khoảng 2 triệu km².",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Biển Đông Nam Á không có tiềm năng phát triển cảng nước sâu.",
+                      "answer": false,
+                      "explanation": "Có nhiều vịnh biển kín gió thuận lợi xây cảng nước sâu."
+                    },
+                    {
+                      "text": "Giàu tài nguyên hải sản và khoáng sản biển (dầu khí).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b11_n_tf5",
+                  "context": "Về quy mô và cơ cấu dân số Đông Nam Á (2020):",
+                  "statements": [
+                    {
+                      "text": "Số dân 668,4 triệu người, chiếm khoảng 8% dân số thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ nam (49,98%) và nữ (50,02%) tương đối cân bằng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khu vực không có quốc gia nào đang già hóa dân số.",
+                      "answer": false,
+                      "explanation": "Một số nước như Xin-ga-po, Thái Lan đang già hóa nhanh."
+                    },
+                    {
+                      "text": "Dân số đông tạo thị trường tiêu thụ lớn và nguồn lao động dồi dào.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b11_n_tf6",
+                  "context": "Về phân bố dân cư và đô thị hóa Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Mật độ dân số trung bình năm 2020 là 148 người/km².",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Lào có mật độ thấp nhất (32 người/km²), Xin-ga-po cao nhất (8 019 người/km²).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ dân thành thị năm 2020 đạt 87% như ở Bra-xin.",
+                      "answer": false,
+                      "explanation": "Đạt 49%, chưa cao nhưng đang tăng nhanh."
+                    },
+                    {
+                      "text": "Dân cư tập trung đông ở đồng bằng châu thổ và vùng ven biển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b11_n_tf7",
+                  "context": "Về thành phần dân tộc và xã hội Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Đông Nam Á có nhiều nhóm dân tộc cùng sinh sống.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người Mã Lai là nhóm dân tộc lớn nhất ở Đông Nam Á hải đảo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người Hoa chỉ sinh sống ở nước Lào.",
+                      "answer": false,
+                      "explanation": "Người Hoa sinh sống rải rác trên toàn khu vực, nhiều hơn ở ĐNÁ hải đảo."
+                    },
+                    {
+                      "text": "Sự đa dạng tôn giáo, văn hóa đòi hỏi tôn trọng lẫn nhau để giữ ổn định xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b11_n_tf8",
+                  "context": "Đánh giá ảnh hưởng tự nhiên tới kinh tế - xã hội Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Khí hậu nóng ẩm thuận lợi phát triển nền nông nghiệp nhiệt đới lúa nước và cây công nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vị trí biển mở thuận lợi phát triển kinh tế biển và du lịch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bão, động đất, núi lửa không gây thiệt hại gì cho khu vực.",
+                      "answer": false,
+                      "explanation": "Thiên tai gây thiệt hại nặng nề về người và tài sản."
+                    },
+                    {
+                      "text": "Sông ngòi có tiềm năng thủy điện và giao thông đường thủy.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b11_n_s1",
+                  "question": "Năm 2020, dân số Đông Nam Á là 668,4 triệu người, tỉ lệ nam là 49,98%. Tính số dân nam của khu vực (đơn vị: triệu người, làm tròn hàng đơn vị).",
+                  "answer": "334",
+                  "explanation": "668,4 × 49,98% = 334,07 ≈ 334 triệu người."
+                },
+                {
+                  "id": "d11_b11_n_s2",
+                  "question": "Với dân số 668,4 triệu người và diện tích 4,5 triệu km², mật độ dân số tính chính xác đến 1 chữ số thập phân là bao nhiêu người/km² (dùng dấu phẩy, ví dụ 148,5)?",
+                  "answer": "148,5",
+                  "explanation": "668,4 / 4,5 = 148,53 ≈ 148,5 người/km²."
+                },
+                {
+                  "id": "d11_b11_n_s3",
+                  "question": "Tỉ lệ dân thành thị Đông Nam Á năm 2020 là 49%. Tính số dân nông thôn trong tổng số 668,4 triệu dân (đơn vị: triệu người, làm tròn hàng đơn vị).",
+                  "answer": "341",
+                  "explanation": "668,4 × 51% = 340,884 ≈ 341 triệu người."
+                },
+                {
+                  "id": "d11_b11_n_s4",
+                  "question": "Từ vĩ độ 28°B đến 10°N, khu vực Đông Nam Á trải dài qua bao nhiêu vĩ độ?",
+                  "answer": "38",
+                  "explanation": "28 + 10 = 38 vĩ độ."
+                },
+                {
+                  "id": "d11_b11_n_s5",
+                  "question": "Từ kinh độ 92°Đ đến 152°Đ, khu vực Đông Nam Á trải rộng qua bao nhiêu kinh độ?",
+                  "answer": "60",
+                  "explanation": "152 - 92 = 60 kinh độ."
+                },
+                {
+                  "id": "d11_b11_n_s6",
+                  "question": "Lào có diện tích khoảng 236 800 km² và mật độ dân số 32 người/km² (năm 2020). Ước tính dân số của Lào khi đó (đơn vị: triệu người, làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 7,6).",
+                  "answer": "7,6",
+                  "explanation": "236 800 × 32 = 7 577 600 ≈ 7,6 triệu người."
+                },
+                {
+                  "id": "d11_b11_n_s7",
+                  "question": "In-đô-nê-xi-a có dân số năm 2020 khoảng 273 triệu người trong tổng số 668,4 triệu người của Đông Nam Á. Dân số In-đô-nê-xi-a chiếm bao nhiêu phần trăm dân số khu vực (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 40,8)?",
+                  "answer": "40,8",
+                  "explanation": "(273 / 668,4) × 100% = 40,84% ≈ 40,8%."
+                },
+                {
+                  "id": "d11_b11_n_s8",
+                  "question": "Việt Nam có dân số năm 2020 khoảng 97,6 triệu người, chiếm khoảng bao nhiêu phần trăm dân số Đông Nam Á (668,4 triệu người, làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 14,6)?",
+                  "answer": "14,6",
+                  "explanation": "(97,6 / 668,4) × 100% = 14,60% ≈ 14,6%."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai12",
+          "title": "Bài 12: Kinh tế khu vực Đông Nam Á",
+          "summaryHtml": "\n<p><strong>1. Tình hình phát triển kinh tế chung:</strong></p>\n<ul>\n  <li>Quy mô GDP tăng liên tục giai đoạn 2000–2020, nhưng còn nhỏ so với thế giới (năm 2020 chiếm khoảng <strong>3,6% GDP toàn cầu</strong>).</li>\n  <li>Là khu vực phát triển năng động bậc nhất thế giới, tốc độ tăng trưởng cao hơn trung bình thế giới; cơ cấu chuyển dịch theo hướng <strong>công nghiệp hóa, hiện đại hóa</strong> (một số nước chú trọng kinh tế tri thức). Còn chênh lệch trình độ giữa các nước.</li>\n</ul>\n<p><strong>2. Các ngành kinh tế:</strong></p>\n<ul>\n  <li><strong>Nông - lâm - thủy sản:</strong> Tỉ trọng giảm nhưng giữ vai trò quan trọng. <em>Trồng trọt:</em> lúa gạo (Thái Lan, Việt Nam xuất khẩu hàng đầu), cây công nghiệp xuất khẩu hàng đầu thế giới (cao su, cọ dầu, cà phê, hồ tiêu), cây ăn quả. <em>Chăn nuôi:</em> trâu, bò, lợn, gia cầm. <em>Lâm nghiệp:</em> gỗ tròn năm 2020 đạt 302 triệu m³ (7,7% thế giới), hướng tới bền vững. <em>Thủy sản:</em> đóng góp ~25% sản lượng toàn cầu (In-đô-nê-xi-a, Việt Nam, Phi-líp-pin...).</li>\n  <li><strong>Công nghiệp:</strong> Gồm khai thác (than, dầu khí, quặng kim loại), điện tử - tin học, dệt may - da giày, thực phẩm; thúc đẩy chuyển dịch cơ cấu và tạo việc làm.</li>\n  <li><strong>Dịch vụ:</strong> <em>Du lịch</em> phát triển mạnh (năm 2019 đóng góp &gt;393 tỉ USD vào GDP); <em>giao thông vận tải</em> hiện đại hóa; <em>thương mại</em> và thương mại điện tử phát triển nhộn nhịp.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b12_h_mc1",
+                  "question": "Năm 2020, quy mô GDP của khu vực Đông Nam Á chiếm khoảng bao nhiêu phần trăm GDP toàn cầu?",
+                  "options": [
+                    "Khoảng 3,6%",
+                    "Khoảng 17,8%",
+                    "Khoảng 6,0%",
+                    "Khoảng 25,0%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quy mô GDP ĐNÁ tăng liên tục nhưng năm 2020 mới chiếm khoảng 3,6% GDP toàn cầu."
+                },
+                {
+                  "id": "d11_b12_h_mc2",
+                  "question": "Cơ cấu kinh tế của hầu hết các nước Đông Nam Á hiện nay đang chuyển dịch theo hướng nào?",
+                  "options": [
+                    "Công nghiệp hóa, hiện đại hóa (tăng tỉ trọng công nghiệp và dịch vụ)",
+                    "Quay về nông nghiệp tự cấp tự túc",
+                    "Chỉ khai thác gỗ rừng tự nhiên",
+                    "Giảm hoàn toàn ngành dịch vụ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tỉ trọng nông nghiệp giảm dần, công nghiệp và dịch vụ tăng lên."
+                },
+                {
+                  "id": "d11_b12_h_mc3",
+                  "question": "Cây lương thực truyền thống và quan trọng nhất của khu vực Đông Nam Á là:",
+                  "options": [
+                    "Lúa gạo",
+                    "Lúa mì",
+                    "Ngô",
+                    "Khoai tây"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lúa gạo là cây lương thực truyền thống; Thái Lan và Việt Nam xuất khẩu gạo hàng đầu thế giới."
+                },
+                {
+                  "id": "d11_b12_h_mc4",
+                  "question": "Nhóm cây công nghiệp có giá trị xuất khẩu đứng hàng đầu thế giới của Đông Nam Á là:",
+                  "options": [
+                    "Cao su, cọ dầu, cà phê, hồ tiêu",
+                    "Củ cải đường và ô-liu",
+                    "Bông và chà là",
+                    "Nho và hướng dương"
+                  ],
+                  "correct": 0,
+                  "explanation": "ĐNÁ dẫn đầu thế giới về cao su, cọ dầu, cà phê, hồ tiêu."
+                },
+                {
+                  "id": "d11_b12_h_mc5",
+                  "question": "Năm 2020, ngành thủy sản Đông Nam Á đóng góp khoảng bao nhiêu phần trăm tổng sản lượng thủy sản toàn cầu?",
+                  "options": [
+                    "Khoảng 25%",
+                    "Khoảng 3%",
+                    "Khoảng 70%",
+                    "Khoảng 5%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam Á đóng góp tới ~25% sản lượng thủy sản toàn cầu."
+                },
+                {
+                  "id": "d11_b12_h_mc6",
+                  "question": "Sản lượng gỗ tròn khai thác của Đông Nam Á năm 2020 đạt 302 triệu m³, chiếm khoảng bao nhiêu phần trăm thế giới?",
+                  "options": [
+                    "Khoảng 7,7%",
+                    "Khoảng 50%",
+                    "Khoảng 1%",
+                    "Khoảng 30%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đạt 302 triệu m³, chiếm ~7,7% sản lượng gỗ tròn toàn cầu."
+                },
+                {
+                  "id": "d11_b12_h_mc7",
+                  "question": "Xu hướng phát triển ngành lâm nghiệp hiện nay của Đông Nam Á là:",
+                  "options": [
+                    "Giảm khai thác gỗ rừng tự nhiên, tăng rừng trồng và bảo vệ vườn quốc gia",
+                    "Chặt phá toàn bộ rừng nguyên sinh",
+                    "Chỉ trồng một loại cây công nghiệp",
+                    "Ngừng bảo tồn đa dạng sinh học"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hướng tới lâm nghiệp bền vững và bảo tồn đa dạng sinh học."
+                },
+                {
+                  "id": "d11_b12_h_mc8",
+                  "question": "Ngành công nghiệp hiện đại nào đang phát triển nhanh ở nhiều nước ĐNÁ (Xin-ga-po, Ma-lai-xi-a, Việt Nam, Thái Lan)?",
+                  "options": [
+                    "Công nghiệp điện tử - tin học",
+                    "Chỉ có khai thác than thủ công",
+                    "Chế tạo tàu phá băng nguyên tử",
+                    "Không có công nghiệp chế biến"
+                  ],
+                  "correct": 0,
+                  "explanation": "Điện tử - tin học, sản xuất linh kiện đang là ngành xuất khẩu chủ lực mới."
+                },
+                {
+                  "id": "d11_b12_h_mc9",
+                  "question": "Năm 2019, ngành du lịch đã đóng góp vào GDP của khu vực Đông Nam Á hơn:",
+                  "options": [
+                    "393 tỉ USD",
+                    "10 tỉ USD",
+                    "75 tỉ USD",
+                    "2 000 tỉ USD"
+                  ],
+                  "correct": 0,
+                  "explanation": "Du lịch đóng góp hơn 393 tỉ USD vào GDP khu vực năm 2019."
+                },
+                {
+                  "id": "d11_b12_h_mc10",
+                  "question": "Hai quốc gia trồng nhiều cây cọ dầu nhất thế giới ở Đông Nam Á là:",
+                  "options": [
+                    "In-đô-nê-xi-a và Ma-lai-xi-a",
+                    "Lào và Cam-pu-chia",
+                    "Xin-ga-po và Bru-nây",
+                    "Mi-an-ma và Đông Ti-mo"
+                  ],
+                  "correct": 0,
+                  "explanation": "In-đô-nê-xi-a và Ma-lai-xi-a chiếm phần lớn sản lượng dầu cọ thế giới."
+                },
+                {
+                  "id": "d11_b12_h_mc11",
+                  "question": "Các quốc gia sản xuất thủy sản lớn nhất trong khu vực Đông Nam Á gồm:",
+                  "options": [
+                    "In-đô-nê-xi-a, Việt Nam, Phi-líp-pin, Thái Lan",
+                    "Lào và Xin-ga-po",
+                    "Bru-nây và Đông Ti-mo",
+                    "Chỉ có duy nhất Lào"
+                  ],
+                  "correct": 0,
+                  "explanation": "In-đô-nê-xi-a, Việt Nam và Phi-líp-pin có sản lượng thủy sản rất lớn."
+                },
+                {
+                  "id": "d11_b12_h_mc12",
+                  "question": "Hạn chế lớn nhất trong phát triển kinh tế chung của khu vực Đông Nam Á hiện nay là:",
+                  "options": [
+                    "Sự chênh lệch lớn về trình độ phát triển giữa các quốc gia và tác động môi trường",
+                    "Không có nguồn lao động trẻ",
+                    "Không giáp biển",
+                    "Tốc độ tăng trưởng luôn âm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chênh lệch giữa Xin-ga-po với Lào, Cam-pu-chia... và áp lực môi trường còn lớn."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b12_h_tf1",
+                  "context": "Về tình hình phát triển kinh tế Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Quy mô GDP tăng liên tục giai đoạn 2000–2020, năm 2020 chiếm ~3,6% GDP toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tốc độ tăng trưởng kinh tế thường cao hơn mức trung bình thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tất cả các nước Đông Nam Á đều có quy mô GDP ngang bằng nhau.",
+                      "answer": false,
+                      "explanation": "Chênh lệch rất lớn: GDP In-đô-nê-xi-a gấp ~3 lần Ma-lai-xi-a, Thái Lan gấp 17 lần Cam-pu-chia."
+                    },
+                    {
+                      "text": "Một số nước đang chú trọng phát triển nền kinh tế tri thức và R&D.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b12_h_tf2",
+                  "context": "Về nông - lâm - thủy sản Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Lúa gạo là cây lương thực truyền thống, Thái Lan và Việt Nam xuất khẩu gạo hàng đầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cà phê và hồ tiêu được trồng nhiều ở Việt Nam, In-đô-nê-xi-a, Ma-lai-xi-a, Thái Lan.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đông Nam Á chỉ đóng góp 1% sản lượng thủy sản toàn cầu.",
+                      "answer": false,
+                      "explanation": "Đóng góp khoảng 25% sản lượng thủy sản toàn cầu."
+                    },
+                    {
+                      "text": "Thách thức lớn của ngành thủy sản là suy giảm nguồn lợi thủy sản.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b12_h_tf3",
+                  "context": "Về công nghiệp Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Gồm công nghiệp khai thác, điện tử - tin học, hàng tiêu dùng và thực phẩm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thúc đẩy chuyển dịch cơ cấu theo hướng công nghiệp hóa - hiện đại hóa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Không có nước nào ở Đông Nam Á sản xuất được linh kiện điện tử.",
+                      "answer": false,
+                      "explanation": "Xin-ga-po, Ma-lai-xi-a, Việt Nam, Thái Lan xuất khẩu mạnh linh kiện điện tử."
+                    },
+                    {
+                      "text": "Tạo nhiều việc làm và tăng nguồn thu nhập cho người dân.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b12_h_tf4",
+                  "context": "Về dịch vụ Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Ngành du lịch năm 2019 đóng góp hơn 393 tỉ USD vào GDP khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giao thông vận tải đang được đầu tư nâng cấp và hiện đại hóa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thương mại điện tử hoàn toàn chưa xuất hiện ở Đông Nam Á.",
+                      "answer": false,
+                      "explanation": "Thương mại điện tử phát triển rất nhanh cùng thanh toán điện tử."
+                    },
+                    {
+                      "text": "Thái Lan, Việt Nam, In-đô-nê-xi-a, Xin-ga-po có ngành du lịch phát triển mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b12_h_s1",
+                  "question": "Năm 2020, Đông Nam Á chiếm 3,6% GDP toàn cầu. Nếu GDP toàn cầu ước đạt 85 000 tỉ USD, quy mô GDP của Đông Nam Á ước đạt bao nhiêu tỉ USD (viết số nguyên)?",
+                  "answer": "3060",
+                  "explanation": "85 000 × 3,6% = 3 060 tỉ USD."
+                },
+                {
+                  "id": "d11_b12_h_s2",
+                  "question": "Năm 2020, sản lượng gỗ tròn khai thác của Đông Nam Á là 302 triệu m³, chiếm 7,7% tổng sản lượng toàn thế giới. Ước tính tổng sản lượng gỗ tròn toàn thế giới năm 2020 (đơn vị: triệu m³, làm tròn hàng đơn vị).",
+                  "answer": "3922",
+                  "explanation": "302 / 0,077 = 3 922,07 ≈ 3922 triệu m³."
+                },
+                {
+                  "id": "d11_b12_h_s3",
+                  "question": "Tổng sản lượng thủy sản toàn cầu năm 2020 đạt khoảng 178 triệu tấn và Đông Nam Á đóng góp 25%. Tính sản lượng thủy sản của Đông Nam Á (đơn vị: triệu tấn, dùng dấu phẩy, ví dụ 44,5).",
+                  "answer": "44,5",
+                  "explanation": "178 × 25% = 44,5 triệu tấn."
+                },
+                {
+                  "id": "d11_b12_h_s4",
+                  "question": "Năm 2020, GDP của Thái Lan là 500 tỉ USD và gấp 17 lần GDP của Cam-pu-chia (làm tròn). Ước tính GDP của Cam-pu-chia theo tỉ lệ đó (đơn vị: tỉ USD, làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 29,4).",
+                  "answer": "29,4",
+                  "explanation": "500 / 17 = 29,41 ≈ 29,4 tỉ USD."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b12_n_mc1",
+                  "question": "Vùng trồng lúa nước trọng điểm ở khu vực Đông Nam Á gồm những đồng bằng nào?",
+                  "options": [
+                    "Đồng bằng sông Mê Công, đồng bằng sông Mê Nam, đồng bằng sông Hồng",
+                    "Đồng bằng A-ma-dôn và La Pla-ta",
+                    "Đồng bằng Tây Xi-bia",
+                    "Đồng bằng Lưỡng Hà"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đây là các vựa lúa lớn của Việt Nam, Thái Lan và Cam-pu-chia."
+                },
+                {
+                  "id": "d11_b12_n_mc2",
+                  "question": "Các sản phẩm thủy sản xuất khẩu chủ lực của Đông Nam Á là:",
+                  "options": [
+                    "Tôm, cá ngừ đại dương, cá da trơn",
+                    "Cá tuyết Bắc Cực",
+                    "Cá hồi Na Uy",
+                    "Sư tử biển"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tôm, cá ngừ và cá tra/basa (cá da trơn) là mặt hàng xuất khẩu chủ lực."
+                },
+                {
+                  "id": "d11_b12_n_mc3",
+                  "question": "Bốn nước trồng nhiều cao su nhất ở khu vực Đông Nam Á là:",
+                  "options": [
+                    "Ma-lai-xi-a, In-đô-nê-xi-a, Thái Lan và Việt Nam",
+                    "Lào, Bru-nây, Xin-ga-po, Đông Ti-mo",
+                    "Chỉ có Việt Nam",
+                    "Chỉ có Cam-pu-chia"
+                  ],
+                  "correct": 0,
+                  "explanation": "4 nước này đứng đầu khu vực và thế giới về cao su tự nhiên."
+                },
+                {
+                  "id": "d11_b12_n_mc4",
+                  "question": "Vì sao ngành chăn nuôi ở Đông Nam Á hiện nay đang được chú trọng phát triển mạnh hơn trước?",
+                  "options": [
+                    "Do chất lượng cuộc sống người dân nâng lên (tăng nhu cầu thịt, trứng, sữa) và mang lại hiệu quả kinh tế cao",
+                    "Do cây lúa không còn trồng được nữa",
+                    "Do không còn nguồn thức ăn chăn nuôi",
+                    "Do bị cấm trồng cây công nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhu cầu tiêu dùng thực phẩm giàu đạm tăng theo thu nhập."
+                },
+                {
+                  "id": "d11_b12_n_mc5",
+                  "question": "Vật nuôi nào được nuôi nhiều ở Mi-an-ma, In-đô-nê-xi-a, Thái Lan và Việt Nam?",
+                  "options": [
+                    "Trâu, bò",
+                    "Tuần lộc",
+                    "Lạc đà một bướu",
+                    "Cừu Bắc Cực"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trâu bò nuôi nhiều ở Mi-an-ma, In-đô-nê-xi-a, Thái Lan, Việt Nam; lợn nuôi nhiều ở Việt Nam, Phi-líp-pin, Thái Lan."
+                },
+                {
+                  "id": "d11_b12_n_mc6",
+                  "question": "Quốc gia nào ở Đông Nam Á có ngành chăn nuôi lợn kém phát triển hơn do ảnh hưởng tập quán tôn giáo (Hồi giáo)?",
+                  "options": [
+                    "In-đô-nê-xi-a và Ma-lai-xi-a (nhưng vẫn nuôi nhiều gia cầm, bò)",
+                    "Việt Nam",
+                    "Phi-líp-pin",
+                    "Thái Lan"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đạo Hồi kiêng thịt lợn nên In-đô-nê-xi-a, Ma-lai-xi-a phát triển mạnh gia cầm và bò."
+                },
+                {
+                  "id": "d11_b12_n_mc7",
+                  "question": "Tỉ trọng GDP năm 2020 giữa các nước Đông Nam Á có sự chênh lệch như thế nào?",
+                  "options": [
+                    "In-đô-nê-xi-a gấp ~3 lần Ma-lai-xi-a; Thái Lan gấp ~17 lần Cam-pu-chia",
+                    "Tất cả 11 nước có GDP bằng nhau",
+                    "Lào lớn gấp 10 lần In-đô-nê-xi-a",
+                    "Cam-pu-chia lớn nhất khu vực"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quy mô kinh tế phân hóa rất rõ giữa nhóm nước lớn (In-đô-nê-xi-a, Thái Lan...) và nước nhỏ."
+                },
+                {
+                  "id": "d11_b12_n_mc8",
+                  "question": "Đại dịch COVID-19 từ cuối năm 2019 đã tác động thế nào đến kinh tế Đông Nam Á?",
+                  "options": [
+                    "Làm tốc độ tăng trưởng GDP biến động mạnh, đặc biệt ảnh hưởng nặng tới du lịch và dịch vụ",
+                    "Làm doanh thu du lịch tăng gấp 10 lần năm 2020",
+                    "Không ảnh hưởng bất kì ngành nào",
+                    "Làm GDP tăng lên 50%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tốc độ tăng trưởng GDP từ 2019–2021 biến động mạnh do COVID-19."
+                },
+                {
+                  "id": "d11_b12_n_mc9",
+                  "question": "Hoạt động khai thác thủy sản của Đông Nam Á đang chuyển đổi theo hướng nào?",
+                  "options": [
+                    "Công nghiệp hóa, hiện đại hóa và bền vững, áp dụng tiêu chuẩn kĩ thuật đánh bắt toàn cầu",
+                    "Đánh bắt hủy diệt bằng chất nổ",
+                    "Chỉ đánh bắt ven bờ bằng thuyền thúng",
+                    "Ngừng nuôi trồng thủy sản"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tuân thủ tiêu chuẩn đánh bắt bền vững (chống khai thác IUU) để bảo vệ nguồn lợi."
+                },
+                {
+                  "id": "d11_b12_n_mc10",
+                  "question": "Các mặt hàng công nghiệp xuất khẩu chủ lực mới của nhiều nước Đông Nam Á hiện nay là:",
+                  "options": [
+                    "Linh kiện và thiết bị điện tử, hàng dệt may - da giày, sản phẩm chế biến",
+                    "Chỉ xuất khẩu gỗ tròn chưa qua chế biến",
+                    "Chỉ xuất khẩu quặng sắt thô",
+                    "Chỉ xuất khẩu muối biển"
+                  ],
+                  "correct": 0,
+                  "explanation": "Công nghiệp chế biến chế tạo và điện tử ngày càng chiếm tỉ trọng cao."
+                },
+                {
+                  "id": "d11_b12_n_mc11",
+                  "question": "Quốc gia nào ở Đông Nam Á phát triển mạnh nhất các ngành dịch vụ tài chính, ngân hàng, cảng biển trung chuyển và kinh tế tri thức?",
+                  "options": [
+                    "Xin-ga-po",
+                    "Lào",
+                    "Cam-pu-chia",
+                    "Đông Ti-mo"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xin-ga-po là trung tâm tài chính - logistics hàng đầu thế giới."
+                },
+                {
+                  "id": "d11_b12_n_mc12",
+                  "question": "Các quốc gia có ngành lâm nghiệp đóng vai trò quan trọng ở Đông Nam Á gồm:",
+                  "options": [
+                    "In-đô-nê-xi-a, Lào, Thái Lan, Mi-an-ma và Việt Nam",
+                    "Xin-ga-po và Bru-nây là duy nhất",
+                    "Không có nước nào",
+                    "Chỉ có Đông Ti-mo"
+                  ],
+                  "correct": 0,
+                  "explanation": "5 quốc gia trên có diện tích rừng và sản lượng gỗ lớn."
+                },
+                {
+                  "id": "d11_b12_n_mc13",
+                  "question": "Mặt hàng cây ăn quả nhiệt đới mang lại nguồn thu ngoại tệ đáng kể cho Đông Nam Á gồm:",
+                  "options": [
+                    "Xoài, chôm chôm, sầu riêng, dứa, chuối...",
+                    "Táo tây, lê, anh đào ôn đới",
+                    "Chà là sa mạc là duy nhất",
+                    "Không trồng cây ăn quả"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trái cây nhiệt đới Đông Nam Á xuất khẩu mạnh sang Trung Quốc, EU, Hoa Kỳ..."
+                },
+                {
+                  "id": "d11_b12_n_mc14",
+                  "question": "Công nghiệp khai thác khoáng sản của Bru-nây, In-đô-nê-xi-a, Ma-lai-xi-a và Việt Nam nổi bật về tài nguyên nào?",
+                  "options": [
+                    "Dầu mỏ và khí tự nhiên",
+                    "Kim cương",
+                    "Bạch kim",
+                    "Quặng u-ra-ni-um là duy nhất"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dầu khí là nguồn tài nguyên năng lượng quan trọng ở Biển Đông và vùng biển ĐNÁ."
+                },
+                {
+                  "id": "d11_b12_n_mc15",
+                  "question": "Thương mại nội địa (nội thương) ở Đông Nam Á phát triển nhộn nhịp với đặc điểm:",
+                  "options": [
+                    "Hệ thống chợ truyền thống kết hợp siêu thị, trung tâm thương mại và thương mại điện tử phát triển nhanh",
+                    "Chỉ có chợ phiên 1 tháng một lần",
+                    "Không có siêu thị",
+                    "Cấm mua bán trực tuyến"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nội thương phát triển mạnh ở các đô thị và vùng đông dân."
+                },
+                {
+                  "id": "d11_b12_n_mc16",
+                  "question": "Vai trò của ngành nông - lâm - thủy sản dù tỉ trọng GDP giảm đi là:",
+                  "options": [
+                    "Bảo đảm an ninh lương thực cho gần 700 triệu dân và tạo mặt hàng xuất khẩu thu ngoại tệ lớn",
+                    "Không còn vai trò gì",
+                    "Chỉ để phục vụ du lịch",
+                    "Gây cản trở công nghiệp hóa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nông nghiệp giữ vai trò nền tảng ổn định đời sống và xuất khẩu."
+                },
+                {
+                  "id": "d11_b12_n_mc17",
+                  "question": "Tại sao tốc độ tăng trưởng kinh tế của Đông Nam Á cao hơn mức trung bình thế giới?",
+                  "options": [
+                    "Nhờ lực lượng lao động trẻ dồi dào, cải cách mở cửa, thu hút mạnh FDI và vị trí địa lí thuận lợi",
+                    "Do có diện tích lớn nhất thế giới",
+                    "Do tất cả đều là nước phát triển từ thế kỉ XIX",
+                    "Do không có thiên tai"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lao động trẻ, mở cửa thu hút đầu tư và công nghiệp hóa tạo đà tăng trưởng năng động."
+                },
+                {
+                  "id": "d11_b12_n_mc18",
+                  "question": "Giao thông vận tải biển của Đông Nam Á có lợi thế đặc biệt nhờ nằm trên:",
+                  "options": [
+                    "Tuyến đường biển quốc tế nhộn nhịp qua eo biển Ma-lắc-ca và Biển Đông",
+                    "Biển Bắc Băng Dương",
+                    "Kênh đào Pa-na-ma",
+                    "Hồ Tôn-lê Sáp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Eo biển Ma-lắc-ca là một trong những tuyến hàng hải tấp nập nhất hành tinh."
+                },
+                {
+                  "id": "d11_b12_n_mc19",
+                  "question": "Thách thức chung lớn nhất gắn với tăng trưởng kinh tế nhanh ở Đông Nam Á hiện nay là:",
+                  "options": [
+                    "Đảm bảo tăng trưởng gắn với ổn định xã hội và bảo vệ môi trường bền vững",
+                    "Dân số quá ít không đủ tiêu dùng",
+                    "Không có tài nguyên sinh vật",
+                    "Thiếu ánh nắng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ô nhiễm đô thị, biến đổi khí hậu và bất bình đẳng đòi hỏi phát triển bền vững."
+                },
+                {
+                  "id": "d11_b12_n_mc20",
+                  "question": "Cơ sở để phát triển công nghiệp thực phẩm ở hầu hết các nước Đông Nam Á là:",
+                  "options": [
+                    "Nguồn nguyên liệu nông - lâm - thủy sản phong phú tại chỗ và thị trường tiêu thụ đông dân",
+                    "Nhập khẩu 100% nguyên liệu từ Nam Cực",
+                    "Không có nguồn lao động",
+                    "Khí hậu hàn đới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nông sản đa dạng (gạo, cà phê, cao su, rau quả, thủy sản) cung cấp nguyên liệu dồi dào."
+                },
+                {
+                  "id": "d11_b12_n_mc21",
+                  "question": "Quốc gia nào ở Đông Nam Á đứng đầu khu vực về quy mô GDP năm 2020?",
+                  "options": [
+                    "In-đô-nê-xi-a",
+                    "Xin-ga-po",
+                    "Việt Nam",
+                    "Phi-líp-pin"
+                  ],
+                  "correct": 0,
+                  "explanation": "In-đô-nê-xi-a là nền kinh tế lớn nhất Đông Nam Á."
+                },
+                {
+                  "id": "d11_b12_n_mc22",
+                  "question": "Nền nông nghiệp Đông Nam Á đang chuyển dịch mạnh sang hướng:",
+                  "options": [
+                    "Sản xuất hàng hóa quy mô lớn, thâm canh và chuyên môn hóa gắn với công nghệ tiến bộ",
+                    "Quay lại phát nương làm rẫy",
+                    "Chỉ trồng một loại cây duy nhất",
+                    "Không sử dụng giống mới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sản xuất hàng hóa quy mô lớn giúp nâng cao năng suất và chất lượng xuất khẩu."
+                },
+                {
+                  "id": "d11_b12_n_mc23",
+                  "question": "Ngành công nghiệp dệt may, da giày phát triển mạnh ở Việt Nam, In-đô-nê-xi-a, Cam-pu-chia dựa vào lợi thế chính nào?",
+                  "options": [
+                    "Nguồn lao động dồi dào, chi phí hợp lí và hội nhập thị trường xuất khẩu",
+                    "Có trữ lượng dầu mỏ lớn nhất thế giới",
+                    "Có nhiều mỏ kim cương",
+                    "Không cần lao động"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đây là các ngành thâm dụng lao động phù hợp với dân số trẻ ĐNÁ."
+                },
+                {
+                  "id": "d11_b12_n_mc24",
+                  "question": "Để nâng cao giá trị nông sản xuất khẩu, các nước Đông Nam Á cần:",
+                  "options": [
+                    "Đẩy mạnh chế biến sâu, xây dựng thương hiệu và đáp ứng tiêu chuẩn xanh quốc tế",
+                    "Chỉ bán nguyên liệu thô giá rẻ",
+                    "Giảm chất lượng sản phẩm",
+                    "Ngừng xuất khẩu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chế biến sâu và đạt chuẩn quốc tế giúp tăng giá trị gia tăng."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b12_n_tf1",
+                  "context": "Về bức tranh kinh tế chung Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Là khu vực kinh tế phát triển năng động bậc nhất thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Năm 2020 chiếm khoảng 3,6% GDP toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cơ cấu kinh tế không có sự chuyển dịch nào từ năm 2000 đến nay.",
+                      "answer": false,
+                      "explanation": "Chuyển dịch mạnh theo hướng công nghiệp hóa, hiện đại hóa."
+                    },
+                    {
+                      "text": "Còn tồn tại sự chênh lệch lớn về trình độ phát triển giữa các quốc gia.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b12_n_tf2",
+                  "context": "Về ngành trồng trọt Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Lúa gạo cơ bản đáp ứng nhu cầu lương thực khu vực và có xuất khẩu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cao su, cọ dầu, cà phê, hồ tiêu có giá trị xuất khẩu hàng đầu thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cây ăn quả nhiệt đới chỉ trồng ở Xin-ga-po.",
+                      "answer": false,
+                      "explanation": "Được trồng ở hầu hết các nước trong khu vực."
+                    },
+                    {
+                      "text": "Nông nghiệp đang đẩy mạnh sản xuất hàng hóa quy mô lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b12_n_tf3",
+                  "context": "Về chăn nuôi và lâm nghiệp Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Trâu, bò được nuôi nhiều ở Mi-an-ma, In-đô-nê-xi-a, Thái Lan, Việt Nam.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sản lượng gỗ tròn năm 2020 đạt 302 triệu m³ (7,7% thế giới).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các nước đang tăng cường chặt phá rừng tự nhiên để xuất khẩu gỗ tròn.",
+                      "answer": false,
+                      "explanation": "Đang giảm khai thác rừng tự nhiên, tăng rừng trồng để phát triển bền vững."
+                    },
+                    {
+                      "text": "Gia cầm được nuôi phổ biến ở hầu hết các nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b12_n_tf4",
+                  "context": "Về ngành thủy sản Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Năm 2020 đóng góp khoảng 25% tổng sản lượng thủy sản toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "In-đô-nê-xi-a, Việt Nam, Phi-líp-pin là những nước sản xuất lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tôm, cá ngừ đại dương, cá da trơn là mặt hàng xuất khẩu chủ lực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nguồn lợi thủy sản ở Đông Nam Á hoàn toàn không bị suy giảm.",
+                      "answer": false,
+                      "explanation": "Suy giảm nguồn tài nguyên thủy sản đang là thách thức lớn."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b12_n_tf5",
+                  "context": "Về ngành công nghiệp Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Công nghiệp điện tử - tin học sản xuất máy vi tính, thiết bị truyền thông phát triển nhanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công nghiệp thực phẩm và hàng tiêu dùng (dệt may, da giày) tạo nhiều việc làm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đông Nam Á không có tài nguyên than đá hay dầu mỏ.",
+                      "answer": false,
+                      "explanation": "Khai thác than, dầu mỏ, khí tự nhiên là ngành công nghiệp quan trọng."
+                    },
+                    {
+                      "text": "Công nghiệp đóng vai trò thúc đẩy CNH - HĐH và tăng thu nhập.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b12_n_tf6",
+                  "context": "Về ngành du lịch Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Năm 2019, du lịch đóng góp hơn 393 tỉ USD vào GDP khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thái Lan, Việt Nam, In-đô-nê-xi-a, Xin-ga-po là các điểm đến nổi bật.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đông Nam Á thiếu tài nguyên du lịch tự nhiên và văn hóa.",
+                      "answer": false,
+                      "explanation": "Rất phong phú về bãi biển, di sản thiên nhiên và văn hóa đặc sắc."
+                    },
+                    {
+                      "text": "Du lịch chịu tác động mạnh bởi dịch bệnh như COVID-19.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b12_n_tf7",
+                  "context": "Về giao thông và thương mại Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Hệ thống giao thông vận tải được nâng cấp nhằm thu hút đầu tư nước ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nội thương nhộn nhịp ở các đô thị đông dân với mạng lưới siêu thị hiện đại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thương mại điện tử phát triển chậm và không có thanh toán điện tử.",
+                      "answer": false,
+                      "explanation": "Thương mại điện tử và thanh toán số phát triển rất mạnh."
+                    },
+                    {
+                      "text": "Xuất khẩu chuyển dần từ nguyên liệu thô sang linh kiện điện tử và hàng chế biến.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b12_n_tf8",
+                  "context": "Về định hướng phát triển kinh tế Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Một số nước chú trọng phát triển kinh tế tri thức và R&D.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cần giải quyết hài hòa giữa tăng trưởng kinh tế và bảo vệ môi trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giảm hoàn toàn sự hợp tác kinh tế giữa các nước trong khu vực.",
+                      "answer": false,
+                      "explanation": "Tăng cường hợp tác ASEAN để thu hẹp khoảng cách phát triển."
+                    },
+                    {
+                      "text": "Áp dụng tiêu chuẩn kĩ thuật toàn cầu giúp hàng hóa ĐNÁ tăng sức cạnh tranh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b12_n_s1",
+                  "question": "Năm 2019, ngành du lịch đóng góp 393 tỉ USD vào tổng GDP khoảng 3 144 tỉ USD của Đông Nam Á. Du lịch đóng góp bao nhiêu phần trăm vào GDP khu vực (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 12,5)?",
+                  "answer": "12,5",
+                  "explanation": "(393 / 3 144) × 100% = 12,5%."
+                },
+                {
+                  "id": "d11_b12_n_s2",
+                  "question": "Một quốc gia Đông Nam Á có GDP đạt 400 tỉ USD, trong đó công nghiệp chiếm 38%, dịch vụ chiếm 48%. Tính giá trị của ngành nông - lâm - thủy sản (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "56",
+                  "explanation": "Tỉ trọng nông nghiệp = 100 - 38 - 48 = 14%. Giá trị = 400 × 14% = 56 tỉ USD."
+                },
+                {
+                  "id": "d11_b12_n_s3",
+                  "question": "Việt Nam xuất khẩu 8 triệu tấn gạo với giá bình quân 550 USD/tấn. Tổng kim ngạch xuất khẩu gạo đạt bao nhiêu tỉ USD (dùng dấu phẩy, ví dụ 4,4)?",
+                  "answer": "4,4",
+                  "explanation": "8 × 10^6 × 550 = 4,4 × 10^9 USD = 4,4 tỉ USD."
+                },
+                {
+                  "id": "d11_b12_n_s4",
+                  "question": "Sản lượng thủy sản nuôi trồng của một nước ĐNÁ đạt 5,2 triệu tấn, khai thác đạt 3,8 triệu tấn. Thủy sản nuôi trồng chiếm bao nhiêu phần trăm tổng sản lượng (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 57,8)?",
+                  "answer": "57,8",
+                  "explanation": "Tổng = 5,2 + 3,8 = 9,0 triệu tấn. (5,2 / 9,0) × 100% = 57,78% ≈ 57,8%."
+                },
+                {
+                  "id": "d11_b12_n_s5",
+                  "question": "Diện tích trồng lúa của một vùng là 4 triệu ha, năng suất đạt 60 tạ/ha. Tính tổng sản lượng lúa thu hoạch (đơn vị: triệu tấn, viết số nguyên).",
+                  "answer": "24",
+                  "explanation": "60 tạ/ha = 6 tấn/ha. Sản lượng = 4 × 6 = 24 triệu tấn."
+                },
+                {
+                  "id": "d11_b12_n_s6",
+                  "question": "Nếu GDP của In-đô-nê-xi-a là 1 058 tỉ USD và gấp 3 lần Ma-lai-xi-a (làm tròn), ước tính GDP của Ma-lai-xi-a là bao nhiêu tỉ USD (làm tròn hàng đơn vị)?",
+                  "answer": "353",
+                  "explanation": "1 058 / 3 = 352,67 ≈ 353 tỉ USD."
+                },
+                {
+                  "id": "d11_b12_n_s7",
+                  "question": "Sản lượng gỗ tròn của Đông Nam Á năm 2020 là 302 triệu m³, nếu gỗ rừng trồng chiếm 65%, lượng gỗ từ rừng trồng là bao nhiêu triệu m³ (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 196,3)?",
+                  "answer": "196,3",
+                  "explanation": "302 × 65% = 196,3 triệu m³."
+                },
+                {
+                  "id": "d11_b12_n_s8",
+                  "question": "Một khu công nghiệp điện tử có doanh thu xuất khẩu 45 tỉ USD, trong đó linh kiện bán dẫn và điện thoại chiếm 80%. Giá trị xuất khẩu nhóm hàng này là bao nhiêu tỉ USD (viết số nguyên)?",
+                  "answer": "36",
+                  "explanation": "45 × 80% = 36 tỉ USD."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai13",
+          "title": "Bài 13: Hiệp hội các quốc gia Đông Nam Á (ASEAN)",
+          "summaryHtml": "\n<p><strong>1. Mục tiêu và cơ chế hoạt động của ASEAN:</strong></p>\n<ul>\n  <li><strong>Mục tiêu (theo Hiến chương ASEAN):</strong> Thúc đẩy tăng trưởng kinh tế, tiến bộ xã hội, phát triển văn hóa, thu hẹp khoảng cách phát triển; duy trì hòa bình, ổn định khu vực; hợp tác chặt chẽ với các nước và tổ chức quốc tế.</li>\n  <li><strong>Nguyên tắc chủ đạo:</strong> Tôn trọng độc lập chủ quyền, <em>không can thiệp vào công việc nội bộ</em>, <em>tham vấn và ra quyết định bằng đồng thuận</em>.</li>\n  <li><strong>Cơ chế hoạt động:</strong> Cấp cao ASEAN, Hội đồng Điều phối ASEAN, các Hội đồng Cộng đồng ASEAN và các cơ quan chuyên ngành cấp Bộ trưởng.</li>\n</ul>\n<p><strong>2. Hợp tác, thành tựu và thách thức:</strong></p>\n<ul>\n  <li><strong>Kinh tế:</strong> Hình thành AFTA, ATIGA, Cộng đồng Kinh tế ASEAN (AEC), các khu kinh tế đặc biệt (SEZ), và kí kết Hiệp định <strong>RCEP</strong>; hợp tác với Hoa Kỳ, Trung Quốc, Ấn Độ, Nhật Bản...</li>\n  <li><strong>Văn hóa - xã hội:</strong> Giáo dục (mạng lưới đại học AUN, SEAMEO), y tế (RRMS, Quỹ ứng phó COVID-19), thể thao (SEA Games, ASEAN Para Games).</li>\n  <li><strong>Thành tựu &amp; Thách thức:</strong> Tạo môi trường hòa bình, ổn định, tăng trưởng năng động; nhưng còn chênh lệch trình độ phát triển, liên kết kinh tế chưa thật sâu, vấn đề Biển Đông, đói nghèo, ô nhiễm môi trường.</li>\n  <li><strong>Vai trò của Việt Nam:</strong> Tích cực kết nạp thành viên mới, thúc đẩy kí kết Tuyên bố - thể chế và đăng cai nhiều hội nghị tiêu biểu.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b13_h_mc1",
+                  "question": "Nguyên tắc hoạt động chủ đạo của ASEAN là gì?",
+                  "options": [
+                    "Không can thiệp vào công việc nội bộ, tham vấn và ra quyết định bằng đồng thuận",
+                    "Bỏ phiếu đa số tuyệt đối ép buộc các nước nhỏ",
+                    "Can thiệp quân sự vào nội bộ thành viên",
+                    "Sử dụng một đồng tiền chung bắt buộc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nguyên tắc 'đồng thuận' và không can thiệp nội bộ là nét đặc trưng của ASEAN."
+                },
+                {
+                  "id": "d11_b13_h_mc2",
+                  "question": "Mục tiêu chính của ASEAN theo Hiến chương ASEAN là:",
+                  "options": [
+                    "Thúc đẩy tăng trưởng kinh tế, tiến bộ xã hội, văn hóa, thu hẹp khoảng cách phát triển và duy trì hòa bình",
+                    "Thành lập liên minh quân sự tấn công châu lục khác",
+                    "Xóa bỏ chủ quyền các quốc gia thành viên",
+                    "Chỉ tổ chức đại hội thể thao"
+                  ],
+                  "correct": 0,
+                  "explanation": "ASEAN hướng tới một Cộng đồng vững mạnh, hòa bình, thịnh vượng."
+                },
+                {
+                  "id": "d11_b13_h_mc3",
+                  "question": "Trong hợp tác kinh tế nội khối, ASEAN đã hình thành các cơ chế và cộng đồng nào?",
+                  "options": [
+                    "AFTA, ATIGA, Cộng đồng Kinh tế ASEAN (AEC) và các khu kinh tế đặc biệt (SEZ)",
+                    "Đồng tiền chung Ơ-rô",
+                    "Nghị viện siêu quốc gia châu Âu",
+                    "Thị trường chung Nam Mỹ"
+                  ],
+                  "correct": 0,
+                  "explanation": "AFTA (Khu vực mậu dịch tự do), ATIGA và AEC là trụ cột hợp tác kinh tế nội khối."
+                },
+                {
+                  "id": "d11_b13_h_mc4",
+                  "question": "Hiệp định thương mại tự do lớn có sự tham gia của ASEAN cùng 5 đối tác (Trung Quốc, Nhật Bản, Hàn Quốc, Ô-xtrây-li-a, Niu Di-lân) là:",
+                  "options": [
+                    "Hiệp định Đối tác Kinh tế Toàn diện Khu vực (RCEP)",
+                    "Hiệp định EVFTA",
+                    "Hiệp định NAFTA",
+                    "Hiệp định MERCOSUR"
+                  ],
+                  "correct": 0,
+                  "explanation": "RCEP là hiệp định thương mại tự do lớn nhất thế giới do ASEAN giữ vai trò trung tâm."
+                },
+                {
+                  "id": "d11_b13_h_mc5",
+                  "question": "Về giáo dục, ASEAN đã hình thành tổ chức mạng lưới hợp tác nào?",
+                  "options": [
+                    "Mạng lưới các trường Đại học ASEAN (AUN) và Hội nghị Bộ trưởng Giáo dục (SEAMEO)",
+                    "Quỹ Tiền tệ IMF",
+                    "Tổ chức WTO",
+                    "Hãng hàng không chung"
+                  ],
+                  "correct": 0,
+                  "explanation": "AUN và SEAMEO thúc đẩy liên kết giáo dục đại học và trao đổi sinh viên."
+                },
+                {
+                  "id": "d11_b13_h_mc6",
+                  "question": "Sự kiện thể thao lớn nhất do các nước ASEAN luân phiên tổ chức định kì là:",
+                  "options": [
+                    "SEA Games và ASEAN Para Games",
+                    "World Cup",
+                    "Thế vận hội Mùa đông",
+                    "Euro"
+                  ],
+                  "correct": 0,
+                  "explanation": "SEA Games và ASEAN Para Games gắn kết tình hữu nghị khu vực."
+                },
+                {
+                  "id": "d11_b13_h_mc7",
+                  "question": "Điểm khác biệt cơ bản giữa ASEAN và EU là:",
+                  "options": [
+                    "EU tiến tới nhất thể hóa siêu quốc gia (có đồng tiền chung, Nghị viện), còn ASEAN hướng tới một Cộng đồng liên chính phủ trên cơ sở đồng thuận",
+                    "ASEAN có đồng tiền chung còn EU không có",
+                    "EU chỉ có 11 nước còn ASEAN có 27 nước",
+                    "ASEAN thành lập trước EU 50 năm"
+                  ],
+                  "correct": 0,
+                  "explanation": "EU hợp tác toàn diện mức siêu quốc gia; ASEAN hợp tác đồng thuận tôn trọng chủ quyền."
+                },
+                {
+                  "id": "d11_b13_h_mc8",
+                  "question": "Thành tựu nổi bật nhất về an ninh - chính trị của ASEAN là:",
+                  "options": [
+                    "Tạo dựng môi trường hòa bình, ổn định lâu dài trong khu vực",
+                    "Loại bỏ hoàn toàn mọi tranh chấp trên thế giới",
+                    "Thống nhất quân đội thành một",
+                    "Xóa bỏ biên giới quốc gia"
+                  ],
+                  "correct": 0,
+                  "explanation": "ASEAN giúp khu vực từng nhiều xung đột trở thành khu vực hòa bình, ổn định."
+                },
+                {
+                  "id": "d11_b13_h_mc9",
+                  "question": "Thách thức lớn nhất về kinh tế mà ASEAN đang phải đối mặt là:",
+                  "options": [
+                    "Trình độ phát triển giữa các nước thành viên còn chênh lệch và liên kết kinh tế chưa thật cao",
+                    "Không có đường biển",
+                    "Dân số quá ít",
+                    "Thiếu hoàn toàn tài nguyên"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khoảng cách phát triển giữa nhóm ASEAN cũ và mới vẫn còn lớn."
+                },
+                {
+                  "id": "d11_b13_h_mc10",
+                  "question": "Thách thức an ninh - chính trị nổi cộm hiện nay của ASEAN là:",
+                  "options": [
+                    "Những diễn biến phức tạp trên Biển Đông",
+                    "Xung đột ở Bắc Cực",
+                    "Tranh chấp kênh đào Pa-na-ma",
+                    "Chiến tranh ở Nam Mỹ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vấn đề Biển Đông đòi hỏi ASEAN giữ vững đoàn kết và vai trò trung tâm."
+                },
+                {
+                  "id": "d11_b13_h_mc11",
+                  "question": "Việt Nam gia nhập ASEAN năm 1995 và có vai trò nổi bật nào sau đây?",
+                  "options": [
+                    "Thúc đẩy kết nạp Lào, Mi-an-ma, Cam-pu-chia; tham gia xây dựng Hiến chương, AEC và đăng cai nhiều hội nghị cấp cao",
+                    "Chưa từng đăng cai hội nghị nào",
+                    "Rút khỏi AFTA",
+                    "Chỉ tham gia SEA Games"
+                  ],
+                  "correct": 0,
+                  "explanation": "Việt Nam là thành viên tích cực, có trách nhiệm và nhiều sáng kiến lớn trong ASEAN."
+                },
+                {
+                  "id": "d11_b13_h_mc12",
+                  "question": "Trong hợp tác y tế ứng phó dịch bệnh, ASEAN đã thiết lập:",
+                  "options": [
+                    "Kho dự phòng vật tư y tế khẩn cấp khu vực (RRMS) và Quỹ ASEAN ứng phó COVID-19",
+                    "Cấm nhập khẩu thuốc men",
+                    "Đóng cửa mọi bệnh viện",
+                    "Không chia sẻ thông tin y tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "RRMS và Quỹ ứng phó COVID-19 thể hiện tinh thần tương trợ trong khối."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b13_h_tf1",
+                  "context": "Về mục tiêu và nguyên tắc của ASEAN:",
+                  "statements": [
+                    {
+                      "text": "Thúc đẩy tăng trưởng kinh tế, tiến bộ xã hội và thu hẹp khoảng cách phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nguyên tắc chủ đạo là không can thiệp công việc nội bộ và quyết định bằng đồng thuận.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "ASEAN cho phép nước lớn áp đặt quyết định lên các nước nhỏ bằng vũ lực.",
+                      "answer": false,
+                      "explanation": "Mọi quyết định dựa trên tham vấn và đồng thuận."
+                    },
+                    {
+                      "text": "Duy trì hợp tác cùng có lợi giữa ASEAN với các đối tác bên ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b13_h_tf2",
+                  "context": "Về hợp tác kinh tế và văn hóa - xã hội của ASEAN:",
+                  "statements": [
+                    {
+                      "text": "AFTA, ATIGA, AEC là các trụ cột hợp tác kinh tế nội khối.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hiệp định RCEP giúp ASEAN mở rộng liên kết thương mại với nhiều đối tác lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "ASEAN không có hợp tác về giáo dục, y tế hay thể thao.",
+                      "answer": false,
+                      "explanation": "Có AUN, SEAMEO (giáo dục), RRMS (y tế) và SEA Games (thể thao)."
+                    },
+                    {
+                      "text": "ASEAN triển khai liên kết kinh tế với Hoa Kỳ, Trung Quốc, Ấn Độ...",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b13_h_tf3",
+                  "context": "Về thành tựu và thách thức của ASEAN:",
+                  "statements": [
+                    {
+                      "text": "Trở thành một khu vực kinh tế năng động với tốc độ tăng trưởng cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tạo dựng được môi trường hòa bình, ổn định trong khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tình trạng đói nghèo, ô nhiễm môi trường và chênh lệch phát triển đã biến mất hoàn toàn.",
+                      "answer": false,
+                      "explanation": "Vẫn là những thách thức lớn cần tiếp tục giải quyết."
+                    },
+                    {
+                      "text": "Diễn biến phức tạp trên Biển Đông là thách thức về an ninh khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b13_h_tf4",
+                  "context": "Về vai trò của Việt Nam trong ASEAN:",
+                  "statements": [
+                    {
+                      "text": "Đóng vai trò tích cực trong việc kết nạp các thành viên mới (Lào, Mi-an-ma, Cam-pu-chia).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tham gia xây dựng và triển khai các thỏa thuận hợp tác kinh tế nội khối.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việt Nam chưa từng đảm nhiệm vai trò Chủ tịch luân phiên ASEAN.",
+                      "answer": false,
+                      "explanation": "Việt Nam đã nhiều lần đảm nhiệm thành công vai trò Chủ tịch ASEAN (1998, 2010, 2020)."
+                    },
+                    {
+                      "text": "Thúc đẩy kí kết nhiều Tuyên bố và thể chế quan trọng của ASEAN.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b13_h_s1",
+                  "question": "ASEAN được thành lập năm 1967 và Việt Nam gia nhập năm 1995. Việt Nam gia nhập sau thời điểm thành lập ASEAN bao nhiêu năm?",
+                  "answer": "28",
+                  "explanation": "1995 - 1967 = 28 năm."
+                },
+                {
+                  "id": "d11_b13_h_s2",
+                  "question": "ASEAN hiện có 10 quốc gia thành viên trong tổng số 11 quốc gia của khu vực Đông Nam Á. Tỉ lệ số quốc gia khu vực đã là thành viên chính thức ASEAN đạt khoảng bao nhiêu phần trăm (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 90,9)?",
+                  "answer": "90,9",
+                  "explanation": "(10 / 11) × 100% = 90,909% ≈ 90,9%."
+                },
+                {
+                  "id": "d11_b13_h_s3",
+                  "question": "Hiệp định RCEP gồm 10 nước ASEAN và 5 nước đối tác. Tổng số quốc gia tham gia Hiệp định RCEP là bao nhiêu nước?",
+                  "answer": "15",
+                  "explanation": "10 + 5 = 15 quốc gia."
+                },
+                {
+                  "id": "d11_b13_h_s4",
+                  "question": "Cộng đồng Kinh tế ASEAN (AEC) được thành lập cuối năm 2015. Tính đến năm 2025, AEC đã hoạt động được bao nhiêu năm?",
+                  "answer": "10",
+                  "explanation": "2025 - 2015 = 10 năm."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b13_n_mc1",
+                  "question": "ASEAN được thành lập vào ngày tháng năm nào và tại đâu?",
+                  "options": [
+                    "Ngày 8/8/1967 tại Băng Cốc (Thái Lan)",
+                    "Ngày 1/11/1993 tại Hà Lan",
+                    "Ngày 24/10/1945 tại Hoa Kỳ",
+                    "Ngày 28/7/1995 tại Hà Nội"
+                  ],
+                  "correct": 0,
+                  "explanation": "ASEAN thành lập ngày 8/8/1967 với 5 nước sáng lập."
+                },
+                {
+                  "id": "d11_b13_n_mc2",
+                  "question": "5 quốc gia sáng lập ASEAN năm 1967 gồm:",
+                  "options": [
+                    "In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan",
+                    "Việt Nam, Lào, Cam-pu-chia, Thái Lan, Xin-ga-po",
+                    "Việt Nam, Bru-nây, In-đô-nê-xi-a, Lào, Mi-an-ma",
+                    "Thái Lan, Nhật Bản, Hàn Quốc, Xin-ga-po, Ma-lai-xi-a"
+                  ],
+                  "correct": 0,
+                  "explanation": "5 nước sáng lập kí Tuyên bố Băng Cốc 1967."
+                },
+                {
+                  "id": "d11_b13_n_mc3",
+                  "question": "Việt Nam chính thức trở thành thành viên thứ mấy của ASEAN vào năm 1995?",
+                  "options": [
+                    "Thành viên thứ 7",
+                    "Thành viên thứ 5",
+                    "Thành viên thứ 10",
+                    "Thành viên đầu tiên"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sau 5 nước sáng lập và Bru-nây (1984), Việt Nam là thành viên thứ 7 (28/7/1995)."
+                },
+                {
+                  "id": "d11_b13_n_mc4",
+                  "question": "Quốc gia thứ 10 gia nhập ASEAN vào năm 1999 là:",
+                  "options": [
+                    "Cam-pu-chia",
+                    "Lào",
+                    "Mi-an-ma",
+                    "Đông Ti-mo"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lào và Mi-an-ma gia nhập 1997; Cam-pu-chia gia nhập 1999."
+                },
+                {
+                  "id": "d11_b13_n_mc5",
+                  "question": "Ba trụ cột của Cộng đồng ASEAN được hình thành năm 2015 là:",
+                  "options": [
+                    "Cộng đồng Chính trị - An ninh, Cộng đồng Kinh tế và Cộng đồng Văn hóa - Xã hội",
+                    "Cộng đồng Quân sự, Cộng đồng Nông nghiệp và Cộng đồng Vũ trụ",
+                    "Chỉ có Cộng đồng Kinh tế",
+                    "Cộng đồng Tiền tệ và Nghị viện"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cộng đồng ASEAN dựa trên 3 trụ cột gắn kết."
+                },
+                {
+                  "id": "d11_b13_n_mc6",
+                  "question": "Chức năng của các cơ quan chuyên ngành cấp Bộ trưởng trong cơ cấu ASEAN là:",
+                  "options": [
+                    "Thực hiện thỏa thuận và quyết định của Cấp cao ASEAN trong phạm vi phụ trách để xây dựng Cộng đồng ASEAN",
+                    "Bầu Tổng thống cho các nước thành viên",
+                    "Quản lí ngân hàng trung ương EU",
+                    "Chỉ tổ chức lễ hội"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các cơ quan cấp Bộ trưởng triển khai hợp tác cụ thể theo từng lĩnh vực."
+                },
+                {
+                  "id": "d11_b13_n_mc7",
+                  "question": "Hiến chương ASEAN được thông qua (năm 2007) có ý nghĩa gì?",
+                  "options": [
+                    "Tạo cơ sở pháp lí và khuôn khổ thể chế vững chắc cho hoạt động của ASEAN",
+                    "Giải thể ASEAN",
+                    "Thay đổi tên gọi ASEAN thành EU",
+                    "Xóa bỏ nguyên tắc đồng thuận"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hiến chương ASEAN là văn kiện pháp lí nền tảng của Cộng đồng ASEAN."
+                },
+                {
+                  "id": "d11_b13_n_mc8",
+                  "question": "AFTA và ATIGA trong hợp tác kinh tế ASEAN hướng tới mục tiêu chính nào?",
+                  "options": [
+                    "Cắt giảm, xóa bỏ hàng rào thuế quan và tạo thuận lợi hóa thương mại hàng hóa nội khối",
+                    "Tăng thuế nhập khẩu nội khối lên 100%",
+                    "Cấm doanh nghiệp đầu tư sang nước láng giềng",
+                    "Chỉ buôn bán gạo"
+                  ],
+                  "correct": 0,
+                  "explanation": "AFTA và Hiệp định Thương mại Hàng hóa ASEAN (ATIGA) thúc đẩy tự do hóa hàng hóa."
+                },
+                {
+                  "id": "d11_b13_n_mc9",
+                  "question": "Khu kinh tế đặc biệt (SEZ) được các nước ASEAN thành lập nhằm mục đích:",
+                  "options": [
+                    "Thu hút đầu tư nước ngoài, thúc đẩy công nghiệp, xuất khẩu và tạo việc làm với cơ chế ưu đãi",
+                    "Ngăn cản dòng vốn ngoại",
+                    "Làm khu bảo tồn không có nhà máy",
+                    "Tăng thủ tục hành chính"
+                  ],
+                  "correct": 0,
+                  "explanation": "SEZ tạo môi trường đầu tư hấp dẫn và kết nối biên giới."
+                },
+                {
+                  "id": "d11_b13_n_mc10",
+                  "question": "Ý nghĩa của Hiệp định RCEP đối với khu vực ASEAN là:",
+                  "options": [
+                    "Khẳng định vai trò trung tâm của ASEAN và tạo khu vực thương mại tự do lớn nhất thế giới",
+                    "Thu hẹp thị trường xuất khẩu của ASEAN",
+                    "Tách ASEAN khỏi Trung Quốc, Nhật Bản, Hàn Quốc",
+                    "Làm tăng thuế xuất khẩu"
+                  ],
+                  "correct": 0,
+                  "explanation": "RCEP kết nối ASEAN với 5 đối tác lớn châu Á - Thái Bình Dương."
+                },
+                {
+                  "id": "d11_b13_n_mc11",
+                  "question": "Tại sao việc thu hẹp khoảng cách phát triển (IAI) là nhiệm vụ trọng tâm của ASEAN?",
+                  "options": [
+                    "Để giúp các nước thành viên mới (Cam-pu-chia, Lào, Mi-an-ma, Việt Nam) phát triển bắt kịp và tăng gắn kết khối",
+                    "Để các nước giàu ngừng phát triển",
+                    "Để chia đều tiền ngân sách cho mọi người dân",
+                    "Vì các nước đều có GDP bằng nhau"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sáng kiến Liên kết ASEAN (IAI) hỗ trợ thu hẹp chênh lệch trình độ."
+                },
+                {
+                  "id": "d11_b13_n_mc12",
+                  "question": "Trong lĩnh vực an ninh biển và Biển Đông, lập trường nhất quán của ASEAN là:",
+                  "options": [
+                    "Giải quyết tranh chấp bằng biện pháp hòa bình, tuân thủ luật pháp quốc tế (UNCLOS 1982) và thực hiện DOC, hướng tới COC",
+                    "Sử dụng vũ lực quân sự",
+                    "Không quan tâm đến an ninh hàng hải",
+                    "Giao quyền kiểm soát Biển Đông cho một nước ngoài khu vực"
+                  ],
+                  "correct": 0,
+                  "explanation": "ASEAN đề cao thượng tôn pháp luật quốc tế và hòa bình trên Biển Đông."
+                },
+                {
+                  "id": "d11_b13_n_mc13",
+                  "question": "Mạng lưới các trường Đại học ASEAN (AUN) mang lại lợi ích trực tiếp gì cho sinh viên?",
+                  "options": [
+                    "Thúc đẩy trao đổi sinh viên, công nhận tín chỉ và nâng cao chất lượng đào tạo đại học khu vực",
+                    "Cấm sinh viên đi du học",
+                    "Chỉ dạy một môn học",
+                    "Đóng cửa các trường đại học"
+                  ],
+                  "correct": 0,
+                  "explanation": "AUN kết nối các đại học hàng đầu Đông Nam Á."
+                },
+                {
+                  "id": "d11_b13_n_mc14",
+                  "question": "Điểm tương đồng giữa EU và ASEAN là:",
+                  "options": [
+                    "Đều là tổ chức liên kết kinh tế khu vực nhằm thúc đẩy hòa bình, ổn định, hợp tác và phát triển kinh tế",
+                    "Đều sử dụng đồng tiền chung Ơ-rô",
+                    "Đều có 27 thành viên",
+                    "Đều nằm ở châu Âu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cả hai đều ra đời từ nhu cầu hợp tác hòa bình và phát triển khu vực."
+                },
+                {
+                  "id": "d11_b13_n_mc15",
+                  "question": "Tại sao liên kết kinh tế nội khối ASEAN hiện nay được đánh giá là 'chưa thật cao' so với EU?",
+                  "options": [
+                    "Do cơ cấu sản phẩm xuất khẩu của nhiều nước ASEAN tương đồng (cạnh tranh nhau) và tỉ trọng thương mại nội khối còn khiêm tốn (~22–25%)",
+                    "Do các nước ASEAN không có hàng hóa để bán",
+                    "Do không có cảng biển",
+                    "Do bị cấm buôn bán với nhau"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hàng hóa tương đồng khiến thương mại nội khối còn thấp hơn nhiều so với EU (>60%)."
+                },
+                {
+                  "id": "d11_b13_n_mc16",
+                  "question": "Trong thời gian đại dịch COVID-19, Quỹ ASEAN ứng phó COVID-19 được dùng để:",
+                  "options": [
+                    "Hỗ trợ mua sắm vắc-xin, vật tư y tế và phục hồi kinh tế - xã hội cho các nước thành viên",
+                    "Tổ chức giải bóng đá",
+                    "Xây dựng cảng vũ trụ",
+                    "Mua vũ khí"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quỹ giúp các nước thành viên tăng năng lực ứng phó dịch bệnh."
+                },
+                {
+                  "id": "d11_b13_n_mc17",
+                  "question": "Thành tựu về văn hóa - xã hội của Cộng đồng ASEAN thể hiện qua việc:",
+                  "options": [
+                    "Đời sống nhân dân cải thiện, chất lượng lao động tăng, chỉ số HDI được nâng lên",
+                    "Tỉ lệ biết chữ giảm xuống 20%",
+                    "Không còn bệnh viện nào",
+                    "Văn hóa truyền thống bị xóa bỏ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chất lượng cuộc sống, hạ tầng và HDI của người dân ASEAN đều cải thiện rõ rệt."
+                },
+                {
+                  "id": "d11_b13_n_mc18",
+                  "question": "Việt Nam đảm nhiệm vai trò Chủ tịch ASEAN năm 2020 với chủ đề 'Gắn kết và Chủ động thích ứng' trong bối cảnh nào?",
+                  "options": [
+                    "Đại dịch COVID-19 bùng phát toàn cầu nhưng Việt Nam vẫn dẫn dắt kí kết RCEP và duy trì đoàn kết khối",
+                    "Kinh tế thế giới không có biến động gì",
+                    "ASEAN mới có 5 thành viên",
+                    "Không có hội nghị nào được tổ chức"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm Chủ tịch ASEAN 2020 của Việt Nam được quốc tế đánh giá rất cao."
+                },
+                {
+                  "id": "d11_b13_n_mc19",
+                  "question": "Thách thức về môi trường và biến đổi khí hậu đối với ASEAN hiện nay gồm:",
+                  "options": [
+                    "Ô nhiễm không khí/khói bụi xuyên biên giới, rác thải nhựa đại dương, nước biển dâng và suy giảm đa dạng sinh học",
+                    "Nhiệt độ giảm xuống -20°C",
+                    "Không có bão nhiệt đới",
+                    "Thiếu ánh nắng mặt trời"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam Á là một trong những khu vực dễ tổn thương nhất trước biến đổi khí hậu."
+                },
+                {
+                  "id": "d11_b13_n_mc20",
+                  "question": "Cộng đồng Kinh tế ASEAN (AEC) hướng tới xây dựng khu vực như một:",
+                  "options": [
+                    "Thị trường và cơ sở sản xuất thống nhất, lưu chuyển tự do hơn về hàng hóa, dịch vụ, đầu tư và lao động có tay nghề",
+                    "Khu vực đóng cửa biên giới",
+                    "Liên minh thuế quan chống lại thế giới",
+                    "Khu vực chỉ dùng tiền mặt nội địa"
+                  ],
+                  "correct": 0,
+                  "explanation": "AEC tạo dòng chảy tự do hơn cho hàng hóa, dịch vụ, vốn và nhân lực tay nghề cao."
+                },
+                {
+                  "id": "d11_b13_n_mc21",
+                  "question": "Quốc gia nào ở Đông Nam Á đang trong lộ trình gia nhập để trở thành thành viên thứ 11 của ASEAN?",
+                  "options": [
+                    "Đông Ti-mo (Timor-Leste)",
+                    "Bru-nây",
+                    "Phi-líp-pin",
+                    "Ma-lai-xi-a"
+                  ],
+                  "correct": 0,
+                  "explanation": "ASEAN đã chấp thuận về nguyên tắc kết nạp Đông Ti-mo."
+                },
+                {
+                  "id": "d11_b13_n_mc22",
+                  "question": "Cơ quan hành chính điều phối thường trực của ASEAN (Ban Thư kí ASEAN) đặt trụ sở tại thành phố nào?",
+                  "options": [
+                    "Gia-các-ta (In-đô-nê-xi-a)",
+                    "Hà Nội (Việt Nam)",
+                    "Băng Cốc (Thái Lan)",
+                    "Ma-ni-la (Phi-líp-pin)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ban Thư kí ASEAN đặt tại Gia-các-ta (In-đô-nê-xi-a)."
+                },
+                {
+                  "id": "d11_b13_n_mc23",
+                  "question": "Hợp tác quốc phòng trong ASEAN (như Hội nghị Bộ trưởng Quốc phòng ADMM, ADMM+) nhằm:",
+                  "options": [
+                    "Tăng cường lòng tin, đối thoại, chống khủng bố, cứu hộ thiên tai và giữ vững hòa bình khu vực",
+                    "Thành lập khối quân sự tấn công nước khác",
+                    "Phát triển vũ khí hạt nhân",
+                    "Can thiệp nội bộ nước thành viên"
+                  ],
+                  "correct": 0,
+                  "explanation": "ADMM và ADMM+ là cơ chế đối thoại an ninh mở hiệu quả."
+                },
+                {
+                  "id": "d11_b13_n_mc24",
+                  "question": "Ý nghĩa quan trọng nhất của sự ra đời Cộng đồng ASEAN đối với người dân các nước thành viên là:",
+                  "options": [
+                    "Sống trong môi trường hòa bình, cơ hội việc làm - học tập - đi lại thuận lợi hơn và đời sống nâng cao",
+                    "Phải đóng thêm nhiều thuế hơn",
+                    "Bị hạn chế đi lại giữa các nước",
+                    "Mất bản sắc dân tộc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cộng đồng ASEAN hướng tới lấy người dân làm trung tâm."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b13_n_tf1",
+                  "context": "Về mục tiêu và cơ chế của ASEAN:",
+                  "statements": [
+                    {
+                      "text": "Mục tiêu được quy định trong Hiến chương ASEAN bao gồm phát triển kinh tế, tiến bộ xã hội và văn hóa.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nguyên tắc hoạt động là tôn trọng chủ quyền, không can thiệp nội bộ và đồng thuận.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cấp cao ASEAN là cơ quan hoạch định chính sách cao nhất của ASEAN.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các quyết định của ASEAN được thông qua nếu chỉ cần 2 nước đồng ý.",
+                      "answer": false,
+                      "explanation": "Phải dựa trên tham vấn và đồng thuận."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b13_n_tf2",
+                  "context": "So sánh ASEAN và EU:",
+                  "statements": [
+                    {
+                      "text": "Cả hai đều là tổ chức liên kết kinh tế khu vực lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "EU tiến tới nhất thể hóa, còn ASEAN hướng tới thành một cộng đồng vững mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "EU hợp tác toàn diện và có tầm ảnh hưởng kinh tế toàn cầu lớn hơn ASEAN.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "ASEAN đã phát hành đồng tiền chung thay thế tiền tệ các nước từ năm 2015.",
+                      "answer": false,
+                      "explanation": "ASEAN không có đồng tiền chung."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b13_n_tf3",
+                  "context": "Về hợp tác kinh tế của ASEAN:",
+                  "statements": [
+                    {
+                      "text": "Nội khối hình thành AFTA, ATIGA, AEC và các khu kinh tế đặc biệt (SEZ).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ngoại khối triển khai liên kết thương mại với Hoa Kỳ, Trung Quốc, Ấn Độ...",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hiệp định RCEP là hiệp định thương mại tự do quan trọng do ASEAN và 5 đối tác kí kết.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ trọng thương mại nội khối của ASEAN hiện cao hơn hẳn của EU.",
+                      "answer": false,
+                      "explanation": "Thương mại nội khối ASEAN còn thấp hơn EU nhiều."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b13_n_tf4",
+                  "context": "Về hợp tác giáo dục, y tế, thể thao của ASEAN:",
+                  "statements": [
+                    {
+                      "text": "Giáo dục có mạng lưới đại học AUN và SEAMEO.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Y tế có Kho dự phòng vật tư y tế khẩn cấp (RRMS) và Quỹ ứng phó COVID-19.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thể thao có SEA Games và ASEAN Para Games.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các hoạt động này không có ý nghĩa gì đối với gắn kết người dân khu vực.",
+                      "answer": false,
+                      "explanation": "Giúp tăng cường hiểu biết và gắn kết Cộng đồng Văn hóa - Xã hội."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b13_n_tf5",
+                  "context": "Về thành tựu của ASEAN:",
+                  "statements": [
+                    {
+                      "text": "Trở thành khu vực kinh tế năng động, tăng trưởng cao và hội nhập sâu rộng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tạo dựng môi trường hòa bình, ổn định lâu dài trong khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chất lượng lao động và chỉ số HDI của các nước thành viên ngày càng cải thiện.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Không có bất kì hiệp định thương mại tự do nào với bên ngoài.",
+                      "answer": false,
+                      "explanation": "ASEAN có rất nhiều FTA với các đối tác lớn và RCEP."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b13_n_tf6",
+                  "context": "Về thách thức của ASEAN:",
+                  "statements": [
+                    {
+                      "text": "Trình độ phát triển giữa các nước thành viên còn chênh lệch lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vẫn còn tình trạng đói nghèo, vấn đề tôn giáo, dân tộc và ô nhiễm môi trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các diễn biến phức tạp trên Biển Đông đặt ra thách thức an ninh lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tất cả các nước ASEAN đều đã đạt mức thu nhập rất cao như Xin-ga-po.",
+                      "answer": false,
+                      "explanation": "Còn chênh lệch rất lớn giữa Xin-ga-po, Bru-nây với Lào, Cam-pu-chia, Mi-an-ma."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b13_n_tf7",
+                  "context": "Về vai trò của Việt Nam trong ASEAN:",
+                  "statements": [
+                    {
+                      "text": "Gia nhập năm 1995 và tích cực thúc đẩy kết nạp Lào, Mi-an-ma, Cam-pu-chia.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đóng góp xây dựng Hiến chương ASEAN, AEC và các thỏa thuận nội khối.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đăng cai nhiều hội nghị cấp cao tiêu biểu và đảm nhiệm tốt vai trò Chủ tịch ASEAN.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việt Nam không tham gia Hiệp định RCEP.",
+                      "answer": false,
+                      "explanation": "Việt Nam là thành viên tích cực kí kết RCEP năm 2020."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b13_n_tf8",
+                  "context": "Về định hướng tương lai của ASEAN:",
+                  "statements": [
+                    {
+                      "text": "Tiếp tục thu hẹp khoảng cách phát triển giữa các nước thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đẩy mạnh chuyển đổi số và tăng trưởng xanh trong Cộng đồng Kinh tế ASEAN.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giữ vững vai trò trung tâm của ASEAN trong cấu trúc an ninh khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Xóa bỏ hoàn toàn nguyên tắc đồng thuận để các nước lớn tự quyết định.",
+                      "answer": false,
+                      "explanation": "Nguyên tắc đồng thuận vẫn là nền tảng cốt lõi của ASEAN."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b13_n_s1",
+                  "question": "ASEAN thành lập năm 1967. Tính đến năm 2027, ASEAN tròn bao nhiêu năm thành lập?",
+                  "answer": "60",
+                  "explanation": "2027 - 1967 = 60 năm."
+                },
+                {
+                  "id": "d11_b13_n_s2",
+                  "question": "Tính đến năm 2025, Việt Nam (gia nhập 1995) đã là thành viên của ASEAN được bao nhiêu năm?",
+                  "answer": "30",
+                  "explanation": "2025 - 1995 = 30 năm."
+                },
+                {
+                  "id": "d11_b13_n_s3",
+                  "question": "Tổng kim ngạch thương mại của ASEAN là 3 000 tỉ USD, trong đó thương mại nội khối chiếm 22%. Tính giá trị thương mại nội khối (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "660",
+                  "explanation": "3 000 × 22% = 660 tỉ USD."
+                },
+                {
+                  "id": "d11_b13_n_s4",
+                  "question": "Quỹ ASEAN ứng phó dịch bệnh có tổng vốn 20 triệu USD, trong đó 10 nước thành viên đóng góp bình quân bằng nhau. Mỗi nước đóng góp bao nhiêu triệu USD?",
+                  "answer": "2",
+                  "explanation": "20 / 10 = 2 triệu USD."
+                },
+                {
+                  "id": "d11_b13_n_s5",
+                  "question": "Khu vực RCEP (ASEAN + 5 đối tác) chiếm khoảng 30% dân số thế giới. Nếu dân số thế giới là 8 000 triệu người, dân số khu vực RCEP là bao nhiêu triệu người?",
+                  "answer": "2400",
+                  "explanation": "8 000 × 30% = 2 400 triệu người."
+                },
+                {
+                  "id": "d11_b13_n_s6",
+                  "question": "Từ 5 nước sáng lập ban đầu (1967) đến 10 nước thành viên hiện nay (từ 1999), số lượng thành viên ASEAN đã tăng thêm bao nhiêu phần trăm (% viết số nguyên)?",
+                  "answer": "100",
+                  "explanation": "((10 - 5) / 5) × 100% = 100%."
+                },
+                {
+                  "id": "d11_b13_n_s7",
+                  "question": "Một kì SEA Games có 36 môn thi đấu với tổng cộng 400 bộ huy chương. Nếu đoàn thể thao Việt Nam giành được 136 huy chương vàng, tỉ lệ HCV của Việt Nam chiếm bao nhiêu phần trăm tổng số bộ huy chương (viết số nguyên)?",
+                  "answer": "34",
+                  "explanation": "(136 / 400) × 100% = 34%."
+                },
+                {
+                  "id": "d11_b13_n_s8",
+                  "question": "Trong 10 nước thành viên ASEAN, có 1 nước không giáp biển (Lào). Số nước ASEAN có đường bờ biển là bao nhiêu nước?",
+                  "answer": "9",
+                  "explanation": "10 - 1 = 9 nước."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai14",
+          "title": "Bài 14: Thực hành tìm hiểu hoạt động kinh tế đối ngoại của khu vực Đông Nam Á",
+          "summaryHtml": "\n<p><strong>1. Hoạt động du lịch của khu vực Đông Nam Á:</strong></p>\n<ul>\n  <li><strong>Tiềm năng lớn:</strong> Nhiều bãi biển đẹp, vịnh biển, di sản thiên nhiên và văn hóa thế giới, ẩm thực phong phú và nền văn hóa đặc sắc.</li>\n  <li><strong>Thực trạng (2005–2019):</strong> Số lượt khách du lịch quốc tế và doanh thu du lịch <strong>tăng liên tục</strong> (năm 2019 du lịch đóng góp hơn 393 tỉ USD vào GDP khu vực). Nguyên nhân: chất lượng cuộc sống tăng, hạ tầng du lịch hiện đại, thu hút đầu tư mạnh và chính sách mở cửa thông thoáng.</li>\n</ul>\n<p><strong>2. Hoạt động xuất nhập khẩu hàng hóa và dịch vụ (2010–2020):</strong></p>\n<ul>\n  <li><strong>Xu hướng:</strong> Trị giá xuất khẩu và nhập khẩu đều <strong>tăng nhanh</strong> qua các năm.</li>\n  <li><strong>Cán cân thương mại:</strong> Đông Nam Á là khu vực <strong>xuất siêu</strong> (giá trị xuất khẩu lớn hơn nhập khẩu).</li>\n  <li><strong>Nguyên nhân:</strong> Đẩy mạnh công nghiệp hóa, thu hút FDI, mở rộng thị trường qua các FTA (AFTA, RCEP, EVFTA...), nội thương và thương mại điện tử phát triển hỗ trợ chuỗi cung ứng.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b14_h_mc1",
+                  "question": "Bài thực hành số 14 tìm hiểu hai hoạt động kinh tế đối ngoại chính nào của khu vực Đông Nam Á?",
+                  "options": [
+                    "Hoạt động du lịch và hoạt động xuất nhập khẩu hàng hóa, dịch vụ",
+                    "Khai thác than đá và đánh bắt cá voi",
+                    "Sản xuất máy bay và tàu vũ trụ",
+                    "Chăn nuôi du mục và trồng lúa mì"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bài 14 tập trung vào du lịch và xuất nhập khẩu của Đông Nam Á."
+                },
+                {
+                  "id": "d11_b14_h_mc2",
+                  "question": "Trong giai đoạn 2005–2019, số lượt khách du lịch đến và doanh thu du lịch của Đông Nam Á có xu hướng:",
+                  "options": [
+                    "Tăng liên tục qua các năm",
+                    "Giảm liên tục",
+                    "Không thay đổi",
+                    "Chỉ tăng vào năm 2005 rồi giảm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Số lượt khách và doanh thu du lịch tăng trưởng ấn tượng liên tục giai đoạn 2005–2019."
+                },
+                {
+                  "id": "d11_b14_h_mc3",
+                  "question": "Cán cân xuất nhập khẩu hàng hóa và dịch vụ của khu vực Đông Nam Á giai đoạn 2010–2020 có đặc điểm:",
+                  "options": [
+                    "Là khu vực xuất siêu (trị giá xuất khẩu lớn hơn nhập khẩu)",
+                    "Là khu vực nhập siêu liên tục",
+                    "Xuất khẩu luôn bằng 0",
+                    "Chỉ nhập khẩu, không xuất khẩu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam Á duy trì trạng thái xuất siêu với tổng kim ngạch tăng mạnh."
+                },
+                {
+                  "id": "d11_b14_h_mc4",
+                  "question": "Biểu đồ thích hợp nhất để thể hiện trị giá xuất khẩu và nhập khẩu hàng hóa, dịch vụ của Đông Nam Á qua các năm là:",
+                  "options": [
+                    "Biểu đồ cột ghép",
+                    "Biểu đồ tròn",
+                    "Biểu đồ miền",
+                    "Biểu đồ hoa gió"
+                  ],
+                  "correct": 0,
+                  "explanation": "Biểu đồ cột ghép thể hiện trực quan giá trị xuất khẩu và nhập khẩu qua từng mốc năm."
+                },
+                {
+                  "id": "d11_b14_h_mc5",
+                  "question": "Nguyên nhân chính thúc đẩy du lịch Đông Nam Á tăng trưởng mạnh giai đoạn 2005–2019 là:",
+                  "options": [
+                    "Tiềm năng tự nhiên - văn hóa đặc sắc, thu nhập người dân tăng và thu hút mạnh đầu tư hạ tầng du lịch",
+                    "Do giá vé máy bay tăng gấp 10 lần",
+                    "Do đóng cửa các sân bay quốc tế",
+                    "Do không có bãi biển"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mức sống nâng cao, quảng bá tốt và hạ tầng hiện đại thu hút khách quốc tế."
+                },
+                {
+                  "id": "d11_b14_h_mc6",
+                  "question": "Sự kiện nào làm hoạt động du lịch Đông Nam Á sụt giảm đột ngột trong giai đoạn 2020–2021?",
+                  "options": [
+                    "Đại dịch COVID-19 khiến các nước đóng cửa biên giới để phòng dịch",
+                    "Núi lửa phun trào toàn khu vực",
+                    "Không còn máy bay trên thế giới",
+                    "Giá dầu giảm về 0"
+                  ],
+                  "correct": 0,
+                  "explanation": "COVID-19 làm đứt gãy hoàn toàn du lịch quốc tế năm 2020–2021."
+                },
+                {
+                  "id": "d11_b14_h_mc7",
+                  "question": "Yếu tố giúp kim ngạch xuất nhập khẩu của Đông Nam Á tăng nhanh giai đoạn 2010–2020 là:",
+                  "options": [
+                    "Thu hút mạnh vốn FDI vào sản xuất công nghiệp xuất khẩu và kí kết nhiều FTA (AFTA, RCEP...)",
+                    "Tăng thuế xuất khẩu lên 100%",
+                    "Cấm tàu hàng đi qua Biển Đông",
+                    "Chỉ sản xuất tự cung tự cấp"
+                  ],
+                  "correct": 0,
+                  "explanation": "FDI và các hiệp định thương mại tự do mở rộng mạnh mẽ giao thương."
+                },
+                {
+                  "id": "d11_b14_h_mc8",
+                  "question": "Những quốc gia nào ở Đông Nam Á dẫn đầu về thu hút khách du lịch quốc tế?",
+                  "options": [
+                    "Thái Lan, Ma-lai-xi-a, Xin-ga-po, Việt Nam, In-đô-nê-xi-a",
+                    "Lào và Đông Ti-mo",
+                    "Bru-nây là duy nhất",
+                    "Không có nước nào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thái Lan, Ma-lai-xi-a, Xin-ga-po, Việt Nam, In-đô-nê-xi-a là các trung tâm du lịch lớn."
+                },
+                {
+                  "id": "d11_b14_h_mc9",
+                  "question": "Cơ cấu hàng xuất khẩu của Đông Nam Á hiện nay chuyển dịch theo hướng:",
+                  "options": [
+                    "Tăng tỉ trọng hàng công nghiệp chế biến, điện tử; giữ vững nông - thủy sản chủ lực",
+                    "Chỉ xuất khẩu gỗ tròn thô",
+                    "Chỉ xuất khẩu than đá",
+                    "Không xuất khẩu hàng công nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hàng điện tử, máy móc, dệt may chiếm tỉ trọng ngày càng lớn."
+                },
+                {
+                  "id": "d11_b14_h_mc10",
+                  "question": "Tiềm năng du lịch nổi bật của Đông Nam Á được quốc tế bình chọn nhiều nhất là:",
+                  "options": [
+                    "Bãi biển nhiệt đới, vịnh đảo đẹp (Vịnh Hạ Long, Ba-li, Phu-kẹt) và di sản văn hóa (Ăng-co Vát, Hội An...)",
+                    "Các khu trượt tuyết Bắc Cực",
+                    "Sa mạc cát khô cằn",
+                    "Lâu đài Trung cổ châu Âu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thiên nhiên nhiệt đới và di sản văn hóa độc đáo tạo sức hút lớn."
+                },
+                {
+                  "id": "d11_b14_h_mc11",
+                  "question": "Mặt hàng nhập khẩu chủ yếu của nhiều nước Đông Nam Á phục vụ quá trình công nghiệp hóa là:",
+                  "options": [
+                    "Máy móc, thiết bị, nguyên vật liệu và linh kiện đầu vào cho sản xuất",
+                    "Lúa gạo và cao su thô",
+                    "Cà phê và hồ tiêu",
+                    "Chỉ nhập khẩu nước ngọt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các nước đang công nghiệp hóa nhập khẩu nhiều máy móc, thiết bị, nguyên liệu."
+                },
+                {
+                  "id": "d11_b14_h_mc12",
+                  "question": "Khi nhận xét biểu đồ xuất nhập khẩu của Đông Nam Á, nội dung KHÔNG thể thiếu là:",
+                  "options": [
+                    "Xu hướng tăng/giảm của xuất khẩu, nhập khẩu và xác định cán cân thương mại (xuất siêu/nhập siêu)",
+                    "Màu sắc của giấy vẽ",
+                    "Số lượng dân số châu Phi",
+                    "Nhiệt độ trung bình của Bắc Cực"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhận xét cần nêu xu hướng tổng quát, tốc độ tăng và cán cân xuất nhập khẩu."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b14_h_tf1",
+                  "context": "Về hoạt động du lịch Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Giai đoạn 2005–2019, lượt khách và doanh thu du lịch tăng liên tục.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đông Nam Á có nhiều danh thắng và di sản văn hóa được thế giới vinh danh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Du lịch không mang lại nguồn thu ngoại tệ nào cho khu vực.",
+                      "answer": false,
+                      "explanation": "Du lịch là ngành kinh tế mũi nhọn mang lại nguồn thu ngoại tệ rất lớn (>393 tỉ USD năm 2019)."
+                    },
+                    {
+                      "text": "Chất lượng cuộc sống nâng cao giúp nhu cầu du lịch nội khối và quốc tế tăng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b14_h_tf2",
+                  "context": "Về xuất nhập khẩu của Đông Nam Á (2010–2020):",
+                  "statements": [
+                    {
+                      "text": "Trị giá xuất khẩu và nhập khẩu đều tăng nhanh qua các năm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đông Nam Á là khu vực xuất siêu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Trị giá nhập khẩu luôn lớn gấp đôi trị giá xuất khẩu.",
+                      "answer": false,
+                      "explanation": "Xuất khẩu lớn hơn nhập khẩu (xuất siêu)."
+                    },
+                    {
+                      "text": "Sự phát triển của thương mại điện tử và sản xuất công nghiệp thúc đẩy ngoại thương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b14_h_tf3",
+                  "context": "Về nguyên nhân phát triển kinh tế đối ngoại Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Chính sách mở cửa hội nhập, tham gia nhiều FTA (AFTA, RCEP, EVFTA).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vị trí địa lí nằm trên tuyến hàng hải quốc tế thuận lợi cho vận tải biển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thu hút mạnh dòng vốn đầu tư trực tiếp nước ngoài (FDI).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các nước Đông Nam Á đều đóng cửa thị trường nội địa.",
+                      "answer": false,
+                      "explanation": "Các nước đều đẩy mạnh mở cửa hội nhập."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b14_h_tf4",
+                  "context": "Về kĩ năng thực hành Bài 14:",
+                  "statements": [
+                    {
+                      "text": "Dùng biểu đồ cột ghép để thể hiện trị giá xuất khẩu và nhập khẩu qua các năm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cán cân xuất nhập khẩu = Trị giá xuất khẩu - Trị giá nhập khẩu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tổng kim ngạch xuất nhập khẩu = Trị giá xuất khẩu - Trị giá nhập khẩu.",
+                      "answer": false,
+                      "explanation": "Tổng kim ngạch = Xuất khẩu + Nhập khẩu."
+                    },
+                    {
+                      "text": "Khi viết bài giới thiệu du lịch cần nêu tiềm năng, thực trạng và giải pháp phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b14_h_s1",
+                  "question": "Giả sử năm 2020, trị giá xuất khẩu hàng hóa và dịch vụ của Đông Nam Á đạt 1 650 tỉ USD, nhập khẩu đạt 1 510 tỉ USD. Tính cán cân xuất nhập khẩu của khu vực (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "140",
+                  "explanation": "Cán cân XNK = 1 650 - 1 510 = 140 tỉ USD (xuất siêu)."
+                },
+                {
+                  "id": "d11_b14_h_s2",
+                  "question": "Với số liệu xuất khẩu 1 650 tỉ USD và nhập khẩu 1 510 tỉ USD, tính tổng kim ngạch xuất nhập khẩu của Đông Nam Á (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "3160",
+                  "explanation": "Tổng kim ngạch = 1 650 + 1 510 = 3 160 tỉ USD."
+                },
+                {
+                  "id": "d11_b14_h_s3",
+                  "question": "Số lượt khách du lịch quốc tế đến Đông Nam Á tăng từ 50 triệu lượt (2005) lên 140 triệu lượt (2019). Số lượt khách năm 2019 tăng bao nhiêu phần trăm so với năm 2005 (viết số nguyên)?",
+                  "answer": "180",
+                  "explanation": "((140 - 50) / 50) × 100% = 180%."
+                },
+                {
+                  "id": "d11_b14_h_s4",
+                  "question": "Nếu Thái Lan đón 40 triệu lượt khách quốc tế trong tổng số 140 triệu lượt khách của Đông Nam Á, Thái Lan chiếm bao nhiêu phần trăm tổng lượng khách khu vực (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 28,6)?",
+                  "answer": "28,6",
+                  "explanation": "(40 / 140) × 100% = 28,57% ≈ 28,6%."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b14_n_mc1",
+                  "question": "Trong kinh tế đối ngoại, hai trụ cột chính giúp Đông Nam Á thu ngoại tệ lớn là:",
+                  "options": [
+                    "Xuất khẩu hàng hóa - dịch vụ và du lịch quốc tế (cùng thu hút FDI)",
+                    "Viện trợ nhân đạo là duy nhất",
+                    "Xuất khẩu băng tuyết",
+                    "Bán đất đai lãnh thổ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ngoại thương và du lịch là hai hoạt động kinh tế đối ngoại chủ lực."
+                },
+                {
+                  "id": "d11_b14_n_mc2",
+                  "question": "Vai trò của cảng trung chuyển quốc tế Xin-ga-po đối với ngoại thương Đông Nam Á là:",
+                  "options": [
+                    "Kết nối hàng hóa khu vực với các tuyến hàng hải toàn cầu qua eo biển Ma-lắc-ca",
+                    "Chỉ phục vụ tàu đánh cá nhỏ",
+                    "Nằm sâu trong đất liền",
+                    "Ngăn cản tàu hàng đi qua"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xin-ga-po là một trong những cảng container nhộn nhịp nhất thế giới."
+                },
+                {
+                  "id": "d11_b14_n_mc3",
+                  "question": "Loại hình du lịch nào ngày càng được ưa chuộng ở Đông Nam Á bên cạnh du lịch biển đảo?",
+                  "options": [
+                    "Du lịch sinh thái, du lịch văn hóa - di sản và du lịch cộng đồng",
+                    "Du lịch thám hiểm Nam Cực",
+                    "Du lịch ngắm băng trôi",
+                    "Không có loại hình nào khác"
+                  ],
+                  "correct": 0,
+                  "explanation": "Du lịch sinh thái, di sản và ẩm thực tạo nên sức hút đa dạng."
+                },
+                {
+                  "id": "d11_b14_n_mc4",
+                  "question": "Thị trường gửi khách du lịch quốc tế lớn nhất đến Đông Nam Á là:",
+                  "options": [
+                    "Nội khối ASEAN và khu vực Đông Bắc Á (Trung Quốc, Hàn Quốc, Nhật Bản), châu Âu, Hoa Kỳ",
+                    "Chỉ có Nam Mỹ",
+                    "Chỉ có châu Phi",
+                    "Không có khách ngoài châu Á"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khách nội khối ASEAN và Đông Bắc Á chiếm tỉ trọng rất cao."
+                },
+                {
+                  "id": "d11_b14_n_mc5",
+                  "question": "Ý nghĩa của việc Đông Nam Á duy trì trạng thái 'xuất siêu' là:",
+                  "options": [
+                    "Thu ngoại tệ ròng cho nền kinh tế, cải thiện cán cân thanh toán và khẳng định sức cạnh tranh hàng hóa",
+                    "Chứng tỏ khu vực không có khả năng sản xuất",
+                    "Làm dự trữ ngoại hối giảm về 0",
+                    "Khiến đồng tiền mất giá hoàn toàn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xuất siêu giúp ổn định kinh tế vĩ mô và tăng dự trữ ngoại tệ."
+                },
+                {
+                  "id": "d11_b14_n_mc6",
+                  "question": "Chính sách thị thực (visa) thông thoáng giữa các nước ASEAN có tác dụng gì?",
+                  "options": [
+                    "Miễn thị thực ngắn ngày cho công dân ASEAN giúp thúc đẩy mạnh du lịch nội khối",
+                    "Cấm công dân ASEAN đi du lịch sang nước láng giềng",
+                    "Tăng chi phí du lịch gấp 5 lần",
+                    "Giảm số chuyến bay"
+                  ],
+                  "correct": 0,
+                  "explanation": "Miễn visa nội khối giúp người dân ASEAN du lịch thuận tiện."
+                },
+                {
+                  "id": "d11_b14_n_mc7",
+                  "question": "Xu hướng chuyển dịch cơ cấu mặt hàng xuất khẩu của Việt Nam, Thái Lan, Ma-lai-xi-a là:",
+                  "options": [
+                    "Giảm tỉ trọng xuất khẩu tài nguyên thô, tăng nhanh tỉ trọng hàng công nghiệp chế biến và điện tử",
+                    "Ngừng xuất khẩu hàng điện tử",
+                    "Chỉ xuất khẩu dầu thô",
+                    "Chỉ xuất khẩu gỗ tròn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Công nghiệp chế biến, lắp ráp điện tử đóng góp tỉ trọng lớn trong xuất khẩu."
+                },
+                {
+                  "id": "d11_b14_n_mc8",
+                  "question": "Khi vẽ biểu đồ cột ghép thể hiện trị giá xuất khẩu và nhập khẩu (2010–2020), yếu tố nào cần chú ý để đảm bảo tính chính xác?",
+                  "options": [
+                    "Chia khoảng cách năm trên trục hoành đúng tỉ lệ thời gian, có đơn vị, chú giải và tên biểu đồ đầy đủ",
+                    "Vẽ các cột không theo số liệu",
+                    "Không cần ghi đơn vị tỉ USD",
+                    "Gộp xuất khẩu và nhập khẩu thành một số duy nhất"
+                  ],
+                  "correct": 0,
+                  "explanation": "Biểu đồ địa lí phải đúng tỉ lệ trục năm, đầy đủ tên, đơn vị và chú giải."
+                },
+                {
+                  "id": "d11_b14_n_mc9",
+                  "question": "Tác động của thương mại điện tử xuyên biên giới đối với hoạt động xuất nhập khẩu Đông Nam Á là:",
+                  "options": [
+                    "Mở rộng kênh xuất khẩu trực tiếp cho doanh nghiệp vừa và nhỏ tiếp cận người tiêu dùng toàn cầu",
+                    "Làm giảm tổng kim ngạch thương mại",
+                    "Cấm bán hàng qua mạng",
+                    "Chỉ bán được cho người trong cùng phường"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thương mại điện tử giúp kết nối nhanh người bán và người mua quốc tế."
+                },
+                {
+                  "id": "d11_b14_n_mc10",
+                  "question": "Để phát triển du lịch bền vững sau đại dịch, các nước Đông Nam Á chú trọng điều gì?",
+                  "options": [
+                    "Du lịch xanh, bảo vệ di sản và môi trường biển, nâng cao chất lượng dịch vụ và chuyển đổi số du lịch",
+                    "Tăng giá vé gấp 10 lần và bỏ mặc rác thải",
+                    "Phá hủy rạn san hô để xây khách sạn",
+                    "Đóng cửa bảo tàng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Du lịch xanh và chất lượng cao là xu hướng tất yếu."
+                },
+                {
+                  "id": "d11_b14_n_mc11",
+                  "question": "Đối tác thương mại hàng đầu của khu vực Đông Nam Á ngoài khối gồm:",
+                  "options": [
+                    "Trung Quốc, Hoa Kỳ, EU, Nhật Bản, Hàn Quốc",
+                    "Chỉ có Bắc Cực",
+                    "Chỉ có một đảo nhỏ ở Thái Bình Dương",
+                    "Không giao thương với ngoài khối"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đây là các thị trường xuất nhập khẩu lớn nhất của ASEAN."
+                },
+                {
+                  "id": "d11_b14_n_mc12",
+                  "question": "Vì sao hoạt động du lịch có tính mùa vụ rõ rệt ở một số điểm đến Đông Nam Á?",
+                  "options": [
+                    "Do ảnh hưởng của khí hậu gió mùa (mùa mưa bão) và kì nghỉ lễ quốc tế",
+                    "Do biển bị đóng băng vào mùa đông",
+                    "Do ban ngày kéo dài 24 giờ",
+                    "Do không có khách sạn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mùa mưa bão ở một số vùng biển đảo ảnh hưởng tới lượng khách theo mùa."
+                },
+                {
+                  "id": "d11_b14_n_mc13",
+                  "question": "Mối liên hệ giữa ngành giao thông vận tải hàng không và du lịch Đông Nam Á là:",
+                  "options": [
+                    "Mở rộng mạng lưới đường bay thẳng giá rẻ và nâng cấp sân bay quốc tế giúp lượng khách tăng vọt",
+                    "Hàng không không liên quan đến du lịch",
+                    "Khách du lịch quốc tế chỉ đi bộ",
+                    "Sân bay làm giảm khách du lịch"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hàng không giá rẻ phát triển mạnh ở ĐNÁ kích thích du lịch bùng nổ."
+                },
+                {
+                  "id": "d11_b14_n_mc14",
+                  "question": "Thách thức về môi trường trong du lịch biển đảo ở Đông Nam Á là:",
+                  "options": [
+                    "Rác thải nhựa, quá tải du khách và suy thoái rạn san hô",
+                    "Băng tuyết tan quá nhanh",
+                    "Thiếu nước biển",
+                    "Không có cá biển"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quá tải du lịch gây áp lực rác thải lên các đảo và bãi biển."
+                },
+                {
+                  "id": "d11_b14_n_mc15",
+                  "question": "Trong hoạt động xuất nhập khẩu, quốc gia nào ở Đông Nam Á có trị giá xuất nhập khẩu lớn nhất nhờ vai trò trung chuyển và dịch vụ?",
+                  "options": [
+                    "Xin-ga-po",
+                    "Lào",
+                    "Đông Ti-mo",
+                    "Cam-pu-chia"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xin-ga-po dẫn đầu khu vực về quy mô thương mại hàng hóa và dịch vụ."
+                },
+                {
+                  "id": "d11_b14_n_mc16",
+                  "question": "Công thức tính tỉ suất xuất nhập khẩu (tỉ lệ xuất khẩu so với nhập khẩu, %) là:",
+                  "options": [
+                    "(Giá trị xuất khẩu / Giá trị nhập khẩu) × 100%",
+                    "Xuất khẩu + Nhập khẩu",
+                    "Xuất khẩu - Nhập khẩu",
+                    "Nhập khẩu / Tổng dân số"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tỉ lệ > 100% biểu thị xuất siêu; < 100% biểu thị nhập siêu."
+                },
+                {
+                  "id": "d11_b14_n_mc17",
+                  "question": "Di sản thiên nhiên thế giới nổi tiếng của Việt Nam thu hút đông đảo khách quốc tế là:",
+                  "options": [
+                    "Vịnh Hạ Long, Vườn quốc gia Phong Nha - Kẻ Bàng, Quần thể Tràng An",
+                    "Ăng-co Vát",
+                    "Đền Bô-rô-bu-đua",
+                    "Tháp đôi Petronas"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vịnh Hạ Long, Phong Nha - Kẻ Bàng và Tràng An là điểm nhấn du lịch Việt Nam."
+                },
+                {
+                  "id": "d11_b14_n_mc18",
+                  "question": "Tác động lan tỏa của ngành du lịch đối với các ngành kinh tế khác ở Đông Nam Á là:",
+                  "options": [
+                    "Thúc đẩy phát triển hàng không, khách sạn, ẩm thực, thủ công mỹ nghệ và tạo hàng triệu việc làm",
+                    "Làm suy giảm ngành dịch vụ ăn uống",
+                    "Làm tăng tỉ lệ thất nghiệp",
+                    "Không tạo ra thu nhập"
+                  ],
+                  "correct": 0,
+                  "explanation": "Du lịch là ngành kinh tế tổng hợp có tính liên ngành cao."
+                },
+                {
+                  "id": "d11_b14_n_mc19",
+                  "question": "Thách thức đối với xuất khẩu hàng hóa của Đông Nam Á sang EU và Hoa Kỳ hiện nay là:",
+                  "options": [
+                    "Các rào cản kĩ thuật, quy tắc xuất xứ và tiêu chuẩn môi trường - phát thải các-bon khắt khe",
+                    "Thuế suất 0% không cần bất kì điều kiện gì",
+                    "Không có tàu chở hàng",
+                    "Người tiêu dùng EU không dùng hàng điện tử"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đáp ứng tiêu chuẩn xanh và xuất xứ là yêu cầu bắt buộc để giữ thị trường."
+                },
+                {
+                  "id": "d11_b14_n_mc20",
+                  "question": "Quốc gia nào ở Đông Nam Á nổi tiếng với điểm đến du lịch đảo Ba-li và quần thể đền Bô-rô-bu-đua?",
+                  "options": [
+                    "In-đô-nê-xi-a",
+                    "Thái Lan",
+                    "Phi-líp-pin",
+                    "Ma-lai-xi-a"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ba-li và Bô-rô-bu-đua là biểu tượng du lịch của In-đô-nê-xi-a."
+                },
+                {
+                  "id": "d11_b14_n_mc21",
+                  "question": "Quốc gia nào ở Đông Nam Á nổi tiếng với quần thể di tích Ăng-co Vát thu hút khách du lịch toàn cầu?",
+                  "options": [
+                    "Cam-pu-chia",
+                    "Lào",
+                    "Việt Nam",
+                    "Xin-ga-po"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ăng-co Vát là di sản thế giới nổi tiếng của Cam-pu-chia."
+                },
+                {
+                  "id": "d11_b14_n_mc22",
+                  "question": "Khi phân tích số liệu xuất nhập khẩu giai đoạn 2010–2020, nhận định nào là sai?",
+                  "options": [
+                    "Tổng kim ngạch xuất nhập khẩu liên tục giảm mạnh qua mọi năm",
+                    "Cả xuất khẩu và nhập khẩu đều có xu hướng tăng",
+                    "Đông Nam Á xuất siêu",
+                    "Kinh tế đối ngoại đóng góp quan trọng vào tăng trưởng GDP"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xuất nhập khẩu Đông Nam Á tăng mạnh chứ không giảm liên tục."
+                },
+                {
+                  "id": "d11_b14_n_mc23",
+                  "question": "Để thu hút khách du lịch chi tiêu cao, các nước Đông Nam Á cần:",
+                  "options": [
+                    "Phát triển sản phẩm du lịch nghỉ dưỡng cao cấp, MICE (du lịch hội nghị) và bảo đảm an toàn, thân thiện",
+                    "Giảm chất lượng phòng khách sạn",
+                    "Không đào tạo hướng dẫn viên",
+                    "Cắt giảm đường bay quốc tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đa dạng hóa sản phẩm chất lượng cao giúp tăng doanh thu trên mỗi lượt khách."
+                },
+                {
+                  "id": "d11_b14_n_mc24",
+                  "question": "Kết luận rút ra từ Bài 14 về kinh tế đối ngoại Đông Nam Á là:",
+                  "options": [
+                    "Kinh tế đối ngoại (du lịch và xuất nhập khẩu) phát triển năng động, là động lực quan trọng thúc đẩy tăng trưởng khu vực",
+                    "Đông Nam Á hoàn toàn khép kín về kinh tế",
+                    "Du lịch không đóng góp gì cho GDP",
+                    "Khu vực luôn nhập siêu nặng nề"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mở cửa hội nhập giúp ngoại thương và du lịch trở thành động lực tăng trưởng lớn."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b14_n_tf1",
+                  "context": "Về tiềm năng và thực trạng du lịch Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Có nhiều cảnh quan biển đảo đẹp, di sản văn hóa - thiên nhiên thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giai đoạn 2005–2019, lượt khách và doanh thu du lịch tăng liên tục.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Năm 2019, du lịch đóng góp hơn 393 tỉ USD vào GDP khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Dịch bệnh COVID-19 không gây ảnh hưởng gì đến du lịch Đông Nam Á năm 2020.",
+                      "answer": false,
+                      "explanation": "Gây sụt giảm nghiêm trọng lượng khách quốc tế và doanh thu."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b14_n_tf2",
+                  "context": "Về hoạt động xuất nhập khẩu Đông Nam Á (2010–2020):",
+                  "statements": [
+                    {
+                      "text": "Trị giá xuất khẩu và nhập khẩu đều có xu hướng tăng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cán cân thương mại của khu vực là xuất siêu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đông Nam Á chỉ xuất khẩu lúa gạo, không xuất khẩu hàng công nghiệp.",
+                      "answer": false,
+                      "explanation": "Xuất khẩu mạnh linh kiện điện tử, máy móc, dệt may, da giày..."
+                    },
+                    {
+                      "text": "Hội nhập quốc tế và các FTA thúc đẩy kim ngạch ngoại thương tăng nhanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b14_n_tf3",
+                  "context": "Về giải thích sự phát triển kinh tế đối ngoại ĐNÁ:",
+                  "statements": [
+                    {
+                      "text": "Thu hút mạnh vốn đầu tư FDI vào các ngành sản xuất hướng về xuất khẩu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hạ tầng cảng biển, sân bay và thương mại điện tử ngày càng hiện đại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thu nhập người dân tăng thúc đẩy nhu cầu du lịch và tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các nước Đông Nam Á áp dụng chính sách đóng cửa biên giới suốt 2010–2019.",
+                      "answer": false,
+                      "explanation": "Áp dụng chính sách mở cửa, miễn thị thực nội khối và xúc tiến du lịch."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b14_n_tf4",
+                  "context": "Về vai trò của các quốc gia tiêu biểu:",
+                  "statements": [
+                    {
+                      "text": "Xin-ga-po là trung tâm thương mại, dịch vụ và cảng trung chuyển hàng đầu khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thái Lan, Việt Nam, Ma-lai-xi-a, In-đô-nê-xi-a là những điểm đến du lịch hàng đầu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Lào là quốc gia có cảng biển nước sâu lớn nhất Đông Nam Á.",
+                      "answer": false,
+                      "explanation": "Lào không giáp biển."
+                    },
+                    {
+                      "text": "Việt Nam có tốc độ tăng trưởng xuất khẩu và thu hút khách du lịch rất ấn tượng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b14_n_tf5",
+                  "context": "Về cơ cấu hàng xuất nhập khẩu của Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Hàng công nghiệp chế biến, điện tử chiếm tỉ trọng ngày càng cao trong xuất khẩu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nông sản nhiệt đới và thủy sản vẫn là thế mạnh xuất khẩu truyền thống.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Máy móc, thiết bị và nguyên vật liệu là nhóm hàng nhập khẩu chủ yếu phục vụ sản xuất.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đông Nam Á hoàn toàn không nhập khẩu bất kì nguyên liệu công nghiệp nào.",
+                      "answer": false,
+                      "explanation": "Các nước nhập khẩu nhiều linh kiện, máy móc và nguyên liệu đầu vào."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b14_n_tf6",
+                  "context": "Về thị trường khách du lịch và sản phẩm du lịch ĐNÁ:",
+                  "statements": [
+                    {
+                      "text": "Khách nội khối ASEAN và khách từ Đông Bắc Á chiếm tỉ trọng lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Du lịch biển đảo, sinh thái và di sản văn hóa phát triển mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Miễn thị thực ngắn ngày nội khối giúp thúc đẩy du lịch giữa các nước ASEAN.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giá vé máy bay giá rẻ không có tác động gì đến lượng khách du lịch.",
+                      "answer": false,
+                      "explanation": "Hàng không giá rẻ giúp du lịch ĐNÁ bùng nổ mạnh mẽ."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b14_n_tf7",
+                  "context": "Về thách thức trong kinh tế đối ngoại của Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Rác thải nhựa và quá tải tại một số điểm du lịch biển đảo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Rào cản kĩ thuật và tiêu chuẩn xanh khắt khe tại các thị trường lớn như EU, Hoa Kỳ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cạnh tranh giữa các nước trong khu vực có mặt hàng xuất khẩu tương đồng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Kinh tế đối ngoại Đông Nam Á hoàn toàn miễn nhiễm với dịch bệnh và khủng hoảng toàn cầu.",
+                      "answer": false,
+                      "explanation": "COVID-19 đã chứng minh du lịch và chuỗi cung ứng chịu tác động rất lớn."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b14_n_tf8",
+                  "context": "Về phương pháp thực hành Bài 14:",
+                  "statements": [
+                    {
+                      "text": "Cần vẽ đúng tỉ lệ khoảng cách năm trên trục hoành của biểu đồ cột ghép.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khi nhận xét cần nêu rõ xu hướng tăng của xuất khẩu, nhập khẩu và tình trạng xuất siêu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Có thể bỏ qua phần giải thích nguyên nhân trong bài thực hành.",
+                      "answer": false,
+                      "explanation": "Đề bài yêu cầu nêu nhận xét và giải thích."
+                    },
+                    {
+                      "text": "Bài viết giới thiệu du lịch nên kết hợp dẫn chứng các di sản nổi tiếng trong khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b14_n_s1",
+                  "question": "Năm 2010, xuất khẩu của một nước ĐNÁ là 72 tỉ USD, năm 2020 đạt 288 tỉ USD. Giá trị xuất khẩu năm 2020 gấp bao nhiêu lần năm 2010 (viết số nguyên)?",
+                  "answer": "4",
+                  "explanation": "288 / 72 = 4 lần."
+                },
+                {
+                  "id": "d11_b14_n_s2",
+                  "question": "Một nước có giá trị xuất khẩu 370 tỉ USD và nhập khẩu 345 tỉ USD. Tính cán cân xuất nhập khẩu của nước đó (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "25",
+                  "explanation": "370 - 345 = 25 tỉ USD."
+                },
+                {
+                  "id": "d11_b14_n_s3",
+                  "question": "Doanh thu du lịch của một điểm đến tăng từ 12 tỉ USD lên 30 tỉ USD. Tỉ lệ tăng thêm là bao nhiêu phần trăm (% viết số nguyên)?",
+                  "answer": "150",
+                  "explanation": "((30 - 12) / 12) × 100% = 150%."
+                },
+                {
+                  "id": "d11_b14_n_s4",
+                  "question": "Tổng kim ngạch xuất nhập khẩu của một khu vực là 3 200 tỉ USD, trong đó xuất khẩu chiếm 52%. Tính giá trị xuất khẩu (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "1664",
+                  "explanation": "3 200 × 52% = 1 664 tỉ USD."
+                },
+                {
+                  "id": "d11_b14_n_s5",
+                  "question": "Từ dữ liệu câu trên (tổng kim ngạch 3 200 tỉ USD, xuất khẩu 1 664 tỉ USD), tính giá trị nhập khẩu của khu vực (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "1536",
+                  "explanation": "3 200 - 1 664 = 1 536 tỉ USD."
+                },
+                {
+                  "id": "d11_b14_n_s6",
+                  "question": "Một quốc gia đón 18 triệu lượt khách quốc tế với mức chi tiêu bình quân 1 100 USD/khách. Tổng doanh thu từ khách quốc tế đạt bao nhiêu tỉ USD (dùng dấu phẩy, ví dụ 19,8)?",
+                  "answer": "19,8",
+                  "explanation": "18 × 10^6 × 1 100 = 19,8 × 10^9 USD = 19,8 tỉ USD."
+                },
+                {
+                  "id": "d11_b14_n_s7",
+                  "question": "Giá trị xuất khẩu hàng điện tử của nước A đạt 114 tỉ USD, chiếm 38% tổng giá trị xuất khẩu cả nước. Tổng giá trị xuất khẩu của nước A là bao nhiêu tỉ USD (viết số nguyên)?",
+                  "answer": "300",
+                  "explanation": "114 / 0,38 = 300 tỉ USD."
+                },
+                {
+                  "id": "d11_b14_n_s8",
+                  "question": "Trong 18 triệu lượt khách quốc tế đến một nước ĐNÁ, khách đến từ châu Á chiếm 75%. Tính số lượt khách đến từ châu Á (đơn vị: triệu lượt, dùng dấu phẩy, ví dụ 13,5).",
+                  "answer": "13,5",
+                  "explanation": "18 × 75% = 13,5 triệu lượt."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bai15",
+          "title": "Bài 15: Vị trí địa lý, điều kiện tự nhiên, dân cư và xã hội khu vực Tây Nam Á",
+          "summaryHtml": "\n<p><strong>1. Vị trí địa lí và phạm vi lãnh thổ:</strong></p>\n<ul>\n  <li>Gồm <strong>20 quốc gia</strong>, diện tích đất khoảng <strong>7 triệu km²</strong> (vĩ độ khoảng 12°B – 42°B; kinh độ 26°Đ – 73°Đ).</li>\n  <li>Nằm ở ngã ba của <strong>3 châu lục (Á, Âu, Phi)</strong>; tiếp giáp nhiều biển và vịnh quan trọng: vịnh Péc-xích, biển Ả Rập, Biển Đỏ, Địa Trung Hải, Biển Đen, biển Ca-xpi; kênh đào Xuy-ê và eo biển Hoóc-mút có ý nghĩa chiến lược toàn cầu.</li>\n</ul>\n<p><strong>2. Điều kiện tự nhiên và tài nguyên:</strong></p>\n<ul>\n  <li><strong>Địa hình - đất:</strong> Chủ yếu là sơn nguyên (Ả Rập, I-ran, A-na-tô-li), núi cao và hoang mạc rộng lớn; đồng bằng Lưỡng Hà (sông Ti-grơ và Ơ-phrát) đất phù sa màu mỡ.</li>\n  <li><strong>Khí hậu - nước:</strong> Nhiệt đới khô và cận nhiệt khô, lượng mưa rất ít, nắng nóng khắc nghiệt; mạng lưới sông ngòi thưa thớt, thiếu nước ngọt nghiêm trọng.</li>\n  <li><strong>Khoáng sản:</strong> Giàu <strong>dầu mỏ và khí tự nhiên</strong> bậc nhất thế giới (tập trung quanh vịnh Péc-xích).</li>\n</ul>\n<p><strong>3. Dân cư và xã hội (2020):</strong></p>\n<ul>\n  <li><strong>Dân số:</strong> Ít dân (<strong>402,5 triệu người</strong> năm 2020), mật độ trung bình thấp, phân bố không đều (tập trung ở ven biển, đồng bằng Lưỡng Hà, nơi có nước ngọt).</li>\n  <li><strong>Cơ cấu &amp; Thành phần:</strong> Cơ cấu dân số trẻ, lao động dồi dào; <em>tỉ lệ nam nhiều hơn nữ</em> và có xu hướng tăng (do nhập cư lao động). Phần lớn là người Ả Rập (cùng người Thổ Nhĩ Kỳ, Ba Tư, Do Thái...).</li>\n  <li><strong>Đô thị hóa &amp; Xã hội:</strong> Tỉ lệ dân thành thị rất cao (<strong>80–90%</strong>). Nhờ dầu mỏ và vị trí chiến lược, nhiều nước có GNI cao, chất lượng sống cải thiện nhưng chênh lệch giàu nghèo giữa các nước còn lớn và xung đột chính trị - tôn giáo còn phức tạp.</li>\n</ul>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_b15_h_mc1",
+                  "question": "Khu vực Tây Nam Á gồm bao nhiêu quốc gia và diện tích khoảng bao nhiêu?",
+                  "options": [
+                    "20 quốc gia, khoảng 7 triệu km²",
+                    "11 quốc gia, khoảng 4,5 triệu km²",
+                    "27 quốc gia, khoảng 4,2 triệu km²",
+                    "35 quốc gia, khoảng 20 triệu km²"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tây Nam Á gồm 20 quốc gia, diện tích khoảng 7 triệu km²."
+                },
+                {
+                  "id": "d11_b15_h_mc2",
+                  "question": "Tây Nam Á nằm ở vị trí chiến lược tiếp giáp giữa ba châu lục nào?",
+                  "options": [
+                    "Châu Á, châu Âu và châu Phi",
+                    "Châu Á, Bắc Mỹ và Nam Mỹ",
+                    "Châu Âu, Nam Mỹ và Ô-xtrây-li-a",
+                    "Châu Phi, Nam Cực và châu Đại Dương"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tây Nam Á là cầu nối Á - Âu - Phi."
+                },
+                {
+                  "id": "d11_b15_h_mc3",
+                  "question": "Tài nguyên khoáng sản nổi bật nhất, giữ vai trò chiến lược toàn cầu của Tây Nam Á là:",
+                  "options": [
+                    "Dầu mỏ và khí tự nhiên",
+                    "Than bùn và thiếc",
+                    "Băng hà và gỗ nhiệt đới",
+                    "Quặng sắt và bô-xít"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tây Nam Á (nhất là quanh vịnh Péc-xích) có trữ lượng dầu khí lớn nhất thế giới."
+                },
+                {
+                  "id": "d11_b15_h_mc4",
+                  "question": "Khí hậu chủ yếu của phần lớn khu vực Tây Nam Á có đặc điểm gì?",
+                  "options": [
+                    "Khô hạn, nóng bức với nhiều hoang mạc rộng lớn",
+                    "Nhiệt đới ẩm mưa nhiều quanh năm",
+                    "Hàn đới băng giá",
+                    "Ôn đới hải dương ẩm ướt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nằm trong đới nhiệt đới khô và cận nhiệt khô nên khí hậu rất khô hạn."
+                },
+                {
+                  "id": "d11_b15_h_mc5",
+                  "question": "Đồng bằng màu mỡ nổi tiếng bậc nhất ở Tây Nam Á nơi tập trung đông dân cư là:",
+                  "options": [
+                    "Đồng bằng Lưỡng Hà (do sông Ti-grơ và Ơ-phrát bồi đắp)",
+                    "Đồng bằng A-ma-dôn",
+                    "Đồng bằng sông Hồng",
+                    "Đồng bằng La Pla-ta"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đồng bằng Lưỡng Hà (I-rắc) là cái nôi văn minh cổ đại và vùng nông nghiệp hiếm hoi."
+                },
+                {
+                  "id": "d11_b15_h_mc6",
+                  "question": "Năm 2020, số dân của khu vực Tây Nam Á là bao nhiêu?",
+                  "options": [
+                    "402,5 triệu người",
+                    "668,4 triệu người",
+                    "652 triệu người",
+                    "1 400 triệu người"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 2020, dân số Tây Nam Á đạt 402,5 triệu người."
+                },
+                {
+                  "id": "d11_b15_h_mc7",
+                  "question": "Đặc điểm nổi bật về cơ cấu giới tính trong dân số Tây Nam Á hiện nay là:",
+                  "options": [
+                    "Tỉ lệ nam nhiều hơn nữ và có xu hướng tăng",
+                    "Nữ chiếm 80% dân số",
+                    "Nam và nữ bằng nhau tuyệt đối ở mọi nước",
+                    "Không có lao động nam"
+                  ],
+                  "correct": 0,
+                  "explanation": "Do thu hút nhiều lao động nam nhập cư vào ngành dầu khí, xây dựng nên tỉ lệ nam cao hơn nữ."
+                },
+                {
+                  "id": "d11_b15_h_mc8",
+                  "question": "Tỉ lệ dân thành thị ở nhiều nước Tây Nam Á hiện nay ở mức nào?",
+                  "options": [
+                    "Rất cao, chiếm khoảng 80–90% dân số",
+                    "Rất thấp, dưới 20%",
+                    "Khoảng 49%",
+                    "Khoảng 10%"
+                  ],
+                  "correct": 0,
+                  "explanation": "Do khí hậu hoang mạc khô hạn, dân cư tập trung chủ yếu ở các đô thị ven biển và ốc đảo (80–90%)."
+                },
+                {
+                  "id": "d11_b15_h_mc9",
+                  "question": "Phần lớn dân cư khu vực Tây Nam Á thuộc dân tộc nào?",
+                  "options": [
+                    "Người Ả Rập",
+                    "Người Mã Lai",
+                    "Người Anh-điêng",
+                    "Người Giéc-manh"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phần lớn là người Ả Rập, ngoài ra có người Thổ Nhĩ Kỳ, Ba Tư, Do Thái..."
+                },
+                {
+                  "id": "d11_b15_h_mc10",
+                  "question": "Khó khăn tự nhiên lớn nhất đối với sản xuất nông nghiệp và sinh hoạt của Tây Nam Á là:",
+                  "options": [
+                    "Thiếu nguồn nước ngọt nghiêm trọng và khô hạn",
+                    "Lũ lụt quanh năm do mưa quá nhiều",
+                    "Băng tuyết bao phủ toàn khu vực",
+                    "Đất ngập mặn toàn bộ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thiếu nước ngọt và hoang mạc hóa là trở ngại tự nhiên lớn nhất."
+                },
+                {
+                  "id": "d11_b15_h_mc11",
+                  "question": "Vùng biển và vịnh nào ở Tây Nam Á tập trung trữ lượng dầu mỏ lớn nhất và là tuyến vận chuyển dầu huyết mạch?",
+                  "options": [
+                    "Vịnh Péc-xích (và eo biển Hoóc-mút)",
+                    "Biển Ca-ri-bê",
+                    "Vịnh Ben-gan",
+                    "Biển Bắc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vịnh Péc-xích là 'rốn dầu' của thế giới."
+                },
+                {
+                  "id": "d11_b15_h_mc12",
+                  "question": "Vì sao chất lượng cuộc sống ở Tây Nam Á có sự chênh lệch lớn giữa các quốc gia?",
+                  "options": [
+                    "Do khác biệt về nguồn thu từ dầu mỏ, trình độ phát triển và tình hình ổn định chính trị - xung đột",
+                    "Do tất cả các nước đều có thu nhập bằng nhau",
+                    "Do không có nước nào khai thác dầu mỏ",
+                    "Do dân số quá đồng đều"
+                  ],
+                  "correct": 0,
+                  "explanation": "Các nước giàu dầu mỏ (UAE, Qa-ta, Ả Rập Xê-út...) có GNI rất cao, trái ngược với các nước có xung đột."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b15_h_tf1",
+                  "context": "Về vị trí địa lí Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Gồm 20 quốc gia với diện tích đất khoảng 7 triệu km².",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nằm giữa khoảng vĩ tuyến 12°B – 42°B và kinh tuyến 26°Đ – 73°Đ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tiếp giáp nhiều biển quan trọng như Địa Trung Hải, Biển Đỏ, biển Ả Rập, vịnh Péc-xích.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tây Nam Á hoàn toàn không giáp biển, nằm kín trong lục địa.",
+                      "answer": false,
+                      "explanation": "Giáp rất nhiều biển, vịnh và có vị trí chiến lược Á - Âu - Phi."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b15_h_tf2",
+                  "context": "Về tự nhiên và tài nguyên Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Địa hình chủ yếu là núi cao, sơn nguyên và hoang mạc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giàu tài nguyên dầu mỏ và khí tự nhiên bậc nhất thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mạng lưới sông ngòi dày đặc, lượng mưa trung bình 3 000 mm/năm.",
+                      "answer": false,
+                      "explanation": "Khí hậu khô hạn, mưa rất ít và thiếu nước ngọt nghiêm trọng."
+                    },
+                    {
+                      "text": "Đồng bằng Lưỡng Hà là vùng đất phù sa màu mỡ hiếm hoi của khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b15_h_tf3",
+                  "context": "Về dân cư Tây Nam Á (2020):",
+                  "statements": [
+                    {
+                      "text": "Số dân đạt 402,5 triệu người, mật độ trung bình khá thấp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Dân cư tập trung chủ yếu ở ven biển, đồng bằng Lưỡng Hà và nơi có nước ngọt.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ dân thành thị ở Tây Nam Á rất thấp, dưới 30%.",
+                      "answer": false,
+                      "explanation": "Tỉ lệ dân thành thị rất cao, khoảng 80–90%."
+                    },
+                    {
+                      "text": "Có cơ cấu dân số trẻ và tỉ lệ nam nhiều hơn nữ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b15_h_tf4",
+                  "context": "Về xã hội Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Phần lớn dân cư là người Ả Rập, ngoài ra có người Thổ Nhĩ Kỳ, Ba Tư, Do Thái.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nhờ dầu mỏ và vị trí chiến lược, một số nước có GNI bình quân đầu người rất cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Không có bất kì xung đột tôn giáo hay sắc tộc nào trong khu vực.",
+                      "answer": false,
+                      "explanation": "Xung đột sắc tộc, tôn giáo và tranh chấp chính trị là vấn đề phức tạp lâu nay."
+                    },
+                    {
+                      "text": "Chất lượng cuộc sống giữa các nước có sự chênh lệch đáng kể.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b15_h_s1",
+                  "question": "Năm 2020, Tây Nam Á có diện tích đất khoảng 7 triệu km² và dân số là 402,5 triệu người. Tính mật độ dân số trung bình của khu vực (đơn vị: người/km², làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 57,5).",
+                  "answer": "57,5",
+                  "explanation": "402,5 / 7 = 57,5 người/km²."
+                },
+                {
+                  "id": "d11_b15_h_s2",
+                  "question": "Với dân số 402,5 triệu người và tỉ lệ dân thành thị trung bình 80%, tính số dân thành thị của Tây Nam Á (đơn vị: triệu người, viết số nguyên).",
+                  "answer": "322",
+                  "explanation": "402,5 × 80% = 322 triệu người."
+                },
+                {
+                  "id": "d11_b15_h_s3",
+                  "question": "Từ vĩ tuyến 12°B đến 42°B, khu vực Tây Nam Á trải dài qua bao nhiêu vĩ độ?",
+                  "answer": "30",
+                  "explanation": "42 - 12 = 30 vĩ độ."
+                },
+                {
+                  "id": "d11_b15_h_s4",
+                  "question": "Từ kinh tuyến 26°Đ đến 73°Đ, khu vực Tây Nam Á trải rộng qua bao nhiêu kinh độ?",
+                  "answer": "47",
+                  "explanation": "73 - 26 = 47 kinh độ."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_b15_n_mc1",
+                  "question": "Hai dòng sông lớn hợp thành đồng bằng Lưỡng Hà trù phú ở Tây Nam Á là:",
+                  "options": [
+                    "Sông Ti-grơ và sông Ơ-phrát",
+                    "Sông Nin và sông Công-gô",
+                    "Sông Mê Công và sông Hồng",
+                    "Sông A-ma-dôn và Pa-ra-na"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ti-grơ và Ơ-phrát bắt nguồn từ vùng núi Thổ Nhĩ Kỳ, bồi đắp đồng bằng Lưỡng Hà."
+                },
+                {
+                  "id": "d11_b15_n_mc2",
+                  "question": "Tuyến đường biển huyết mạch nối Địa Trung Hải với Biển Đỏ (đi qua rìa tây Tây Nam Á) là:",
+                  "options": [
+                    "Kênh đào Xuy-ê",
+                    "Kênh đào Pa-na-ma",
+                    "Eo biển Bê-rinh",
+                    "Eo biển Ma-lắc-ca"
+                  ],
+                  "correct": 0,
+                  "explanation": "Kênh đào Xuy-ê và Biển Đỏ nằm giữa châu Phi và bán đảo Ả Rập."
+                },
+                {
+                  "id": "d11_b15_n_mc3",
+                  "question": "Ba sơn nguyên lớn chiếm phần lớn diện tích địa hình Tây Nam Á là:",
+                  "options": [
+                    "Sơn nguyên Ả Rập, sơn nguyên I-ran và sơn nguyên A-na-tô-li",
+                    "Sơn nguyên Bra-xin và Guy-a-na",
+                    "Sơn nguyên Tây Tạng và Đê-can",
+                    "Sơn nguyên Mê-hi-cô"
+                  ],
+                  "correct": 0,
+                  "explanation": "Địa hình Tây Nam Á nổi bật với các sơn nguyên rộng lớn và hoang mạc."
+                },
+                {
+                  "id": "d11_b15_n_mc4",
+                  "question": "Bán đảo lớn nhất thế giới nằm ở khu vực Tây Nam Á là:",
+                  "options": [
+                    "Bán đảo Ả Rập",
+                    "Bán đảo Đông Dương",
+                    "Bán đảo I-bê-ri",
+                    "Bán đảo Xcan-đi-na-vi"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bán đảo Ả Rập rộng lớn chứa trữ lượng dầu mỏ khổng lồ."
+                },
+                {
+                  "id": "d11_b15_n_mc5",
+                  "question": "Vì sao nhiều quốc gia giàu dầu mỏ ở vịnh Péc-xích (UAE, Qa-ta, Cô-oét) có tỉ lệ nam giới vượt trội so với nữ giới?",
+                  "options": [
+                    "Do thu hút số lượng lớn lao động nam nhập cư từ Nam Á, Đông Nam Á vào làm xây dựng, dịch vụ, dầu khí",
+                    "Do phụ nữ bị cấm sinh sống ở thành phố",
+                    "Do tỉ lệ sinh bé trai chiếm 95%",
+                    "Do không có lao động trong nước"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lao động nhập cư nam giới chiếm tỉ trọng rất cao ở các nước vùng Vịnh."
+                },
+                {
+                  "id": "d11_b15_n_mc6",
+                  "question": "Tôn giáo lớn nào có lịch sử khởi nguồn và giữ vai trò quan trọng hàng đầu tại Tây Nam Á?",
+                  "options": [
+                    "Hồi giáo (cùng với Do Thái giáo và Cơ Đốc giáo)",
+                    "Phật giáo là duy nhất",
+                    "Ấn Độ giáo là duy nhất",
+                    "Không có tôn giáo nào"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tây Nam Á là cái nôi của Do Thái giáo, Cơ Đốc giáo và Hồi giáo (trong đó Hồi giáo chiếm đa số hiện nay)."
+                },
+                {
+                  "id": "d11_b15_n_mc7",
+                  "question": "Ba thành phố lớn có tỉ lệ đô thị hóa rất cao được nêu tiêu biểu ở Tây Nam Á là:",
+                  "options": [
+                    "I-xta-bun (Thổ Nhĩ Kỳ), Tê-hê-ran (I-ran) và các đô thị ở I-xra-en",
+                    "Pa-ri và Béc-lin",
+                    "Xao Pao-lô và Ri-ô",
+                    "Hà Nội và Băng Cốc"
+                  ],
+                  "correct": 0,
+                  "explanation": "I-xra-en, I-xta-bun, Tê-hê-ran và các đô thị vùng Vịnh có tỉ lệ đô thị hóa 80–90%."
+                },
+                {
+                  "id": "d11_b15_n_mc8",
+                  "question": "Quốc gia nào ở Tây Nam Á nằm vắt qua hai châu lục Á và Âu, có thành phố I-xta-bun?",
+                  "options": [
+                    "Thổ Nhĩ Kỳ",
+                    "Ả Rập Xê-út",
+                    "Y-ê-men",
+                    "Ô-man"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thổ Nhĩ Kỳ kiểm soát eo biển Bô-xpho kết nối Biển Đen và Địa Trung Hải."
+                },
+                {
+                  "id": "d11_b15_n_mc9",
+                  "question": "Hoang mạc cát rộng lớn nổi tiếng nằm trên bán đảo Ả Rập là:",
+                  "options": [
+                    "Hoang mạc Rúp An Kha-li (và hoang mạc Xi-ri)",
+                    "Hoang mạc A-ta-ca-ma",
+                    "Hoang mạc Gô-bi",
+                    "Hoang mạc Ca-la-ha-ri"
+                  ],
+                  "correct": 0,
+                  "explanation": "Rúp An Kha-li là một trong những hoang mạc cát lớn nhất thế giới."
+                },
+                {
+                  "id": "d11_b15_n_mc10",
+                  "question": "Biện pháp công nghệ hiện đại mà các nước giàu vùng Vịnh sử dụng để giải quyết tình trạng thiếu nước ngọt là:",
+                  "options": [
+                    "Xây dựng các nhà máy khử mặn nước biển quy mô lớn và tưới nhỏ giọt tiết kiệm nước",
+                    "Chờ mưa tự nhiên quanh năm",
+                    "Khai thác băng từ Bắc Cực bằng xe tải",
+                    "Ngừng sử dụng nước sinh hoạt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khử mặn nước biển và công nghệ tưới nhỏ giọt (như I-xra-en) rất phát triển."
+                },
+                {
+                  "id": "d11_b15_n_mc11",
+                  "question": "Vùng biển nội địa giàu dầu khí nằm ở phía bắc Tây Nam Á (tiếp giáp I-ran, A-déc-bai-gian) là:",
+                  "options": [
+                    "Biển Ca-xpi",
+                    "Biển Đỏ",
+                    "Vịnh Péc-xích",
+                    "Biển Ả Rập"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tây Nam Á giáp Địa Trung Hải, Biển Đen, biển Ca-xpi, Biển Đỏ, biển Ả Rập và vịnh Péc-xích."
+                },
+                {
+                  "id": "d11_b15_n_mc12",
+                  "question": "Vì sao nguồn tài nguyên sinh vật và rừng tự nhiên ở Tây Nam Á rất nghèo nàn?",
+                  "options": [
+                    "Do khí hậu khô hạn, hoang mạc và bán hoang mạc chiếm diện tích lớn",
+                    "Do đất phù sa quá nhiều",
+                    "Do mưa quá nhiều gây lũ",
+                    "Do nằm ở cực Nam"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thiếu ẩm khiến thảm thực vật chủ yếu là cây bụi gai và cỏ khô hoang mạc."
+                },
+                {
+                  "id": "d11_b15_n_mc13",
+                  "question": "Quốc gia nào ở Tây Nam Á phát triển rất mạnh nông nghiệp công nghệ cao và công nghệ thông tin dù tài nguyên đất, nước hạn chế?",
+                  "options": [
+                    "I-xra-en",
+                    "Y-ê-men",
+                    "Áp-ga-ni-xtan",
+                    "Xi-ri"
+                  ],
+                  "correct": 0,
+                  "explanation": "I-xra-en nổi tiếng thế giới về tưới nhỏ giọt, nông nghiệp sa mạc và công nghệ cao."
+                },
+                {
+                  "id": "d11_b15_n_mc14",
+                  "question": "Thách thức an ninh và phát triển xã hội kéo dài ở nhiều nơi thuộc Tây Nam Á bắt nguồn từ:",
+                  "options": [
+                    "Tranh chấp tài nguyên (dầu mỏ, nguồn nước), xung đột sắc tộc - tôn giáo và can thiệp từ bên ngoài",
+                    "Dân số quá ít không có việc làm",
+                    "Mùa đông quá lạnh",
+                    "Không có dầu mỏ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vị trí chiến lược và dầu mỏ khiến khu vực thường xuyên có điểm nóng xung đột."
+                },
+                {
+                  "id": "d11_b15_n_mc15",
+                  "question": "Quốc gia nào có diện tích lớn nhất trên bán đảo Ả Rập?",
+                  "options": [
+                    "Ả Rập Xê-út",
+                    "Cô-oét",
+                    "Ba-ranh",
+                    "Qa-ta"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ả Rập Xê-út chiếm phần lớn bán đảo Ả Rập và xuất khẩu dầu thô hàng đầu thế giới."
+                },
+                {
+                  "id": "d11_b15_n_mc16",
+                  "question": "Vùng ven Địa Trung Hải và Biển Đen ở phía bắc Tây Nam Á có kiểu khí hậu thuận lợi hơn cho trồng trọt là:",
+                  "options": [
+                    "Khí hậu cận nhiệt Địa Trung Hải (có mưa vào thu - đông)",
+                    "Khí hậu hàn đới",
+                    "Khí hậu xích đạo",
+                    "Hoang mạc tuyệt đối"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ven Địa Trung Hải trồng nhiều ô-liu, nho, cam chanh, lúa mì."
+                },
+                {
+                  "id": "d11_b15_n_mc17",
+                  "question": "Eo biển chiến lược nối vịnh Péc-xích ra vịnh Ô-man và biển Ả Rập là:",
+                  "options": [
+                    "Eo biển Hoóc-mút (Hormuz)",
+                    "Eo biển Ma-lắc-ca",
+                    "Eo biển Gi-bran-ta",
+                    "Eo biển Bê-rinh"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phần lớn dầu mỏ xuất khẩu từ vịnh Péc-xích phải đi qua eo biển Hoóc-mút."
+                },
+                {
+                  "id": "d11_b15_n_mc18",
+                  "question": "Tác động của xung đột vũ trang kéo dài ở một số nước Tây Nam Á (như Xi-ri, Y-ê-men) đối với dân cư là:",
+                  "options": [
+                    "Gây khủng hoảng người tị nạn, mất an ninh lương thực và suy giảm chất lượng cuộc sống",
+                    "Làm tăng thu nhập bình quân đầu người",
+                    "Thu hút nhiều khách du lịch nghỉ dưỡng",
+                    "Làm giảm tỉ lệ thất nghiệp"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xung đột tàn phá hạ tầng và tạo dòng người tị nạn lớn."
+                },
+                {
+                  "id": "d11_b15_n_mc19",
+                  "question": "Tại sao tỉ lệ dân thành thị ở Tây Nam Á lại cao tới 80–90% dù không phải khu vực toàn nước phát triển?",
+                  "options": [
+                    "Do điều kiện tự nhiên khắc nghiệt ở vùng hoang mạc, dân cư tập trung vào các đô thị ven biển và trung tâm dầu khí - dịch vụ",
+                    "Do nông nghiệp chiếm 80% lao động",
+                    "Do không có thành phố nào",
+                    "Do toàn bộ lãnh thổ là rừng rậm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hoang mạc rộng lớn khiến dân số tập trung cao độ tại các đô thị."
+                },
+                {
+                  "id": "d11_b15_n_mc20",
+                  "question": "Cơ cấu dân số trẻ ở Tây Nam Á tạo ra lợi thế nào nếu tình hình chính trị ổn định?",
+                  "options": [
+                    "Nguồn lao động dồi dào, năng động phục vụ phát triển kinh tế và đa dạng hóa ngành nghề",
+                    "Thiếu hụt lao động trầm trọng",
+                    "Tỉ lệ người già trên 65 tuổi chiếm 50%",
+                    "Không cần trường học"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dân số trẻ là nguồn lực quan trọng để chuyển đổi kinh tế hậu dầu mỏ."
+                },
+                {
+                  "id": "d11_b15_n_mc21",
+                  "question": "Sông Nin chảy qua Ai Cập (Bắc Phi) còn hai sông Ti-grơ và Ơ-phrát chảy qua các nước nào ở Tây Nam Á?",
+                  "options": [
+                    "Thổ Nhĩ Kỳ, Xi-ri và I-rắc",
+                    "Ả Rập Xê-út và Ô-man",
+                    "I-xra-en và Gioóc-đa-ni",
+                    "I-ran và Áp-ga-ni-xtan"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lưu vực Ti-grơ - Ơ-phrát gắn liền với Thổ Nhĩ Kỳ, Xi-ri và I-rắc."
+                },
+                {
+                  "id": "d11_b15_n_mc22",
+                  "question": "Để giảm sự phụ thuộc vào nguồn thu dầu mỏ hữu hạn, nhiều nước Tây Nam Á (như UAE, Ả Rập Xê-út) đang:",
+                  "options": [
+                    "Đầu tư mạnh vào du lịch cao cấp, hàng không, tài chính, năng lượng mặt trời và đô thị thông minh",
+                    "Chỉ khai thác thêm than đá",
+                    "Đóng cửa sân bay quốc tế",
+                    "Ngừng phát triển dịch vụ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đa dạng hóa kinh tế (như Dubai/UAE, tầm nhìn 2030 của Ả Rập Xê-út) là xu hướng lớn."
+                },
+                {
+                  "id": "d11_b15_n_mc23",
+                  "question": "Khu vực Biển Chết nằm giữa I-xra-en và Gioóc-đa-ni có đặc điểm nổi bật nào?",
+                  "options": [
+                    "Là hồ nước mặn có độ mặn cực cao và nằm thấp hơn mực nước biển",
+                    "Là hồ nước ngọt lớn nhất thế giới",
+                    "Nằm trên đỉnh núi cao 5 000m",
+                    "Là vùng băng tuyết"
+                  ],
+                  "correct": 0,
+                  "explanation": "Biển Chết nổi tiếng với độ mặn rất cao, thu hút du lịch chăm sóc sức khỏe."
+                },
+                {
+                  "id": "d11_b15_n_mc24",
+                  "question": "Tổng kết Bài 15, yếu tố tự nhiên nào vừa là nguồn lực giàu có vừa là nguyên nhân gây nhiều tranh chấp ở Tây Nam Á?",
+                  "options": [
+                    "Vị trí địa chiến lược ngã ba Á - Âu - Phi và trữ lượng dầu mỏ, khí tự nhiên khổng lồ",
+                    "Rừng mưa nhiệt đới",
+                    "Nguồn cá tuyết",
+                    "Khí hậu ôn đới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vị trí chiến lược và dầu mỏ tạo ra cả cơ hội thịnh vượng lẫn cạnh tranh địa chính trị."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_b15_n_tf1",
+                  "context": "Về vị trí địa lí và phạm vi Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Gồm 20 quốc gia, diện tích đất khoảng 7 triệu km².",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nằm ở ngã ba giao thông quan trọng giữa 3 châu lục Á, Âu, Phi.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tiếp giáp vịnh Péc-xích, biển Ả Rập, Biển Đỏ, Địa Trung Hải, Biển Đen, biển Ca-xpi.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Không có bất kì tuyến hàng hải quốc tế quan trọng nào đi qua gần khu vực.",
+                      "answer": false,
+                      "explanation": "Kênh đào Xuy-ê và eo biển Hoóc-mút là tuyến hàng hải chiến lược toàn cầu."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b15_n_tf2",
+                  "context": "Về địa hình và khí hậu Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Phần lớn diện tích là núi cao, sơn nguyên và hoang mạc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khí hậu nhiệt đới khô và cận nhiệt khô chiếm ưu thế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sông Ti-grơ và Ơ-phrát bồi đắp đồng bằng Lưỡng Hà màu mỡ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mạng lưới sông ngòi dày đặc giúp khu vực luôn dư thừa nước ngọt.",
+                      "answer": false,
+                      "explanation": "Sông ngòi thưa thớt, thiếu nước ngọt là thách thức lớn."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b15_n_tf3",
+                  "context": "Về tài nguyên khoáng sản Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Dầu mỏ và khí tự nhiên tập trung nhiều nhất quanh vịnh Péc-xích.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Là nguồn thu ngoại tệ chủ yếu giúp nhiều nước có GNI rất cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tây Nam Á có trữ lượng dầu mỏ nhỏ hơn Đông Nam Á.",
+                      "answer": false,
+                      "explanation": "Tây Nam Á có trữ lượng dầu mỏ lớn nhất thế giới."
+                    },
+                    {
+                      "text": "Nhiều nước đang đầu tư năng lượng mặt trời để chuẩn bị cho thời kì hậu dầu mỏ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b15_n_tf4",
+                  "context": "Về dân số và phân bố dân cư Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Năm 2020 có 402,5 triệu người, là khu vực khá ít dân so với diện tích.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Dân cư tập trung ở vùng ven biển, đồng bằng Lưỡng Hà, nơi có nước ngọt.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ nam giới ít hơn nữ giới rất nhiều.",
+                      "answer": false,
+                      "explanation": "Tỉ lệ nam nhiều hơn nữ và có xu hướng tăng."
+                    },
+                    {
+                      "text": "Cơ cấu dân số trẻ, lực lượng lao động dồi dào.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b15_n_tf5",
+                  "context": "Về đô thị hóa và dân tộc Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Tỉ lệ dân thành thị cao, khoảng 80–90% dân số.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "I-xta-bun, Tê-hê-ran và các đô thị ở I-xra-en là những trung tâm đô thị tiêu biểu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phần lớn dân cư là người Ả Rập, bên cạnh người Thổ Nhĩ Kỳ, Ba Tư, Do Thái.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tất cả người dân Tây Nam Á đều sống du mục trong hoang mạc.",
+                      "answer": false,
+                      "explanation": "Phần lớn (80–90%) sống tại các đô thị."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b15_n_tf6",
+                  "context": "Về xã hội và chất lượng cuộc sống Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Chất lượng cuộc sống người dân được cải thiện nhờ nguồn thu dầu mỏ và dịch vụ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Có sự chênh lệch lớn về mức sống giữa các nước giàu dầu mỏ và nước nghèo/có chiến tranh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Xung đột tôn giáo, sắc tộc và bất ổn chính trị vẫn diễn ra ở một số quốc gia.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tất cả 20 quốc gia Tây Nam Á đều hoàn toàn ổn định, không có xung đột.",
+                      "answer": false,
+                      "explanation": "Một số nước như Xi-ri, Y-ê-men, Pa-le-xtin - I-xra-en vẫn phức tạp."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b15_n_tf7",
+                  "context": "Về giải pháp phát triển bền vững của Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Ứng dụng công nghệ khử mặn nước biển và tưới tiết kiệm để khắc phục hạn hán.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đa dạng hóa nền kinh tế sang du lịch, tài chính, công nghệ cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chỉ nên phụ thuộc mãi mãi vào xuất khẩu dầu thô.",
+                      "answer": false,
+                      "explanation": "Dầu mỏ hữu hạn và xu hướng thế giới đang chuyển dịch xanh."
+                    },
+                    {
+                      "text": "Tăng cường đối thoại hòa bình để ổn định phát triển khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_b15_n_tf8",
+                  "context": "So sánh Tây Nam Á với Đông Nam Á (2020):",
+                  "statements": [
+                    {
+                      "text": "Tây Nam Á có diện tích lớn hơn Đông Nam Á (7 triệu km² so với 4,5 triệu km²).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Dân số Tây Nam Á ít hơn Đông Nam Á (402,5 triệu so với 668,4 triệu người).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ dân thành thị của Tây Nam Á (80–90%) cao hơn Đông Nam Á (49%).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mật độ dân số Tây Nam Á cao gấp 3 lần Đông Nam Á.",
+                      "answer": false,
+                      "explanation": "Mật độ Tây Nam Á (~57,5 người/km²) thấp hơn nhiều so với Đông Nam Á (~148 người/km²)."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_b15_n_s1",
+                  "question": "Năm 2020, dân số Đông Nam Á là 668,4 triệu người, dân số Tây Nam Á là 402,5 triệu người. Dân số Đông Nam Á nhiều hơn Tây Nam Á bao nhiêu triệu người (dùng dấu phẩy, ví dụ 265,9)?",
+                  "answer": "265,9",
+                  "explanation": "668,4 - 402,5 = 265,9 triệu người."
+                },
+                {
+                  "id": "d11_b15_n_s2",
+                  "question": "Diện tích Tây Nam Á khoảng 7 triệu km², diện tích Đông Nam Á khoảng 4,5 triệu km². Diện tích Tây Nam Á lớn hơn Đông Nam Á bao nhiêu triệu km² (dùng dấu phẩy, ví dụ 2,5)?",
+                  "answer": "2,5",
+                  "explanation": "7 - 4,5 = 2,5 triệu km²."
+                },
+                {
+                  "id": "d11_b15_n_s3",
+                  "question": "Tây Nam Á có tỉ lệ dân thành thị khoảng 85% trong tổng số 402,5 triệu dân. Tính số dân nông thôn ước tính của Tây Nam Á (đơn vị: triệu người, làm tròn hàng đơn vị).",
+                  "answer": "60",
+                  "explanation": "Tỉ lệ nông thôn = 100 - 85 = 15%. 402,5 × 15% = 60,375 ≈ 60 triệu người."
+                },
+                {
+                  "id": "d11_b15_n_s4",
+                  "question": "Một quốc gia vùng Vịnh có 10 triệu dân, trong đó lao động nhập cư chiếm 82%. Tính số lao động nhập cư ở quốc gia đó (đơn vị: triệu người, dùng dấu phẩy, ví dụ 8,2).",
+                  "answer": "8,2",
+                  "explanation": "10 × 82% = 8,2 triệu người."
+                },
+                {
+                  "id": "d11_b15_n_s5",
+                  "question": "Tây Nam Á nắm giữ khoảng 48% trữ lượng dầu mỏ thế giới. Nếu trữ lượng dầu mỏ thế giới là 1 700 tỉ thùng, trữ lượng của Tây Nam Á là bao nhiêu tỉ thùng (viết số nguyên)?",
+                  "answer": "816",
+                  "explanation": "1 700 × 48% = 816 tỉ thùng."
+                },
+                {
+                  "id": "d11_b15_n_s6",
+                  "question": "Một nhà máy khử mặn ở Ả Rập Xê-út sản xuất 1,2 triệu m³ nước ngọt mỗi ngày. Trong 30 ngày, nhà máy cung cấp được bao nhiêu triệu m³ nước ngọt (viết số nguyên)?",
+                  "answer": "36",
+                  "explanation": "1,2 × 30 = 36 triệu m³."
+                },
+                {
+                  "id": "d11_b15_n_s7",
+                  "question": "Một nước Tây Nam Á có dân số 35 triệu người, tỉ lệ nam giới chiếm 58%. Số dân nữ ở nước đó là bao nhiêu triệu người (dùng dấu phẩy, ví dụ 14,7)?",
+                  "answer": "14,7",
+                  "explanation": "Tỉ lệ nữ = 100 - 58 = 42%. 35 × 42% = 14,7 triệu người."
+                },
+                {
+                  "id": "d11_b15_n_s8",
+                  "question": "Trong 20 quốc gia Tây Nam Á, có 6 quốc gia thuộc Hội đồng Hợp tác Vùng Vịnh (GCC). Các quốc gia GCC chiếm bao nhiêu phần trăm tổng số quốc gia Tây Nam Á (viết số nguyên)?",
+                  "answer": "30",
+                  "explanation": "(6 / 20) × 100% = 30%."
+                }
+              ]
+            }
+          }
+        }
+      ],
       "matrices": []
     },
     {
