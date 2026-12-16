@@ -354,7 +354,7 @@
     }
 
     const STORAGE_STATE_KEY = 'sotay_ontap_state_v1';
-    const STORAGE_QUIZ_CACHE_KEY = 'sotay_ontap_quiz_cache_v1';
+    const STORAGE_QUIZ_CACHE_KEY = 'sotay_ontap_quiz_cache_v2';
 
     function getQuizCacheKey(gradeId, subjectId, lessonId, levelKey, mixLessons) {
       if (levelKey === 'tonghop') {
@@ -796,13 +796,13 @@
         state.quizIndex = 0;
         state.quizSummaryVisible = false;
         if (levelKey === 'hieu') {
-          state.quizItems = cloneAndNormalizeLevelItems(lesson.levels.hieu, s.hasCalculation);
+          state.quizItems = cloneAndNormalizeLevelItems(lesson.levels.hieu, s.hasCalculation).map(randomizeMcOptions);
         } else if (levelKey === 'nho') {
-          state.quizItems = cloneAndNormalizeLevelItems(lesson.levels.nho, s.hasCalculation);
+          state.quizItems = cloneAndNormalizeLevelItems(lesson.levels.nho, s.hasCalculation).map(randomizeMcOptions);
         } else {
           const part1 = cloneAndNormalizeLevelItems(lesson.levels.hieu, s.hasCalculation);
           const part2 = cloneAndNormalizeLevelItems(lesson.levels.nho, s.hasCalculation);
-          state.quizItems = shuffleArray([...part1, ...part2]);
+          state.quizItems = shuffleArray([...part1, ...part2]).map(randomizeMcOptions);
         }
       }
 
