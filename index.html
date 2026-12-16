@@ -84,23 +84,29 @@
           </span>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
-          <button id="btn-mode-read" class="card-hover text-left p-5 rounded-2xl border-2 border-slate-200 bg-slate-50/70 hover:border-indigo-400 hover:bg-indigo-50/40">
-            <div class="text-xs font-bold uppercase tracking-wide text-indigo-600 mb-1">Chắt lọc kiến thức SGK</div>
-            <div class="text-lg font-bold text-slate-900 mb-1">Đọc nội dung</div>
-            <p class="text-xs sm:text-sm text-slate-600">Xem phần tóm tắt trọng tâm, từ khóa và mốc sự kiện từng bài.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          <button id="btn-mode-read" class="card-hover text-left p-4 sm:p-5 rounded-2xl border-2 border-slate-200 bg-slate-50/70 hover:border-indigo-400 hover:bg-indigo-50/40">
+            <div class="text-xs font-bold uppercase tracking-wide text-indigo-600 mb-1">Kiến thức SGK</div>
+            <div class="text-base sm:text-lg font-bold text-slate-900 mb-1">Đọc nội dung</div>
+            <p class="text-xs text-slate-600">Xem tóm tắt trọng tâm, từ khóa và mốc sự kiện từng bài.</p>
           </button>
 
-          <button id="btn-mode-practice" class="card-hover text-left p-5 rounded-2xl border-2 border-indigo-200 bg-indigo-50/50 hover:border-indigo-500 hover:bg-indigo-50">
+          <button id="btn-mode-practice" class="card-hover text-left p-4 sm:p-5 rounded-2xl border-2 border-indigo-200 bg-indigo-50/50 hover:border-indigo-500 hover:bg-indigo-50">
             <div class="text-xs font-bold uppercase tracking-wide text-emerald-600 mb-1">Hiểu • Nhớ • Vận dụng</div>
-            <div class="text-lg font-bold text-slate-900 mb-1">Làm bài</div>
-            <p class="text-xs sm:text-sm text-slate-600">Luyện tập từng bài theo cấu trúc Trắc nghiệm, Đúng/Sai và Trả lời ngắn.</p>
+            <div class="text-base sm:text-lg font-bold text-slate-900 mb-1">Làm bài</div>
+            <p class="text-xs text-slate-600">Luyện tập từng bài theo Trắc nghiệm, Đúng/Sai và Trả lời ngắn.</p>
           </button>
 
-          <button id="btn-mode-mix" class="card-hover text-left p-5 rounded-2xl border-2 border-violet-200 bg-violet-50/50 hover:border-violet-500 hover:bg-violet-50">
+          <button id="btn-mode-mix" class="card-hover text-left p-4 sm:p-5 rounded-2xl border-2 border-violet-200 bg-violet-50/50 hover:border-violet-500 hover:bg-violet-50">
             <div class="text-xs font-bold uppercase tracking-wide text-violet-700 mb-1">Trộn nhiều bài (A–Z)</div>
-            <div id="btn-mode-mix-title" class="text-lg font-bold text-slate-900 mb-1">Giải tổng hợp</div>
-            <p class="text-xs sm:text-sm text-slate-600">Chọn các bài muốn ôn rồi bốc ngẫu nhiên từ cả Hiểu &amp; Nhớ thành 1 đề.</p>
+            <div id="btn-mode-mix-title" class="text-base sm:text-lg font-bold text-slate-900 mb-1">Giải tổng hợp</div>
+            <p class="text-xs text-slate-600">Chọn các bài muốn ôn rồi bốc ngẫu nhiên từ Hiểu &amp; Nhớ.</p>
+          </button>
+
+          <button id="btn-mode-matrix" class="card-hover text-left p-4 sm:p-5 rounded-2xl border-2 border-amber-200 bg-amber-50/50 hover:border-amber-500 hover:bg-amber-50">
+            <div class="text-xs font-bold uppercase tracking-wide text-amber-700 mb-1">Giữa kì • Cuối kì 1/2</div>
+            <div class="text-base sm:text-lg font-bold text-slate-900 mb-1">Ôn Ma trận</div>
+            <p class="text-xs text-slate-600">Ôn trọng tâm &amp; làm bộ câu hỏi bám sát ma trận đề thi.</p>
           </button>
         </div>
       </div>
@@ -316,11 +322,13 @@
       subjectId: null,
       hubMode: 'read', // read | practice | mix
       selectedMixLessons: [], // array of lesson IDs
+      activeKind: 'lesson', // lesson | matrix
       lessonId: null,
       levelKey: 'hieu', // hieu | nho | vandung | tonghop
       quizItems: [],
       quizIndex: 0,
-      quizAnswers: {} // { [itemId]: ... }
+      quizAnswers: {}, // { [itemId]: ... }
+      quizSummaryVisible: false
     };
 
     const views = ['grades', 'subjects', 'hub', 'read', 'levels', 'quiz'];
@@ -344,6 +352,56 @@
       setTimeout(() => toastEl.classList.add('hidden'), 2200);
     }
 
+    const STORAGE_STATE_KEY = 'sotay_ontap_state_v1';
+    const STORAGE_QUIZ_CACHE_KEY = 'sotay_ontap_quiz_cache_v1';
+
+    function getQuizCacheKey(gradeId, subjectId, lessonId, levelKey, mixLessons) {
+      if (levelKey === 'tonghop') {
+        const sorted = [...(mixLessons || [])].sort().join(',');
+        return `${gradeId}_${subjectId}_tonghop_${sorted}`;
+      }
+      return `${gradeId}_${subjectId}_${state.activeKind || 'lesson'}_${lessonId}_${levelKey}`;
+    }
+
+    function saveAppState() {
+      try {
+        localStorage.setItem(STORAGE_STATE_KEY, JSON.stringify(state));
+        if (state.view === 'quiz' && state.quizItems && state.quizItems.length > 0) {
+          const raw = localStorage.getItem(STORAGE_QUIZ_CACHE_KEY);
+          const cache = raw ? JSON.parse(raw) : {};
+          const key = getQuizCacheKey(state.gradeId, state.subjectId, state.lessonId, state.levelKey, state.selectedMixLessons);
+          cache[key] = {
+            quizItems: state.quizItems,
+            quizIndex: state.quizIndex,
+            quizAnswers: state.quizAnswers,
+            quizSummaryVisible: !!state.quizSummaryVisible,
+            updatedAt: Date.now()
+          };
+          localStorage.setItem(STORAGE_QUIZ_CACHE_KEY, JSON.stringify(cache));
+        }
+      } catch (e) { /* ignore storage quota errors */ }
+    }
+
+    function loadCachedQuiz(key) {
+      try {
+        const raw = localStorage.getItem(STORAGE_QUIZ_CACHE_KEY);
+        if (!raw) return null;
+        const cache = JSON.parse(raw);
+        return cache[key] || null;
+      } catch (e) { return null; }
+    }
+
+    function clearCachedQuiz(key) {
+      try {
+        const raw = localStorage.getItem(STORAGE_QUIZ_CACHE_KEY);
+        if (!raw) return;
+        const cache = JSON.parse(raw);
+        delete cache[key];
+        localStorage.setItem(STORAGE_QUIZ_CACHE_KEY, JSON.stringify(cache));
+      } catch (e) {}
+    }
+
+
     function getGrade() {
       return CURRICULUM_DATA.grades.find(g => g.id === state.gradeId);
     }
@@ -353,7 +411,11 @@
     }
     function getLesson() {
       const s = getSubject();
-      return s ? s.lessons.find(l => l.id === state.lessonId) : null;
+      if (!s) return null;
+      if (state.activeKind === 'matrix') {
+        return (s.matrices || []).find(m => m.id === state.lessonId) || null;
+      }
+      return s.lessons.find(l => l.id === state.lessonId) || null;
     }
 
     function switchView(nextView) {
@@ -365,6 +427,7 @@
       btnBack.classList.toggle('hidden', isHome);
       btnHome.classList.toggle('hidden', isHome);
       updateBreadcrumb();
+      saveAppState();
     }
 
     function updateBreadcrumb() {
@@ -451,17 +514,21 @@
       const listTitle = document.getElementById('lessons-list-title');
       if (state.hubMode === 'read') listTitle.textContent = 'Chọn bài để Đọc nội dung chắt lọc:';
       else if (state.hubMode === 'practice') listTitle.textContent = 'Chọn bài để Làm bài (Hiểu / Nhớ / Vận dụng):';
+      else if (state.hubMode === 'matrix') listTitle.textContent = `Ôn theo Ma trận đề thi môn ${s.name}:`;
       else listTitle.textContent = `Tick chọn các bài ${s.name} muốn trộn vào đề tổng hợp:`;
 
       const btnRead = document.getElementById('btn-mode-read');
       const btnPractice = document.getElementById('btn-mode-practice');
       const btnMix = document.getElementById('btn-mode-mix');
+      const btnMatrix = document.getElementById('btn-mode-matrix');
       btnRead.classList.toggle('ring-2', state.hubMode === 'read');
       btnRead.classList.toggle('ring-indigo-500', state.hubMode === 'read');
       btnPractice.classList.toggle('ring-2', state.hubMode === 'practice');
       btnPractice.classList.toggle('ring-indigo-500', state.hubMode === 'practice');
       btnMix.classList.toggle('ring-2', state.hubMode === 'mix');
       btnMix.classList.toggle('ring-violet-500', state.hubMode === 'mix');
+      btnMatrix.classList.toggle('ring-2', state.hubMode === 'matrix');
+      btnMatrix.classList.toggle('ring-amber-500', state.hubMode === 'matrix');
 
       const mixToolbar = document.getElementById('mix-toolbar');
       mixToolbar.classList.toggle('hidden', state.hubMode !== 'mix' || s.lessons.length === 0);
@@ -469,6 +536,56 @@
 
       const container = document.getElementById('lessons-container');
       container.innerHTML = '';
+
+      if (state.hubMode === 'matrix') {
+        const matrices = s.matrices || [];
+        if (matrices.length === 0) {
+          container.innerHTML = `
+            <div class="p-5 rounded-xl bg-amber-50/50 border border-dashed border-amber-300 text-center">
+              <p class="text-sm font-semibold text-slate-800 mb-1">Chưa có Ma trận đề thi nào cho môn ${s.name} (${g.name})</p>
+              <p class="text-xs text-slate-600">Bạn chỉ cần gửi file ma trận (Giữa kì / Cuối kì 1 hoặc 2) kèm <code>lop${g.id}.js</code> cho AI để tạo bộ câu hỏi trọng tâm vào đây — không làm mất bài học tổng quát.</p>
+            </div>
+          `;
+          return;
+        }
+        matrices.forEach(mat => {
+          const hCount = (mat.levels.hieu.mc.length + mat.levels.hieu.tf.length + (s.hasCalculation ? mat.levels.hieu.short.length : 0));
+          const nCount = (mat.levels.nho.mc.length + mat.levels.nho.tf.length + (s.hasCalculation ? mat.levels.nho.short.length : 0));
+          const row = document.createElement('div');
+          row.className = 'w-full p-4 rounded-xl border border-amber-200 bg-amber-50/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3';
+          row.innerHTML = `
+            <div>
+              <div class="flex items-center gap-2 mb-0.5">
+                <span class="px-2 py-0.5 rounded-md text-[10px] font-bold uppercase bg-amber-100 text-amber-800">${mat.period || 'Ma trận'}</span>
+                <span class="text-sm sm:text-base font-bold text-slate-900">${mat.title}</span>
+              </div>
+              <div class="text-xs text-slate-500">Hiểu: ${hCount} câu • Nhớ: ${nCount} câu • Vận dụng: ${hCount + nCount} câu</div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button class="btn-mat-read px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:border-indigo-400">
+                Đọc trọng tâm
+              </button>
+              <button class="btn-mat-practice px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-600 text-white hover:bg-amber-700">
+                Làm bài →
+              </button>
+            </div>
+          `;
+          row.querySelector('.btn-mat-read').addEventListener('click', () => {
+            state.activeKind = 'matrix';
+            state.lessonId = mat.id;
+            renderReadView();
+            switchView('read');
+          });
+          row.querySelector('.btn-mat-practice').addEventListener('click', () => {
+            state.activeKind = 'matrix';
+            state.lessonId = mat.id;
+            renderLevelsView();
+            switchView('levels');
+          });
+          container.appendChild(row);
+        });
+        return;
+      }
 
       if (s.lessons.length === 0) {
         container.innerHTML = `
@@ -628,9 +745,20 @@
         return;
       }
       state.levelKey = 'tonghop';
-      state.quizAnswers = {};
-      state.quizIndex = 0;
-      state.quizItems = drawMixedExamItems();
+      const mixKey = getQuizCacheKey(state.gradeId, state.subjectId, null, 'tonghop', state.selectedMixLessons);
+      const cachedMix = loadCachedQuiz(mixKey);
+      if (cachedMix && cachedMix.quizItems && cachedMix.quizItems.length > 0) {
+        state.quizItems = cachedMix.quizItems;
+        state.quizIndex = cachedMix.quizIndex || 0;
+        state.quizAnswers = cachedMix.quizAnswers || {};
+        state.quizSummaryVisible = !!cachedMix.quizSummaryVisible;
+        showToast('Đã khôi phục đề tổng hợp đang làm dở!');
+      } else {
+        state.quizAnswers = {};
+        state.quizIndex = 0;
+        state.quizSummaryVisible = false;
+        state.quizItems = drawMixedExamItems();
+      }
 
       if (state.quizItems.length === 0) {
         showToast('Các bài bạn chọn chưa có câu hỏi nào!');
@@ -639,28 +767,42 @@
 
       document.getElementById('quiz-level-badge').textContent = `Giải tổng hợp • ${state.selectedMixLessons.length} bài`;
       document.getElementById('quiz-title').textContent = `Đề trộn ngẫu nhiên môn ${s.name} (từ Hiểu & Nhớ)`;
-      document.getElementById('quiz-summary').classList.add('hidden');
-      document.getElementById('question-card').classList.remove('hidden');
-
       switchView('quiz');
-      renderQuizQuestion();
+      if (state.quizSummaryVisible) {
+        updateQuizStats();
+        showQuizSummary();
+      } else {
+        document.getElementById('quiz-summary').classList.add('hidden');
+        document.getElementById('question-card').classList.remove('hidden');
+        renderQuizQuestion();
+      }
     }
 
     function startQuiz(levelKey) {
       const s = getSubject();
       const lesson = getLesson();
       state.levelKey = levelKey;
-      state.quizAnswers = {};
-      state.quizIndex = 0;
-
-      if (levelKey === 'hieu') {
-        state.quizItems = cloneAndNormalizeLevelItems(lesson.levels.hieu, s.hasCalculation);
-      } else if (levelKey === 'nho') {
-        state.quizItems = cloneAndNormalizeLevelItems(lesson.levels.nho, s.hasCalculation);
+      const qKey = getQuizCacheKey(state.gradeId, state.subjectId, state.lessonId, levelKey, state.selectedMixLessons);
+      const cachedQ = loadCachedQuiz(qKey);
+      if (cachedQ && cachedQ.quizItems && cachedQ.quizItems.length > 0) {
+        state.quizItems = cachedQ.quizItems;
+        state.quizIndex = cachedQ.quizIndex || 0;
+        state.quizAnswers = cachedQ.quizAnswers || {};
+        state.quizSummaryVisible = !!cachedQ.quizSummaryVisible;
+        showToast('Đã khôi phục bài làm trước đó!');
       } else {
-        const part1 = cloneAndNormalizeLevelItems(lesson.levels.hieu, s.hasCalculation);
-        const part2 = cloneAndNormalizeLevelItems(lesson.levels.nho, s.hasCalculation);
-        state.quizItems = shuffleArray([...part1, ...part2]);
+        state.quizAnswers = {};
+        state.quizIndex = 0;
+        state.quizSummaryVisible = false;
+        if (levelKey === 'hieu') {
+          state.quizItems = cloneAndNormalizeLevelItems(lesson.levels.hieu, s.hasCalculation);
+        } else if (levelKey === 'nho') {
+          state.quizItems = cloneAndNormalizeLevelItems(lesson.levels.nho, s.hasCalculation);
+        } else {
+          const part1 = cloneAndNormalizeLevelItems(lesson.levels.hieu, s.hasCalculation);
+          const part2 = cloneAndNormalizeLevelItems(lesson.levels.nho, s.hasCalculation);
+          state.quizItems = shuffleArray([...part1, ...part2]);
+        }
       }
 
       if (state.quizItems.length === 0) {
@@ -671,11 +813,15 @@
       const lvlLabel = { hieu: 'Mức Hiểu', nho: 'Mức Nhớ', vandung: 'Mức Vận dụng' };
       document.getElementById('quiz-level-badge').textContent = lvlLabel[levelKey];
       document.getElementById('quiz-title').textContent = lesson.title;
-      document.getElementById('quiz-summary').classList.add('hidden');
-      document.getElementById('question-card').classList.remove('hidden');
-
       switchView('quiz');
-      renderQuizQuestion();
+      if (state.quizSummaryVisible) {
+        updateQuizStats();
+        showQuizSummary();
+      } else {
+        document.getElementById('quiz-summary').classList.add('hidden');
+        document.getElementById('question-card').classList.remove('hidden');
+        renderQuizQuestion();
+      }
     }
 
     function isItemAnswered(item) {
@@ -879,11 +1025,15 @@
         }
       }
 
+      state.quizSummaryVisible = false;
+      saveAppState();
       document.getElementById('btn-q-prev').disabled = state.quizIndex === 0;
       document.getElementById('btn-q-next').textContent = state.quizIndex === state.quizItems.length - 1 ? 'Xem tổng kết →' : 'Câu tiếp theo →';
     }
 
     function showQuizSummary() {
+      state.quizSummaryVisible = true;
+      saveAppState();
       const total = state.quizItems.length;
       const correct = state.quizItems.filter(isItemCorrect).length;
       document.getElementById('question-card').classList.add('hidden');
@@ -916,6 +1066,11 @@
 
     document.getElementById('btn-mode-mix').addEventListener('click', () => {
       state.hubMode = 'mix';
+      renderHub();
+    });
+
+    document.getElementById('btn-mode-matrix').addEventListener('click', () => {
+      state.hubMode = 'matrix';
       renderHub();
     });
 
@@ -997,9 +1152,84 @@
     document.getElementById('btn-reset-all').addEventListener('click', resetAllQuiz);
     document.getElementById('btn-summary-reset').addEventListener('click', resetAllQuiz);
 
-    // Init
-    renderGrades();
-    switchView('grades');
+    // Init & Restore saved state
+    function restoreAppState() {
+      renderGrades();
+      try {
+        const raw = localStorage.getItem(STORAGE_STATE_KEY);
+        if (!raw) {
+          switchView('grades');
+          return;
+        }
+        const saved = JSON.parse(raw);
+        if (!saved || !saved.gradeId) {
+          switchView('grades');
+          return;
+        }
+        state = { ...state, ...saved };
+        const g = getGrade();
+        if (!g) {
+          state.view = 'grades';
+          switchView('grades');
+          return;
+        }
+        if (state.view === 'subjects') {
+          renderSubjects();
+          switchView('subjects');
+          return;
+        }
+        const s = getSubject();
+        if (!s) {
+          renderSubjects();
+          switchView('subjects');
+          return;
+        }
+        if (state.view === 'hub') {
+          renderHub();
+          switchView('hub');
+          return;
+        }
+        if (state.view === 'read') {
+          renderReadView();
+          switchView('read');
+          return;
+        }
+        if (state.view === 'levels') {
+          renderLevelsView();
+          switchView('levels');
+          return;
+        }
+        if (state.view === 'quiz' && state.quizItems && state.quizItems.length > 0) {
+          if (state.levelKey === 'tonghop') {
+            document.getElementById('quiz-level-badge').textContent = `Giải tổng hợp • ${state.selectedMixLessons.length} bài`;
+            document.getElementById('quiz-title').textContent = `Đề trộn ngẫu nhiên môn ${s.name} (từ Hiểu & Nhớ)`;
+          } else {
+            const lesson = getLesson();
+            if (!lesson) {
+              renderHub();
+              switchView('hub');
+              return;
+            }
+            const lvlLabel = { hieu: 'Mức Hiểu', nho: 'Mức Nhớ', vandung: 'Mức Vận dụng' };
+            document.getElementById('quiz-level-badge').textContent = lvlLabel[state.levelKey] || 'Làm bài';
+            document.getElementById('quiz-title').textContent = lesson.title;
+          }
+          switchView('quiz');
+          if (state.quizSummaryVisible) {
+            updateQuizStats();
+            showQuizSummary();
+          } else {
+            document.getElementById('quiz-summary').classList.add('hidden');
+            document.getElementById('question-card').classList.remove('hidden');
+            renderQuizQuestion();
+          }
+          return;
+        }
+      } catch (e) {}
+      switchView('grades');
+    }
+
+    restoreAppState();
   </script>
 </body>
 </html>

@@ -1,28 +1,36 @@
 /*
  * [AI_CONTENT_GUIDE] — HƯỚNG DẪN NẠP DỮ LIỆU CHO AI
  * - Mỗi khối lớp nằm ở một file riêng: lop1.js ... lop12.js
- * - Khi người dùng yêu cầu thêm bài học/câu hỏi cho lớp nào, chỉ cần sửa đúng file lop<N>.js đó.
- * - Cấu trúc mỗi bài học trong mảng `lessons` của môn học:
- *   {
- *     id: "baiX",
- *     title: "Bài X: Tên bài học",
- *     summaryHtml: "<p>Tóm tắt chắt lọc SGK cho nút Đọc nội dung</p>",
- *     levels: {
- *       hieu: {
- *         mc: [ { id, question, options: [A,B,C,D], correct: 0..3, explanation } ], // Chuẩn: 12 câu
- *         tf: [ { id, context, statements: [{ text, answer: true/false, explanation } x4] } ], // Chuẩn: 4 câu
- *         short: [ { id, question, answer: "...", explanation } ] // Chuẩn: 4 câu (CHỈ dùng khi hasCalculation: true)
- *       },
- *       nho: {
- *         mc: [ ... ],   // Chuẩn: 24 câu (gấp đôi mức Hiểu, xoáy sâu chi tiết)
- *         tf: [ ... ],   // Chuẩn: 8 câu
- *         short: [ ... ] // Chuẩn: 8 câu (nếu hasCalculation: true)
- *       }
- *       // KHÔNG tạo mức "vandung" trong file data — app tự động gộp Hiểu + Nhớ và trộn ngẫu nhiên!
- *     }
- *   }
+ * - Khi người dùng yêu cầu thêm bài học/câu hỏi cho lớp nào, dùng Python đọc nhanh cấu trúc và chèn vào đúng file lop<N>.js đó (KHÔNG đọc thủ công toàn bộ file).
+ * - Cấu trúc mỗi môn học có 2 mảng tách biệt:
+ *   1) `lessons`: Kho bài học tổng quát đầy đủ kiến thức SGK (KHÔNG xóa hay cắt gọt khi thêm ma trận).
+ *      {
+ *        id: "baiX",
+ *        title: "Bài X: Tên bài học",
+ *        summaryHtml: "<p>Tóm tắt chắt lọc SGK cho nút Đọc nội dung</p>",
+ *        levels: {
+ *          hieu: {
+ *            mc: [ { id, question, options: [A,B,C,D], correct: 0..3, explanation } ], // Chuẩn: 12 câu
+ *            tf: [ { id, context, statements: [{ text, answer: true/false, explanation } x4] } ], // Chuẩn: 4 câu
+ *            short: [ { id, question, answer: "...", explanation } ] // Chuẩn: 4 câu (CHỈ dùng khi hasCalculation: true)
+ *          },
+ *          nho: {
+ *            mc: [ ... ],   // Chuẩn: 24 câu (gấp đôi mức Hiểu, xoáy sâu chi tiết)
+ *            tf: [ ... ],   // Chuẩn: 8 câu
+ *            short: [ ... ] // Chuẩn: 8 câu (nếu hasCalculation: true)
+ *          }
+ *          // KHÔNG tạo mức "vandung" trong file data — app tự động gộp Hiểu + Nhớ và trộn ngẫu nhiên!
+ *        }
+ *      }
+ *   2) `matrices` (tùy chọn): Ôn trọng tâm theo Ma trận đề thi (Giữa kì 1, Cuối kì 1, Giữa kì 2, Cuối kì 2).
+ *      {
+ *        id: "gk1" | "ck1" | "gk2" | "ck2",
+ *        period: "Cuối kì 1",
+ *        title: "Ma trận Cuối kì 1 (2025–2026)",
+ *        summaryHtml: "<p>Tóm tắt đúng trọng tâm & tỉ lệ kiến thức cần học theo ma trận</p>",
+ *        levels: { hieu: { mc, tf, short }, nho: { mc, tf, short } } // Sinh câu hỏi bám sát ma trận
+ *      }
  */
-window.STUDY_DATA = window.STUDY_DATA || {};
 window.STUDY_DATA[11] = {
   "id": 11,
   "name": "Lớp 11",
@@ -69,25 +77,29 @@ window.STUDY_DATA[11] = {
             }
           }
         }
-      ]
+      ],
+      "matrices": []
     },
     {
       "id": "van",
       "name": "Ngữ văn",
       "hasCalculation": false,
-      "lessons": []
+      "lessons": [],
+      "matrices": []
     },
     {
       "id": "anh",
       "name": "Tiếng Anh",
       "hasCalculation": false,
-      "lessons": []
+      "lessons": [],
+      "matrices": []
     },
     {
       "id": "hoa",
       "name": "Hóa học",
       "hasCalculation": true,
-      "lessons": []
+      "lessons": [],
+      "matrices": []
     },
     {
       "id": "su",
@@ -4762,6 +4774,78 @@ window.STUDY_DATA[11] = {
                   ],
                   "correct": 0,
                   "explanation": "Triều Hồ không tập hợp được dân chúng (\"trăm vạn người trăm vạn lòng\") và tự giam mình trong thế phòng ngự bị động."
+                },
+                {
+                  "id": "su11_b7_h_mc7",
+                  "question": "Chiến thắng nào năm 981 của Lê Hoàn đã đánh tan quân xâm lược Tống, giữ vững nền độc lập của Đại Cồ Việt?",
+                  "options": [
+                    "Chiến thắng Bạch Đằng – Chi Lăng",
+                    "Chiến thắng Như Nguyệt",
+                    "Chiến thắng Rạch Gầm – Xoài Mút",
+                    "Chiến thắng Ngọc Hồi – Đống Đa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 981, Lê Hoàn chỉ huy quân dân Đại Cồ Việt đánh tan quân Tống trên sông Bạch Đằng và ở Chi Lăng."
+                },
+                {
+                  "id": "su11_b7_h_mc8",
+                  "question": "Cuộc kháng chiến chống quân xâm lược nào thắng lợi ở thế kỉ XVIII đã gắn liền với tên tuổi của Nguyễn Huệ (Quang Trung)?",
+                  "options": [
+                    "Chống quân Xiêm (1785) và chống quân Thanh (1789)",
+                    "Chống quân Minh (1406–1407) và chống quân Tống (1075–1077)",
+                    "Chống quân Nam Hán (938) và chống quân Mông – Nguyên (1288)",
+                    "Chống quân Lương (545) và chống quân Thanh (1789)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nguyễn Huệ chỉ huy quân Tây Sơn đánh tan quân Xiêm tại Rạch Gầm – Xoài Mút (1785) và quân Thanh tại Ngọc Hồi – Đống Đa (1789)."
+                },
+                {
+                  "id": "su11_b7_h_mc9",
+                  "question": "Vai trò quan trọng nhất của chiến tranh bảo vệ Tổ quốc trong lịch sử dân tộc Việt Nam là gì?",
+                  "options": [
+                    "Bảo vệ vững chắc độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ",
+                    "Mở rộng lãnh thổ Đại Việt ra toàn bộ khu vực Đông Á",
+                    "Giúp Việt Nam sớm trở thành cường quốc công nghiệp ở châu Á",
+                    "Xóa bỏ hoàn toàn chế độ phong kiến từ thế kỉ X"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chiến tranh bảo vệ Tổ quốc quyết định sự tồn vong của quốc gia, bảo vệ độc lập, chủ quyền và bản sắc văn hóa dân tộc."
+                },
+                {
+                  "id": "su11_b7_h_mc10",
+                  "question": "Nguyên nhân chủ yếu dẫn đến thắng lợi của các cuộc kháng chiến chống ngoại xâm trong lịch sử Việt Nam là gì?",
+                  "options": [
+                    "Tinh thần yêu nước, khối đại đoàn kết toàn dân và đường lối lãnh đạo đúng đắn",
+                    "Quân số và vũ khí của Việt Nam luôn áp đảo hoàn toàn quân xâm lược",
+                    "Các nước láng giềng luôn gửi quân sang chi viện trực tiếp",
+                    "Quân xâm lược tự rút lui vì không quen khí hậu nhiệt đới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lòng yêu nước, đoàn kết toàn dân cùng nghệ thuật quân sự sáng tạo, lấy ít địch nhiều là nhân tố quyết định thắng lợi."
+                },
+                {
+                  "id": "su11_b7_h_mc11",
+                  "question": "Cuộc kháng chiến chống Triệu Đà của An Dương Vương (179 TCN) không thành công chủ yếu do nguyên nhân nào?",
+                  "options": [
+                    "Chủ quan, mất cảnh giác và nội bộ triều đình rạn nứt",
+                    "Nước Âu Lạc không có thành lũy và vũ khí phòng thủ",
+                    "Quân Triệu Đà có sự hỗ trợ của thực dân phương Tây",
+                    "Nhân dân Âu Lạc không ủng hộ việc xây thành Cổ Loa"
+                  ],
+                  "correct": 0,
+                  "explanation": "An Dương Vương chủ quan trước âm mưu của Triệu Đà, để mất sự đoàn kết trong triều đình nên thành Cổ Loa thất thủ."
+                },
+                {
+                  "id": "su11_b7_h_mc12",
+                  "question": "Bài học lịch sử lớn nhất từ các cuộc kháng chiến chống ngoại xâm đối với công cuộc bảo vệ Tổ quốc hiện nay là gì?",
+                  "options": [
+                    "Củng cố khối đại đoàn kết toàn dân tộc kết hợp xây dựng thế trận quốc phòng toàn dân",
+                    "Chỉ tập trung phát triển lực lượng hải quân, bỏ qua lục quân",
+                    "Đóng cửa hoàn toàn, không giao lưu với các nước bên ngoài",
+                    "Chỉ dựa vào liên minh quân sự với một cường quốc duy nhất"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bài học xuyên suốt là xây dựng khối đại đoàn kết toàn dân, kết hợp sức mạnh dân tộc với sức mạnh thời đại."
                 }
               ],
               "tf": [
@@ -4788,6 +4872,84 @@ window.STUDY_DATA[11] = {
                       "text": "Nghệ thuật \"lấy ít địch nhiều\", \"tiên phát chế nhân\" là nét đặc sắc quân sự Việt Nam.",
                       "answer": true,
                       "explanation": "Các triều đại Lý, Trần, Tây Sơn đều vận dụng nghệ thuật quân sự sáng tạo."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b7_h_tf2",
+                  "context": "Tư liệu: Từ thế kỉ X đến thế kỉ XVIII, dân tộc Việt Nam đã tiến hành nhiều cuộc kháng chiến thắng lợi vang dội, bảo vệ vững chắc nền độc lập dân tộc.",
+                  "statements": [
+                    {
+                      "text": "a) Năm 938, Ngô Quyền sử dụng trận địa cọc ngầm trên sông Bạch Đằng đánh tan quân Nam Hán.",
+                      "answer": true,
+                      "explanation": "Đúng. Chiến thắng Bạch Đằng năm 938 chấm dứt hơn 1000 năm Bắc thuộc."
+                    },
+                    {
+                      "text": "b) Trong kháng chiến chống Tống (1075–1077), Lý Thường Kiệt chỉ phòng thủ bị động tại kinh thành Thăng Long.",
+                      "answer": false,
+                      "explanation": "Sai. Ông chủ động 'Tiên phát chế nhân' đánh sang đất Tống rồi lập phòng tuyến sông Như Nguyệt."
+                    },
+                    {
+                      "text": "c) Ba lần kháng chiến chống quân Mông – Nguyên (1258, 1285, 1287–1288) diễn ra dưới sự lãnh đạo của vương triều Trần.",
+                      "answer": true,
+                      "explanation": "Đúng. Triều Trần đã lãnh đạo quân dân đánh bại cả 3 lần xâm lược của Mông – Nguyên."
+                    },
+                    {
+                      "text": "d) Chiến thắng Ngọc Hồi – Đống Đa (1789) đã quét sạch 29 vạn quân Thanh xâm lược khỏi bờ cõi.",
+                      "answer": true,
+                      "explanation": "Đúng. Vua Quang Trung đại phá quân Thanh vào mùa xuân Kỷ Dậu 1789."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b7_h_tf3",
+                  "context": "Tư liệu: Bên cạnh những thắng lợi vẻ vang, lịch sử Việt Nam cũng ghi nhận một số cuộc kháng chiến không thành công như kháng chiến chống Triệu Đà (179 TCN), chống Minh (1406–1407) và chống Pháp (1858–1884).",
+                  "statements": [
+                    {
+                      "text": "a) Cả ba cuộc kháng chiến trên đều thất bại chủ yếu do không quy tụ được sức mạnh đoàn kết toàn dân.",
+                      "answer": true,
+                      "explanation": "Đúng. Thiếu sự gắn kết triều đình – nhân dân là nguyên nhân cốt lõi."
+                    },
+                    {
+                      "text": "b) Nhà Hồ thất bại trước quân Minh (1406–1407) một phần vì chưa thực hiện được cải cách hợp lòng dân và sa vào phòng ngự bị động.",
+                      "answer": true,
+                      "explanation": "Đúng. Hồ Quý Ly quá ỷ vào thành Đa Bang và phòng tuyến cố định."
+                    },
+                    {
+                      "text": "c) Triều đình nhà Nguyễn (1858–1884) đã kiên quyết phát động toàn dân kháng chiến chống Pháp đến cùng.",
+                      "answer": false,
+                      "explanation": "Sai. Triều đình nhà Nguyễn thiếu quyết tâm, thiên về chủ hòa và lần lượt kí các hiệp ước đầu hàng."
+                    },
+                    {
+                      "text": "d) Thất bại của các cuộc kháng chiến này không để lại bất kì bài học kinh nghiệm nào cho đời sau.",
+                      "answer": false,
+                      "explanation": "Sai. Đó là những bài học sâu sắc về đường lối lãnh đạo và xây dựng khối đại đoàn kết."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b7_h_tf4",
+                  "context": "Tư liệu: Chiến tranh bảo vệ Tổ quốc có ý nghĩa đặc biệt quan trọng đối với sự phát triển của lịch sử và văn hóa dân tộc Việt Nam.",
+                  "statements": [
+                    {
+                      "text": "a) Thắng lợi của các cuộc kháng chiến góp phần định hình và nâng cao lòng tự hào, ý thức tự cường dân tộc.",
+                      "answer": true,
+                      "explanation": "Đúng. Truyền thống yêu nước và bản sắc văn hóa Việt được hun đúc qua các cuộc kháng chiến."
+                    },
+                    {
+                      "text": "b) Nhờ vị trí địa chiến lược thuận lợi ở Đông Nam Á, Việt Nam chưa từng bị các thế lực ngoại xâm nhòm ngó.",
+                      "answer": false,
+                      "explanation": "Sai. Chính vị trí địa chiến lược quan trọng khiến Việt Nam thường xuyên đối mặt với ngoại xâm."
+                    },
+                    {
+                      "text": "c) Chiến tranh bảo vệ Tổ quốc tạo điều kiện giữ vững môi trường hòa bình để khôi phục và phát triển kinh tế – văn hóa.",
+                      "answer": true,
+                      "explanation": "Đúng. Độc lập được bảo vệ là tiền đề cho sự hưng thịnh của các triều đại Đại Việt."
+                    },
+                    {
+                      "text": "d) Nghệ thuật quân sự Việt Nam trong các cuộc kháng chiến mang tính chính nghĩa và nhân văn.",
+                      "answer": true,
+                      "explanation": "Đúng. Chiến tranh tự vệ chính nghĩa luôn kết hợp đánh giặc với mở đường hiếu sinh khi địch đầu hàng."
                     }
                   ]
                 }
@@ -4831,6 +4993,258 @@ window.STUDY_DATA[11] = {
                   ],
                   "correct": 0,
                   "explanation": "Sáng mồng 5 Tết Kỷ Dậu (1789), quân Tây Sơn hạ đồn Ngọc Hồi – Đống Đa, đánh tan 29 vạn quân Thanh."
+                },
+                {
+                  "id": "su11_b7_n_mc4",
+                  "question": "Việt Nam nằm ở khu vực Đông Nam Á, tiếp giáp trực tiếp với yếu tố địa lí chiến lược nào ở phía Đông và Đông Nam?",
+                  "options": [
+                    "Án ngữ Biển Đông — tuyến đường hàng hải huyết mạch nối Thái Bình Dương và Ấn Độ Dương",
+                    "Tiếp giáp trực tiếp với Đại Tây Dương",
+                    "Nằm sâu trong nội địa, không có đường bờ biển",
+                    "Án ngữ kênh đào Xuy-ê và Địa Trung Hải"
+                  ],
+                  "correct": 0,
+                  "explanation": "Việt Nam án ngữ Biển Đông, nằm trên trục giao thông nối liền Thái Bình Dương – Ấn Độ Dương, châu Á – châu Đại Dương."
+                },
+                {
+                  "id": "su11_b7_n_mc5",
+                  "question": "Trong cuộc kháng chiến chống Tống năm 981, trận đánh quyết định nào của Lê Hoàn diễn ra ở vùng cửa biển Đông Bắc?",
+                  "options": [
+                    "Trận Bạch Đằng",
+                    "Trận Như Nguyệt",
+                    "Trận Chương Dương",
+                    "Trận Tốt Động"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 981, Lê Hoàn cho đóng cọc ở sông Bạch Đằng để chặn và đánh tan thủy quân Tống."
+                },
+                {
+                  "id": "su11_b7_n_mc6",
+                  "question": "Chủ trương 'Tiên phát chế nhân' (tấn công trước để chế ngự địch) của Lý Thường Kiệt năm 1075 nhằm mục tiêu trực tiếp nào?",
+                  "options": [
+                    "Đánh vào các căn cứ tập kết quân lương của nhà Tống ở Ung Châu, Khâm Châu, Liêm Châu",
+                    "Chiếm đóng toàn bộ kinh đô Biện Kinh của nhà Tống",
+                    "Mở rộng biên giới Đại Việt lên phía bắc sông Dương Tử",
+                    "Ép nhà Tống kí hòa ước nhượng đất Quảng Đông"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đánh phá 3 châu Ung, Khâm, Liêm giúp phá hủy kho tàng, làm chậm và suy yếu kế hoạch xâm lược của nhà Tống."
+                },
+                {
+                  "id": "su11_b7_n_mc7",
+                  "question": "Trong cuộc kháng chiến chống Tống (1077), bài thơ 'Nam quốc sơn hà' vang lên bên phòng tuyến nào?",
+                  "options": [
+                    "Phòng tuyến sông Như Nguyệt (sông Cầu)",
+                    "Phòng tuyến sông Bạch Đằng",
+                    "Phòng tuyến thành Đa Bang",
+                    "Phòng tuyến Tam Điệp – Biện Sơn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Bài thơ 'Nam quốc sơn hà' được xem là bản Tuyên ngôn Độc lập đầu tiên, khích lệ quân dân trên phòng tuyến Như Nguyệt."
+                },
+                {
+                  "id": "su11_b7_n_mc8",
+                  "question": "Sau khi đánh bại quân Tống trên sông Như Nguyệt (1077), Lý Thường Kiệt đã chủ động thực hiện biện pháp gì để kết thúc chiến tranh?",
+                  "options": [
+                    "Cử sứ giả sang 'giảng hòa' để mở lối thoát danh dự cho quân Tống rút về nước",
+                    "Tiếp tục truy kích tiêu diệt toàn bộ quân Tống đến tận kinh đô",
+                    "Bắt toàn bộ tù binh Tống làm nô lệ suốt đời",
+                    "Cắt nhượng châu Quảng Nguyên cho nhà Tống"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chủ động giảng hòa khi đã nắm chắc phần thắng thể hiện truyền thống nhân đạo, giữ hòa hiếu lâu dài."
+                },
+                {
+                  "id": "su11_b7_n_mc9",
+                  "question": "Trong cuộc kháng chiến chống quân Mông Cổ lần thứ nhất (1258), trận phản công quyết định của quân dân nhà Trần diễn ra ở đâu?",
+                  "options": [
+                    "Đông Bộ Đầu (bến sông Hồng, Hà Nội)",
+                    "Vân Đồn (Quảng Ninh)",
+                    "Tây Kết (Hưng Yên)",
+                    "Hàm Tử (Hưng Yên)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tháng 1/1258, quân Trần mở cuộc phản công lớn tại Đông Bộ Đầu, buộc quân Mông Cổ phải rút chạy khỏi Thăng Long."
+                },
+                {
+                  "id": "su11_b7_n_mc10",
+                  "question": "Chiến thắng nào trong cuộc kháng chiến chống quân Nguyên lần thứ hai (1285) gắn liền với tên tuổi của Trần Quang Khải?",
+                  "options": [
+                    "Chiến thắng Chương Dương",
+                    "Chiến thắng Vân Đồn",
+                    "Chiến thắng Chi Lăng",
+                    "Chiến thắng Ngọc Hồi"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trần Quang Khải chỉ huy trận Chương Dương (1285), nổi tiếng với câu thơ 'Đoạt sáo Chương Dương độ'."
+                },
+                {
+                  "id": "su11_b7_n_mc11",
+                  "question": "Hội nghị nào đầu năm 1285 thể hiện rõ nhất tinh thần đoàn kết, quyết tâm đánh giặc của các bô lão đại diện cho nhân dân Đại Việt?",
+                  "options": [
+                    "Hội nghị Diên Hồng",
+                    "Hội nghị Bình Than",
+                    "Hội thề Lũng Nhai",
+                    "Hội thề Đông Quan"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tại Hội nghị Diên Hồng (1285), các bô lão đồng thanh hô vang 'Đánh!', thể hiện ý chí sắt đá của toàn dân."
+                },
+                {
+                  "id": "su11_b7_n_mc12",
+                  "question": "Trận thủy chiến nào ở Vân Đồn (1288) do Trần Khánh Dư chỉ huy đã góp phần quyết định làm quân Nguyên lâm vào cảnh thiếu lương thực?",
+                  "options": [
+                    "Đánh tan đoàn thuyền lương của Trương Văn Hổ",
+                    "Đánh chìm chiến thuyền của Thoát Hoan",
+                    "Phá hủy kho vũ khí của Ô Mã Nhi ở Thăng Long",
+                    "Chặn đánh kỵ binh Nguyên ở biên giới Lạng Sơn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trần Khánh Dư đánh tan đoàn thuyền lương của Trương Văn Hổ tại Vân Đồn, đẩy quân Nguyên vào thế cùng quẫn."
+                },
+                {
+                  "id": "su11_b7_n_mc13",
+                  "question": "Câu nói 'Nếu bệ hạ muốn hàng, xin hãy chém đầu thần trước đã' là của ai trong kháng chiến chống Mông – Nguyên?",
+                  "options": [
+                    "Trần Hưng Đạo (Trần Quốc Tuấn)",
+                    "Trần Thủ Độ",
+                    "Trần Bình Trọng",
+                    "Trần Quang Khải"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đây là câu trả lời nổi tiếng của Hưng Đạo Vương Trần Quốc Tuấn trước vua Trần Nhân Tông năm 1285."
+                },
+                {
+                  "id": "su11_b7_n_mc14",
+                  "question": "Trước khi tiến quân ra Bắc đại phá quân Thanh (cuối 1788 – đầu 1789), Nguyễn Huệ đã cho quân Tây Sơn lập phòng tuyến chặn địch ở đâu?",
+                  "options": [
+                    "Phòng tuyến Tam Điệp – Biện Sơn (Ninh Bình – Thanh Hóa)",
+                    "Phòng tuyến sông Như Nguyệt (Bắc Ninh)",
+                    "Phòng tuyến thành Đa Bang (Hà Nội)",
+                    "Phòng tuyến sông Gianh (Quảng Bình)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ngô Thì Nhậm đề xuất rút về lập phòng tuyến Tam Điệp – Biện Sơn để bảo toàn lực lượng chờ đại quân Nguyễn Huệ."
+                },
+                {
+                  "id": "su11_b7_n_mc15",
+                  "question": "Trong cuộc chiến chống quân Xiêm (1785), Nguyễn Huệ đã sử dụng chiến thuật gì tại khúc sông Tiền từ Rạch Gầm đến Xoài Mút?",
+                  "options": [
+                    "Nhử địch vào trận địa mai phục trên sông kết hợp hỏa lực hai bên bờ và cù lao",
+                    "Đóng cọc gỗ lim dưới lòng sông chờ thủy triều rút",
+                    "Cố thủ trong thành Gia Định chờ quân Xiêm tự rút",
+                    "Dùng kỵ binh đánh vu hồi từ phía Campuchia"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quân Tây Sơn bố trí mai phục dọc hai bờ sông Tiền và cù lao Thới Sơn, khóa chặt hai đầu tiêu diệt quân Xiêm."
+                },
+                {
+                  "id": "su11_b7_n_mc16",
+                  "question": "Cuộc kháng chiến chống Minh của nhà Hồ (1406–1407) thất bại tại phòng tuyến trọng yếu nào bên bờ sông Hồng?",
+                  "options": [
+                    "Thành Đa Bang (Ba Vì, Hà Nội)",
+                    "Thành Cổ Loa (Đông Anh, Hà Nội)",
+                    "Thành Tây Đô (Vĩnh Lộc, Thanh Hóa)",
+                    "Thành Gia Định (TP. Hồ Chí Minh)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quân Minh tập trung đánh phá thành Đa Bang — mắt xích trọng yếu trong phòng tuyến sông Hồng của nhà Hồ."
+                },
+                {
+                  "id": "su11_b7_n_mc17",
+                  "question": "Câu nói 'Tôi không sợ đánh, chỉ sợ lòng dân không theo' của Hồ Nguyên Trừng phản ánh hạn chế nào của nhà Hồ trong cuộc kháng chiến chống Minh?",
+                  "options": [
+                    "Chưa quy tụ được sự ủng hộ và đoàn kết của đông đảo nhân dân",
+                    "Thiếu vũ khí và thuyền chiến hiện đại",
+                    "Không có thành lũy kiên cố để phòng thủ",
+                    "Không biết sử dụng voi chiến trong chiến đấu"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhà Hồ có súng thần cơ, thành cao nhưng mất lòng dân nên không phát huy được sức mạnh toàn dân."
+                },
+                {
+                  "id": "su11_b7_n_mc18",
+                  "question": "Thực dân Pháp nổ súng mở đầu cuộc chiến tranh xâm lược Việt Nam vào ngày 1/9/1858 tại địa điểm nào?",
+                  "options": [
+                    "Bán đảo Sơn Trà (Đà Nẵng)",
+                    "Cửa biển Thuận An (Huế)",
+                    "Thành Gia Định (Nam Kỳ)",
+                    "Thành Hà Nội (Bắc Kỳ)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Liên quân Pháp – Tây Ban Nha nổ súng tấn công Đà Nẵng ngày 1/9/1858."
+                },
+                {
+                  "id": "su11_b7_n_mc19",
+                  "question": "Bản hiệp ước nào năm 1884 đã đánh dấu việc triều đình nhà Nguyễn chính thức đầu hàng, thừa nhận quyền bảo hộ của thực dân Pháp trên toàn cõi Việt Nam?",
+                  "options": [
+                    "Hiệp ước Pa-tơ-nốt (Patenôtre)",
+                    "Hiệp ước Nhâm Tuất (1862)",
+                    "Hiệp ước Giáp Tuất (1874)",
+                    "Hiệp ước Hác-măng (1883)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hiệp ước Pa-tơ-nốt (6/6/1884) đặt nền bảo hộ của Pháp trên toàn lãnh thổ Việt Nam."
+                },
+                {
+                  "id": "su11_b7_n_mc20",
+                  "question": "Điểm chung về nghệ thuật quân sự nổi bật trong kháng chiến chống Tống (1075–1077) và chống Mông – Nguyên (1258–1288) là gì?",
+                  "options": [
+                    "Kết hợp linh hoạt giữa phòng ngự chủ động, rút lui chiến lược và phản công quyết định",
+                    "Chỉ sử dụng lối đánh trực diện trên chiến trường đồng bằng",
+                    "Luôn chủ động đưa quân sang đánh chiếm kinh đô đối phương",
+                    "Không sử dụng chiến thuật thủy chiến trên sông"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cả nhà Lý và nhà Trần đều biết chọn thời cơ, kết hợp đánh phá hậu cần với trận quyết chiến chiến lược."
+                },
+                {
+                  "id": "su11_b7_n_mc21",
+                  "question": "Tác phẩm nào của Trần Quốc Tuấn được viết để khích lệ tinh thần chiến đấu của tướng sĩ trước cuộc kháng chiến chống quân Nguyên lần thứ hai (1285)?",
+                  "options": [
+                    "Hịch tướng sĩ",
+                    "Bình Ngô đại cáo",
+                    "Nam quốc sơn hà",
+                    "Chiếu dời đô"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hịch tướng sĩ là áng thiên cổ hùng văn khơi dậy lòng yêu nước và ý chí quyết chiến của quân sĩ nhà Trần."
+                },
+                {
+                  "id": "su11_b7_n_mc22",
+                  "question": "Yếu tố nào dưới đây KHÔNG phải là nguyên nhân thắng lợi của các cuộc kháng chiến chống ngoại xâm trong lịch sử Việt Nam?",
+                  "options": [
+                    "Sự vượt trội tuyệt đối về tiềm lực kinh tế và quân số so với kẻ thù",
+                    "Tính chất chính nghĩa của cuộc chiến tranh bảo vệ Tổ quốc",
+                    "Khối đại đoàn kết toàn dân tộc từ triều đình đến nhân dân",
+                    "Nghệ thuật quân sự độc đáo, lấy ít địch nhiều, lấy yếu thắng mạnh"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trong hầu hết các cuộc kháng chiến, quân dân ta luôn ở thế 'lấy ít địch nhiều' chứ không vượt trội về quân số."
+                },
+                {
+                  "id": "su11_b7_n_mc23",
+                  "question": "Thất bại của An Dương Vương (179 TCN) và nhà Nguyễn (1884) để lại bài học cảnh tỉnh sâu sắc nhất về vấn đề gì?",
+                  "options": [
+                    "Luôn đề cao cảnh giác trước âm mưu của kẻ thù và giữ vững sự đoàn kết nội bộ, lòng dân",
+                    "Tuyệt đối không được xây dựng thành lũy kiên cố",
+                    "Không nên giao thương buôn bán với các nước láng giềng",
+                    "Phải thay đổi kinh đô liên tục để tránh bị tấn công"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mất cảnh giác, chia rẽ nội bộ và xa rời nhân dân là nguyên nhân trực tiếp dẫn đến mất nước."
+                },
+                {
+                  "id": "su11_b7_n_mc24",
+                  "question": "Việc nhà nước ta hiện nay thực hiện chính sách quốc phòng toàn dân, bảo vệ chủ quyền biển đảo kế thừa trực tiếp bài học nào từ lịch sử chống ngoại xâm?",
+                  "options": [
+                    "Xây dựng lực lượng vũ trang gắn bó mật thiết với nhân dân và coi trọng vị trí địa chiến lược Biển Đông",
+                    "Chỉ tập trung phòng thủ ở khu vực biên giới đất liền phía Bắc",
+                    "Phó mặc việc bảo vệ chủ quyền cho các tổ chức quốc tế",
+                    "Tái lập nguyên xi hệ thống cọc gỗ thời trung đại"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thế trận quốc phòng toàn dân và an ninh nhân dân trên cả đất liền lẫn Biển Đông là sự kế thừa sáng tạo truyền thống dân tộc."
                 }
               ],
               "tf": [
@@ -4857,6 +5271,188 @@ window.STUDY_DATA[11] = {
                       "text": "Việc kế thừa bài học lịch sử giúp nghệ thuật quân sự Đại Việt ngày càng hoàn thiện.",
                       "answer": true,
                       "explanation": "Truyền thống đánh giặc giữ nước được đúc kết và phát huy qua nhiều thế hệ."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b7_n_tf2",
+                  "context": "Tư liệu: Việt Nam nằm ở vị trí ngã tư đường giao thông quốc tế, là cầu nối giữa lục địa Á – Âu với châu Đại Dương, giữa Thái Bình Dương và Ấn Độ Dương.",
+                  "statements": [
+                    {
+                      "text": "a) Vị trí địa chiến lược thuận lợi giúp Việt Nam sớm giao lưu kinh tế, văn hóa với thế giới bên ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng. Việt Nam nằm trên tuyến giao thương hàng hải quốc tế nhộn nhịp từ rất sớm."
+                    },
+                    {
+                      "text": "b) Chính vị trí địa chiến lược này khiến Việt Nam thường xuyên trở thành mục tiêu bành trướng của các đế chế lớn.",
+                      "answer": true,
+                      "explanation": "Đúng. Việt Nam là bàn đạp quan trọng để kiểm soát Đông Nam Á và Biển Đông."
+                    },
+                    {
+                      "text": "c) Trong lịch sử trước năm 1945, Việt Nam chỉ phải đối phó với các cuộc xâm lược từ phương Tây.",
+                      "answer": false,
+                      "explanation": "Sai. Phần lớn các cuộc chiến tranh bảo vệ Tổ quốc trước 1858 là chống các triều đại phong kiến phương Bắc và Xiêm."
+                    },
+                    {
+                      "text": "d) Biển Đông không đóng vai trò gì trong vị trí địa chiến lược của Việt Nam.",
+                      "answer": false,
+                      "explanation": "Sai. Biển Đông là mặt trận hàng hải chiến lược sống còn của Việt Nam."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b7_n_tf3",
+                  "context": "Tư liệu: Cuộc kháng chiến chống Tống thời Lý (1075–1077) dưới sự chỉ huy của Thái úy Lý Thường Kiệt là một mẫu mực về nghệ thuật quân sự chủ động.",
+                  "statements": [
+                    {
+                      "text": "a) Năm 1075, Lý Thường Kiệt thực hiện chủ trương 'Ngồi yên đợi giặc không bằng đem quân đánh trước để chặn mũi nhọn của giặc'.",
+                      "answer": true,
+                      "explanation": "Đúng. Đó là tư tưởng 'Tiên phát chế nhân' nổi tiếng của Lý Thường Kiệt."
+                    },
+                    {
+                      "text": "b) Cuộc tập kích năm 1075 đã đánh vào thành Ung Châu, Khâm Châu và Liêm Châu của nhà Tống.",
+                      "answer": true,
+                      "explanation": "Đúng. Quân Lý phá hủy hệ thống kho tàng hậu cần của địch tại 3 châu này."
+                    },
+                    {
+                      "text": "c) Phòng tuyến sông Như Nguyệt dài khoảng 100 km được đắp bằng đất, có đóng cọc tre dày đặc.",
+                      "answer": true,
+                      "explanation": "Đúng. Phòng tuyến Như Nguyệt đã chặn đứng hoàn toàn đại quân Quách Quỳ."
+                    },
+                    {
+                      "text": "d) Kết thúc kháng chiến, nhà Lý đòi nhà Tống phải cắt nhượng toàn bộ vùng Lưỡng Quảng.",
+                      "answer": false,
+                      "explanation": "Sai. Nhà Lý chủ động giảng hòa để quân Tống rút về nước, giữ vững biên giới Đại Việt."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b7_n_tf4",
+                  "context": "Tư liệu: Trong 30 năm (1258–1288), quân dân nhà Trần đã ba lần đánh bại đế quốc Mông – Nguyên hùng mạnh nhất thế giới lúc bấy giờ.",
+                  "statements": [
+                    {
+                      "text": "a) Cả ba lần kháng chiến, nhà Trần đều chủ động rút khỏi kinh thành Thăng Long theo kế sách 'vườn không nhà trống'.",
+                      "answer": true,
+                      "explanation": "Đúng. Kế sách này làm quân Mông – Nguyên chiếm được thành trống nhưng cạn kiệt lương thực."
+                    },
+                    {
+                      "text": "b) Hội nghị Bình Than (1282) và Hội nghị Diên Hồng (1285) thể hiện khối đoàn kết chặt chẽ từ vương hầu đến bô lão nhân dân.",
+                      "answer": true,
+                      "explanation": "Đúng. Toàn dân Đại Việt từ trên xuống dưới đều đồng lòng kháng chiến."
+                    },
+                    {
+                      "text": "c) Chiến thắng Bạch Đằng năm 1288 do Trần Quốc Tuấn chỉ huy đã bắt sống tướng giặc Thoát Hoan.",
+                      "answer": false,
+                      "explanation": "Sai. Tại Bạch Đằng 1288, quân Trần bắt sống Ô Mã Nhi; còn Thoát Hoan phải chui vào ống đồng chạy trốn về nước."
+                    },
+                    {
+                      "text": "d) Chiến thắng Vân Đồn của Trần Khánh Dư năm 1288 đã cắt đứt nguồn tiếp tế lương thực đường biển của quân Nguyên.",
+                      "answer": true,
+                      "explanation": "Đúng. Đoàn thuyền lương của Trương Văn Hổ bị tiêu diệt hoàn toàn tại Vân Đồn."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b7_n_tf5",
+                  "context": "Tư liệu: Cuối thế kỉ XVIII, phong trào Tây Sơn dưới sự lãnh đạo của Nguyễn Huệ đã liên tiếp lập nên hai chiến công chống ngoại xâm hiển hách.",
+                  "statements": [
+                    {
+                      "text": "a) Đầu năm 1785, Nguyễn Huệ đánh tan 5 vạn quân Xiêm tại trận Rạch Gầm – Xoài Mút trên sông Tiền.",
+                      "answer": true,
+                      "explanation": "Đúng. Đây là một trong những trận thủy chiến lớn nhất trong lịch sử Việt Nam."
+                    },
+                    {
+                      "text": "b) Cuối năm 1788, 29 vạn quân Thanh do Tôn Sĩ Nghị chỉ huy tiến vào Thăng Long theo lời cầu cứu của Lê Chiêu Thống.",
+                      "answer": true,
+                      "explanation": "Đúng. Lê Chiêu Thống rước quân Thanh về giày xéo đất nước."
+                    },
+                    {
+                      "text": "c) Cuộc hành quân thần tốc của vua Quang Trung ra Bắc diễn ra trong vòng một năm mới tới Thăng Long.",
+                      "answer": false,
+                      "explanation": "Sai. Cuộc hành quân và đại phá quân Thanh diễn ra thần tốc chỉ trong hơn 1 tháng (từ cuối tháng 11 âm lịch đến mùng 5 Tết Kỷ Dậu 1789)."
+                    },
+                    {
+                      "text": "d) Chiến thắng Ngọc Hồi – Đống Đa (1789) đã bảo vệ vững chắc nền độc lập dân tộc trước âm mưu xâm lược của nhà Thanh.",
+                      "answer": true,
+                      "explanation": "Đúng. Nhà Thanh từ bỏ hoàn toàn mưu đồ xâm chiếm Đại Việt."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b7_n_tf6",
+                  "context": "Tư liệu: Phân tích nguyên nhân không thành công của các cuộc kháng chiến chống Triệu Đà (179 TCN), chống Minh (1406–1407) và chống Pháp (1858–1884).",
+                  "statements": [
+                    {
+                      "text": "a) Triều đình nhà Hồ không xây dựng được khối đoàn kết toàn dân vì các cải cách trước đó chưa giải quyết triệt để mâu thuẫn xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng. Chính sách của nhà Hồ còn gây bất bình trong một bộ phận quý tộc Trần và nhân dân."
+                    },
+                    {
+                      "text": "b) Trong kháng chiến chống Pháp (1858–1884), triều đình Huế luôn ủng hộ và phối hợp chặt chẽ với các cuộc khởi nghĩa của nhân dân như Trương Định, Nguyễn Trung Trực.",
+                      "answer": false,
+                      "explanation": "Sai. Triều đình Huế ra lệnh bãi binh, cắt đất cầu hòa và thậm chí ngăn cản phong trào kháng chiến của nhân dân."
+                    },
+                    {
+                      "text": "c) An Dương Vương mất nước Âu Lạc một phần do tin vào kế hòa hoãn và gả con gái cho con trai Triệu Đà.",
+                      "answer": true,
+                      "explanation": "Đúng. Sự mất cảnh giác này khiến bí mật quân sự Cổ Loa bị lộ."
+                    },
+                    {
+                      "text": "d) Điểm chung của cả ba cuộc kháng chiến thất bại này là sự chênh lệch quá lớn về địa hình bất lợi cho phòng thủ.",
+                      "answer": false,
+                      "explanation": "Sai. Nguyên nhân chủ yếu nằm ở đường lối lãnh đạo sai lầm và không phát huy được sức mạnh toàn dân."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b7_n_tf7",
+                  "context": "Tư liệu: 'Xã tắc hai phen chồn ngựa đá / Non sông nghìn thuở vững âu vàng' (Trần Nhân Tông).",
+                  "statements": [
+                    {
+                      "text": "a) Hai câu thơ trên ca ngợi thắng lợi của quân dân nhà Trần trong cuộc kháng chiến chống quân Nguyên.",
+                      "answer": true,
+                      "explanation": "Đúng. Vua Trần Nhân Tông sáng tác hai câu thơ này sau chiến thắng Bạch Đằng 1288."
+                    },
+                    {
+                      "text": "b) Cụm từ 'hai phen chồn ngựa đá' gợi nhắc đến việc quân xâm lược Mông – Nguyên liên tiếp bị đánh bại.",
+                      "answer": true,
+                      "explanation": "Đúng. Chỉ sự thất bại thảm hại của giặc Nguyên trước sức mạnh Đại Việt."
+                    },
+                    {
+                      "text": "c) Sau chiến thắng năm 1288, nhà Trần không cần phải lo đến việc khôi phục kinh tế đất nước.",
+                      "answer": false,
+                      "explanation": "Sai. Sau chiến tranh, nhà Trần chú trọng khôi phục sản xuất, khoan thư sức dân."
+                    },
+                    {
+                      "text": "d) Chiến thắng của nhà Trần đã góp phần ngăn chặn làn sóng bành trướng của đế quốc Nguyên xuống Đông Nam Á.",
+                      "answer": true,
+                      "explanation": "Đúng. Đại Việt là lá chắn vững chắc bảo vệ khu vực trước vó ngựa Mông – Nguyên."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b7_n_tf8",
+                  "context": "Tư liệu: Giá trị của các bài học lịch sử chống ngoại xâm trong sự nghiệp xây dựng và bảo vệ Tổ quốc Việt Nam hiện nay.",
+                  "statements": [
+                    {
+                      "text": "a) Bài học củng cố khối đại đoàn kết toàn dân tộc là cơ sở để huy động sức mạnh tổng hợp bảo vệ Tổ quốc.",
+                      "answer": true,
+                      "explanation": "Đúng. Đoàn kết toàn dân luôn là nguồn sức mạnh vô địch."
+                    },
+                    {
+                      "text": "b) Nghệ thuật 'lấy ít địch nhiều', kết hợp đấu tranh quân sự với ngoại giao vẫn còn nguyên giá trị trong đường lối quốc phòng hòa bình hiện nay.",
+                      "answer": true,
+                      "explanation": "Đúng. Việt Nam kết hợp sức mạnh quân sự tự vệ với ngoại giao cây tre mềm dẻo, kiên quyết."
+                    },
+                    {
+                      "text": "c) Trong thời đại công nghệ cao hiện nay, tinh thần yêu nước của nhân dân không còn đóng vai trò quan trọng như trước.",
+                      "answer": false,
+                      "explanation": "Sai. Con người và lòng yêu nước vẫn là nhân tố quyết định bên cạnh vũ khí, trang bị hiện đại."
+                    },
+                    {
+                      "text": "d) Việc giáo dục truyền thống chống ngoại xâm giúp thế hệ trẻ nâng cao trách nhiệm bảo vệ chủ quyền biển đảo và biên giới quốc gia.",
+                      "answer": true,
+                      "explanation": "Đúng. Nhận thức đúng lịch sử bồi đắp ý thức công dân và trách nhiệm bảo vệ Tổ quốc."
                     }
                   ]
                 }
@@ -4907,9 +5503,222 @@ window.STUDY_DATA[11] = {
                   ],
                   "correct": 0,
                   "explanation": "Tháng 10/1427, nghĩa quân Lam Sơn đập tan viện binh của Liễu Thăng ở Chi Lăng – Xương Giang."
+                },
+                {
+                  "id": "su11_b8_h_mc4",
+                  "question": "Cuộc khởi nghĩa nào năm 248 do Triệu Thị Trinh lãnh đạo đã làm rung chuyển chính quyền đô hộ nhà Ngô?",
+                  "options": [
+                    "Khởi nghĩa Bà Triệu",
+                    "Khởi nghĩa Hai Bà Trưng",
+                    "Khởi nghĩa Mai Thúc Loan",
+                    "Khởi nghĩa Phùng Hưng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 248, Bà Triệu (Triệu Thị Trinh) lãnh đạo nhân dân Cửu Chân nổi dậy chống nhà Ngô."
+                },
+                {
+                  "id": "su11_b8_h_mc5",
+                  "question": "Sau khi Lý Bí rút vào động Khuất Lão, ai là người tiếp tục chỉ huy cuộc kháng chiến chống quân Lương và giành thắng lợi với chiến thuật du kích ở đầm Dạ Trạch?",
+                  "options": [
+                    "Triệu Quang Phục",
+                    "Phùng Hưng",
+                    "Mai Thúc Loan",
+                    "Khúc Thừa Dụ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Triệu Quang Phục (Triệu Việt Vương) lập căn cứ ở đầm Dạ Trạch (Hưng Yên), đánh bại quân Lương năm 550."
+                },
+                {
+                  "id": "su11_b8_h_mc6",
+                  "question": "Hai cuộc khởi nghĩa tiêu biểu chống lại ách thống trị của nhà Đường trong thế kỉ VIII là cuộc khởi nghĩa nào?",
+                  "options": [
+                    "Khởi nghĩa Mai Thúc Loan và khởi nghĩa Phùng Hưng",
+                    "Khởi nghĩa Hai Bà Trưng và khởi nghĩa Bà Triệu",
+                    "Khởi nghĩa Lý Bí và khởi nghĩa Lam Sơn",
+                    "Khởi nghĩa Trần Ngỗi và khởi nghĩa Trần Quý Khoáng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mai Thúc Loan (đầu TK VIII) và Phùng Hưng (cuối TK VIII) là hai cuộc khởi nghĩa lớn chống nhà Đường."
+                },
+                {
+                  "id": "su11_b8_h_mc7",
+                  "question": "Lãnh tụ tối cao của cuộc khởi nghĩa Lam Sơn (1418–1427) chống quân Minh là ai?",
+                  "options": [
+                    "Lê Lợi",
+                    "Nguyễn Nhạc",
+                    "Hồ Quý Ly",
+                    "Trần Quốc Tuấn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lê Lợi là người dựng cờ khởi nghĩa ở Lam Sơn (Thanh Hóa) năm 1418 và lãnh đạo đến thắng lợi hoàn toàn."
+                },
+                {
+                  "id": "su11_b8_h_mc8",
+                  "question": "Sự kiện nào năm 1416 thể hiện quyết tâm sắt đá của Lê Lợi và các hào kiệt trước khi phát động khởi nghĩa Lam Sơn?",
+                  "options": [
+                    "Hội thề Lũng Nhai",
+                    "Hội nghị Diên Hồng",
+                    "Hội thề Đông Quan",
+                    "Hội nghị Bình Than"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 1416, Lê Lợi cùng 18 vị hào kiệt tổ chức Hội thề Lũng Nhai (Thanh Hóa) nguyện đồng lòng đánh giặc Minh."
+                },
+                {
+                  "id": "su11_b8_h_mc9",
+                  "question": "Ai là tác giả của bản 'Bình Ngô đại cáo' — áng thiên cổ hùng văn tổng kết thắng lợi của cuộc khởi nghĩa Lam Sơn?",
+                  "options": [
+                    "Nguyễn Trãi",
+                    "Lê Lai",
+                    "Nguyễn Chích",
+                    "Ngô Thì Nhậm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nguyễn Trãi thay lời Lê Lợi viết Bình Ngô đại cáo (1428), khẳng định nền độc lập vững chắc của Đại Việt."
+                },
+                {
+                  "id": "su11_b8_h_mc10",
+                  "question": "Phong trào Tây Sơn cuối thế kỉ XVIII bùng nổ ở vùng đất nào và do ai lãnh đạo?",
+                  "options": [
+                    "Ấp Tây Sơn (Bình Định) do ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ lãnh đạo",
+                    "Lam Sơn (Thanh Hóa) do Lê Lợi và Nguyễn Trãi lãnh đạo",
+                    "Đường Lâm (Hà Nội) do Phùng Hưng lãnh đạo",
+                    "Mê Linh (Hà Nội) do Hai Bà Trưng lãnh đạo"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 1771, ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ dựng cờ khởi nghĩa ở Tây Sơn thượng đạo (nay thuộc Gia Lai/Bình Định)."
+                },
+                {
+                  "id": "su11_b8_h_mc11",
+                  "question": "Trong nước, phong trào Tây Sơn đã lần lượt lật đổ những chính quyền phong kiến nào để tạo cơ sở thống nhất đất nước?",
+                  "options": [
+                    "Chúa Nguyễn ở Đàng Trong, chúa Trịnh và vua Lê ở Đàng Ngoài",
+                    "Triều Hồ và quân đô hộ nhà Minh",
+                    "Chính quyền nhà Mạc và nhà Nguyễn",
+                    "Chính quyền đô hộ nhà Hán và nhà Ngô"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tây Sơn đã xóa bỏ ranh giới sông Gianh chia cắt Đàng Trong – Đàng Ngoài qua việc lật đổ các tập đoàn Nguyễn, Trịnh, Lê."
+                },
+                {
+                  "id": "su11_b8_h_mc12",
+                  "question": "Bài học lịch sử chung rút ra từ các cuộc khởi nghĩa và chiến tranh giải phóng dân tộc (TK III TCN – cuối TK XIX) là gì?",
+                  "options": [
+                    "Bài học về xây dựng lực lượng, củng cố khối đại đoàn kết toàn dân và nghệ thuật quân sự sáng tạo",
+                    "Chỉ cần dựa vào lực lượng quân đội chính quy, không cần sự tham gia của nông dân",
+                    "Luôn chọn cách hòa hoãn dài lâu thay vì đấu tranh giành độc lập",
+                    "Chỉ phát động khởi nghĩa ở vùng đồng bằng, tránh xa miền núi"
+                  ],
+                  "correct": 0,
+                  "explanation": "Xây dựng lực lượng, đoàn kết toàn dân và nghệ thuật quân sự linh hoạt là 3 bài học lớn xuyên suốt lịch sử."
                 }
               ],
-              "tf": [],
+              "tf": [
+                {
+                  "id": "su11_b8_h_tf1",
+                  "context": "Tư liệu: Trong hơn 1000 năm Bắc thuộc, nhân dân Việt Nam liên tục vùng lên đấu tranh giành lại độc lập, mở đầu là khởi nghĩa Hai Bà Trưng (năm 40).",
+                  "statements": [
+                    {
+                      "text": "a) Khởi nghĩa Hai Bà Trưng (40–43) đã đánh đuổi thái thú Tô Định và giành lại chính quyền tự chủ trong gần 3 năm.",
+                      "answer": true,
+                      "explanation": "Đúng. Hai Bà Trưng làm chủ Giao Chỉ, Cửu Chân, Nhật Nam và xưng vương tại Mê Linh."
+                    },
+                    {
+                      "text": "b) Câu nói 'Tôi chỉ muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ...' gắn liền với hình tượng Bà Triệu (248).",
+                      "answer": true,
+                      "explanation": "Đúng. Câu nói thể hiện chí khí hiên ngang của Triệu Thị Trinh."
+                    },
+                    {
+                      "text": "c) Nhà nước Vạn Xuân do Lý Bí thành lập năm 544 đã tồn tại được gần 60 năm trước khi bị nhà Tùy xâm lược.",
+                      "answer": true,
+                      "explanation": "Đúng. Nước Vạn Xuân tồn tại từ 544 đến 602."
+                    },
+                    {
+                      "text": "d) Cả hai cuộc khởi nghĩa của Mai Thúc Loan và Phùng Hưng đều chống lại ách đô hộ của nhà Minh.",
+                      "answer": false,
+                      "explanation": "Sai. Mai Thúc Loan và Phùng Hưng đều khởi nghĩa chống chính quyền đô hộ nhà Đường (TK VIII)."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b8_h_tf2",
+                  "context": "Tư liệu: Khởi nghĩa Lam Sơn (1418–1427) là cuộc chiến tranh giải phóng dân tộc vĩ đại, kết thúc 20 năm đô hộ tàn bạo của nhà Minh.",
+                  "statements": [
+                    {
+                      "text": "a) Trong giai đoạn đầu (1418–1423), nghĩa quân Lam Sơn gặp nhiều khó khăn, 3 lần phải rút lên núi Chí Linh.",
+                      "answer": true,
+                      "explanation": "Đúng. Giai đoạn đầu lực lượng còn mỏng, Lê Lai từng liều mình cứu chúa."
+                    },
+                    {
+                      "text": "b) Kế hoạch tiến quân vào giải phóng Nghệ An (1424) do tướng Nguyễn Chích đề xuất đã tạo ra bước ngoặt cho cuộc khởi nghĩa.",
+                      "answer": true,
+                      "explanation": "Đúng. Nghệ An trở thành căn cứ địa vững chắc để mở rộng vùng giải phóng."
+                    },
+                    {
+                      "text": "c) Chiến thắng Chi Lăng – Xương Giang (10/1427) đã tiêu diệt hoàn toàn viện binh do Liễu Thăng và Mộc Thạnh chỉ huy.",
+                      "answer": true,
+                      "explanation": "Đúng. Liễu Thăng bị chém ở Chi Lăng, buộc Vương Thông ở Đông Quan phải xin hàng."
+                    },
+                    {
+                      "text": "d) Sau Hội thề Đông Quan (12/1427), quân Minh vẫn tiếp tục ở lại chiếm đóng Thăng Long thêm 10 năm.",
+                      "answer": false,
+                      "explanation": "Sai. Tháng 1/1428, toàn bộ quân Minh rút về nước, Đại Việt hoàn toàn giải phóng."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b8_h_tf3",
+                  "context": "Tư liệu: Phong trào Tây Sơn (cuối thế kỉ XVIII) khởi phát từ một cuộc khởi nghĩa nông dân đã phát triển thành phong trào dân tộc rộng lớn.",
+                  "statements": [
+                    {
+                      "text": "a) Phong trào Tây Sơn bùng nổ năm 1771 nhằm chống lại sự thống trị thối nát của chính quyền chúa Nguyễn ở Đàng Trong.",
+                      "answer": true,
+                      "explanation": "Đúng. Khẩu hiệu ban đầu là 'lấy của nhà giàu chia cho dân nghèo'."
+                    },
+                    {
+                      "text": "b) Với việc đánh đổ chúa Nguyễn, chúa Trịnh và vua Lê, phong trào Tây Sơn đã bước đầu đặt cơ sở cho sự thống nhất đất nước.",
+                      "answer": true,
+                      "explanation": "Đúng. Ranh giới chia cắt Đàng Trong – Đàng Ngoài kéo dài hơn 200 năm bị xóa bỏ."
+                    },
+                    {
+                      "text": "c) Phong trào Tây Sơn chỉ hoạt động ở Đàng Trong, chưa bao giờ tiến quân ra Đàng Ngoài.",
+                      "answer": false,
+                      "explanation": "Sai. Từ 1786–1789, Nguyễn Huệ nhiều lần tiến quân ra Bắc, lật đổ họ Trịnh và đại phá quân Thanh."
+                    },
+                    {
+                      "text": "d) Chiến công đánh tan quân Xiêm (1785) và quân Thanh (1789) khẳng định vai trò bảo vệ độc lập dân tộc của phong trào Tây Sơn.",
+                      "answer": true,
+                      "explanation": "Đúng. Tây Sơn vừa giải quyết mâu thuẫn xã hội vừa bảo vệ vững chắc Tổ quốc."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b8_h_tf4",
+                  "context": "Tư liệu: Các cuộc khởi nghĩa và chiến tranh giải phóng từ thế kỉ III TCN đến cuối thế kỉ XIX để lại nhiều bài học quý báu cho sự nghiệp dựng nước và giữ nước.",
+                  "statements": [
+                    {
+                      "text": "a) Các cuộc khởi nghĩa thời Bắc thuộc dù bị đàn áp nhưng đã chứng tỏ sức sống mãnh liệt và ý thức độc lập bất khuất của người Việt.",
+                      "answer": true,
+                      "explanation": "Đúng. Nhân dân ta không bao giờ chịu khuất phục trước âm mưu đồng hóa."
+                    },
+                    {
+                      "text": "b) Tư tưởng 'lấy đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo' là nét nhân văn đặc sắc của khởi nghĩa Lam Sơn.",
+                      "answer": true,
+                      "explanation": "Đúng. Điều này thể hiện rõ trong Binh Ngô đại cáo của Nguyễn Trãi."
+                    },
+                    {
+                      "text": "c) Bài học về nghệ thuật quân sự như 'lấy nhỏ thắng lớn', đánh du kích không còn giá trị trong thời kì hiện đại.",
+                      "answer": false,
+                      "explanation": "Sai. Những bài học đó đã được vận dụng sáng tạo trong kháng chiến chống Pháp, chống Mỹ và đến tận ngày nay."
+                    },
+                    {
+                      "text": "d) Xây dựng căn cứ địa vững chắc và chớp thời cơ chiến lược là yếu tố quan trọng giúp khởi nghĩa đi đến thắng lợi.",
+                      "answer": true,
+                      "explanation": "Đúng. Từ Dạ Trạch, Lam Sơn đến Tây Sơn đều chứng minh tầm quan trọng của căn cứ địa và thời cơ."
+                    }
+                  ]
+                }
+              ],
               "short": []
             },
             "nho": {
@@ -4925,9 +5734,1262 @@ window.STUDY_DATA[11] = {
                   ],
                   "correct": 0,
                   "explanation": "Tây Sơn giải quyết cả hai nhiệm vụ thống nhất đất nước và bảo vệ độc lập dân tộc."
+                },
+                {
+                  "id": "su11_b8_n_mc2",
+                  "question": "Sau khi giành thắng lợi năm 40, Hai Bà Trưng đã đóng đô ở đâu và thực hiện chính sách gì đối với nhân dân?",
+                  "options": [
+                    "Đóng đô ở Mê Linh và miễn thuế 2 năm cho nhân dân",
+                    "Đóng đô ở Cổ Loa và tăng thuế gấp đôi để nuôi quân",
+                    "Đóng đô ở Hoa Lư và chia ruộng đất cho quý tộc Hán",
+                    "Đóng đô ở Thăng Long và mở khoa thi Nho học"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trưng Trắc xưng vương, đóng đô ở Mê Linh và xá thuế 2 năm liền cho dân."
+                },
+                {
+                  "id": "su11_b8_n_mc3",
+                  "question": "Viên tướng nhà Hán nào đã đem đại quân sang đàn áp cuộc khởi nghĩa Hai Bà Trưng vào năm 42–43?",
+                  "options": [
+                    "Mã Viện",
+                    "Lục Dận",
+                    "Cao Biền",
+                    "Trương Phụ"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 42, nhà Đông Hán sai Mã Viện đem quân thủy bộ sang đàn áp, đến năm 43 Hai Bà Trưng hy sinh."
+                },
+                {
+                  "id": "su11_b8_n_mc4",
+                  "question": "Cuộc khởi nghĩa Bà Triệu (248) bùng nổ đầu tiên ở địa bàn nào thuộc quận Cửu Chân?",
+                  "options": [
+                    "Vùng núi Nưa (Triệu Sơn, Thanh Hóa)",
+                    "Vùng đất Đường Lâm (Sơn Tây, Hà Nội)",
+                    "Vùng Nam Đàn (Nghệ An)",
+                    "Vùng Mê Linh (Hà Nội)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Triệu Thị Trinh cùng anh là Triệu Quốc Đạt dựng cờ khởi nghĩa ở vùng núi Nưa (Thanh Hóa)."
+                },
+                {
+                  "id": "su11_b8_n_mc5",
+                  "question": "Tên nước 'Vạn Xuân' do Lý Bí đặt năm 544 mang ý nghĩa lịch sử gì?",
+                  "options": [
+                    "Mong muốn đất nước mãi mãi thanh bình, độc lập đến muôn đời",
+                    "Kỉ niệm mùa xuân đầu tiên trồng lúa nước ở đồng bằng sông Hồng",
+                    "Tên quê hương của dòng họ Lý ở Thái Bình",
+                    "Thể hiện sự thần phục đối với triều đại nhà Lương"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quốc hiệu Vạn Xuân thể hiện khát vọng trường tồn, độc lập tự chủ ngang hàng với phương Bắc."
+                },
+                {
+                  "id": "su11_b8_n_mc6",
+                  "question": "Trong cuộc khởi nghĩa chống nhà Đường đầu thế kỉ VIII, Mai Thúc Loan đã liên kết lực lượng từ đâu để đánh chiếm thành Tống Bình?",
+                  "options": [
+                    "Liên kết với nhân dân nhiều châu vùng Hoan Châu, Ái Châu và cả Chăm-pa, Chân Lạp",
+                    "Nhận viện trợ vũ khí từ thực dân phương Tây",
+                    "Chỉ dựa vào lực lượng gia binh trong họ tộc ở Nghệ An",
+                    "Hợp tác với quân đội nhà Tùy từ phương Bắc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mai Thúc Loan (Mai Hắc Đế) tập hợp đông đảo nhân dân và liên kết với Chăm-pa, Chân Lạp đánh đuổi quân Đường."
+                },
+                {
+                  "id": "su11_b8_n_mc7",
+                  "question": "Sau khi đánh chiếm thành Tống Bình và giành quyền tự chủ (khoảng năm 776–791), Phùng Hưng được nhân dân tôn kính gọi là gì?",
+                  "options": [
+                    "Bố Cái Đại Vương",
+                    "Dạ Trạch Vương",
+                    "Mai Hắc Đế",
+                    "Bình Định Vương"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhân dân nhớ ơn Phùng Hưng đã tôn ông làm Bố Cái Đại Vương (như cha mẹ của dân)."
+                },
+                {
+                  "id": "su11_b8_n_mc8",
+                  "question": "Chính sách cai trị thâm độc nào của nhà Minh (1407–1427) nhằm thủ tiêu nền văn hóa lâu đời của Đại Việt?",
+                  "options": [
+                    "Đục bia đá, đốt sách quý, bắt dân mặc trang phục và theo phong tục Trung Hoa",
+                    "Xây dựng nhiều trường học chữ Quốc ngữ trên cả nước",
+                    "Khuyến khích nhân dân giữ nguyên lễ hội và y phục truyền thống",
+                    "Cấp đất miễn thuế cho các sĩ phu yêu nước"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhà Minh thực hiện chính sách đồng hóa tàn bạo: tịch thu, đốt hủy sách vở, phá hủy di tích văn hóa Đại Việt."
+                },
+                {
+                  "id": "su11_b8_n_mc9",
+                  "question": "Trước khi khởi nghĩa Lam Sơn bùng nổ, hai cuộc khởi nghĩa tiêu biểu nào của quý tộc nhà Trần đã diễn ra từ 1407 đến 1414?",
+                  "options": [
+                    "Khởi nghĩa Trần Ngỗi (1407–1409) và khởi nghĩa Trần Quý Khoáng (1409–1414)",
+                    "Khởi nghĩa Phan Bá Vành và khởi nghĩa Lê Duy Mật",
+                    "Khởi nghĩa Hoàng Hoa Thám và khởi nghĩa Phan Đình Phùng",
+                    "Khởi nghĩa Nông Văn Vân và khởi nghĩa Cao Bá Quát"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trần Ngỗi và Trần Quý Khoáng đã lãnh đạo phong trào kháng Minh đầu thế kỉ XV nhưng đều bị đàn áp."
+                },
+                {
+                  "id": "su11_b8_n_mc10",
+                  "question": "Trong giai đoạn khó khăn nhất của khởi nghĩa Lam Sơn (1418–1423), sự kiện 'tạm hòa hoãn với quân Minh' vào năm 1423 nhằm mục đích gì?",
+                  "options": [
+                    "Tranh thủ thời gian củng cố lực lượng, tích trữ lương thảo và tìm hướng tiến công mới",
+                    "Chính thức đầu hàng, nhận chức quan của triều đình nhà Minh",
+                    "Giải tán toàn bộ nghĩa quân về làm ruộng",
+                    "Chờ quân Chiêm Thành sang đánh hộ quân Minh"
+                  ],
+                  "correct": 0,
+                  "explanation": "Mùa hè 1423, Lê Lợi chủ động tạm hòa để đưa quân về căn cứ Lam Sơn củng cố lực lượng."
+                },
+                {
+                  "id": "su11_b8_n_mc11",
+                  "question": "Ai là người đề xuất kế hoạch chiến lược 'rời vùng rừng núi Thanh Hóa, tiến vào giải phóng Nghệ An' cho nghĩa quân Lam Sơn cuối năm 1424?",
+                  "options": [
+                    "Nguyễn Chích",
+                    "Nguyễn Xí",
+                    "Đinh Lễ",
+                    "Phạm Văn Xảo"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nguyễn Chích hiến kế đánh chiếm Nghệ An — nơi hiểm yếu, đất rộng người đông — làm bàn đạp tiến ra Bắc."
+                },
+                {
+                  "id": "su11_b8_n_mc12",
+                  "question": "Tháng 11/1426, nghĩa quân Lam Sơn đã giáng cho 5 vạn quân Minh do Vương Thông chỉ huy thất bại nặng nề tại trận đánh nào?",
+                  "options": [
+                    "Trận Tốt Động – Chúc Động (Chương Mỹ, Hà Nội)",
+                    "Trận Chi Lăng (Lạng Sơn)",
+                    "Trận Rạch Gầm – Xoài Mút (Tiền Giang)",
+                    "Trận Bạch Đằng (Quảng Ninh)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chiến thắng Tốt Động – Chúc Động buộc quân Minh rút về cố thủ trong thành Đông Quan."
+                },
+                {
+                  "id": "su11_b8_n_mc13",
+                  "question": "Trong chiến dịch Chi Lăng – Xương Giang (10/1427), nghĩa quân Lam Sơn đã thực hiện nghệ thuật quân sự xuất sắc nào?",
+                  "options": [
+                    "'Vây thành diệt viện' — vừa vây chặt Đông Quan vừa tiêu diệt hai đạo viện binh từ Trung Quốc sang",
+                    "Đánh thẳng vào thành Đông Quan bất chấp thương vong",
+                    "Rút toàn bộ quân về Thanh Hóa cố thủ",
+                    "Dùng thuyền chiến đánh úp ngoài Biển Đông"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lê Lợi và Nguyễn Trãi chỉ đạo vây hãm Đông Quan kết hợp phục kích tiêu diệt viện binh Liễu Thăng ở Chi Lăng – Xương Giang."
+                },
+                {
+                  "id": "su11_b8_n_mc14",
+                  "question": "Kết thúc khởi nghĩa Lam Sơn, sự kiện nào ngày 10/12/1427 đã chính thức chấm dứt chiến tranh, mở đường cho quân Minh rút về nước?",
+                  "options": [
+                    "Hội thề Đông Quan",
+                    "Hội thề Lũng Nhai",
+                    "Hội nghị Bình Than",
+                    "Hội nghị Diên Hồng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tại Hội thề Đông Quan, Vương Thông cam kết rút hết quân về nước, thể hiện chính sách nhân đạo 'cấp thuyền, cấp ngựa' của nghĩa quân."
+                },
+                {
+                  "id": "su11_b8_n_mc15",
+                  "question": "Điểm khác biệt nổi bật về tính chất của khởi nghĩa Lam Sơn (1418–1427) so với các cuộc khởi nghĩa đầu thế kỉ XV (Trần Ngỗi, Trần Quý Khoáng) là gì?",
+                  "options": [
+                    "Phát triển thành cuộc chiến tranh giải phóng dân tộc có tính chất nhân dân rộng rãi và giành thắng lợi hoàn toàn",
+                    "Chỉ có sự tham gia của tầng lớp quý tộc nhà Trần",
+                    "Có sự hỗ trợ quân sự trực tiếp của các nước Đông Nam Á",
+                    "Không sử dụng hoạt động binh vận, ngoại giao"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khởi nghĩa Lam Sơn quy tụ mọi tầng lớp nhân dân, kết hợp quân sự – chính trị – ngoại giao 'tâm công' đi đến thắng lợi trọn vẹn."
+                },
+                {
+                  "id": "su11_b8_n_mc16",
+                  "question": "Bối cảnh xã hội nào ở Đàng Trong giữa thế kỉ XVIII đã châm ngòi cho sự bùng nổ của phong trào Tây Sơn (1771)?",
+                  "options": [
+                    "Chính quyền chúa Nguyễn suy yếu, Trương Phúc Loan chuyên quyền, thuế khóa nặng nề khiến nhân dân cực khổ",
+                    "Chúa Nguyễn mở rộng cải cách ruộng đất cho nông dân",
+                    "Quân Thanh tràn vào xâm chiếm vùng Phú Xuân và Gia Định",
+                    "Kinh tế Đàng Trong phát triển thịnh vượng bậc nhất lịch sử"
+                  ],
+                  "correct": 0,
+                  "explanation": "Sự mục nát của chính quyền họ Nguyễn và nạn tham nhũng khiến nông dân, thương nhân, các dân tộc thiểu số đồng loạt nổi dậy."
+                },
+                {
+                  "id": "su11_b8_n_mc17",
+                  "question": "Đến năm 1783, lực lượng Tây Sơn đã hoàn thành nhiệm vụ nào ở Đàng Trong?",
+                  "options": [
+                    "Lật đổ cơ bản chính quyền chúa Nguyễn (chỉ còn Nguyễn Ánh chạy trốn)",
+                    "Tiến ra Thăng Long lật đổ vua Lê – chúa Trịnh",
+                    "Đánh tan 29 vạn quân Thanh ở Ngọc Hồi – Đống Đa",
+                    "Đánh bại quân Xiêm tại Rạch Gầm – Xoài Mút"
+                  ],
+                  "correct": 0,
+                  "explanation": "Từ 1776 đến 1783, quân Tây Sơn liên tiếp tiến công Gia Định, đánh đổ chính quyền họ Nguyễn."
+                },
+                {
+                  "id": "su11_b8_n_mc18",
+                  "question": "Tháng 6/1786, khi tiến quân ra Bắc với khẩu hiệu 'Phù Lê diệt Trịnh', Nguyễn Huệ đã thực hiện được mục tiêu gì?",
+                  "options": [
+                    "Lật đổ chính quyền chúa Trịnh tồn tại hơn 200 năm ở Đàng Ngoài",
+                    "Xây dựng kinh đô mới ở Phú Xuân",
+                    "Kí hiệp ước hòa bình với nhà Thanh",
+                    "Xóa bỏ hoàn toàn ngôi vua nhà Lê ngay lập tức"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nguyễn Huệ đánh chiếm Thăng Long, lật đổ họ Trịnh và tạm giao quyền bính cho vua Lê Hiển Tông."
+                },
+                {
+                  "id": "su11_b8_n_mc19",
+                  "question": "Năm 1788, sau khi vua Lê Chiêu Thống sang cầu cứu nhà Thanh, Nguyễn Huệ đã làm gì trước khi tiến quân ra Bắc?",
+                  "options": [
+                    "Lên ngôi Hoàng đế lấy niên hiệu Quang Trung tại Phú Xuân (12/1788)",
+                    "Rút toàn bộ quân về cố thủ ở Quy Nhơn",
+                    "Cử sứ giả sang xin hàng Tôn Sĩ Nghị",
+                    "Nhường ngôi cho Nguyễn Nhạc để tập trung giữ Gia Định"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lên ngôi Hoàng đế Quang Trung giúp chính danh quy tụ lòng dân cả nước đứng lên diệt giặc Thanh."
+                },
+                {
+                  "id": "su11_b8_n_mc20",
+                  "question": "Phong trào đấu tranh chống thực dân Pháp cuối thế kỉ XIX (như phong trào Cần Vương, khởi nghĩa Yên Thế) thuộc giai đoạn nào?",
+                  "options": [
+                    "Chiến tranh giải phóng dân tộc chống thực dân Pháp xâm lược và đô hộ",
+                    "Khởi nghĩa chống phong kiến phương Bắc thời Bắc thuộc",
+                    "Nội chiến giữa các tập đoàn phong kiến Đàng Trong – Đàng Ngoài",
+                    "Chiến tranh bảo vệ Tổ quốc thời kì nhà Trần"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cuối thế kỉ XIX, nhân dân Việt Nam vùng lên chống thực dân Pháp qua phong trào Cần Vương (1885–1896) và khởi nghĩa nông dân Yên Thế."
+                },
+                {
+                  "id": "su11_b8_n_mc21",
+                  "question": "Điểm giống nhau cốt lõi giữa khởi nghĩa Lam Sơn (1418–1427) và phong trào Tây Sơn (cuối thế kỉ XVIII) là gì?",
+                  "options": [
+                    "Đều xuất phát từ phong trào nhân dân địa phương, phát triển thành chiến tranh giải phóng dân tộc và lập nên vương triều mới",
+                    "Đều do các võ quan cao cấp của triều đình cũ phát động",
+                    "Đều chống lại cùng một kẻ thù là thực dân Pháp",
+                    "Đều thất bại vì không có căn cứ địa vững chắc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cả hai đều quy tụ sức mạnh toàn dân, đánh thắng ngoại xâm hùng mạnh và mở ra thời kì lịch sử mới."
+                },
+                {
+                  "id": "su11_b8_n_mc22",
+                  "question": "Tại sao nói các cuộc khởi nghĩa thời Bắc thuộc (Hai Bà Trưng, Bà Triệu, Lý Bí, Mai Thúc Loan, Phùng Hưng) tuy phần lớn thất bại nhưng có ý nghĩa vô cùng to lớn?",
+                  "options": [
+                    "Thể hiện ý chí quật cường, giữ gìn bản sắc văn hóa dân tộc và tạo tiền đề cho thắng lợi giành độc lập hoàn toàn thế kỉ X",
+                    "Đã xóa bỏ hoàn toàn chế độ phong kiến ở Trung Quốc",
+                    "Giúp Việt Nam gia nhập vào hệ thống thuộc địa phương Tây",
+                    "Khiến các triều đại phương Bắc phải từ bỏ vĩnh viễn mộng xâm lăng ngay từ thế kỉ I"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đấu tranh liên tục giúp người Việt không bị đồng hóa, giữ vững tiếng nói, phong tục và khát vọng độc lập."
+                },
+                {
+                  "id": "su11_b8_n_mc23",
+                  "question": "Bài học về 'xây dựng lực lượng' trong các cuộc khởi nghĩa giải phóng dân tộc nhấn mạnh yếu tố nào quan trọng nhất?",
+                  "options": [
+                    "Tập hợp đông đảo quần chúng nhân dân làm nòng cốt, kết hợp xây dựng căn cứ địa và chuẩn bị hậu cần",
+                    "Chỉ tuyển mộ binh lính từ một dòng họ duy nhất",
+                    "Mua sắm toàn bộ vũ khí từ nước ngoài trước khi khởi nghĩa",
+                    "Giữ bí mật tuyệt đối, không tuyên truyền cho nhân dân biết"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dân là gốc của lực lượng; khi được nhân dân che chở và tiếp sức, nghĩa quân mới vượt qua gian khó để chiến thắng."
+                },
+                {
+                  "id": "su11_b8_n_mc24",
+                  "question": "Trong bối cảnh hội nhập quốc tế hiện nay, bài học ngoại giao 'tâm công' và mở đường hiếu sinh từ khởi nghĩa Lam Sơn được vận dụng như thế nào?",
+                  "options": [
+                    "Kiên định độc lập chủ quyền nhưng luôn giữ thái độ hòa hiếu, tôn trọng luật pháp quốc tế và giải quyết tranh chấp bằng biện pháp hòa bình",
+                    "Nhượng bộ mọi yêu sách của nước lớn để tránh xung đột",
+                    "Cắt đứt quan hệ ngoại giao với tất cả các nước từng gây chiến trong quá khứ",
+                    "Dùng biện pháp quân sự để giải quyết mọi bất đồng kinh tế"
+                  ],
+                  "correct": 0,
+                  "explanation": "Truyền thống nhân nghĩa, yêu chuộng hòa bình là nền tảng cho chính sách đối ngoại độc lập, tự chủ, đa phương hóa của Việt Nam."
                 }
               ],
-              "tf": [],
+              "tf": [
+                {
+                  "id": "su11_b8_n_tf1",
+                  "context": "Tư liệu: Khởi nghĩa Hai Bà Trưng (40–43) và khởi nghĩa Bà Triệu (248) là những trang sử oanh liệt mở đầu cho phong trào đấu tranh giành độc lập thời Bắc thuộc.",
+                  "statements": [
+                    {
+                      "text": "a) Năm 40, Hai Bà Trưng phất cờ khởi nghĩa tại Hát Môn (Hà Nội), được nhân dân khắp các quận Giao Chỉ, Cửu Chân, Nhật Nam hưởng ứng.",
+                      "answer": true,
+                      "explanation": "Đúng. Khởi nghĩa nhanh chóng lan rộng và đánh đổ chính quyền đô hộ nhà Hán."
+                    },
+                    {
+                      "text": "b) Hai Bà Trưng xây dựng chính quyền độc lập tại Mê Linh nhưng không được các nữ tướng và nhân dân ủng hộ.",
+                      "answer": false,
+                      "explanation": "Sai. Rất nhiều nữ tướng như Lê Chân, Thánh Thiên và đông đảo nhân dân đã hết lòng phò tá Hai Bà Trưng."
+                    },
+                    {
+                      "text": "c) Năm 248, khởi nghĩa Bà Triệu bùng nổ ở Cửu Chân (Thanh Hóa) chống lại ách thống trị của nhà Ngô.",
+                      "answer": true,
+                      "explanation": "Đúng. Quân Ngô phải điều Lục Dận sang mới đàn áp được cuộc khởi nghĩa."
+                    },
+                    {
+                      "text": "d) Cả hai cuộc khởi nghĩa đều khẳng định vai trò to lớn của phụ nữ Việt Nam trong sự nghiệp cứu nước.",
+                      "answer": true,
+                      "explanation": "Đúng. Hai Bà Trưng và Bà Triệu là biểu tượng sáng ngời của truyền thống 'giặc đến nhà, đàn bà cũng đánh'."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b8_n_tf2",
+                  "context": "Tư liệu: Thế kỉ VI–VIII, nhân dân ta tiếp tục vùng dậy qua khởi nghĩa Lý Bí (542–602), Mai Thúc Loan và Phùng Hưng.",
+                  "statements": [
+                    {
+                      "text": "a) Năm 544, Lý Bí lên ngôi Hoàng đế (Lý Nam Đế), đặt quốc hiệu là Vạn Xuân, đóng đô ở vùng cửa sông Tô Lịch.",
+                      "answer": true,
+                      "explanation": "Đúng. Nhà nước Vạn Xuân ra đời đánh dấu bước trưởng thành vượt bậc của ý thức tự chủ."
+                    },
+                    {
+                      "text": "b) Triệu Quang Phục sử dụng chiến thuật đánh du kích ban đêm tại đầm Dạ Trạch để đánh thắng quân Lương năm 550.",
+                      "answer": true,
+                      "explanation": "Đúng. Dạ Trạch là căn cứ đầm lầy hiểm trở giúp nghĩa quân bảo toàn và phát triển lực lượng."
+                    },
+                    {
+                      "text": "c) Mai Thúc Loan khởi nghĩa chống nhà Đường, tự xưng là Mai Hắc Đế và xây dựng thành Vạn An (Nghệ An).",
+                      "answer": true,
+                      "explanation": "Đúng. Ông làm chủ Hoan Châu rồi tiến ra giải phóng thành Tống Bình."
+                    },
+                    {
+                      "text": "d) Cuộc khởi nghĩa Phùng Hưng đã lật đổ hoàn toàn ách Bắc thuộc và mở ra triều đại nhà Ngô.",
+                      "answer": false,
+                      "explanation": "Sai. Phùng Hưng giành quyền tự chủ trong một thời gian rồi bị nhà Đường đàn áp (791)."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b8_n_tf3",
+                  "context": "Tư liệu: Dưới ách đô hộ của nhà Minh (1407–1427), nước Đại Ngu bị đổi thành quận Giao Chỉ, nhân dân chịu cảnh thuế khóa nặng nề và chính sách đồng hóa khắc nghiệt.",
+                  "statements": [
+                    {
+                      "text": "a) Nhà Minh bắt nhiều thợ thủ công giỏi và người tài của Đại Ngu đem về Trung Quốc phục dịch.",
+                      "answer": true,
+                      "explanation": "Đúng. Nhiều nhân tài như Hồ Nguyên Trừng, Nguyễn An bị bắt sang phương Bắc."
+                    },
+                    {
+                      "text": "b) Khởi nghĩa Trần Ngỗi và Trần Quý Khoáng tuy không thành công nhưng đã làm tiêu hao lực lượng quân Minh và hun đúc tinh thần chống giặc.",
+                      "answer": true,
+                      "explanation": "Đúng. Đây là những cuộc đấu tranh tiền đề trước khi khởi nghĩa Lam Sơn bùng nổ."
+                    },
+                    {
+                      "text": "c) Năm 1418, Lê Lợi dựng cờ khởi nghĩa ở vùng núi rừng Lam Sơn (Thanh Hóa) và xưng là Bình Định Vương.",
+                      "answer": true,
+                      "explanation": "Đúng. Ngày mùng 2 Tết Mậu Tuất (1418), Lê Lợi chính thức phát động khởi nghĩa."
+                    },
+                    {
+                      "text": "d) Nghĩa quân Lam Sơn ngay từ năm 1418 đã giải phóng được toàn bộ đồng bằng Bắc Bộ.",
+                      "answer": false,
+                      "explanation": "Sai. Giai đoạn 1418–1423 nghĩa quân hoạt động rất gian khổ ở vùng núi Thanh Hóa."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b8_n_tf4",
+                  "context": "Tư liệu: Giai đoạn 1424–1427 là bước phát triển nhảy vọt của khởi nghĩa Lam Sơn từ chiến tranh du kích địa phương thành chiến tranh giải phóng quy mô toàn quốc.",
+                  "statements": [
+                    {
+                      "text": "a) Cuối năm 1424, thực hiện kế sách của Nguyễn Chích, nghĩa quân tiến vào giải phóng Nghệ An rồi mở rộng ra đến đèo Hải Vân.",
+                      "answer": true,
+                      "explanation": "Đúng. Toàn bộ vùng đất từ Thanh Hóa vào đến Thuận Hóa lần lượt được giải phóng."
+                    },
+                    {
+                      "text": "b) Tháng 11/1426, chiến thắng Tốt Động – Chúc Động đã đẩy quân Minh vào thế phòng ngự bị động trong thành Đông Quan.",
+                      "answer": true,
+                      "explanation": "Đúng. Hơn 5 vạn quân Minh bị đánh tan, tướng Trần Hiệp tử trận."
+                    },
+                    {
+                      "text": "c) Trong trận Chi Lăng (10/1427), nghĩa quân Lam Sơn đã giết chết chủ tướng Liễu Thăng của đạo viện binh nhà Minh.",
+                      "answer": true,
+                      "explanation": "Đúng. Liễu Thăng lọt vào ổ phục kích ở ải Chi Lăng và bị chém đầu."
+                    },
+                    {
+                      "text": "d) Nguyễn Trãi chủ trương tiêu diệt sạch tù binh nhà Minh tại Đông Quan để trả thù cho nhân dân Đại Việt.",
+                      "answer": false,
+                      "explanation": "Sai. Lê Lợi và Nguyễn Trãi thực hiện chính sách nhân đạo, tổ chức Hội thề Đông Quan và cấp lương thực, thuyền ngựa cho quân Minh về nước."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b8_n_tf5",
+                  "context": "Tư liệu: Phong trào Tây Sơn (1771–1789) có bước phát triển đặc biệt từ một cuộc khởi nghĩa nông dân trở thành cuộc chiến tranh giải phóng và bảo vệ Tổ quốc.",
+                  "statements": [
+                    {
+                      "text": "a) Ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ xây dựng căn cứ ban đầu ở vùng Tây Sơn thượng đạo rồi mở rộng xuống đồng bằng Quy Nhơn.",
+                      "answer": true,
+                      "explanation": "Đúng. Nghĩa quân nhận được sự ủng hộ của nông dân, đồng bào dân tộc thiểu số và thương nhân."
+                    },
+                    {
+                      "text": "b) Năm 1777, nghĩa quân Tây Sơn tiến vào Gia Định, lật đổ phần lớn thế lực của chúa Nguyễn.",
+                      "answer": true,
+                      "explanation": "Đúng. Nguyễn Ánh phải chạy trốn ra các đảo và cầu viện quân Xiêm."
+                    },
+                    {
+                      "text": "c) Năm 1785, quân Tây Sơn đánh tan 5 vạn quân Xiêm tại Rạch Gầm – Xoài Mút, bảo vệ chủ quyền vùng đất Nam Bộ.",
+                      "answer": true,
+                      "explanation": "Đúng. Chiến thắng này đập tan âm mưu can thiệp của phong kiến Xiêm."
+                    },
+                    {
+                      "text": "d) Sau khi ra Bắc diệt Trịnh năm 1786, phong trào Tây Sơn không gặp phải bất kì cuộc xâm lược nào từ bên ngoài nữa.",
+                      "answer": false,
+                      "explanation": "Sai. Cuối năm 1788, nhà Thanh đưa 29 vạn quân sang xâm lược Đại Việt."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b8_n_tf6",
+                  "context": "Tư liệu: Chiến công lật đổ chúa Nguyễn, chúa Trịnh, vua Lê và đánh tan quân xâm lược Xiêm – Thanh của phong trào Tây Sơn mang tầm vóc lịch sử to lớn.",
+                  "statements": [
+                    {
+                      "text": "a) Phong trào Tây Sơn đã chấm dứt tình trạng phân liệt đất nước kéo dài hơn hai thế kỉ giữa Đàng Trong và Đàng Ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng. Việc xóa bỏ chính quyền Nguyễn – Trịnh – Lê đặt nền tảng cho sự thống nhất quốc gia."
+                    },
+                    {
+                      "text": "b) Vua Quang Trung là người có tài năng quân sự kiệt xuất với lối đánh thần tốc, táo bạo và quyết đoán.",
+                      "answer": true,
+                      "explanation": "Đúng. Chiến dịch Ngọc Hồi – Đống Đa (1789) là minh chứng tiêu biểu."
+                    },
+                    {
+                      "text": "c) Phong trào Tây Sơn là cuộc khởi nghĩa nông dân duy nhất trong lịch sử Việt Nam lật đổ được các chính quyền phong kiến thống trị đương thời và đánh thắng ngoại xâm.",
+                      "answer": true,
+                      "explanation": "Đúng. Tây Sơn thực hiện xuất sắc cả nhiệm vụ giai cấp lẫn nhiệm vụ dân tộc."
+                    },
+                    {
+                      "text": "d) Vương triều Tây Sơn sau khi thành lập đã duy trì ổn định suốt 300 năm.",
+                      "answer": false,
+                      "explanation": "Sai. Vương triều Tây Sơn tồn tại đến năm 1802 (sau khi Quang Trung mất đột ngột năm 1792)."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b8_n_tf7",
+                  "context": "Tư liệu: Cuối thế kỉ XIX, sau khi triều đình nhà Nguyễn đầu hàng thực dân Pháp (1884), phong trào đấu tranh vũ trang của nhân dân vẫn tiếp tục bùng nổ mạnh mẽ.",
+                  "statements": [
+                    {
+                      "text": "a) Phong trào Cần Vương (1885–1896) bùng nổ sau cuộc phản công tại kinh thành Huế của phe chủ chiến do Tôn Thất Thuyết đứng đầu.",
+                      "answer": true,
+                      "explanation": "Đúng. Chiếu Cần Vương kêu gọi văn thân, sĩ phu và nhân dân đứng lên giúp vua cứu nước."
+                    },
+                    {
+                      "text": "b) Khởi nghĩa Hương Khê do Phan Đình Phùng lãnh đạo là cuộc khởi nghĩa tiêu biểu nhất, kéo dài nhất trong phong trào Cần Vương.",
+                      "answer": true,
+                      "explanation": "Đúng. Khởi nghĩa Hương Khê kéo dài 10 năm (1885–1896) trên địa bàn 4 tỉnh Bắc Trung Bộ."
+                    },
+                    {
+                      "text": "c) Khởi nghĩa Yên Thế (1884–1913) do Hoàng Hoa Thám lãnh đạo là phong trào đấu tranh tự vệ của nông dân Bắc Giang.",
+                      "answer": true,
+                      "explanation": "Đúng. Đây là cuộc khởi nghĩa nông dân kéo dài gần 30 năm gây nhiều tổn thất cho Pháp."
+                    },
+                    {
+                      "text": "d) Phong trào Cần Vương cuối thế kỉ XIX đã đánh đuổi hoàn toàn thực dân Pháp ra khỏi Việt Nam.",
+                      "answer": false,
+                      "explanation": "Sai. Do hạn chế về đường lối và tương quan lực lượng, các phong trào cuối thế kỉ XIX đều thất bại."
+                    }
+                  ]
+                },
+                {
+                  "id": "su11_b8_n_tf8",
+                  "context": "Tư liệu: Tổng kết những bài học lịch sử từ các cuộc khởi nghĩa và chiến tranh giải phóng dân tộc (TK III TCN – cuối TK XIX).",
+                  "statements": [
+                    {
+                      "text": "a) Việc xây dựng khối đại đoàn kết toàn dân tộc luôn là yếu tố quyết định giúp phong trào vượt qua giai đoạn hiểm nghèo.",
+                      "answer": true,
+                      "explanation": "Đúng. Khi lòng dân quy tụ, lực lượng nghĩa quân sẽ lớn mạnh không ngừng."
+                    },
+                    {
+                      "text": "b) Nghệ thuật quân sự đánh du kích, tiến công thần tốc và 'tâm công' là di sản quý giá của cha ông ta.",
+                      "answer": true,
+                      "explanation": "Đúng. Những kinh nghiệm này được đúc kết qua hàng nghìn năm đấu tranh giữ nước."
+                    },
+                    {
+                      "text": "c) Các bài học lịch sử chỉ có giá trị nghiên cứu trong sách vở, không liên quan đến chính sách đối nội, đối ngoại hiện nay.",
+                      "answer": false,
+                      "explanation": "Sai. Đây là cơ sở thực tiễn để Đảng và Nhà nước hoạch định chiến lược bảo vệ Tổ quốc hiện nay."
+                    },
+                    {
+                      "text": "d) Tinh thần yêu nước và khát vọng độc lập là sợi chỉ đỏ xuyên suốt mọi cuộc khởi nghĩa từ Hai Bà Trưng đến phong trào Tây Sơn và Cần Vương.",
+                      "answer": true,
+                      "explanation": "Đúng. Khát vọng tự chủ dân tộc là động lực tinh thần lớn nhất của người Việt."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            }
+          }
+        }
+      ],
+      "matrices": [
+        {
+          "id": "ck1",
+          "period": "Cuối kì 1",
+          "title": "Ma trận Cuối kì 1 • THPT Thống Nhất (Bài 6, 7, 8)",
+          "summaryHtml": "\n<div class=\"space-y-4\">\n  <div class=\"p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-sm\">\n    <div class=\"font-bold text-amber-900 mb-1\">Cấu trúc đề theo Ma trận THPT Thống Nhất (45 phút)</div>\n    <ul class=\"list-disc pl-5 space-y-1 text-slate-700\">\n      <li><b>Bài 6 (15% điểm):</b> 2 câu TNKQ (Biết) + 1 câu Đúng/Sai (4 ý: Biết, Hiểu, Vận dụng).</li>\n      <li><b>Bài 7 (62,5% điểm — TRỌNG TÂM LỚN NHẤT):</b> 5 câu TNKQ (3 Biết, 2 Hiểu) + 2 câu Đúng/Sai + <b>1 câu Tự luận (3,0 điểm: Biết 1đ, Hiểu 1đ, Vận dụng 1đ)</b>.</li>\n      <li><b>Bài 8 (22,5% điểm):</b> 5 câu TNKQ (3 Biết, 2 Hiểu) + 1 câu Đúng/Sai.</li>\n    </ul>\n  </div>\n\n  <div>\n    <h3 class=\"font-bold text-slate-900\">1. Trọng tâm Bài 6 (15% điểm)</h3>\n    <ul class=\"list-disc pl-5 space-y-1\">\n      <li><b>Chống xâm lược:</b> Hải đảo (In-đô-nê-xi-a chống Hà Lan, Đi-pô-nê-gô-rô 1825–1830; Phi-líp-pin chống TBN &amp; Mỹ) và Lục địa (Miến Điện 3 lần chống Anh 1824–1885; Việt Nam, Campuchia, Lào chống Pháp).</li>\n      <li><b>3 giai đoạn giành độc lập:</b> Cuối TK XIX–1920 (từ phong kiến sang tư sản); 1920–1945 (xuất hiện ĐCS In-đô-nê-xi-a 1920, ĐCSVN 1930); 1945–1975 (In-đô-nê-xi-a, Việt Nam tuyên bố độc lập 1945; Đông Dương hoàn thành 1975; Đông Ti-mo 2002).</li>\n      <li><b>Ảnh hưởng thực dân &amp; liên hệ Việt Nam:</b> Kinh tế què quặt lệ thuộc, văn hóa bị nô dịch, xã hội phân hóa → liên hệ thực tế Việt Nam bị khai thác thuộc địa, mất độc lập trước 1945.</li>\n      <li><b>Tái thiết &amp; phát triển:</b> Chuyển từ công nghiệp hóa thay thế nhập khẩu sang hướng về xuất khẩu (ASEAN-5), mở rộng ASEAN (1967 → 10 nước).</li>\n    </ul>\n  </div>\n\n  <div>\n    <h3 class=\"font-bold text-slate-900\">2. Trọng tâm Bài 7 (62,5% điểm — Ôn kĩ để ăn trọn Tự luận 3,0đ)</h3>\n    <ul class=\"list-disc pl-5 space-y-1\">\n      <li><b>Vị trí địa chiến lược:</b> Ngã tư Á – Âu, Thái Bình Dương – Ấn Độ Dương, liền kề Trung Quốc, án ngữ Biển Đông → thường xuyên bị nhòm ngó, xâm lược.</li>\n      <li><b>Kháng chiến thắng lợi tiêu biểu:</b> Bạch Đằng (938 – Ngô Quyền); chống Tống (981 – Lê Hoàn; 1075–1077 – Lý Thường Kiệt: <i>\"Tiên phát chế nhân\"</i> &amp; Như Nguyệt); 3 lần chống Mông – Nguyên (1258, 1285, 1287–1288: <i>\"vườn không nhà trống\"</i>, Đông Bộ Đầu, Chương Dương, Hàm Tử, Vân Đồn, Bạch Đằng); Tây Sơn chống Xiêm (1785 – Rạch Gầm – Xoài Mút) &amp; Thanh (1789 – Ngọc Hồi – Đống Đa).</li>\n      <li><b>Kháng chiến không thành công:</b> An Dương Vương (179 TCN), nhà Hồ (1406–1407), nhà Nguyễn (1858–1884) — nguyên nhân chung: mất đoàn kết nội bộ, không quy tụ được lòng dân, sai lầm đường lối chỉ huy (chủ quan, phòng ngự bị động hoặc chủ hòa).</li>\n      <li><b>Khung ý Tự luận (3,0đ):</b> (1) <i>Biết:</i> Nêu vị trí địa chiến lược / nét chính cuộc kháng chiến; (2) <i>Hiểu:</i> Giải thích nguyên nhân thắng lợi (yêu nước, đại đoàn kết, nghệ thuật quân sự lấy ít địch nhiều) &amp; vai trò bảo vệ độc lập, bản sắc; (3) <i>Vận dụng:</i> Rút ra bài học cho xây dựng &amp; bảo vệ Tổ quốc hiện nay (củng cố đại đoàn kết, quốc phòng toàn dân, bảo vệ chủ quyền Biển Đông, trách nhiệm học sinh).</li>\n    </ul>\n  </div>\n\n  <div>\n    <h3 class=\"font-bold text-slate-900\">3. Trọng tâm Bài 8 (22,5% điểm)</h3>\n    <ul class=\"list-disc pl-5 space-y-1\">\n      <li><b>Thời Bắc thuộc:</b> Hai Bà Trưng (40–43), Bà Triệu (248), Lý Bí – Vạn Xuân (542–602, Triệu Quang Phục ở Dạ Trạch), Mai Thúc Loan &amp; Phùng Hưng (TK VIII) → giữ vững ý chí tự chủ, chống đồng hóa.</li>\n      <li><b>Khởi nghĩa Lam Sơn (1418–1427):</b> Lê Lợi – Nguyễn Trãi; 1418–1423 (Chí Linh), 1423–1424 (tạm hòa), 1424–1425 (giải phóng Nghệ An theo kế Nguyễn Chích), 1426–1427 (Tốt Động – Chúc Động, Chi Lăng – Xương Giang, Hội thề Đông Quan).</li>\n      <li><b>Phong trào Tây Sơn (cuối TK XVIII):</b> Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ (1771); lật đổ Nguyễn – Trịnh – Lê (cơ sở thống nhất đất nước) và đại phá Xiêm – Thanh.</li>\n      <li><b>Bài học:</b> Xây dựng lực lượng &amp; căn cứ địa, đại đoàn kết toàn dân, nghệ thuật quân sự linh hoạt.</li>\n    </ul>\n  </div>\n</div>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "ck1_h_mc1",
+                  "question": "[Bài 6 - Biết] Cuộc khởi nghĩa tiêu biểu nào của nhân dân In-đô-nê-xi-a (1825–1830) đã gây cho thực dân Hà Lan nhiều tổn thất nặng nề?",
+                  "options": [
+                    "Khởi nghĩa Đi-pô-nê-gô-rô",
+                    "Khởi nghĩa Đa-ga-hô",
+                    "Khởi nghĩa Phò Ca-đuốc",
+                    "Khởi nghĩa Pu-côm-bô"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hoàng tử Đi-pô-nê-gô-rô lãnh đạo nhân dân đảo Gia-va (In-đô-nê-xi-a) chống thực dân Hà Lan từ 1825 đến 1830."
+                },
+                {
+                  "id": "ck1_h_mc2",
+                  "question": "[Bài 6 - Biết] Sự kiện nào đánh dấu bước ngoặt mới trong giai đoạn 1920–1945 của phong trào giải phóng dân tộc ở Đông Nam Á?",
+                  "options": [
+                    "Sự ra đời của các chính đảng vô sản như Đảng Cộng sản In-đô-nê-xi-a (1920) và Đảng Cộng sản Việt Nam (1930)",
+                    "Tất cả các nước Đông Nam Á đều giành được độc lập vào năm 1925",
+                    "Tổ chức ASEAN chính thức được thành lập tại Băng Cốc",
+                    "Thực dân phương Tây tự nguyện trao trả độc lập cho toàn khu vực"
+                  ],
+                  "correct": 0,
+                  "explanation": "Từ 1920, phong trào giải phóng dân tộc Đông Nam Á phát triển theo hai khuynh hướng tư sản và vô sản với sự ra đời của các ĐCS."
+                },
+                {
+                  "id": "ck1_h_mc3",
+                  "question": "[Bài 7 - Biết] Cuộc kháng chiến chống quân xâm lược Nam Hán (938) gắn liền với tên tuổi của vị anh hùng dân tộc nào?",
+                  "options": [
+                    "Ngô Quyền",
+                    "Lê Hoàn",
+                    "Lý Thường Kiệt",
+                    "Trần Quốc Tuấn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 938, Ngô Quyền đánh tan quân Nam Hán trên sông Bạch Đằng, mở ra thời kì độc lập tự chủ lâu dài."
+                },
+                {
+                  "id": "ck1_h_mc4",
+                  "question": "[Bài 7 - Biết] Trong kháng chiến chống Tống (1075–1077), Lý Thường Kiệt đã xây dựng phòng tuyến phòng thủ vững chắc ở đâu?",
+                  "options": [
+                    "Sông Như Nguyệt (sông Cầu)",
+                    "Sông Bạch Đằng",
+                    "Sông Tiền (Rạch Gầm – Xoài Mút)",
+                    "Thành Cổ Loa"
+                  ],
+                  "correct": 0,
+                  "explanation": "Phòng tuyến sông Như Nguyệt dài khoảng 100 km đã chặn đứng đại quân Tống tiến vào Thăng Long năm 1077."
+                },
+                {
+                  "id": "ck1_h_mc5",
+                  "question": "[Bài 7 - Biết] Cuộc kháng chiến nào dưới đây trong lịch sử Việt Nam trước năm 1945 KHÔNG thành công?",
+                  "options": [
+                    "Kháng chiến chống Minh của nhà Hồ (1406–1407)",
+                    "Ba lần kháng chiến chống Mông – Nguyên thời Trần (1258–1288)",
+                    "Kháng chiến chống quân Xiêm của Tây Sơn (1785)",
+                    "Kháng chiến chống Tống thời Tiền Lê (981)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhà Hồ (1406–1407), An Dương Vương (179 TCN) và nhà Nguyễn (1858–1884) là các cuộc kháng chiến không thành công."
+                },
+                {
+                  "id": "ck1_h_mc6",
+                  "question": "[Bài 7 - Hiểu] Vì sao vị trí địa chiến lược của Việt Nam vừa tạo điều kiện thuận lợi phát triển vừa là thách thức an ninh lớn trong lịch sử?",
+                  "options": [
+                    "Nằm trên ngã tư giao thông quốc tế và án ngữ Biển Đông nên dễ giao thương nhưng cũng thường xuyên bị các nước lớn nhòm ngó xâm lược",
+                    "Nằm biệt lập giữa đại dương nên không nước nào tiếp cận được",
+                    "Có diện tích lớn nhất châu Á nên khó quản lý biên giới",
+                    "Không có tài nguyên thiên nhiên nên ít được chú ý"
+                  ],
+                  "correct": 0,
+                  "explanation": "Vị trí cầu nối Đông Nam Á – Biển Đông giúp giao lưu kinh tế, văn hóa nhưng khiến Việt Nam trở thành bàn đạp chiến lược mà ngoại xâm muốn chiếm."
+                },
+                {
+                  "id": "ck1_h_mc7",
+                  "question": "[Bài 7 - Hiểu] Nguyên nhân cốt lõi dẫn đến sự khác biệt về kết quả giữa kháng chiến thời Trần (thắng lợi) và thời Hồ (thất bại) là gì?",
+                  "options": [
+                    "Nhà Trần quy tụ được khối đại đoàn kết toàn dân và có chiến lược linh hoạt, còn nhà Hồ mất lòng dân và phòng ngự bị động",
+                    "Quân Mông – Nguyên yếu hơn quân Minh rất nhiều về quân số",
+                    "Nhà Hồ không có thành lũy và vũ khí phòng thủ",
+                    "Nhà Trần có viện binh trực tiếp từ các nước láng giềng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Lòng dân và đường lối chỉ huy đúng đắn ('vườn không nhà trống' vs cố thủ thành Đa Bang) quyết định thành bại."
+                },
+                {
+                  "id": "ck1_h_mc8",
+                  "question": "[Bài 8 - Biết] Cuộc khởi nghĩa nào năm 40 đã mở đầu cho phong trào đấu tranh giành độc lập thời kì Bắc thuộc?",
+                  "options": [
+                    "Khởi nghĩa Hai Bà Trưng",
+                    "Khởi nghĩa Bà Triệu",
+                    "Khởi nghĩa Lý Bí",
+                    "Khởi nghĩa Phùng Hưng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 40, Hai Bà Trưng phất cờ khởi nghĩa tại Hát Môn, đánh đuổi quân Hán và giành độc lập gần 3 năm."
+                },
+                {
+                  "id": "ck1_h_mc9",
+                  "question": "[Bài 8 - Biết] Trong khởi nghĩa Lam Sơn (1418–1427), chiến thắng quyết định nào tháng 10/1427 đã buộc quân Minh ở thành Đông Quan phải xin hàng?",
+                  "options": [
+                    "Chiến thắng Chi Lăng – Xương Giang",
+                    "Chiến thắng Đông Bộ Đầu",
+                    "Chiến thắng Rạch Gầm – Xoài Mút",
+                    "Chiến thắng Như Nguyệt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chiến thắng Chi Lăng – Xương Giang tiêu diệt hai đạo viện binh nhà Minh, dẫn tới Hội thề Đông Quan (12/1427)."
+                },
+                {
+                  "id": "ck1_h_mc10",
+                  "question": "[Bài 8 - Biết] Ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ dựng cờ khởi nghĩa Tây Sơn vào năm nào?",
+                  "options": [
+                    "Năm 1771",
+                    "Năm 1785",
+                    "Năm 1789",
+                    "Năm 1418"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 1771, phong trào Tây Sơn bùng nổ tại ấp Tây Sơn (Bình Định) chống chính quyền chúa Nguyễn."
+                },
+                {
+                  "id": "ck1_h_mc11",
+                  "question": "[Bài 8 - Hiểu] Ý nghĩa lớn nhất của các cuộc khởi nghĩa thời Bắc thuộc (Hai Bà Trưng, Bà Triệu, Lý Bí, Mai Thúc Loan, Phùng Hưng) là gì?",
+                  "options": [
+                    "Khẳng định ý chí bất khuất, giữ gìn bản sắc dân tộc và tạo tiền đề tiến tới độc lập hoàn toàn thế kỉ X",
+                    "Chấm dứt hoàn toàn chế độ phong kiến ở phương Bắc",
+                    "Mở rộng lãnh thổ nước ta xuống tận Đông Nam Á hải đảo",
+                    "Thiết lập chế độ cộng hòa đầu tiên ở châu Á"
+                  ],
+                  "correct": 0,
+                  "explanation": "Dù phần lớn bị đàn áp, các cuộc khởi nghĩa đã đập tan âm mưu đồng hóa và hun đúc khát vọng tự chủ."
+                },
+                {
+                  "id": "ck1_h_mc12",
+                  "question": "[Bài 8 - Hiểu] Tại sao nói phong trào Tây Sơn cuối thế kỉ XVIII đã bước đầu đặt cơ sở cho việc thống nhất đất nước?",
+                  "options": [
+                    "Vì đã lần lượt lật đổ các tập đoàn phong kiến Nguyễn (Đàng Trong) và Trịnh – Lê (Đàng Ngoài), xóa bỏ ranh giới chia cắt kéo dài hơn 200 năm",
+                    "Vì đã kí hiệp ước hòa bình chia đôi đất nước tại sông Gianh",
+                    "Vì chỉ hoạt động ở khu vực Tây Nguyên và không tiến ra Bắc",
+                    "Vì đã sáp nhập nhiều quốc gia láng giềng vào Đại Việt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Việc đánh đổ cả chúa Nguyễn lẫn chúa Trịnh, vua Lê đã xóa bỏ cục diện phân liệt Đàng Trong – Đàng Ngoài."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ck1_h_tf1",
+                  "context": "[Ma trận Bài 6 - 15%] Tư liệu: 'Chế độ thực dân phương Tây ở Đông Nam Á đã để lại những hậu quả nặng nề về kinh tế, chính trị, văn hóa – xã hội đối với các nước thuộc địa.'",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Cuộc đấu tranh chống thực dân phương Tây ở Đông Nam Á diễn ra ngay từ thế kỉ XVI, tiêu biểu ở Phi-líp-pin chống Tây Ban Nha và In-đô-nê-xi-a chống Hà Lan.",
+                      "answer": true,
+                      "explanation": "Đúng. Nhân dân Phi-líp-pin chống TBN từ 1521; In-đô-nê-xi-a chống Hà Lan từ TK XVII–XIX."
+                    },
+                    {
+                      "text": "b) [Hiểu] Chính sách khai thác thuộc địa của thực dân khiến kinh tế các nước Đông Nam Á phát triển cân đối, công nghiệp nặng hiện đại và hoàn toàn tự chủ.",
+                      "answer": false,
+                      "explanation": "Sai. Kinh tế thuộc địa bị kìm hãm, phát triển què quặt, lệ thuộc vào chính quốc."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Liên hệ Việt Nam trước 1945, chính sách 'chia để trị' (chia thành Bắc – Trung – Nam Kỳ) và độc quyền thuốc phiện, rượu, muối của Pháp là biểu hiện rõ nét của ách cai trị thực dân.",
+                      "answer": true,
+                      "explanation": "Đúng. Thực dân Pháp chia rẽ khối đoàn kết dân tộc và bóc lột nặng nề nhân dân Việt Nam."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Thế hệ trẻ ngày nay cần trân trọng thành quả độc lập và chủ động đóng góp vào công cuộc hội nhập, phát triển cộng đồng ASEAN hòa bình.",
+                      "answer": true,
+                      "explanation": "Đúng. Đây là yêu cầu về phẩm chất và vận dụng trong bảng đặc tả Bài 6."
+                    }
+                  ]
+                },
+                {
+                  "id": "ck1_h_tf2",
+                  "context": "[Ma trận Bài 7 - Câu 1] Tư liệu: Từ thế kỉ X đến thế kỉ XVIII, dân tộc Việt Nam đã tiến hành nhiều cuộc kháng chiến thắng lợi vang dội, tiêu biểu như chống Nam Hán, Tống, Mông – Nguyên, Xiêm và Thanh.",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Trong kháng chiến chống Tống (1075–1077), Lý Thường Kiệt chủ động thực hiện kế sách 'Tiên phát chế nhân', đánh phá các căn cứ tập kết của địch ở Ung, Khâm, Liêm.",
+                      "answer": true,
+                      "explanation": "Đúng. Tấn công trước giúp phá hủy hậu cần và làm chậm bước tiến quân Tống."
+                    },
+                    {
+                      "text": "b) [Hiểu] Kế sách 'vườn không nhà trống' của nhà Trần trong 3 lần chống Mông – Nguyên đã phát huy tác dụng khoét sâu điểm yếu thiếu lương thực khi đánh xa của giặc.",
+                      "answer": true,
+                      "explanation": "Đúng. Quân Mông – Nguyên chiếm Thăng Long nhưng rơi vào cảnh thiếu lương, mệt mỏi."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Thắng lợi của các cuộc kháng chiến cho thấy bài học lấy ít địch nhiều, kết hợp đấu tranh quân sự với ngoại giao giảng hòa khôn khéo vẫn còn nguyên giá trị hiện nay.",
+                      "answer": true,
+                      "explanation": "Đúng. Việt Nam hiện nay kết hợp quốc phòng tự vệ với ngoại giao hòa bình, giữ vững chủ quyền."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Vì ngày nay đất nước đã hòa bình nên học sinh không cần quan tâm đến truyền thống chống ngoại xâm và công tác đền ơn đáp nghĩa.",
+                      "answer": false,
+                      "explanation": "Sai. Học sinh cần trân trọng truyền thống, tham gia đền ơn đáp nghĩa và sẵn sàng góp sức bảo vệ Tổ quốc."
+                    }
+                  ]
+                },
+                {
+                  "id": "ck1_h_tf3",
+                  "context": "[Ma trận Bài 7 - Câu 2] Tư liệu: 'Tôi không sợ đánh, chỉ sợ lòng dân không theo' (lời Hồ Nguyên Trừng trước cuộc kháng chiến chống Minh của nhà Hồ năm 1406–1407).",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Cuộc kháng chiến chống Triệu Đà (179 TCN), nhà Hồ (1406–1407) và nhà Nguyễn (1858–1884) đều là những cuộc kháng chiến không thành công.",
+                      "answer": true,
+                      "explanation": "Đúng. Đây là 3 cuộc kháng chiến thất bại tiêu biểu trong Bài 7."
+                    },
+                    {
+                      "text": "b) [Hiểu] Nguyên nhân sâu xa dẫn đến thất bại của nhà Hồ và nhà Nguyễn là không xây dựng được khối đoàn kết toàn dân và sai lầm trong đường lối chỉ huy.",
+                      "answer": true,
+                      "explanation": "Đúng. Nhà Hồ bị động phòng ngự thành Đa Bang; nhà Nguyễn thiên về chủ hòa, bỏ lỡ thời cơ."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Bài học rút ra cho công cuộc bảo vệ Tổ quốc hiện nay là phải luôn lấy 'dân là gốc', củng cố khối đại đoàn kết toàn dân tộc.",
+                      "answer": true,
+                      "explanation": "Đúng. Sức mạnh lòng dân là nền tảng của thế trận quốc phòng toàn dân."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Chỉ cần đầu tư vũ khí tối tân nhất mà không cần sự đồng thuận của nhân dân là đủ bảo vệ vững chắc đất nước.",
+                      "answer": false,
+                      "explanation": "Sai. Nhà Hồ có súng thần cơ và thành Đa Bang kiên cố nhưng mất lòng dân vẫn thất bại."
+                    }
+                  ]
+                },
+                {
+                  "id": "ck1_h_tf4",
+                  "context": "[Ma trận Bài 8 - 22,5%] Tư liệu: Khởi nghĩa Lam Sơn (1418–1427) và phong trào Tây Sơn (cuối thế kỉ XVIII) là hai đỉnh cao của chiến tranh giải phóng dân tộc trong lịch sử trung đại Việt Nam.",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn (Thanh Hóa), đến năm 1424 thực hiện kế sách của Nguyễn Chích tiến vào giải phóng Nghệ An.",
+                      "answer": true,
+                      "explanation": "Đúng. Giải phóng Nghệ An là bước ngoặt mở rộng vùng giải phóng ra toàn quốc."
+                    },
+                    {
+                      "text": "b) [Hiểu] Khởi nghĩa Lam Sơn thắng lợi nhờ quy tụ được sức mạnh nhân dân rộng rãi, kết hợp quân sự với chiến lược 'tâm công' và Hội thề Đông Quan nhân đạo.",
+                      "answer": true,
+                      "explanation": "Đúng. Tính chất nhân dân và nghệ thuật 'mưu phạt tâm công' giúp kết thúc chiến tranh trọn vẹn."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Bài học về xây dựng căn cứ địa, chớp thời cơ chiến lược từ Lam Sơn và Tây Sơn có giá trị lớn trong công cuộc xây dựng và bảo vệ Tổ quốc hiện nay.",
+                      "answer": true,
+                      "explanation": "Đúng. Biết chuẩn bị lực lượng vững chắc và nắm bắt thời cơ là bài học xuyên suốt."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Trong bối cảnh hội nhập hiện nay, bài học về tinh thần tự lực tự cường từ lịch sử không còn phù hợp nữa.",
+                      "answer": false,
+                      "explanation": "Sai. Tự lực tự cường là nền tảng để giữ vững độc lập, tự chủ trong hội nhập quốc tế."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "ck1_n_mc1",
+                  "question": "[Bài 6] Ở Đông Nam Á lục địa, nhân dân Miến Điện đã kiên cường tiến hành 3 cuộc chiến tranh chống lại sự xâm lược của thực dân nào trong hơn 60 năm (1824–1885)?",
+                  "options": [
+                    "Thực dân Anh",
+                    "Thực dân Pháp",
+                    "Thực dân Hà Lan",
+                    "Thực dân Tây Ban Nha"
+                  ],
+                  "correct": 0,
+                  "explanation": "Thực dân Anh phải trải qua 3 cuộc chiến tranh (1824–1826, 1852, 1885) mới hoàn thành thôn tính Miến Điện."
+                },
+                {
+                  "id": "ck1_n_mc2",
+                  "question": "[Bài 6] Hai quốc gia nào ở Đông Nam Á đã tuyên bố độc lập sớm nhất ngay sau khi phát xít Nhật đầu hàng Đồng minh (tháng 8 và tháng 9/1945)?",
+                  "options": [
+                    "In-đô-nê-xi-a và Việt Nam",
+                    "Thái Lan và Bru-nây",
+                    "Xin-ga-po và Ma-lai-xi-a",
+                    "Phi-líp-pin và Đông Ti-mo"
+                  ],
+                  "correct": 0,
+                  "explanation": "In-đô-nê-xi-a tuyên bố độc lập ngày 17/8/1945, Việt Nam ngày 2/9/1945."
+                },
+                {
+                  "id": "ck1_n_mc3",
+                  "question": "[Bài 6] Vì sao công cuộc tái thiết kinh tế của nhóm 5 nước sáng lập ASEAN chuyển từ chiến lược 'thay thế nhập khẩu' sang 'hướng về xuất khẩu'?",
+                  "options": [
+                    "Để tận dụng vốn, kĩ thuật bên ngoài, mở rộng thị trường và thúc đẩy tăng trưởng nhanh",
+                    "Vì thị trường trong nước đã dư thừa hoàn toàn hàng công nghiệp nặng",
+                    "Vì bị các nước châu Âu cấm vận nhập khẩu nguyên liệu",
+                    "Để đóng cửa nền kinh tế, không giao thương với thế giới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chuyển sang công nghiệp hóa hướng về xuất khẩu giúp các nước ASEAN-5 thu hút FDI và bứt phá kinh tế."
+                },
+                {
+                  "id": "ck1_n_mc4",
+                  "question": "[Bài 6] Quốc gia nào chính thức giành độc lập muộn nhất ở khu vực Đông Nam Á (vào năm 2002)?",
+                  "options": [
+                    "Đông Ti-mo",
+                    "Bru-nây",
+                    "Campuchia",
+                    "Mi-an-ma"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Ti-mo chính thức trở thành quốc gia độc lập vào ngày 20/5/2002."
+                },
+                {
+                  "id": "ck1_n_mc5",
+                  "question": "[Bài 7] Chiến thắng Bạch Đằng năm 981 chống quân Tống gắn liền với sự lãnh đạo của ai?",
+                  "options": [
+                    "Lê Hoàn",
+                    "Ngô Quyền",
+                    "Đinh Bộ Lĩnh",
+                    "Lý Thường Kiệt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Năm 981, Lê Hoàn chỉ huy quân dân Đại Cồ Việt đánh tan quân Tống trên sông Bạch Đằng và ở Chi Lăng."
+                },
+                {
+                  "id": "ck1_n_mc6",
+                  "question": "[Bài 7] Việc Lý Thường Kiệt chủ động giảng hòa với quân Tống sau thắng lợi trên sông Như Nguyệt (1077) thể hiện điều gì?",
+                  "options": [
+                    "Truyền thống nhân đạo, giữ hòa hiếu lâu dài và tránh hao tổn thêm xương máu cho nhân dân",
+                    "Quân Đại Việt đã hoàn toàn kiệt sức và sắp đầu hàng",
+                    "Nhà Lý muốn cắt nhượng phần lớn lãnh thổ phía Bắc cho nhà Tống",
+                    "Nhà Tống hứa sẽ viện trợ tài chính hàng năm cho Đại Việt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chủ động mở lối thoát danh dự khi đã thắng giúp kết thúc chiến tranh sớm, giữ hòa bình ổn định."
+                },
+                {
+                  "id": "ck1_n_mc7",
+                  "question": "[Bài 7] Trận đánh nào trong kháng chiến chống Mông – Nguyên lần thứ ba (1288) đã cắt đứt hoàn toàn nguồn tiếp tế lương thực đường biển của giặc?",
+                  "options": [
+                    "Trận Vân Đồn (Trần Khánh Dư)",
+                    "Trận Đông Bộ Đầu",
+                    "Trận Chương Dương",
+                    "Trận Ngọc Hồi"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trần Khánh Dư đánh tan đoàn thuyền lương Trương Văn Hổ tại Vân Đồn, đẩy quân Nguyên vào thế cùng quẫn."
+                },
+                {
+                  "id": "ck1_n_mc8",
+                  "question": "[Bài 7] Hội nghị Diên Hồng (1285) và Hội nghị Bình Than (1282) thời Trần là biểu hiện sinh động nhất của yếu tố nào?",
+                  "options": [
+                    "Khối đại đoàn kết toàn dân tộc từ triều đình, vương hầu đến các bô lão nhân dân",
+                    "Sự chia rẽ sâu sắc trong nội bộ quý tộc nhà Trần",
+                    "Kế hoạch rút lui vĩnh viễn khỏi Thăng Long",
+                    "Chính sách ngoại giao cầu hòa với đế quốc Nguyên"
+                  ],
+                  "correct": 0,
+                  "explanation": "Ý chí đồng lòng 'Sát Thát' của cả triều đình và nhân dân là nguồn sức mạnh đánh bại Mông – Nguyên."
+                },
+                {
+                  "id": "ck1_n_mc9",
+                  "question": "[Bài 7] Trong kháng chiến chống quân Xiêm (1785), Nguyễn Huệ đã bố trí trận địa mai phục tiêu diệt 5 vạn quân địch ở đâu?",
+                  "options": [
+                    "Đoạn sông Tiền từ Rạch Gầm đến Xoài Mút (Tiền Giang)",
+                    "Phòng tuyến Tam Điệp – Biện Sơn",
+                    "Cửa biển Thuận An",
+                    "Sông Như Nguyệt"
+                  ],
+                  "correct": 0,
+                  "explanation": "Trận Rạch Gầm – Xoài Mút đầu năm 1785 là một trong những trận thủy chiến tiêu diệt lớn nhất lịch sử."
+                },
+                {
+                  "id": "ck1_n_mc10",
+                  "question": "[Bài 7] Cuộc hành quân thần tốc đại phá 29 vạn quân Thanh của vua Quang Trung diễn ra vào thời điểm nào?",
+                  "options": [
+                    "Tết Kỷ Dậu (đầu năm 1789)",
+                    "Mùa thu năm 1785",
+                    "Cuối năm 1771",
+                    "Mùa xuân năm 1428"
+                  ],
+                  "correct": 0,
+                  "explanation": "Chỉ trong vòng 5 ngày Tết Kỷ Dậu (mùng 5 Tết 1789), quân Tây Sơn đại phá quân Thanh tại Ngọc Hồi – Đống Đa."
+                },
+                {
+                  "id": "ck1_n_mc11",
+                  "question": "[Bài 7] Sai lầm về nghệ thuật quân sự khiến nhà Hồ nhanh chóng thất bại trước quân Minh (1406–1407) là gì?",
+                  "options": [
+                    "Sa vào thế phòng ngự bị động, quá ỷ lại vào thành Đa Bang và tuyến phòng thủ cố định",
+                    "Tấn công quá sớm sang lãnh thổ nhà Minh",
+                    "Không chịu xây dựng thành lũy và đóng thuyền chiến",
+                    "Giải tán quân đội ngay khi quân Minh vượt biên giới"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhà Hồ không phát động chiến tranh nhân dân rộng rãi mà chỉ cố thủ phòng tuyến cố định nên dễ bị chọc thủng."
+                },
+                {
+                  "id": "ck1_n_mc12",
+                  "question": "[Bài 7] Hiệp ước nào năm 1884 đánh dấu việc triều đình nhà Nguyễn chính thức đầu hàng thực dân Pháp trên toàn bộ Việt Nam?",
+                  "options": [
+                    "Hiệp ước Pa-tơ-nốt (Patenôtre)",
+                    "Hiệp ước Nhâm Tuất (1862)",
+                    "Hiệp ước Giáp Tuất (1874)",
+                    "Hiệp ước Đông Quan (1427)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hiệp ước Pa-tơ-nốt (6/6/1884) đặt nền bảo hộ của thực dân Pháp trên toàn cõi Việt Nam."
+                },
+                {
+                  "id": "ck1_n_mc13",
+                  "question": "[Bài 7 - Ý Tự luận] Vai trò, ý nghĩa quan trọng nhất của chiến tranh bảo vệ Tổ quốc đối với lịch sử dân tộc Việt Nam là gì?",
+                  "options": [
+                    "Quyết định sự tồn vong của quốc gia, bảo vệ vững chắc độc lập, chủ quyền, thống nhất và bản sắc văn hóa dân tộc",
+                    "Giúp Việt Nam thôn tính toàn bộ khu vực Đông Á",
+                    "Xóa bỏ hoàn toàn mọi khó khăn kinh tế thời trung đại",
+                    "Khiến các nước phương Tây không thể tiến vào Biển Đông"
+                  ],
+                  "correct": 0,
+                  "explanation": "Không giữ được độc lập thì không thể có điều kiện xây dựng và phát triển nền văn hiến Đại Việt."
+                },
+                {
+                  "id": "ck1_n_mc14",
+                  "question": "[Bài 7 - Ý Tự luận] Bài học lịch sử nào từ chiến tranh bảo vệ Tổ quốc có ý nghĩa trực tiếp nhất đối với việc bảo vệ chủ quyền Biển Đông hiện nay?",
+                  "options": [
+                    "Củng cố khối đại đoàn kết toàn dân, xây dựng thế trận quốc phòng toàn dân kết hợp đấu tranh ngoại giao hòa bình, kiên quyết",
+                    "Chỉ tập trung phát triển lực lượng bộ binh ở vùng núi",
+                    "Đóng cửa hoàn toàn, từ chối mọi hợp tác kinh tế biển quốc tế",
+                    "Phó mặc vấn đề chủ quyền cho các nước lớn tự quyết định"
+                  ],
+                  "correct": 0,
+                  "explanation": "Kết hợp sức mạnh toàn dân với đường lối đối ngoại mềm dẻo nhưng kiên quyết về chủ quyền là bài học cốt lõi."
+                },
+                {
+                  "id": "ck1_n_mc15",
+                  "question": "[Bài 8] Năm 248, nhân dân quận Cửu Chân đã vùng lên khởi nghĩa chống lại ách đô hộ của nhà Ngô dưới sự lãnh đạo của ai?",
+                  "options": [
+                    "Bà Triệu (Triệu Thị Trinh)",
+                    "Hai Bà Trưng",
+                    "Lý Bí",
+                    "Mai Thúc Loan"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khởi nghĩa Bà Triệu (248) bùng nổ từ vùng núi Nưa (Thanh Hóa), làm rung chuyển chính quyền nhà Ngô."
+                },
+                {
+                  "id": "ck1_n_mc16",
+                  "question": "[Bài 8] Sau khi đánh đuổi quân Lương năm 544, Lý Bí lên ngôi Hoàng đế và đặt quốc hiệu nước ta là gì?",
+                  "options": [
+                    "Vạn Xuân",
+                    "Đại Cồ Việt",
+                    "Đại Ngu",
+                    "Âu Lạc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Quốc hiệu Vạn Xuân thể hiện khát vọng đất nước mãi mãi thanh bình, độc lập tự chủ."
+                },
+                {
+                  "id": "ck1_n_mc17",
+                  "question": "[Bài 8] Căn cứ đầm lầy hiểm trở nào gắn liền với chiến thuật đánh du kích ban đêm của Triệu Quang Phục chống quân Lương?",
+                  "options": [
+                    "Đầm Dạ Trạch (Hưng Yên)",
+                    "Núi Chí Linh (Thanh Hóa)",
+                    "Đường Lâm (Hà Nội)",
+                    "Hoan Châu (Nghệ An)"
+                  ],
+                  "correct": 0,
+                  "explanation": "Triệu Quang Phục (Dạ Trạch Vương) bám trụ ở đầm Dạ Trạch, đánh bại quân Lương năm 550."
+                },
+                {
+                  "id": "ck1_n_mc18",
+                  "question": "[Bài 8] Hai cuộc khởi nghĩa lớn của Mai Thúc Loan và Phùng Hưng trong thế kỉ VIII đều nhằm chống lại chính quyền đô hộ của triều đại nào?",
+                  "options": [
+                    "Nhà Đường",
+                    "Nhà Hán",
+                    "Nhà Ngô",
+                    "Nhà Minh"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cả Mai Thúc Loan (Mai Hắc Đế) và Phùng Hưng (Bố Cái Đại Vương) đều lãnh đạo nhân dân chống nhà Đường."
+                },
+                {
+                  "id": "ck1_n_mc19",
+                  "question": "[Bài 8] Năm 1416, Lê Lợi cùng các hào kiệt đã tổ chức sự kiện nào để kết nghĩa anh em, thề quyết tâm đánh đuổi giặc Minh?",
+                  "options": [
+                    "Hội thề Lũng Nhai (Thanh Hóa)",
+                    "Hội thề Đông Quan",
+                    "Hội nghị Diên Hồng",
+                    "Hội nghị Bình Than"
+                  ],
+                  "correct": 0,
+                  "explanation": "Hội thề Lũng Nhai (1416) là bước chuẩn bị quan trọng về tổ chức và tinh thần trước khi dựng cờ năm 1418."
+                },
+                {
+                  "id": "ck1_n_mc20",
+                  "question": "[Bài 8] Tướng lĩnh nào của nghĩa quân Lam Sơn đã hiến kế tiến vào giải phóng Nghệ An (cuối năm 1424) tạo ra bước ngoặt chiến lược?",
+                  "options": [
+                    "Nguyễn Chích",
+                    "Nguyễn Trãi",
+                    "Lê Lai",
+                    "Trần Nguyên Hãn"
+                  ],
+                  "correct": 0,
+                  "explanation": "Nguyễn Chích đề xuất rời núi rừng Thanh Hóa vào đánh chiếm Nghệ An — nơi đất rộng người đông, hiểm yếu."
+                },
+                {
+                  "id": "ck1_n_mc21",
+                  "question": "[Bài 8] Sự kiện nào ngày 10/12/1427 đã chính thức chấm dứt chiến tranh, buộc Vương Thông phải rút hết quân Minh về nước?",
+                  "options": [
+                    "Hội thề Đông Quan",
+                    "Trận Tốt Động – Chúc Động",
+                    "Hội thề Lũng Nhai",
+                    "Trận Bạch Đằng"
+                  ],
+                  "correct": 0,
+                  "explanation": "Tại Hội thề Đông Quan, quân Minh cam kết rút quân và được nghĩa quân Lam Sơn cấp thuyền, ngựa, lương thực."
+                },
+                {
+                  "id": "ck1_n_mc22",
+                  "question": "[Bài 8] Khẩu hiệu nào được Nguyễn Huệ sử dụng khi tiến quân ra Bắc lần thứ nhất (tháng 6/1786) để lật đổ chính quyền chúa Trịnh?",
+                  "options": [
+                    "'Phù Lê diệt Trịnh'",
+                    "'Tiên phát chế nhân'",
+                    "'Bình Ngô phục quốc'",
+                    "'Vườn không nhà trống'"
+                  ],
+                  "correct": 0,
+                  "explanation": "Khẩu hiệu 'Phù Lê diệt Trịnh' giúp Nguyễn Huệ tranh thủ sự ủng hộ của nhân dân Đàng Ngoài và xóa bỏ họ Trịnh."
+                },
+                {
+                  "id": "ck1_n_mc23",
+                  "question": "[Bài 8] Điểm chung nổi bật nhất giữa khởi nghĩa Lam Sơn (1418–1427) và phong trào Tây Sơn (cuối thế kỉ XVIII) là gì?",
+                  "options": [
+                    "Đều quy tụ được sức mạnh đại đoàn kết nhân dân, phát triển thành chiến tranh giải phóng dân tộc thắng lợi vẻ vang",
+                    "Đều chỉ diễn ra ở vùng đồng bằng Bắc Bộ",
+                    "Đều chống lại cùng một kẻ thù là thực dân Pháp",
+                    "Đều thất bại sau khi thủ lĩnh qua đời sớm"
+                  ],
+                  "correct": 0,
+                  "explanation": "Cả hai phong trào đều xuất phát từ nhân dân, biết chớp thời cơ và lập nên chiến công hiển hách."
+                },
+                {
+                  "id": "ck1_n_mc24",
+                  "question": "[Bài 8] Ba bài học lịch sử lớn nhất rút ra từ các cuộc khởi nghĩa và chiến tranh giải phóng dân tộc (TK III TCN – cuối TK XIX) là gì?",
+                  "options": [
+                    "Xây dựng lực lượng vững mạnh, củng cố khối đại đoàn kết toàn dân và nghệ thuật quân sự sáng tạo",
+                    "Chỉ dựa vào thành lũy kiên cố, vũ khí ngoại nhập và cầu hòa dài lâu",
+                    "Chỉ phát động đấu tranh ở thành thị và bỏ qua nông thôn",
+                    "Tách rời đấu tranh quân sự khỏi lòng dân và văn hóa dân tộc"
+                  ],
+                  "correct": 0,
+                  "explanation": "Đây là 3 bài học cốt lõi được nhấn mạnh trong Bảng đặc tả Bài 8."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ck1_n_tf1",
+                  "context": "[Ma trận Bài 6 - Nâng cao 1] Tư liệu: Cuộc đấu tranh giành độc lập ở Đông Nam Á trải qua ba giai đoạn chính từ cuối thế kỉ XIX đến năm 1975.",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Giai đoạn cuối thế kỉ XIX – 1920 đánh dấu bước chuyển từ phong trào chống xâm lược dưới ngọn cờ phong kiến sang khuynh hướng tư sản.",
+                      "answer": true,
+                      "explanation": "Đúng. Đầu TK XX, các trí thức mới và tầng lớp tư sản bắt đầu dẫn dắt phong trào."
+                    },
+                    {
+                      "text": "b) [Hiểu] Sự ra đời của Đảng Cộng sản In-đô-nê-xi-a (1920) và Đảng Cộng sản Việt Nam (1930) đã mở ra khuynh hướng vô sản trong phong trào giải phóng dân tộc.",
+                      "answer": true,
+                      "explanation": "Đúng. Giai đoạn 1920–1945 chứng kiến sự lớn mạnh của cả khuynh hướng tư sản lẫn vô sản."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Khác với Việt Nam phải tiến hành kháng chiến trường kì chống Pháp và Mỹ (1945–1975), Ma-lai-xi-a và Xin-ga-po giành độc lập chủ yếu qua con đường hòa bình, đàm phán.",
+                      "answer": true,
+                      "explanation": "Đúng. Hình thức giành độc lập ở Đông Nam Á rất đa dạng tùy bối cảnh từng nước."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Sau khi giành độc lập, các nước Đông Nam Á đều giữ nguyên mô hình kinh tế thuộc địa cũ mà không tiến hành công nghiệp hóa.",
+                      "answer": false,
+                      "explanation": "Sai. Các nước đều bước vào công cuộc tái thiết và công nghiệp hóa mạnh mẽ."
+                    }
+                  ]
+                },
+                {
+                  "id": "ck1_n_tf2",
+                  "context": "[Ma trận Bài 6 - Nâng cao 2] Tư liệu: Tác động của chế độ thực dân đối với các nước Đông Nam Á và liên hệ thực tế Việt Nam.",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Chính sách cai trị phổ biến của thực dân phương Tây ở Đông Nam Á là 'chia để trị', vơ vét tài nguyên và kìm hãm văn hóa bản địa ('ngu dân').",
+                      "answer": true,
+                      "explanation": "Đúng. Đây là bản chất bóc lột của chủ nghĩa thực dân."
+                    },
+                    {
+                      "text": "b) [Hiểu] Ở Việt Nam, thực dân Pháp thiết lập chính sách độc quyền, thuế khóa nặng nề khiến đời sống nông dân và công nhân vô cùng cơ cực.",
+                      "answer": true,
+                      "explanation": "Đúng. Hai cuộc khai thác thuộc địa của Pháp làm xã hội Việt Nam phân hóa sâu sắc."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Việc Việt Nam gia nhập ASEAN năm 1995 đã góp phần khép lại quá khứ đối đầu, mở ra thời kì hợp tác và phát triển chung của toàn khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng. Việt Nam là thành viên thứ 7 của ASEAN (28/7/1995)."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Nhờ công lao 'khai hóa' của thực dân phương Tây, Việt Nam trước năm 1945 đã có nền giáo dục phổ cập hiện đại cho toàn dân.",
+                      "answer": false,
+                      "explanation": "Sai. Chính sách 'ngu dân' của Pháp khiến hơn 90% dân số Việt Nam trước 1945 mù chữ."
+                    }
+                  ]
+                },
+                {
+                  "id": "ck1_n_tf3",
+                  "context": "[Ma trận Bài 7 - Nâng cao 1] Tư liệu: Cuộc kháng chiến chống Tống thời Lý (1075–1077) dưới sự chỉ huy của Thái úy Lý Thường Kiệt.",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Năm 1075, Lý Thường Kiệt đưa quân sang đánh phá thành Ung Châu, Khâm Châu, Liêm Châu để triệt phá hậu cần của nhà Tống.",
+                      "answer": true,
+                      "explanation": "Đúng. Đây là đòn phủ đầu 'Tiên phát chế nhân' vô cùng táo bạo."
+                    },
+                    {
+                      "text": "b) [Hiểu] Bài thơ 'Nam quốc sơn hà' vang lên bên phòng tuyến sông Như Nguyệt (1077) khẳng định chủ quyền thiêng liêng và khích lệ ý chí quyết thắng của quân dân Đại Việt.",
+                      "answer": true,
+                      "explanation": "Đúng. Bài thơ được coi là bản Tuyên ngôn Độc lập đầu tiên của dân tộc."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Tư tưởng chủ động phòng ngừa chiến tranh từ sớm, từ xa của Lý Thường Kiệt vẫn được kế thừa trong chiến lược bảo vệ Tổ quốc Việt Nam ngày nay.",
+                      "answer": true,
+                      "explanation": "Đúng. Bảo vệ Tổ quốc 'từ sớm, từ xa' là tư tưởng chiến lược quan trọng hiện nay."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Sau chiến thắng Như Nguyệt, nhà Lý từ chối mọi đề nghị giảng hòa và truy kích quân Tống đến tận kinh đô Biện Kinh.",
+                      "answer": false,
+                      "explanation": "Sai. Lý Thường Kiệt chủ động đề nghị giảng hòa để kết thúc chiến tranh trong hòa hiếu."
+                    }
+                  ]
+                },
+                {
+                  "id": "ck1_n_tf4",
+                  "context": "[Ma trận Bài 7 - Nâng cao 2] Tư liệu: Ba lần kháng chiến chống quân xâm lược Mông – Nguyên của quân dân nhà Trần (1258, 1285, 1287–1288).",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Cả ba lần đối mặt với vó ngựa Mông – Nguyên, nhà Trần đều thắng lợi với những trận đánh lớn như Đông Bộ Đầu, Chương Dương, Hàm Tử, Vân Đồn và Bạch Đằng.",
+                      "answer": true,
+                      "explanation": "Đúng. Đây là những chiến công tiêu biểu trong 3 lần kháng chiến."
+                    },
+                    {
+                      "text": "b) [Hiểu] Sự đoàn kết giữa hoàng tộc nhà Trần với nhân dân (qua Hội nghị Bình Than, Hội nghị Diên Hồng và Hịch tướng sĩ) là nhân tố quyết định giúp Đại Việt vượt qua thế giặc mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng. Triều đình và nhân dân đồng lòng 'trăm họ đều là binh'."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Chiến thắng Bạch Đằng năm 1288 cho thấy tầm quan trọng của việc nghiên cứu, tận dụng địa hình sông nước và quy luật thủy triều trong nghệ thuật quân sự Việt Nam.",
+                      "answer": true,
+                      "explanation": "Đúng. Trần Quốc Tuấn kế thừa xuất sắc kinh nghiệm bãi cọc ngầm của Ngô Quyền năm 938."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Trong ba lần kháng chiến, nhà Trần luôn giữ cố định quân chủ lực ở Thăng Long để đánh trực diện với kỵ binh Mông Cổ ngay từ ngày đầu.",
+                      "answer": false,
+                      "explanation": "Sai. Nhà Trần chủ động rút khỏi Thăng Long thực hiện 'vườn không nhà trống' để bảo toàn lực lượng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ck1_n_tf5",
+                  "context": "[Ma trận Bài 7 - Nâng cao 3] Tư liệu: Thắng lợi của phong trào Tây Sơn chống quân Xiêm (1785) và quân Thanh (1789) dưới sự chỉ huy của thiên tài quân sự Nguyễn Huệ (Quang Trung).",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Đầu năm 1785, Nguyễn Huệ đánh tan 5 vạn quân Xiêm tại khúc sông Tiền từ Rạch Gầm đến Xoài Mút.",
+                      "answer": true,
+                      "explanation": "Đúng. Đập tan hoàn toàn âm mưu can thiệp của phong kiến Xiêm vào Gia Định."
+                    },
+                    {
+                      "text": "b) [Hiểu] Việc rút quân chiến lược về phòng tuyến Tam Điệp – Biện Sơn của Ngô Thì Nhậm (cuối 1788) đã tạo điều kiện cho đại quân Quang Trung phản công thần tốc dịp Tết Kỷ Dậu.",
+                      "answer": true,
+                      "explanation": "Đúng. Kế hoạch rút lui chủ động giúp bảo toàn lực lượng và giữ bí mật chiến dịch."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Tinh thần 'đánh cho để dài tóc, đánh cho để đen răng' trong lời hiệu dụ của Quang Trung nhấn mạnh mục tiêu bảo vệ độc lập gắn liền với bảo vệ bản sắc văn hóa dân tộc.",
+                      "answer": true,
+                      "explanation": "Đúng. Giữ nước cũng chính là giữ gìn tiếng nói, phong tục, bản sắc Việt."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Chiến thắng Ngọc Hồi – Đống Đa chỉ có ý nghĩa bảo vệ ngai vàng cho dòng họ Tây Sơn chứ không có giá trị đối với độc lập dân tộc.",
+                      "answer": false,
+                      "explanation": "Sai. Đây là chiến công vĩ đại quét sạch 29 vạn quân Thanh xâm lược, giữ vững độc lập Tổ quốc."
+                    }
+                  ]
+                },
+                {
+                  "id": "ck1_n_tf6",
+                  "context": "[Ma trận Bài 7 - Nâng cao 4 (Chuẩn bị Tự luận)] Tư liệu: Bài học lịch sử từ các cuộc kháng chiến thắng lợi và không thành công trong lịch sử Việt Nam.",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Thất bại của An Dương Vương (179 TCN) gắn liền với sự chủ quan, mất cảnh giác trước âm mưu của Triệu Đà.",
+                      "answer": true,
+                      "explanation": "Đúng. Bài học cảnh giác trước kẻ thù luôn còn nguyên giá trị."
+                    },
+                    {
+                      "text": "b) [Hiểu] Triều đình nhà Nguyễn (1858–1884) thất bại trước thực dân Pháp chủ yếu vì đường lối thủ hòa, thiếu quyết tâm và xa rời phong trào kháng chiến của nhân dân.",
+                      "answer": true,
+                      "explanation": "Đúng. Sự do dự của triều đình Huế làm mất đi nhiều cơ hội đánh thắng Pháp."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Trong bối cảnh hiện nay, việc tăng cường khối đại đoàn kết toàn dân và cảnh giác trước mọi âm mưu chia rẽ là bài học trực tiếp từ lịch sử chống ngoại xâm.",
+                      "answer": true,
+                      "explanation": "Đúng. Đoàn kết và cảnh giác là hai trụ cột bảo vệ an ninh quốc gia."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Học sinh chỉ cần học thuộc mốc năm mà không cần rút ra giá trị thực tiễn của lịch sử đối với công cuộc bảo vệ Tổ quốc.",
+                      "answer": false,
+                      "explanation": "Sai. Mục tiêu của chương trình mới là vận dụng bài học lịch sử vào cuộc sống và trách nhiệm công dân."
+                    }
+                  ]
+                },
+                {
+                  "id": "ck1_n_tf7",
+                  "context": "[Ma trận Bài 8 - Nâng cao 1] Tư liệu: Phong trào đấu tranh giành độc lập thời kì Bắc thuộc (thế kỉ I – thế kỉ VIII) là bản anh hùng ca bất khuất của dân tộc Việt.",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Cuộc khởi nghĩa Hai Bà Trưng (40–43) và Bà Triệu (248) là những cuộc đấu tranh tiêu biểu chống lại sự thống trị của nhà Hán và nhà Ngô.",
+                      "answer": true,
+                      "explanation": "Đúng. Hai cuộc khởi nghĩa khẳng định vai trò đặc biệt của phụ nữ Việt Nam."
+                    },
+                    {
+                      "text": "b) [Hiểu] Việc Lý Bí lập ra nhà nước Vạn Xuân (544) đánh dấu bước trưởng thành của ý thức độc lập, khẳng định nước ta ngang hàng với các triều đại phương Bắc.",
+                      "answer": true,
+                      "explanation": "Đúng. Lý Bí xưng Hoàng đế, đặt niên hiệu riêng và quốc hiệu Vạn Xuân."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Truyền thống yêu nước và ý chí không chịu khuất phục từ các cuộc khởi nghĩa thời Bắc thuộc là cội nguồn sức mạnh giúp dân tộc Việt Nam vượt qua mọi thử thách hiện nay.",
+                      "answer": true,
+                      "explanation": "Đúng. Ý chí tự lực tự cường là di sản tinh thần vô giá."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Các cuộc khởi nghĩa thời Bắc thuộc hoàn toàn không để lại kinh nghiệm quân sự nào cho các thế hệ sau.",
+                      "answer": false,
+                      "explanation": "Sai. Chiến thuật đánh du kích ở đầm Dạ Trạch của Triệu Quang Phục là kinh nghiệm quý báu."
+                    }
+                  ]
+                },
+                {
+                  "id": "ck1_n_tf8",
+                  "context": "[Ma trận Bài 8 - Nâng cao 2] Tư liệu: Tổng kết giá trị lịch sử của khởi nghĩa Lam Sơn (1418–1427) và phong trào Tây Sơn (cuối thế kỉ XVIII).",
+                  "statements": [
+                    {
+                      "text": "a) [Biết] Khởi nghĩa Lam Sơn trải qua 4 giai đoạn chính từ 1418 đến 1427, kết thúc bằng Hội thề Đông Quan chấm dứt 20 năm đô hộ của nhà Minh.",
+                      "answer": true,
+                      "explanation": "Đúng. Tháng 1/1428, toàn bộ quân Minh rút về nước."
+                    },
+                    {
+                      "text": "b) [Hiểu] Cả khởi nghĩa Lam Sơn và phong trào Tây Sơn đều chứng minh vai trò quyết định của việc xây dựng căn cứ địa vững chắc và chớp thời cơ chiến lược.",
+                      "answer": true,
+                      "explanation": "Đúng. Từ Lam Sơn – Nghệ An đến Tây Sơn thượng đạo – Quy Nhơn đều là bàn đạp quyết định."
+                    },
+                    {
+                      "text": "c) [Vận dụng] Tinh thần 'lấy đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo' là nền tảng cho đường lối đối ngoại hòa bình, nhân văn của Việt Nam hiện nay.",
+                      "answer": true,
+                      "explanation": "Đúng. Việt Nam luôn kiên quyết bảo vệ chủ quyền nhưng yêu chuộng hòa bình."
+                    },
+                    {
+                      "text": "d) [Vận dụng] Ngày nay, bài học về xây dựng lực lượng và đoàn kết toàn dân chỉ áp dụng trong chiến tranh, không có ý nghĩa trong phát triển kinh tế – xã hội.",
+                      "answer": false,
+                      "explanation": "Sai. Đại đoàn kết toàn dân là động lực lớn nhất trong cả xây dựng và bảo vệ Tổ quốc."
+                    }
+                  ]
+                }
+              ],
               "short": []
             }
           }
@@ -4938,13 +7000,15 @@ window.STUDY_DATA[11] = {
       "id": "dia",
       "name": "Địa lí",
       "hasCalculation": true,
-      "lessons": []
+      "lessons": [],
+      "matrices": []
     },
     {
       "id": "ktpl",
       "name": "Kinh tế – Pháp luật",
       "hasCalculation": false,
-      "lessons": []
+      "lessons": [],
+      "matrices": []
     }
   ]
 };
