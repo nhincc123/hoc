@@ -414,9 +414,13 @@
       const s = getSubject();
       if (!s) return null;
       if (state.activeKind === 'matrix') {
-        return (s.matrices || []).find(m => m.id === state.lessonId) || null;
+        return (s.matrices || []).find(m => m.id === state.lessonId)
+          || s.lessons.find(l => l.id === state.lessonId)
+          || null;
       }
-      return s.lessons.find(l => l.id === state.lessonId) || null;
+      return s.lessons.find(l => l.id === state.lessonId)
+        || (s.matrices || []).find(m => m.id === state.lessonId)
+        || null;
     }
 
     function switchView(nextView) {
@@ -642,6 +646,7 @@
             </span>
           `;
           row.addEventListener('click', () => {
+            state.activeKind = 'lesson';
             state.lessonId = lesson.id;
             if (state.hubMode === 'read') {
               renderReadView();
