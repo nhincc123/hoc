@@ -131,16 +131,37 @@
     <!-- VIEW 4: READ CONTENT (Đọc nội dung) -->
     <section id="view-read" class="hidden space-y-4">
       <article class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-7">
-        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-100">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-4 border-b border-slate-100">
           <div>
             <span id="read-lesson-tag" class="inline-flex items-center px-2.5 py-0.5 rounded-lg text-xs font-semibold bg-indigo-50 text-indigo-700 mb-1">Bài học</span>
             <h2 id="read-lesson-title" class="text-lg sm:text-xl font-bold text-slate-900">Tiêu đề bài</h2>
           </div>
-          <button id="btn-go-practice-from-read" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 shadow-sm">
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-read-prev" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 disabled:opacity-40 disabled:pointer-events-none transition-colors">
+              ← Bài trước
+            </button>
+            <button id="btn-read-next" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 disabled:opacity-40 disabled:pointer-events-none transition-colors">
+              Bài tiếp →
+            </button>
+            <button id="btn-go-practice-from-read" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 shadow-sm">
+              Chuyển sang Làm bài →
+            </button>
+          </div>
+        </div>
+        <div id="read-lesson-body" class="prose prose-slate max-w-none text-sm sm:text-base leading-relaxed space-y-3 text-slate-700"></div>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-5 mt-6 border-t border-slate-100">
+          <div class="flex items-center gap-2">
+            <button id="btn-read-prev-bottom" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 disabled:opacity-40 disabled:pointer-events-none transition-colors">
+              ← Bài trước
+            </button>
+            <button id="btn-read-next-bottom" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 disabled:opacity-40 disabled:pointer-events-none transition-colors">
+              Bài tiếp →
+            </button>
+          </div>
+          <button id="btn-go-practice-from-read-bottom" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 shadow-sm">
             Chuyển sang Làm bài →
           </button>
         </div>
-        <div id="read-lesson-body" class="prose prose-slate max-w-none text-sm sm:text-base leading-relaxed space-y-3 text-slate-700"></div>
       </article>
     </section>
 
@@ -291,6 +312,9 @@
      - `levels.hieu`: Chuẩn 12 Trắc nghiệm (`mc`) + 4 Đúng/Sai (`tf`) + 4 Trả lời ngắn (`short` - chỉ môn `hasCalculation: true`).
      - `levels.nho`: Gấp đôi mức Hiểu (24 `mc` + 8 `tf` + 8 `short`), xoáy sâu vào bài.
      - Mức `Vận dụng`: KHÔNG cần tạo trong file data; `index.html` tự động gộp `hieu` + `nho` và trộn ngẫu nhiên!
+  3. CHUẨN ĐỘ KHÓ CÂU HỎI (BẮT BUỘC):
+     - Đúng/Sai (`tf` — MỌI MÔN): Bắt buộc viết nhận định sắc bén, có bẫy khái niệm/nhân quả/số liệu theo chuẩn THPT 2025. Phải đảo mẫu đáp án khó đoán (troll), KHÔNG lặp lại mãi `Đ-Đ-S-Đ`; phải xen kẽ đa dạng cả `Đ-Đ-Đ-Đ` (4 Đúng), `S-S-S-S` (4 Sai), `S-Đ-Đ-S`, `Đ-S-S-Đ`, `S-S-Đ-Đ`, `Đ-S-Đ-S`, v.v.
+     - Trả lời ngắn (`short` — môn `hasCalculation: true`): Bắt buộc ra bài toán nhiều bước (2–3 bước) sát đề thi trên lớp như tính cán cân XNK & tổng kim ngạch, mật độ dân số (người/km²), GDP/người (quy đổi tỉ USD & triệu người ra USD/người), tỉ trọng (%) hoặc chênh lệch tỉ USD so với thế giới, tỉ lệ/quy mô dân số thành thị – nông thôn, tốc độ tăng trưởng & mức tăng GDP, cơ cấu ngành. Ghi rõ quy tắc làm tròn và dấu phẩy thập phân (vd `12,5`).
   [AI_CONTENT_GUIDE_END]
   =============================================================================
   -->
@@ -662,10 +686,39 @@
     }
 
     function renderReadView() {
+      const s = getSubject();
       const lesson = getLesson();
-      document.getElementById('read-lesson-tag').textContent = getSubject().name;
+      document.getElementById('read-lesson-tag').textContent = s.name;
       document.getElementById('read-lesson-title').textContent = lesson.title;
       document.getElementById('read-lesson-body').innerHTML = lesson.summaryHtml || '<p>Chưa có nội dung tóm tắt cho bài này.</p>';
+
+      const list = state.activeKind === 'matrix' ? (s.matrices || []) : s.lessons;
+      const idx = list.findIndex(item => item.id === state.lessonId);
+      const isFirst = idx <= 0;
+      const isLast = idx < 0 || idx >= list.length - 1;
+      const prevLabel = state.activeKind === 'matrix' ? '← Ma trận trước' : '← Bài trước';
+      const nextLabel = state.activeKind === 'matrix' ? 'Ma trận tiếp →' : 'Bài tiếp →';
+      ['btn-read-prev', 'btn-read-prev-bottom'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.disabled = isFirst; el.textContent = prevLabel; }
+      });
+      ['btn-read-next', 'btn-read-next-bottom'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.disabled = isLast; el.textContent = nextLabel; }
+      });
+    }
+
+    function navigateReadLesson(delta) {
+      const s = getSubject();
+      const list = state.activeKind === 'matrix' ? (s.matrices || []) : s.lessons;
+      const idx = list.findIndex(item => item.id === state.lessonId);
+      const nextIdx = idx + delta;
+      if (nextIdx < 0 || nextIdx >= list.length) return;
+      state.lessonId = list[nextIdx].id;
+      renderReadView();
+      updateBreadcrumb();
+      saveAppState();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function renderLevelsView() {
@@ -1093,11 +1146,17 @@
 
     document.getElementById('btn-start-mix').addEventListener('click', startMixedExam);
 
-    document.getElementById('btn-go-practice-from-read').addEventListener('click', () => {
+    function goToPracticeFromRead() {
       state.hubMode = 'practice';
       renderLevelsView();
       switchView('levels');
-    });
+    }
+    document.getElementById('btn-go-practice-from-read').addEventListener('click', goToPracticeFromRead);
+    document.getElementById('btn-go-practice-from-read-bottom').addEventListener('click', goToPracticeFromRead);
+    document.getElementById('btn-read-prev').addEventListener('click', () => navigateReadLesson(-1));
+    document.getElementById('btn-read-prev-bottom').addEventListener('click', () => navigateReadLesson(-1));
+    document.getElementById('btn-read-next').addEventListener('click', () => navigateReadLesson(1));
+    document.getElementById('btn-read-next-bottom').addEventListener('click', () => navigateReadLesson(1));
 
     document.querySelectorAll('.level-card').forEach(btn => {
       btn.addEventListener('click', () => startQuiz(btn.dataset.level));

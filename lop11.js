@@ -30,6 +30,9 @@
  *        summaryHtml: "<p>Tóm tắt đúng trọng tâm & tỉ lệ kiến thức cần học theo ma trận</p>",
  *        levels: { hieu: { mc, tf, short }, nho: { mc, tf, short } } // Sinh câu hỏi bám sát ma trận
  *      }
+ * - CHUẨN ĐỘ KHÓ CÂU HỎI (BẮT BUỘC):
+ *   + Đúng/Sai (`tf` — MỌI MÔN): Bắt buộc viết nhận định sắc bén, có bẫy khái niệm/nhân quả/số liệu theo chuẩn THPT 2025. Phải đảo mẫu đáp án khó đoán (troll), KHÔNG lặp lại mãi Đ-Đ-S-Đ; phải xen kẽ đa dạng cả Đ-Đ-Đ-Đ (4 Đúng), S-S-S-S (4 Sai), S-Đ-Đ-S, Đ-S-S-Đ, S-S-Đ-Đ, Đ-S-Đ-S, v.v.
+ *   + Trả lời ngắn (`short` — môn hasCalculation: true): Bắt buộc ra bài toán nhiều bước (2–3 bước) sát đề thi trên lớp như tính cán cân XNK & tổng kim ngạch, mật độ dân số (người/km²), GDP/người (quy đổi tỉ USD & triệu người ra USD/người), tỉ trọng (%) hoặc chênh lệch tỉ USD so với thế giới, tỉ lệ/quy mô dân số thành thị – nông thôn, tốc độ tăng trưởng & mức tăng GDP, cơ cấu ngành. Luôn ghi rõ quy tắc làm tròn và dấu phẩy thập phân (vd 12,5).
  */
 window.STUDY_DATA = window.STUDY_DATA || {};
 window.STUDY_DATA[11] = {
@@ -265,9 +268,9 @@ window.STUDY_DATA[11] = {
                   "context": "Tư liệu: Trong các cuộc cách mạng tư sản, giai cấp tư sản và đồng minh giữ vai trò lãnh đạo, còn quần chúng nhân dân là động lực của cách mạng.",
                   "statements": [
                     {
-                      "text": "Mọi cuộc cách mạng tư sản đều do giai cấp công nhân lãnh đạo.",
-                      "answer": false,
-                      "explanation": "Giai cấp tư sản hoặc đồng minh (quý tộc mới, chủ nô) là lực lượng lãnh đạo."
+                      "text": "Giai cấp tư sản hoặc các tầng lớp đồng minh (quý tộc mới, chủ nô) giữ vai trò lãnh đạo các cuộc cách mạng tư sản.",
+                      "answer": true,
+                      "explanation": "Đúng, tùy điều kiện từng nước mà giai cấp tư sản liên minh với quý tộc mới (Anh) hoặc chủ nô (Mỹ) lãnh đạo."
                     },
                     {
                       "text": "Quần chúng nhân dân là lực lượng trực tiếp chiến đấu và quyết định thắng lợi.",
@@ -280,9 +283,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Quý tộc mới kinh doanh theo lối tư bản nên đứng về phía tư sản."
                     },
                     {
-                      "text": "Sau cách mạng tư sản, quyền lợi kinh tế của nhân dân lao động được giải quyết triệt để hoàn toàn.",
-                      "answer": false,
-                      "explanation": "Cách mạng tư sản chủ yếu phục vụ lợi ích giai cấp tư sản, nhân dân vẫn bị bóc lột."
+                      "text": "Sau cách mạng tư sản, quyền lợi kinh tế của người lao động vẫn còn hạn chế do chế độ tư hữu tư bản chủ nghĩa.",
+                      "answer": true,
+                      "explanation": "Đúng, cách mạng tư sản chủ yếu xác lập quyền thống trị và lợi ích của giai cấp tư sản."
                     }
                   ]
                 },
@@ -664,9 +667,9 @@ window.STUDY_DATA[11] = {
                   "context": "Tư liệu: Theo Mông-te-xki-ơ, để bảo đảm tự do chính trị, quyền lực nhà nước phải được phân chia thành lập pháp, hành pháp và tư pháp độc lập nhau.",
                   "statements": [
                     {
-                      "text": "Tư tưởng trên thuộc trào lưu Triết học Ánh sáng ở Pháp thế kỉ XVIII.",
-                      "answer": true,
-                      "explanation": "Mông-te-xki-ơ là đại diện lớn của Triết học Ánh sáng Pháp."
+                      "text": "Tư tưởng phân chia quyền lực trên ra đời trong phong trào Văn hóa Phục hưng ở I-ta-li-a thế kỉ XV.",
+                      "answer": false,
+                      "explanation": "Sai, đây là tư tưởng của Mông-te-xki-ơ thuộc trào lưu Triết học Ánh sáng ở Pháp thế kỉ XVIII."
                     },
                     {
                       "text": "Học thuyết tam quyền phân lập nhằm tập trung toàn bộ quyền lực vào tay nhà vua.",
@@ -674,9 +677,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Ngược lại, học thuyết này chống lại sự chuyên chế độc tài."
                     },
                     {
-                      "text": "Hiến pháp Mỹ năm 1787 đã vận dụng nguyên tắc phân chia quyền lực này.",
-                      "answer": true,
-                      "explanation": "Nhà nước liên bang Mỹ tổ chức theo mô hình tam quyền phân lập."
+                      "text": "Hiến pháp Mỹ năm 1787 đã bác bỏ hoàn toàn nguyên tắc tam quyền phân lập để lập chế độ quân chủ.",
+                      "answer": false,
+                      "explanation": "Sai, Hiến pháp Mỹ năm 1787 đã vận dụng trực tiếp mô hình tam quyền phân lập."
                     },
                     {
                       "text": "Tư tưởng Ánh sáng chỉ có ảnh hưởng trong phạm vi nước Pháp.",
@@ -4855,9 +4858,9 @@ window.STUDY_DATA[11] = {
                   "context": "Tư liệu: Chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam là những cuộc chiến tranh chính nghĩa, bảo vệ độc lập và chủ quyền quốc gia trước sự xâm lược từ bên ngoài.",
                   "statements": [
                     {
-                      "text": "Mọi cuộc kháng chiến bảo vệ Tổ quốc trước năm 1945 đều giành thắng lợi.",
-                      "answer": false,
-                      "explanation": "Một số cuộc kháng chiến không thành công như An Dương Vương chống Triệu, nhà Hồ chống Minh, nhà Nguyễn chống Pháp."
+                      "text": "Bên cạnh nhiều thắng lợi vẻ vang, lịch sử Việt Nam trước 1945 cũng ghi nhận một số cuộc kháng chiến không thành công.",
+                      "answer": true,
+                      "explanation": "Đúng, như cuộc kháng chiến của An Dương Vương, nhà Hồ chống Minh, nhà Nguyễn chống Pháp."
                     },
                     {
                       "text": "Sức mạnh khối đại đoàn kết toàn dân là nhân tố quyết định thắng lợi.",
@@ -4865,9 +4868,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Khi nhân dân đồng lòng với triều đình, sức mạnh tổng hợp sẽ đánh bại kẻ thù lớn mạnh hơn."
                     },
                     {
-                      "text": "Chiến thắng Bạch Đằng năm 938 diễn ra khi nước ta đã có độc lập hoàn toàn trước đó.",
-                      "answer": false,
-                      "explanation": "Trận Bạch Đằng năm 938 kết thúc thời kì Bắc thuộc, mở ra kỷ nguyên độc lập."
+                      "text": "Chiến thắng Bạch Đằng năm 938 của Ngô Quyền đã chấm dứt hơn một nghìn năm Bắc thuộc, mở ra thời kì độc lập tự chủ.",
+                      "answer": true,
+                      "explanation": "Đúng, trận Bạch Đằng năm 938 là mốc son mở đầu kỷ nguyên độc lập lâu dài của dân tộc."
                     },
                     {
                       "text": "Nghệ thuật \"lấy ít địch nhiều\", \"tiên phát chế nhân\" là nét đặc sắc quân sự Việt Nam.",
@@ -5254,9 +5257,9 @@ window.STUDY_DATA[11] = {
                   "context": "Tư liệu: Lê Hoàn (981) và Trần Quốc Tuấn (1288) đều vận dụng kinh nghiệm trận Bạch Đằng năm 938 của Ngô Quyền.",
                   "statements": [
                     {
-                      "text": "Cả ba trận Bạch Đằng đều lợi dụng quy luật thủy triều lên xuống.",
-                      "answer": true,
-                      "explanation": "Các danh tướng đều tận dụng địa hình sông nước và thủy triều."
+                      "text": "Cả ba trận Bạch Đằng (938, 981, 1288) đều diễn ra vào mùa khô trên vùng rừng núi hiểm trở phía Bắc.",
+                      "answer": false,
+                      "explanation": "Sai, cả ba trận đều là thủy chiến trên cửa sông Bạch Đằng, tận dụng quy luật thủy triều lên xuống."
                     },
                     {
                       "text": "Trận Bạch Đằng năm 1288 diễn ra trong kháng chiến chống quân Tống.",
@@ -5269,9 +5272,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Lý Thường Kiệt lập phòng tuyến trên sông Như Nguyệt (sông Cầu)."
                     },
                     {
-                      "text": "Việc kế thừa bài học lịch sử giúp nghệ thuật quân sự Đại Việt ngày càng hoàn thiện.",
-                      "answer": true,
-                      "explanation": "Truyền thống đánh giặc giữ nước được đúc kết và phát huy qua nhiều thế hệ."
+                      "text": "Các triều đại sau hoàn toàn không kế thừa kinh nghiệm đánh giặc của Ngô Quyền năm 938.",
+                      "answer": false,
+                      "explanation": "Sai, Lê Hoàn (981) và Trần Quốc Tuấn (1288) đều kế thừa sáng tạo nghệ thuật trận địa cọc Bạch Đằng."
                     }
                   ]
                 },
@@ -6393,9 +6396,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng. Nhân dân Phi-líp-pin chống TBN từ 1521; In-đô-nê-xi-a chống Hà Lan từ TK XVII–XIX."
                     },
                     {
-                      "text": "b) [Hiểu] Chính sách khai thác thuộc địa của thực dân khiến kinh tế các nước Đông Nam Á phát triển cân đối, công nghiệp nặng hiện đại và hoàn toàn tự chủ.",
-                      "answer": false,
-                      "explanation": "Sai. Kinh tế thuộc địa bị kìm hãm, phát triển què quặt, lệ thuộc vào chính quốc."
+                      "text": "b) [Hiểu] Chính sách khai thác thuộc địa của thực dân khiến kinh tế các nước Đông Nam Á phát triển què quặt, lệ thuộc vào chính quốc.",
+                      "answer": true,
+                      "explanation": "Đúng. Kinh tế thuộc địa chỉ phục vụ chính quốc, thiếu cân đối và mất quyền tự chủ."
                     },
                     {
                       "text": "c) [Vận dụng] Liên hệ Việt Nam trước 1945, chính sách 'chia để trị' (chia thành Bắc – Trung – Nam Kỳ) và độc quyền thuốc phiện, rượu, muối của Pháp là biểu hiện rõ nét của ách cai trị thực dân.",
@@ -7165,9 +7168,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng theo định nghĩa GNI/người."
                     },
                     {
-                      "text": "HDI từ 0,700 đến dưới 0,800 được xếp vào mức trung bình.",
-                      "answer": false,
-                      "explanation": "Từ 0,700 đến dưới 0,800 là mức cao; mức trung bình là 0,550 đến dưới 0,700."
+                      "text": "HDI từ 0,700 đến dưới 0,800 được xếp vào mức cao theo phân loại của UNDP.",
+                      "answer": true,
+                      "explanation": "Đúng, mức cao là 0,700 đến dưới 0,800; mức rất cao từ 0,800 trở lên."
                     },
                     {
                       "text": "Cơ cấu ngành kinh tế gồm 3 khu vực: nông-lâm-thủy sản, công nghiệp-xây dựng và dịch vụ.",
@@ -7175,9 +7178,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tất cả các nước có diện tích lớn đều là nước phát triển.",
-                      "answer": false,
-                      "explanation": "Phân loại dựa trên trình độ phát triển kinh tế - xã hội, không dựa vào diện tích."
+                      "text": "Việc phân nhóm nước phát triển và đang phát triển không phụ thuộc vào diện tích lãnh thổ.",
+                      "answer": true,
+                      "explanation": "Đúng, phân loại dựa trên GNI/người, cơ cấu ngành kinh tế và HDI."
                     }
                   ]
                 },
@@ -7185,16 +7188,6 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b1_h_tf2",
                   "context": "Xét đặc điểm kinh tế của nhóm nước phát triển:",
                   "statements": [
-                    {
-                      "text": "Ngành dịch vụ đóng góp tỉ trọng lớn nhất trong GDP.",
-                      "answer": true,
-                      "explanation": "Đúng, thường trên 70% GDP."
-                    },
-                    {
-                      "text": "Tỉ trọng ngành nông - lâm - thủy sản rất cao, thường trên 40% GDP.",
-                      "answer": false,
-                      "explanation": "Ở nước phát triển, nông nghiệp chỉ chiếm khoảng 1–3% GDP."
-                    },
                     {
                       "text": "Đi đầu trong nghiên cứu khoa học - công nghệ và kinh tế tri thức.",
                       "answer": true,
@@ -7204,6 +7197,16 @@ window.STUDY_DATA[11] = {
                       "text": "Quy mô GDP thường nhỏ và không ổn định.",
                       "answer": false,
                       "explanation": "Nước phát triển có quy mô GDP lớn và tương đối ổn định."
+                    },
+                    {
+                      "text": "Tỉ trọng ngành nông - lâm - thủy sản rất cao, thường trên 40% GDP.",
+                      "answer": false,
+                      "explanation": "Ở nước phát triển, nông nghiệp chỉ chiếm khoảng 1–3% GDP."
+                    },
+                    {
+                      "text": "Ngành dịch vụ đóng góp tỉ trọng lớn nhất trong GDP.",
+                      "answer": true,
+                      "explanation": "Đúng, thường trên 70% GDP."
                     }
                   ]
                 },
@@ -7211,6 +7214,11 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b1_h_tf3",
                   "context": "Xét đặc điểm dân cư và xã hội của các nhóm nước:",
                   "statements": [
+                    {
+                      "text": "Tuổi thọ trung bình ở các nước đang phát triển luôn cao hơn các nước phát triển.",
+                      "answer": false,
+                      "explanation": "Tuổi thọ trung bình ở nước phát triển cao hơn."
+                    },
                     {
                       "text": "Các nước phát triển thường phải đối mặt với tình trạng già hóa dân số.",
                       "answer": true,
@@ -7220,11 +7228,6 @@ window.STUDY_DATA[11] = {
                       "text": "Các nước đang phát triển có tỉ lệ dân thành thị hiện nay đang tăng nhanh.",
                       "answer": true,
                       "explanation": "Đúng, quá trình đô thị hóa diễn ra mạnh mẽ."
-                    },
-                    {
-                      "text": "Tuổi thọ trung bình ở các nước đang phát triển luôn cao hơn các nước phát triển.",
-                      "answer": false,
-                      "explanation": "Tuổi thọ trung bình ở nước phát triển cao hơn."
                     },
                     {
                       "text": "Đô thị hóa tự phát ở một số nước đang phát triển gây sức ép lên hạ tầng và môi trường.",
@@ -7238,24 +7241,24 @@ window.STUDY_DATA[11] = {
                   "context": "Về sự phát triển kinh tế ở nhóm nước đang phát triển:",
                   "statements": [
                     {
-                      "text": "Nhiều nước đang có tốc độ tăng trưởng GDP cao hơn mức trung bình thế giới.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Cơ cấu kinh tế chuyển dịch theo hướng giảm tỉ trọng nông nghiệp.",
                       "answer": true,
                       "explanation": "Đúng, theo hướng công nghiệp hóa - hiện đại hóa."
                     },
                     {
-                      "text": "Các nước đang phát triển hoàn toàn không tham gia vào chuỗi giá trị toàn cầu.",
-                      "answer": false,
-                      "explanation": "Họ tham gia ngày càng sâu vào chuỗi sản xuất và cung ứng toàn cầu."
-                    },
-                    {
                       "text": "Một số nước đang phát triển đã đạt mức thu nhập trung bình cao hoặc trở thành nước công nghiệp mới.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nhiều nước đang có tốc độ tăng trưởng GDP cao hơn mức trung bình thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các nước đang phát triển hoàn toàn không tham gia vào chuỗi giá trị toàn cầu.",
+                      "answer": false,
+                      "explanation": "Họ tham gia ngày càng sâu vào chuỗi sản xuất và cung ứng toàn cầu."
                     }
                   ]
                 }
@@ -7263,27 +7266,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b1_h_s1",
-                  "question": "Năm 2020, một quốc gia có tổng thu nhập quốc gia (GNI) là 27 000 tỉ USD và dân số là 330 triệu người. Tính GNI/người của quốc gia đó theo đơn vị USD/người (làm tròn đến hàng đơn vị).",
-                  "answer": "81818",
-                  "explanation": "GNI/người = (27 000 × 10^9) / (330 × 10^6) = 27 000 000 / 330 ≈ 81818 USD/người."
+                  "question": "Năm 2022, quốc gia A có GNI là 1 850 tỉ USD và dân số là 46,2 triệu người. Tính GNI/người của quốc gia A theo đơn vị USD/người (làm tròn đến hàng đơn vị).",
+                  "answer": "40043",
+                  "explanation": "Đổi 1 850 tỉ USD = 1 850 000 triệu USD. GNI/người = (1 850 × 1 000) / 46,2 ≈ 40 043 USD/người."
                 },
                 {
                   "id": "d11_b1_h_s2",
-                  "question": "Một nước có GDP là 500 tỉ USD, trong đó khu vực dịch vụ đóng góp 360 tỉ USD. Tính tỉ trọng (%) khu vực dịch vụ trong GDP của nước đó (viết số nguyên).",
-                  "answer": "72",
-                  "explanation": "Tỉ trọng = (360 / 500) × 100% = 72%."
+                  "question": "Một nước đang phát triển có tổng GDP đạt 420 tỉ USD, trong đó nông - lâm - thủy sản đạt 58,8 tỉ USD và công nghiệp - xây dựng đạt 147 tỉ USD. Tính tỉ trọng (%) khu vực dịch vụ trong GDP của nước đó (viết số nguyên).",
+                  "answer": "51",
+                  "explanation": "Giá trị dịch vụ = 420 - 58,8 - 147 = 214,2 tỉ USD. Tỉ trọng dịch vụ = (214,2 / 420) × 100% = 51%."
                 },
                 {
                   "id": "d11_b1_h_s3",
-                  "question": "Năm 2021, nước A có GNI/người là 45 000 USD, nước B có GNI/người là 3 600 USD. GNI/người của nước A gấp bao nhiêu lần nước B (viết kết quả dùng dấu phẩy nếu thập phân, ví dụ 12,5)?",
-                  "answer": "12,5",
-                  "explanation": "45 000 / 3 600 = 12,5 lần."
+                  "question": "Một quốc gia có dân số 98 triệu người, tỉ suất sinh thô là 16,5‰ và tỉ suất tử thô là 6,5‰. Nếu tỉ suất gia tăng dân số tự nhiên giữ nguyên, số dân tăng thêm tự nhiên trong 1 năm của quốc gia này là bao nhiêu triệu người (dùng dấu phẩy, làm tròn 2 chữ số thập phân)?",
+                  "answer": "0,98",
+                  "explanation": "Tỉ suất gia tăng tự nhiên = (16,5 - 6,5)‰ = 10‰ = 1%. Số dân tăng thêm = 98 × 1% = 0,98 triệu người."
                 },
                 {
                   "id": "d11_b1_h_s4",
-                  "question": "Một quốc gia có tỉ suất sinh thô là 18‰ và tỉ suất tử thô là 6‰. Tính tỉ suất gia tăng dân số tự nhiên (%) của quốc gia đó (viết kết quả dùng dấu phẩy, ví dụ 1,2).",
-                  "answer": "1,2",
-                  "explanation": "Tỉ suất gia tăng tự nhiên = (18 - 6)‰ = 12‰ = 1,2%."
+                  "question": "Năm 2021, tổng GDP toàn thế giới đạt 96 500 tỉ USD, trong đó nhóm nước phát triển chiếm 56 935 tỉ USD. Hỏi nhóm nước đang phát triển chiếm bao nhiêu % GDP toàn thế giới (làm tròn đến hàng đơn vị)?",
+                  "answer": "41",
+                  "explanation": "GDP nhóm nước đang phát triển = 96 500 - 56 935 = 39 565 tỉ USD. Tỉ trọng = (39 565 / 96 500) × 100% = 41%."
                 }
               ]
             },
@@ -7584,14 +7587,14 @@ window.STUDY_DATA[11] = {
                   "context": "Phân tích 3 chỉ tiêu phân loại nhóm nước:",
                   "statements": [
                     {
-                      "text": "GNI/người phản ánh mức thu nhập bình quân của người dân một quốc gia.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "GNI/người chỉ phản ánh tổng giá trị sản xuất trong lãnh thổ mà không tính thu nhập từ nước ngoài.",
+                      "answer": false,
+                      "explanation": "Sai, GNI tính cả thu nhập ròng từ nước ngoài; chỉ GDP mới tính thuần túy trong lãnh thổ."
                     },
                     {
-                      "text": "WB chia các nước thành 4 nhóm theo GNI/người: cao, trung bình cao, trung bình thấp, thấp.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Ngân hàng Thế giới (WB) chia các nước thành 3 nhóm thu nhập theo GNI/người: cao, trung bình và thấp.",
+                      "answer": false,
+                      "explanation": "Sai, WB chia thành 4 nhóm: cao, trung bình cao, trung bình thấp và thấp."
                     },
                     {
                       "text": "Cơ cấu GDP của nước phát triển có tỉ trọng nông - lâm - thủy sản cao nhất.",
@@ -7599,9 +7602,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Dịch vụ cao nhất, nông - lâm - thủy sản rất thấp."
                     },
                     {
-                      "text": "HDI có giá trị tối đa bằng 1.",
-                      "answer": true,
-                      "explanation": "Thang đo HDI nằm trong khoảng từ 0 đến 1."
+                      "text": "Thang đo chỉ số phát triển con người (HDI) có giá trị từ 0 đến 100.",
+                      "answer": false,
+                      "explanation": "Sai, thang đo HDI nằm trong khoảng từ 0 đến 1."
                     }
                   ]
                 },
@@ -7662,7 +7665,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về chất lượng cuộc sống và giáo dục:",
                   "statements": [
                     {
-                      "text": "HDI từ 0,800 trở lên là mức rất cao.",
+                      "text": "Tuổi thọ trung bình là một trong các yếu tố tính toán chỉ số HDI.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -7677,7 +7680,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Y tế tốt giúp tỉ lệ tử vong trẻ sơ sinh ở nước phát triển rất thấp."
                     },
                     {
-                      "text": "Tuổi thọ trung bình là một trong các yếu tố tính toán chỉ số HDI.",
+                      "text": "HDI từ 0,800 trở lên là mức rất cao.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -7688,9 +7691,9 @@ window.STUDY_DATA[11] = {
                   "context": "Xét ví dụ về sự chuyển dịch ở nhóm nước đang phát triển:",
                   "statements": [
                     {
-                      "text": "Một số nước đang phát triển có tốc độ tăng trưởng GDP cao hơn các nước phát triển.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Các nước đang phát triển không cần phát triển ngành dịch vụ.",
+                      "answer": false,
+                      "explanation": "Dịch vụ ngày càng đóng vai trò quan trọng trong tăng trưởng GDP."
                     },
                     {
                       "text": "Thu hút FDI giúp các nước đang phát triển tiếp cận công nghệ và tạo việc làm.",
@@ -7698,9 +7701,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Các nước đang phát triển không cần phát triển ngành dịch vụ.",
-                      "answer": false,
-                      "explanation": "Dịch vụ ngày càng đóng vai trò quan trọng trong tăng trưởng GDP."
+                      "text": "Một số nước đang phát triển có tốc độ tăng trưởng GDP cao hơn các nước phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Chênh lệch phát triển giữa các vùng trong một nước đang phát triển vẫn còn tồn tại.",
@@ -7714,22 +7717,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về tác động của khoa học - công nghệ:",
                   "statements": [
                     {
-                      "text": "Nước phát triển nắm giữ phần lớn bằng sáng chế và công nghệ lõi.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Kinh tế tri thức đóng vai trò chủ đạo ở nhiều nước phát triển.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Nước đang phát triển không thể ứng dụng công nghệ số vào sản xuất.",
                       "answer": false,
                       "explanation": "Nhiều nước đang phát triển ứng dụng mạnh mẽ chuyển đổi số."
                     },
                     {
                       "text": "Đầu tư cho R&D (nghiên cứu và phát triển) ở nước phát triển thường chiếm tỉ lệ cao trong GDP.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nước phát triển nắm giữ phần lớn bằng sáng chế và công nghệ lõi.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Kinh tế tri thức đóng vai trò chủ đạo ở nhiều nước phát triển.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -7740,9 +7743,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về phân loại mức HDI:",
                   "statements": [
                     {
-                      "text": "HDI = 0,850 thuộc nhóm rất cao.",
-                      "answer": true,
-                      "explanation": "Vì >= 0,800."
+                      "text": "HDI = 0,600 thuộc nhóm thấp.",
+                      "answer": false,
+                      "explanation": "0,600 thuộc nhóm trung bình (0,550 đến < 0,700)."
                     },
                     {
                       "text": "HDI = 0,720 thuộc nhóm cao.",
@@ -7750,9 +7753,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Vì nằm trong khoảng 0,700 đến < 0,800."
                     },
                     {
-                      "text": "HDI = 0,600 thuộc nhóm thấp.",
-                      "answer": false,
-                      "explanation": "0,600 thuộc nhóm trung bình (0,550 đến < 0,700)."
+                      "text": "HDI = 0,850 thuộc nhóm rất cao.",
+                      "answer": true,
+                      "explanation": "Vì >= 0,800."
                     },
                     {
                       "text": "HDI = 0,510 thuộc nhóm thấp.",
@@ -7765,11 +7768,6 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b1_n_tf8",
                   "context": "Tổng kết bài 1:",
                   "statements": [
-                    {
-                      "text": "Sự phân chia hai nhóm nước chỉ mang tính tương đối và có sự thay đổi theo thời gian.",
-                      "answer": true,
-                      "explanation": "Đúng, nhiều nước vươn lên nhóm thu nhập cao."
-                    },
                     {
                       "text": "Mỗi nhóm nước đều có những cơ hội và thách thức riêng về kinh tế - xã hội.",
                       "answer": true,
@@ -7784,6 +7782,11 @@ window.STUDY_DATA[11] = {
                       "text": "Hợp tác quốc tế giúp thu hẹp khoảng cách phát triển giữa các nhóm nước.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sự phân chia hai nhóm nước chỉ mang tính tương đối và có sự thay đổi theo thời gian.",
+                      "answer": true,
+                      "explanation": "Đúng, nhiều nước vươn lên nhóm thu nhập cao."
                     }
                   ]
                 }
@@ -7791,51 +7794,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b1_n_s1",
-                  "question": "Nước X có tổng GDP là 1 200 tỉ USD, trong đó nông-lâm-thủy sản là 24 tỉ USD, công nghiệp-xây dựng là 300 tỉ USD, còn lại là dịch vụ. Tính tỉ trọng (%) của ngành dịch vụ trong GDP (viết số nguyên).",
-                  "answer": "73",
-                  "explanation": "Dịch vụ = 1200 - 24 - 300 = 876 tỉ USD. Tỉ trọng = (876 / 1200) × 100% = 73%."
+                  "question": "Quốc gia X có GDP là 1 260 tỉ USD, trong đó khu vực dịch vụ chiếm 68% GDP. Quốc gia Y có GDP là 840 tỉ USD, khu vực dịch vụ chiếm 45% GDP. Tính hiệu số giá trị khu vực dịch vụ giữa quốc gia X và Y (đơn vị: tỉ USD, dùng dấu phẩy nếu thập phân, làm tròn 1 chữ số thập phân).",
+                  "answer": "478,8",
+                  "explanation": "Dịch vụ X = 1 260 × 68% = 856,8 tỉ USD; Dịch vụ Y = 840 × 45% = 378 tỉ USD. Hiệu số = 856,8 - 378 = 478,8 tỉ USD."
                 },
                 {
                   "id": "d11_b1_n_s2",
-                  "question": "Năm 2020, một nước có GDP là 2 400 tỉ USD và số dân là 80 triệu người. Tính GDP bình quân đầu người của nước đó theo đơn vị USD/người.",
-                  "answer": "30000",
-                  "explanation": "GDP/người = (2400 × 10^9) / (80 × 10^6) = 30 000 USD/người."
+                  "question": "Một nước có dân số 64 triệu người và diện tích 320 nghìn km². Tính mật độ dân số của nước đó theo đơn vị người/km² (viết số nguyên).",
+                  "answer": "200",
+                  "explanation": "Đổi 64 triệu người = 64 000 nghìn người. Mật độ dân số = 64 000 / 320 = 200 người/km²."
                 },
                 {
                   "id": "d11_b1_n_s3",
-                  "question": "Nước A có số dân là 100 triệu người, tỉ lệ dân thành thị là 78%. Tính số dân thành thị của nước A (đơn vị: triệu người, viết số nguyên).",
-                  "answer": "78",
-                  "explanation": "Số dân thành thị = 100 × 78% = 78 triệu người."
+                  "question": "Năm 2020, nước A có dân số 52 triệu người, tỉ lệ dân thành thị là 78%. Năm 2023, dân số tăng lên 54 triệu người và tỉ lệ dân thành thị đạt 80%. Hỏi số dân thành thị của nước A đã tăng thêm bao nhiêu triệu người trong giai đoạn 2020 - 2023 (dùng dấu phẩy, làm tròn 2 chữ số thập phân)?",
+                  "answer": "2,64",
+                  "explanation": "Dân thành thị 2020 = 52 × 78% = 40,56 triệu; năm 2023 = 54 × 80% = 43,20 triệu. Tăng thêm = 43,20 - 40,56 = 2,64 triệu người."
                 },
                 {
                   "id": "d11_b1_n_s4",
-                  "question": "Năm 2015, GDP của nước M là 200 tỉ USD; đến năm 2020 đạt 270 tỉ USD. Tính tốc độ tăng trưởng GDP năm 2020 so với năm 2015 (%) nếu lấy năm 2015 = 100% (viết số nguyên).",
-                  "answer": "135",
-                  "explanation": "Tốc độ tăng trưởng = (270 / 200) × 100% = 135%."
+                  "question": "Một quốc gia có GNI năm 2022 đạt 640 tỉ USD, dân số trung bình là 38,5 triệu người. Để đạt ngưỡng GNI/người là 18 000 USD/người với dân số không đổi, quốc gia này cần tăng thêm bao nhiêu tỉ USD GNI (làm tròn đến hàng đơn vị)?",
+                  "answer": "53",
+                  "explanation": "GNI mục tiêu = 18 000 × 38,5 triệu = 693 tỉ USD. Cần tăng thêm = 693 - 640 = 53 tỉ USD."
                 },
                 {
                   "id": "d11_b1_n_s5",
-                  "question": "Một quốc gia có diện tích 500 000 km² và dân số 65 triệu người. Tính mật độ dân số của quốc gia đó (đơn vị: người/km², viết số nguyên).",
-                  "answer": "130",
-                  "explanation": "Mật độ dân số = 65 000 000 / 500 000 = 130 người/km²."
+                  "question": "Năm 2021, tổng GDP của nước M đạt 450 tỉ USD. Năm 2022, GDP tăng thêm 6,4% so với năm 2021. Tính mức tăng tuyệt đối của GDP nước M trong năm 2022 (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "28,8",
+                  "explanation": "Mức tăng tuyệt đối = 450 × 6,4% = 28,8 tỉ USD."
                 },
                 {
                   "id": "d11_b1_n_s6",
-                  "question": "Trong cơ cấu GDP của nước Y, nông nghiệp chiếm 2%, công nghiệp-xây dựng chiếm 26%, còn lại là dịch vụ. Tỉ trọng dịch vụ cao hơn nông nghiệp bao nhiêu phần trăm (% viết số nguyên)?",
-                  "answer": "70",
-                  "explanation": "Dịch vụ = 100 - 2 - 26 = 72%. Hiệu = 72 - 2 = 70%."
+                  "question": "Một nước có số dân nông thôn là 28,5 triệu người, chiếm 38% tổng số dân cả nước. Tính số dân thành thị của nước đó theo đơn vị triệu người (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "46,5",
+                  "explanation": "Tổng dân số = 28,5 / 0,38 = 75 triệu người. Dân thành thị = 75 - 28,5 = 46,5 triệu người."
                 },
                 {
                   "id": "d11_b1_n_s7",
-                  "question": "Một nước có dân số trong độ tuổi lao động (15–64 tuổi) là 42 triệu người, chiếm 60% tổng số dân. Tính tổng số dân của nước đó (đơn vị: triệu người, viết số nguyên).",
-                  "answer": "70",
-                  "explanation": "Tổng số dân = 42 / 0,6 = 70 triệu người."
+                  "question": "Quốc gia P có diện tích 245 nghìn km² và mật độ dân số là 180 người/km². Quốc gia Q có diện tích 310 nghìn km² và mật độ dân số là 120 người/km². Tổng dân số của cả hai quốc gia là bao nhiêu triệu người (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "81,3",
+                  "explanation": "Dân số P = 245 000 × 180 = 44,1 triệu; Dân số Q = 310 000 × 120 = 37,2 triệu. Tổng = 81,3 triệu người."
                 },
                 {
                   "id": "d11_b1_n_s8",
-                  "question": "Năm 2020, nước P có giá trị xuất khẩu hàng hóa đạt 310 tỉ USD, nhập khẩu đạt 285 tỉ USD. Tính cán cân xuất nhập khẩu của nước P (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "25",
-                  "explanation": "Cán cân XNK = Xuất khẩu - Nhập khẩu = 310 - 285 = 25 tỉ USD."
+                  "question": "Trong GDP 500 tỉ USD của một quốc gia, khu vực công nghiệp - xây dựng đạt 175 tỉ USD và gấp 2,5 lần giá trị khu vực nông - lâm - thủy sản. Tính tỉ trọng (%) của khu vực dịch vụ trong GDP (viết số nguyên).",
+                  "answer": "51",
+                  "explanation": "Nông - lâm - thủy sản = 175 / 2,5 = 70 tỉ USD. Dịch vụ = 500 - 175 - 70 = 255 tỉ USD. Tỉ trọng = (255 / 500) × 100% = 51%."
                 }
               ]
             }
@@ -8009,9 +8012,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Các công ty đa quốc gia ngày càng thu hẹp phạm vi hoạt động về một quốc gia.",
-                      "answer": false,
-                      "explanation": "Họ mở rộng phạm vi hoạt động và liên kết thành mạng lưới toàn cầu."
+                      "text": "Các công ty đa quốc gia ngày càng mở rộng mạng lưới sản xuất và chi nhánh ra toàn cầu.",
+                      "answer": true,
+                      "explanation": "Đúng, đây là một trong những động lực và biểu hiện chính của toàn cầu hóa kinh tế."
                     },
                     {
                       "text": "Các nước kí kết nhiều hiệp định hợp tác song phương và đa phương.",
@@ -8025,11 +8028,6 @@ window.STUDY_DATA[11] = {
                   "context": "Về ảnh hưởng của toàn cầu hóa kinh tế:",
                   "statements": [
                     {
-                      "text": "Thúc đẩy các nước cải cách kinh tế, hoàn thiện cơ sở hạ tầng và thể chế.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Gia tăng nguồn lực bên ngoài như vốn, công nghệ cho phát triển.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -8038,6 +8036,11 @@ window.STUDY_DATA[11] = {
                       "text": "Loại bỏ hoàn toàn mọi rủi ro khủng hoảng kinh tế.",
                       "answer": false,
                       "explanation": "Ngược lại, biến động toàn cầu dễ lan tỏa nhanh hơn do phụ thuộc lẫn nhau."
+                    },
+                    {
+                      "text": "Thúc đẩy các nước cải cách kinh tế, hoàn thiện cơ sở hạ tầng và thể chế.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Gây ra nhiều thách thức về môi trường và rác thải nhựa.",
@@ -8051,9 +8054,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về khu vực hóa kinh tế:",
                   "statements": [
                     {
-                      "text": "ASEAN, EU, APEC, MERCOSUR là các tổ chức liên kết khu vực.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Khu vực hóa không tạo ra bất kì rào cản nào với các nước ngoài khối.",
+                      "answer": false,
+                      "explanation": "Nó hình thành rào cản thuế và tiêu chuẩn đối với nước ngoài khu vực."
                     },
                     {
                       "text": "Khu vực hóa giúp doanh nghiệp thành viên hưởng ưu đãi theo hiệp định thương mại khu vực.",
@@ -8061,9 +8064,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Khu vực hóa không tạo ra bất kì rào cản nào với các nước ngoài khối.",
-                      "answer": false,
-                      "explanation": "Nó hình thành rào cản thuế và tiêu chuẩn đối với nước ngoài khu vực."
+                      "text": "ASEAN, EU, APEC, MERCOSUR là các tổ chức liên kết khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Khu vực hóa góp phần nâng cao vị thế và sức cạnh tranh của khu vực.",
@@ -8076,11 +8079,6 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b2_h_tf4",
                   "context": "So sánh toàn cầu hóa và khu vực hóa kinh tế:",
                   "statements": [
-                    {
-                      "text": "Cả hai đều thúc đẩy tự do hóa thương mại và đầu tư.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
                     {
                       "text": "Toàn cầu hóa có phạm vi toàn thế giới, khu vực hóa có phạm vi từng khu vực.",
                       "answer": true,
@@ -8095,6 +8093,11 @@ window.STUDY_DATA[11] = {
                       "text": "Cả hai đều đặt ra vấn đề cạnh tranh kinh tế và bảo vệ bản sắc, chủ quyền kinh tế.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cả hai đều thúc đẩy tự do hóa thương mại và đầu tư.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -8102,27 +8105,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b2_h_s1",
-                  "question": "Tổng kim ngạch xuất nhập khẩu của một quốc gia năm 2015 là 320 tỉ USD, năm 2020 đạt 544 tỉ USD. Tính tỉ lệ tăng (%) tổng kim ngạch xuất nhập khẩu năm 2020 so với 2015 (viết số nguyên).",
-                  "answer": "70",
-                  "explanation": "Mức tăng = 544 - 320 = 224 tỉ USD. Tỉ lệ tăng = (224 / 320) × 100% = 70%."
+                  "question": "Tổng kim ngạch xuất nhập khẩu của một quốc gia đạt 680 tỉ USD, trong đó kim ngạch xuất khẩu chiếm 53%. Tính cán cân xuất nhập khẩu của quốc gia đó (đơn vị: tỉ USD, dùng dấu phẩy nếu thập phân, làm tròn 1 chữ số thập phân).",
+                  "answer": "40,8",
+                  "explanation": "Xuất khẩu = 680 × 53% = 360,4 tỉ USD; Nhập khẩu = 680 × 47% = 319,6 tỉ USD. Cán cân = 360,4 - 319,6 = 40,8 tỉ USD."
                 },
                 {
                   "id": "d11_b2_h_s2",
-                  "question": "Một khối kinh tế khu vực có tổng GDP năm 2020 là 17 100 tỉ USD, chiếm 19% GDP toàn cầu. Tính tổng GDP toàn cầu năm 2020 theo ước tính đó (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "90000",
-                  "explanation": "GDP toàn cầu = 17 100 / 0,19 = 90 000 tỉ USD."
+                  "question": "Năm 2022, tổng GDP toàn cầu đạt 100 500 tỉ USD. Một liên minh kinh tế khu vực có tổng GDP đạt 18 090 tỉ USD. Hỏi phần GDP của thế giới nằm ngoài liên minh đó chiếm bao nhiêu % (viết số nguyên)?",
+                  "answer": "82",
+                  "explanation": "Tỉ trọng liên minh = (18 090 / 100 500) × 100% = 18%. Phần còn lại của thế giới = 100% - 18% = 82%."
                 },
                 {
                   "id": "d11_b2_h_s3",
-                  "question": "Tổng vốn đầu tư trực tiếp nước ngoài (FDI) vào nước K là 25 tỉ USD, trong đó lĩnh vực công nghiệp chế biến chế tạo chiếm 64%. Tính giá trị FDI vào công nghiệp chế biến chế tạo (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "16",
-                  "explanation": "25 × 64% = 16 tỉ USD."
+                  "question": "Một quốc gia xuất siêu 24 tỉ USD trong năm 2022, biết kim ngạch nhập khẩu bằng 85% kim ngạch xuất khẩu. Tính tổng kim ngạch xuất nhập khẩu của quốc gia đó (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "296",
+                  "explanation": "Xuất siêu = XK - 0,85×XK = 0,15×XK = 24 => XK = 160 tỉ USD; NK = 136 tỉ USD. Tổng kim ngạch = 160 + 136 = 296 tỉ USD."
                 },
                 {
                   "id": "d11_b2_h_s4",
-                  "question": "Kim ngạch thương mại nội khối của một khu vực đạt 480 tỉ USD, chiếm 24% tổng kim ngạch thương mại của khu vực đó. Tính tổng kim ngạch thương mại của khu vực (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "2000",
-                  "explanation": "Tổng kim ngạch = 480 / 0,24 = 2 000 tỉ USD."
+                  "question": "Tổng vốn FDI toàn cầu năm 2021 là 1 580 tỉ USD, năm 2022 giảm 12%. Tính mức giảm tuyệt đối của dòng vốn FDI toàn cầu năm 2022 (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "189,6",
+                  "explanation": "Mức giảm tuyệt đối = 1 580 × 12% = 189,6 tỉ USD."
                 }
               ]
             },
@@ -8423,14 +8426,14 @@ window.STUDY_DATA[11] = {
                   "context": "Phân tích vai trò các công ty đa quốc gia trong toàn cầu hóa:",
                   "statements": [
                     {
-                      "text": "Mạng lưới sản xuất và kinh doanh của công ty đa quốc gia trải rộng trên nhiều nước.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Các công ty đa quốc gia chỉ hoạt động thương mại đơn thuần tại một quốc gia duy nhất.",
+                      "answer": false,
+                      "explanation": "Sai, mạng lưới sản xuất và kinh doanh của họ trải rộng trên nhiều quốc gia."
                     },
                     {
-                      "text": "Công ty đa quốc gia góp phần chuyển giao công nghệ và kết nối chuỗi cung ứng.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Công ty đa quốc gia kìm hãm quá trình chuyển giao công nghệ và làm đứt gãy chuỗi cung ứng toàn cầu.",
+                      "answer": false,
+                      "explanation": "Sai, họ góp phần thúc đẩy chuyển giao công nghệ và kết nối chuỗi cung ứng."
                     },
                     {
                       "text": "Công ty đa quốc gia chỉ hoạt động trong lĩnh vực nông nghiệp thuần túy.",
@@ -8438,9 +8441,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Họ hoạt động mạnh ở công nghiệp, công nghệ cao, tài chính, dịch vụ."
                     },
                     {
-                      "text": "Hoạt động của họ làm cho quá trình toàn cầu hóa trở nên sâu sắc hơn.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Sự phát triển của các công ty đa quốc gia làm suy yếu xu thế toàn cầu hóa kinh tế.",
+                      "answer": false,
+                      "explanation": "Sai, hoạt động của họ là nhân tố thúc đẩy toàn cầu hóa ngày càng sâu sắc."
                     }
                   ]
                 },
@@ -8449,12 +8452,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về hệ quả tích cực của toàn cầu hóa kinh tế:",
                   "statements": [
                     {
-                      "text": "Thúc đẩy chuyên môn hóa và hợp tác hóa sản xuất.",
+                      "text": "Phát triển lực lượng sản xuất và nâng cao năng suất lao động.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Phát triển lực lượng sản xuất và nâng cao năng suất lao động.",
+                      "text": "Thúc đẩy chuyên môn hóa và hợp tác hóa sản xuất.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -8485,14 +8488,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Toàn cầu hóa làm biến mất hoàn toàn vấn đề rác thải nhựa.",
-                      "answer": false,
-                      "explanation": "Phân phối và tiêu dùng toàn cầu làm gia tăng rác thải nhựa."
-                    },
-                    {
                       "text": "Khoảng cách giàu nghèo trong từng nước và giữa các nước có nguy cơ nới rộng.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Toàn cầu hóa làm biến mất hoàn toàn vấn đề rác thải nhựa.",
+                      "answer": false,
+                      "explanation": "Phân phối và tiêu dùng toàn cầu làm gia tăng rác thải nhựa."
                     }
                   ]
                 },
@@ -8500,16 +8503,6 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b2_n_tf4",
                   "context": "Về biểu hiện của khu vực hóa kinh tế:",
                   "statements": [
-                    {
-                      "text": "Hình thành nhiều tổ chức liên kết kinh tế khu vực trên thế giới.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Các tổ chức khu vực chỉ giới hạn ở châu Âu.",
-                      "answer": false,
-                      "explanation": "Có ở hầu hết các châu lục: EU, ASEAN, APEC, MERCOSUR..."
-                    },
                     {
                       "text": "Hợp tác khu vực ngày càng đa dạng từ thương mại đến đầu tư, khoa học công nghệ.",
                       "answer": true,
@@ -8519,6 +8512,16 @@ window.STUDY_DATA[11] = {
                       "text": "Các doanh nghiệp nội khối thường được hưởng ưu đãi từ hiệp định khu vực.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hình thành nhiều tổ chức liên kết kinh tế khu vực trên thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các tổ chức khu vực chỉ giới hạn ở châu Âu.",
+                      "answer": false,
+                      "explanation": "Có ở hầu hết các châu lục: EU, ASEAN, APEC, MERCOSUR..."
                     }
                   ]
                 },
@@ -8527,22 +8530,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về ý nghĩa của khu vực hóa kinh tế:",
                   "statements": [
                     {
-                      "text": "Giúp các nước thành viên rút ngắn khoảng cách phát triển kinh tế.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Tăng vị thế và sức cạnh tranh của khu vực trên trường quốc tế.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Làm cho nền kinh tế thế giới tách rời hoàn toàn thành các mảng cô lập.",
                       "answer": false,
                       "explanation": "Khu vực hóa góp phần thúc đẩy toàn cầu hóa."
                     },
                     {
                       "text": "Tạo cơ hội việc làm và thu hút nhà đầu tư vào khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giúp các nước thành viên rút ngắn khoảng cách phát triển kinh tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tăng vị thế và sức cạnh tranh của khu vực trên trường quốc tế.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -8553,9 +8556,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về rào cản trong khu vực hóa:",
                   "statements": [
                     {
-                      "text": "Các nước ngoài khu vực có thể gặp rào cản về thuế quan khi xuất khẩu vào khối.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Các nước trong cùng một khu vực không bao giờ cạnh tranh với nhau.",
+                      "answer": false,
+                      "explanation": "Các nước có cơ cấu tương đồng vẫn cạnh tranh quyết liệt."
                     },
                     {
                       "text": "Tiêu chuẩn chất lượng khắt khe của khối cũng là rào cản đối với hàng hóa bên ngoài.",
@@ -8563,9 +8566,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Các nước trong cùng một khu vực không bao giờ cạnh tranh với nhau.",
-                      "answer": false,
-                      "explanation": "Các nước có cơ cấu tương đồng vẫn cạnh tranh quyết liệt."
+                      "text": "Các nước ngoài khu vực có thể gặp rào cản về thuế quan khi xuất khẩu vào khối.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Việc giải quyết hài hòa lợi ích quốc gia và lợi ích khu vực là rất quan trọng.",
@@ -8584,14 +8587,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "IMF hỗ trợ ổn định tiền tệ và tài chính quốc tế.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "WB là tổ chức liên kết khu vực chỉ dành cho Đông Nam Á.",
                       "answer": false,
                       "explanation": "WB là Ngân hàng Thế giới, quy mô toàn cầu."
+                    },
+                    {
+                      "text": "IMF hỗ trợ ổn định tiền tệ và tài chính quốc tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "ASEAN là tổ chức hợp tác khu vực tại Đông Nam Á.",
@@ -8605,12 +8608,12 @@ window.STUDY_DATA[11] = {
                   "context": "Nhận định tổng hợp về toàn cầu hóa:",
                   "statements": [
                     {
-                      "text": "Thương mại điện tử phát triển giúp kết nối người mua và người bán xuyên biên giới.",
+                      "text": "Cải thiện hạ tầng và thể chế giúp quốc gia tận dụng tốt hơn cơ hội toàn cầu hóa.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Đầu tư phát triển bền vững ngày càng được coi trọng.",
+                      "text": "Thương mại điện tử phát triển giúp kết nối người mua và người bán xuyên biên giới.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -8620,7 +8623,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Toàn cầu hóa liên kết nhiều mặt từ kinh tế đến văn hóa, khoa học..."
                     },
                     {
-                      "text": "Cải thiện hạ tầng và thể chế giúp quốc gia tận dụng tốt hơn cơ hội toàn cầu hóa.",
+                      "text": "Đầu tư phát triển bền vững ngày càng được coi trọng.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -8630,51 +8633,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b2_n_s1",
-                  "question": "Tổng giá trị thương mại hàng hóa của một khu vực năm 2020 là 1 500 tỉ USD, trong đó thương mại nội khối đạt 375 tỉ USD. Tính tỉ trọng (%) thương mại nội khối (viết số nguyên).",
-                  "answer": "25",
-                  "explanation": "Tỉ trọng = (375 / 1500) × 100% = 25%."
+                  "question": "Một khối kinh tế khu vực có kim ngạch thương mại nội khối là 1 350 tỉ USD, chiếm 60% tổng kim ngạch thương mại của khối. Nếu tổng kim ngạch thương mại thế giới là 25 000 tỉ USD, thì thương mại ngoại khối của khu vực này chiếm bao nhiêu % thương mại thế giới (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "3,6",
+                  "explanation": "Tổng TM của khối = 1 350 / 0,6 = 2 250 tỉ USD. Ngoại khối = 2 250 - 1 350 = 900 tỉ USD. Tỉ trọng so với thế giới = (900 / 25 000) × 100% = 3,6%."
                 },
                 {
                   "id": "d11_b2_n_s2",
-                  "question": "Một công ty đa quốc gia có tổng doanh thu 120 tỉ USD, trong đó 75% đến từ các chi nhánh ở nước ngoài. Tính doanh thu từ nước ngoài của công ty (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "90",
-                  "explanation": "Doanh thu nước ngoài = 120 × 75% = 90 tỉ USD."
+                  "question": "Năm 2020, tổng kim ngạch XNK của nước K là 520 tỉ USD (trong đó xuất khẩu đạt 270 tỉ USD). Năm 2023, xuất khẩu tăng 20% và nhập khẩu tăng 10% so với 2020. Tính cán cân XNK năm 2023 của nước K (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "49",
+                  "explanation": "NK 2020 = 520 - 270 = 250 tỉ USD. Năm 2023: XK = 270 × 1,2 = 324; NK = 250 × 1,1 = 275. Cán cân = 324 - 275 = 49 tỉ USD."
                 },
                 {
                   "id": "d11_b2_n_s3",
-                  "question": "Năm 2010, kim ngạch thương mại điện tử của nước A đạt 8 tỉ USD; năm 2020 đạt 64 tỉ USD. Giá trị năm 2020 gấp bao nhiêu lần năm 2010 (viết số nguyên)?",
-                  "answer": "8",
-                  "explanation": "64 / 8 = 8 lần."
+                  "question": "Một tập đoàn đa quốc gia có doanh thu toàn cầu 240 tỉ USD, trong đó thị trường châu Á đóng góp 35% và châu Âu đóng góp 28%. Tính giá trị doanh thu tại các khu vực còn lại ngoài châu Á và châu Âu (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "88,8",
+                  "explanation": "Tỉ trọng còn lại = 100% - 35% - 28% = 37%. Doanh thu = 240 × 37% = 88,8 tỉ USD."
                 },
                 {
                   "id": "d11_b2_n_s4",
-                  "question": "Một khối kinh tế gồm 27 nước thành viên có tổng GDP là 17 100 tỉ USD và tổng dân số 447 triệu người. Tính GDP/người bình quân của khối (đơn vị: USD/người, làm tròn hàng đơn vị).",
-                  "answer": "38255",
-                  "explanation": "GDP/người = (17 100 × 10^9) / (447 × 10^6) = 17 100 000 / 447 ≈ 38255 USD/người."
+                  "question": "Khối A có tổng GDP là 16 800 tỉ USD và dân số 420 triệu người. Thế giới có GDP/người bình quân là 12 500 USD. Hỏi GDP/người của Khối A cao hơn bình quân thế giới bao nhiêu nghìn USD (làm tròn đến hàng đơn vị)?",
+                  "answer": "28",
+                  "explanation": "GDP/người Khối A = 16 800 000 / 420 = 40 000 USD. Chênh lệch = (40 000 - 12 500) / 1 000 = 27,5 -> làm tròn 28 nghìn USD."
                 },
                 {
                   "id": "d11_b2_n_s5",
-                  "question": "Tổng vốn FDI toàn cầu năm X đạt 1 600 tỉ USD, trong đó các nước đang phát triển thu hút được 880 tỉ USD. Tính tỉ trọng (%) FDI vào các nước đang phát triển (viết số nguyên).",
-                  "answer": "55",
-                  "explanation": "(880 / 1600) × 100% = 55%."
+                  "question": "Một quốc gia thu hút 32 tỉ USD vốn FDI trong năm, trong đó công nghiệp chế biến chiếm 55%, bất động sản chiếm 20%, phần còn lại thuộc các ngành khác. Tính tỉ lệ chênh lệch giữa vốn FDI vào công nghiệp chế biến và các ngành khác (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "9,6",
+                  "explanation": "Ngành khác chiếm 100% - 55% - 20% = 25%. Chênh lệch = 32 × (55% - 25%) = 9,6 tỉ USD."
                 },
                 {
                   "id": "d11_b2_n_s6",
-                  "question": "Một quốc gia xuất khẩu sang khối EU đạt 45 tỉ USD và nhập khẩu từ EU 15 tỉ USD. Tính cán cân thương mại của quốc gia đó với EU (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "30",
-                  "explanation": "45 - 15 = 30 tỉ USD."
+                  "question": "Tổng kim ngạch XNK của nước M đạt 410 tỉ USD và bị nhập siêu 30 tỉ USD. Tính tỉ trọng (%) của kim ngạch xuất khẩu trong tổng kim ngạch XNK của nước M (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "46,3",
+                  "explanation": "XK = (410 - 30) / 2 = 190 tỉ USD. Tỉ trọng XK = (190 / 410) × 100% ≈ 46,3%."
                 },
                 {
                   "id": "d11_b2_n_s7",
-                  "question": "Giá trị xuất khẩu của một nước tăng từ 200 tỉ USD lên 290 tỉ USD. Tỉ lệ tăng thêm là bao nhiêu phần trăm (% viết số nguyên)?",
-                  "answer": "45",
-                  "explanation": "((290 - 200) / 200) × 100% = 45%."
+                  "question": "Năm 2015, kim ngạch thương mại điện tử xuyên biên giới đạt 400 tỉ USD. Đến năm 2022, giá trị này tăng lên 1 120 tỉ USD. Tính tốc độ tăng (%) trong giai đoạn 2015 - 2022 (viết số nguyên).",
+                  "answer": "180",
+                  "explanation": "Tốc độ tăng = ((1 120 - 400) / 400) × 100% = 180%."
                 },
                 {
                   "id": "d11_b2_n_s8",
-                  "question": "Một khu vực có 10 nước thành viên với tổng diện tích 4,5 triệu km². Diện tích trung bình mỗi nước là bao nhiêu nghìn km² (viết số nguyên)?",
-                  "answer": "450",
-                  "explanation": "4,5 triệu km² = 4 500 nghìn km². Trung bình = 4500 / 10 = 450 nghìn km²."
+                  "question": "Một tổ chức khu vực gồm 10 nước có tổng diện tích 4 500 nghìn km² và tổng dân số 675 triệu người. Nếu dân số thế giới là 8 000 triệu người và mật độ bình quân thế giới là 59 người/km², thì mật độ dân số của tổ chức này cao hơn thế giới bao nhiêu người/km² (viết số nguyên)?",
+                  "answer": "91",
+                  "explanation": "Mật độ của tổ chức = 675 000 / 4 500 = 150 người/km². Cao hơn thế giới = 150 - 59 = 91 người/km²."
                 }
               ]
             }
@@ -8848,9 +8851,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Đảm bảo mọi doanh nghiệp trong nước đều có lãi mà không cần cạnh tranh.",
-                      "answer": false,
-                      "explanation": "Doanh nghiệp phải cạnh tranh quyết liệt."
+                      "text": "Mở cửa thị trường buộc doanh nghiệp trong nước nâng cao năng lực cạnh tranh để tồn tại và phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng, cạnh tranh quốc tế vừa là thách thức vừa là động lực đổi mới."
                     },
                     {
                       "text": "Tạo thêm nhiều việc làm và thúc đẩy tăng trưởng kinh tế.",
@@ -8864,7 +8867,12 @@ window.STUDY_DATA[11] = {
                   "context": "Xét thách thức của toàn cầu hóa đối với các nước đang phát triển:",
                   "statements": [
                     {
-                      "text": "Áp lực cạnh tranh về giá cả và chất lượng hàng hóa rất lớn.",
+                      "text": "Không cần nguồn vốn và nhân lực kĩ thuật cao vẫn làm chủ được ngành mũi nhọn.",
+                      "answer": false,
+                      "explanation": "Rất cần vốn và nhân lực chất lượng cao."
+                    },
+                    {
+                      "text": "Nguy cơ xói mòn bản sắc văn hóa dân tộc do ảnh hưởng lối sống ngoại lai.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -8874,12 +8882,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Không cần nguồn vốn và nhân lực kĩ thuật cao vẫn làm chủ được ngành mũi nhọn.",
-                      "answer": false,
-                      "explanation": "Rất cần vốn và nhân lực chất lượng cao."
-                    },
-                    {
-                      "text": "Nguy cơ xói mòn bản sắc văn hóa dân tộc do ảnh hưởng lối sống ngoại lai.",
+                      "text": "Áp lực cạnh tranh về giá cả và chất lượng hàng hóa rất lớn.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -8890,12 +8893,12 @@ window.STUDY_DATA[11] = {
                   "context": "Xét cơ hội và thách thức của khu vực hóa:",
                   "statements": [
                     {
-                      "text": "Tạo thị trường khu vực rộng lớn và tăng cường thu hút đầu tư.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Khu vực hóa loại bỏ hoàn toàn vấn đề chủ quyền kinh tế quốc gia.",
+                      "answer": false,
+                      "explanation": "Các nước vẫn phải giải quyết hài hòa vấn đề chủ quyền kinh tế."
                     },
                     {
-                      "text": "Bảo vệ lợi ích kinh tế chung của các nước thành viên trước cạnh tranh bên ngoài.",
+                      "text": "Tạo thị trường khu vực rộng lớn và tăng cường thu hút đầu tư.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -8905,9 +8908,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Khu vực hóa loại bỏ hoàn toàn vấn đề chủ quyền kinh tế quốc gia.",
-                      "answer": false,
-                      "explanation": "Các nước vẫn phải giải quyết hài hòa vấn đề chủ quyền kinh tế."
+                      "text": "Bảo vệ lợi ích kinh tế chung của các nước thành viên trước cạnh tranh bên ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -8915,6 +8918,11 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b3_h_tf4",
                   "context": "Liên hệ thực tiễn Việt Nam trong hội nhập:",
                   "statements": [
+                    {
+                      "text": "Nâng cao chất lượng sản phẩm và chuyển đổi xanh là hướng đi tất yếu để giữ thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
                     {
                       "text": "Việt Nam gia nhập WTO năm 2007 đã mở rộng quan hệ thương mại toàn cầu.",
                       "answer": true,
@@ -8929,11 +8937,6 @@ window.STUDY_DATA[11] = {
                       "text": "Hội nhập quốc tế không tác động gì đến cơ cấu xuất khẩu của Việt Nam.",
                       "answer": false,
                       "explanation": "Tác động mạnh mẽ, tỉ trọng hàng công nghiệp chế biến tăng nhanh."
-                    },
-                    {
-                      "text": "Nâng cao chất lượng sản phẩm và chuyển đổi xanh là hướng đi tất yếu để giữ thị trường.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -8941,27 +8944,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b3_h_s1",
-                  "question": "Năm 2007, tổng kim ngạch xuất nhập khẩu của Việt Nam đạt 111,4 tỉ USD; năm 2022 đạt khoảng 730 tỉ USD. Mức tăng tuyệt đối năm 2022 so với 2007 là bao nhiêu tỉ USD (viết kết quả dùng dấu phẩy, ví dụ 618,6)?",
-                  "answer": "618,6",
-                  "explanation": "730 - 111,4 = 618,6 tỉ USD."
+                  "question": "Nhóm G20 chiếm khoảng 85% GDP toàn cầu. Nếu GDP toàn cầu năm 2022 đạt 100 000 tỉ USD, trong đó riêng 3 nền kinh tế lớn nhất thuộc G20 đóng góp 48 500 tỉ USD, thì các thành viên còn lại của G20 đóng góp bao nhiêu tỉ USD (viết số nguyên)?",
+                  "answer": "36500",
+                  "explanation": "Tổng GDP G20 = 100 000 × 85% = 85 000 tỉ USD. Các nước còn lại = 85 000 - 48 500 = 36 500 tỉ USD."
                 },
                 {
                   "id": "d11_b3_h_s2",
-                  "question": "Một doanh nghiệp xuất khẩu dệt may chịu thuế suất trước khi vào FTA là 12%, sau khi có FTA thuế suất giảm về 0%. Với lô hàng trị giá 500 nghìn USD, doanh nghiệp tiết kiệm được bao nhiêu nghìn USD tiền thuế?",
-                  "answer": "60",
-                  "explanation": "500 × 12% = 60 nghìn USD."
+                  "question": "Một tổ chức thương mại khu vực có dân số 505 triệu người, tỉ lệ dân nông thôn chiếm 22%. Tính số dân thành thị của tổ chức đó (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "393,9",
+                  "explanation": "Tỉ lệ dân thành thị = 100% - 22% = 78%. Dân số thành thị = 505 × 78% = 393,9 triệu người."
                 },
                 {
                   "id": "d11_b3_h_s3",
-                  "question": "Trong 1 000 doanh nghiệp khảo sát tại một nước đang phát triển, có 35% doanh nghiệp đã áp dụng tiêu chuẩn sản xuất xanh quốc tế. Có bao nhiêu doanh nghiệp đã áp dụng?",
-                  "answer": "350",
-                  "explanation": "1 000 × 35% = 350 doanh nghiệp."
+                  "question": "Năm 2022, WTO ghi nhận tổng kim ngạch xuất khẩu hàng hóa toàn cầu đạt 24 900 tỉ USD, trong đó khu vực châu Á chiếm 36%. Tính giá trị xuất khẩu hàng hóa của các khu vực ngoài châu Á (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "15936",
+                  "explanation": "Các khu vực khác chiếm 100% - 36% = 64%. Giá trị = 24 900 × 64% = 15 936 tỉ USD."
                 },
                 {
                   "id": "d11_b3_h_s4",
-                  "question": "Tổng lực lượng lao động của nước A là 50 triệu người, trong đó lao động đã qua đào tạo kĩ thuật chiếm 28%. Tính số lao động đã qua đào tạo kĩ thuật (đơn vị: triệu người, viết số nguyên).",
-                  "answer": "14",
-                  "explanation": "50 × 28% = 14 triệu người."
+                  "question": "Quỹ Tiền tệ Quốc tế (IMF) giải ngân gói hỗ trợ 45 tỉ USD cho 3 quốc gia theo tỉ lệ lần lượt là 4 : 3 : 2. Quốc gia nhận được nhiều nhất hơn quốc gia nhận ít nhất bao nhiêu tỉ USD (viết số nguyên)?",
+                  "answer": "10",
+                  "explanation": "Tổng số phần = 4 + 3 + 2 = 9. Chênh lệch = 45 × (4 - 2) / 9 = 10 tỉ USD."
                 }
               ]
             },
@@ -9262,14 +9265,14 @@ window.STUDY_DATA[11] = {
                   "context": "Đánh giá cơ hội từ toàn cầu hóa đối với các nước đang phát triển:",
                   "statements": [
                     {
-                      "text": "Hàng hóa dễ dàng thâm nhập nhiều thị trường quốc tế.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Toàn cầu hóa khiến hàng hóa của các nước đang phát triển bị cấm thâm nhập thị trường quốc tế.",
+                      "answer": false,
+                      "explanation": "Sai, toàn cầu hóa mở rộng cơ hội tiếp cận thị trường quốc tế cho hàng hóa."
                     },
                     {
-                      "text": "Tiếp nhận vốn FDI và công nghệ hiện đại giúp chuyển dịch cơ cấu kinh tế.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Tham gia toàn cầu hóa làm các nước đang phát triển không thể tiếp nhận vốn FDI và công nghệ mới.",
+                      "answer": false,
+                      "explanation": "Sai, mở cửa hội nhập giúp thu hút mạnh mẽ vốn FDI và công nghệ hiện đại."
                     },
                     {
                       "text": "Mọi ngành sản xuất trong nước đều tự động trở thành ngành mũi nhọn thế giới.",
@@ -9277,9 +9280,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Cần đầu tư lâu dài và có chiến lược phù hợp."
                     },
                     {
-                      "text": "Tạo nhiều việc làm và cải thiện thu nhập cho người lao động.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Hội nhập kinh tế quốc tế làm giảm số lượng việc làm và triệt tiêu thu nhập của người lao động.",
+                      "answer": false,
+                      "explanation": "Sai, thu hút đầu tư và mở rộng sản xuất giúp tạo thêm nhiều việc làm và cải thiện thu nhập."
                     }
                   ]
                 },
@@ -9288,7 +9291,7 @@ window.STUDY_DATA[11] = {
                   "context": "Đánh giá thách thức từ toàn cầu hóa đối với các nước đang phát triển:",
                   "statements": [
                     {
-                      "text": "Sức ép cạnh tranh về giá cả, chất lượng và thương hiệu rất lớn.",
+                      "text": "Đòi hỏi nguồn nhân lực chất lượng cao để làm chủ công nghệ.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -9298,14 +9301,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
+                      "text": "Sức ép cạnh tranh về giá cả, chất lượng và thương hiệu rất lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Không gặp bất kì thách thức nào về giữ gìn bản sắc văn hóa.",
                       "answer": false,
                       "explanation": "Có nguy cơ bị áp đặt lối sống và xói mòn văn hóa."
-                    },
-                    {
-                      "text": "Đòi hỏi nguồn nhân lực chất lượng cao để làm chủ công nghệ.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -9314,12 +9317,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về cơ hội và thách thức của khu vực hóa:",
                   "statements": [
                     {
-                      "text": "Khu vực hóa giúp bảo vệ tốt hơn lợi ích chung của các nước thành viên.",
+                      "text": "Tăng cường trao đổi thương mại và đầu tư nội khối.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tăng cường trao đổi thương mại và đầu tư nội khối.",
+                      "text": "Đặt ra bài toán hài hòa giữa lợi ích khu vực và chủ quyền kinh tế quốc gia.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khu vực hóa giúp bảo vệ tốt hơn lợi ích chung của các nước thành viên.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -9327,11 +9335,6 @@ window.STUDY_DATA[11] = {
                       "text": "Làm biến mất hoàn toàn sự cạnh tranh giữa các nước trong khối.",
                       "answer": false,
                       "explanation": "Các nước có thế mạnh tương đồng vẫn cạnh tranh mạnh."
-                    },
-                    {
-                      "text": "Đặt ra bài toán hài hòa giữa lợi ích khu vực và chủ quyền kinh tế quốc gia.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -9340,12 +9343,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về giải pháp ứng phó của các nước đang phát triển:",
                   "statements": [
                     {
-                      "text": "Cần nâng cao năng lực cạnh tranh của doanh nghiệp nội địa.",
+                      "text": "Chú trọng sàng lọc dự án đầu tư nước ngoài để bảo vệ môi trường.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Đầu tư cho giáo dục, khoa học công nghệ và chuyển đổi số.",
+                      "text": "Cần nâng cao năng lực cạnh tranh của doanh nghiệp nội địa.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -9355,7 +9358,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Cần đa phương hóa, đa dạng hóa đối tác."
                     },
                     {
-                      "text": "Chú trọng sàng lọc dự án đầu tư nước ngoài để bảo vệ môi trường.",
+                      "text": "Đầu tư cho giáo dục, khoa học công nghệ và chuyển đổi số.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -9366,7 +9369,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về thực tiễn Việt Nam trong quá trình hội nhập:",
                   "statements": [
                     {
-                      "text": "Gia nhập WTO năm 2007 là dấu mốc quan trọng của kinh tế đối ngoại Việt Nam.",
+                      "text": "Hàng hóa Việt Nam không phải đáp ứng các tiêu chuẩn chất lượng quốc tế.",
+                      "answer": false,
+                      "explanation": "Phải đáp ứng nghiêm ngặt các tiêu chuẩn về an toàn, xuất xứ, môi trường."
+                    },
+                    {
+                      "text": "Tham gia các FTA giúp Việt Nam thu hút nhiều tập đoàn công nghệ lớn.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -9376,12 +9384,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Hàng hóa Việt Nam không phải đáp ứng các tiêu chuẩn chất lượng quốc tế.",
-                      "answer": false,
-                      "explanation": "Phải đáp ứng nghiêm ngặt các tiêu chuẩn về an toàn, xuất xứ, môi trường."
-                    },
-                    {
-                      "text": "Tham gia các FTA giúp Việt Nam thu hút nhiều tập đoàn công nghệ lớn.",
+                      "text": "Gia nhập WTO năm 2007 là dấu mốc quan trọng của kinh tế đối ngoại Việt Nam.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -9392,6 +9395,11 @@ window.STUDY_DATA[11] = {
                   "context": "Về cấu trúc chuỗi giá trị và lao động:",
                   "statements": [
                     {
+                      "text": "Chảy máu chất xám là hiện tượng lao động phổ thông không biết chữ ra nước ngoài.",
+                      "answer": false,
+                      "explanation": "Chảy máu chất xám là sự dịch chuyển nhân lực trình độ cao ra nước ngoài."
+                    },
+                    {
                       "text": "Lao động giá rẻ đang dần mất đi lợi thế tuyệt đối trong thời đại tự động hóa.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -9400,11 +9408,6 @@ window.STUDY_DATA[11] = {
                       "text": "Nước đang phát triển cần hướng tới các khâu có giá trị gia tăng cao hơn.",
                       "answer": true,
                       "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Chảy máu chất xám là hiện tượng lao động phổ thông không biết chữ ra nước ngoài.",
-                      "answer": false,
-                      "explanation": "Chảy máu chất xám là sự dịch chuyển nhân lực trình độ cao ra nước ngoài."
                     },
                     {
                       "text": "Đào tạo lại nguồn nhân lực giúp thích ứng với thị trường lao động toàn cầu.",
@@ -9418,12 +9421,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về tác động môi trường trong hội nhập:",
                   "statements": [
                     {
-                      "text": "Áp lực tăng trưởng nhanh có thể dẫn đến khai thác quá mức tài nguyên.",
+                      "text": "Các tiêu chuẩn xanh quốc tế thúc đẩy doanh nghiệp giảm phát thải.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Các tiêu chuẩn xanh quốc tế thúc đẩy doanh nghiệp giảm phát thải.",
+                      "text": "Phát triển kinh tế tuần hoàn là hướng đi giúp giảm thách thức môi trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Áp lực tăng trưởng nhanh có thể dẫn đến khai thác quá mức tài nguyên.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -9431,11 +9439,6 @@ window.STUDY_DATA[11] = {
                       "text": "Công nghệ lạc hậu từ bên ngoài không bao giờ gây hại cho môi trường nước tiếp nhận.",
                       "answer": false,
                       "explanation": "Công nghệ cũ tiêu tốn năng lượng và phát thải lớn."
-                    },
-                    {
-                      "text": "Phát triển kinh tế tuần hoàn là hướng đi giúp giảm thách thức môi trường.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -9469,51 +9472,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b3_n_s1",
-                  "question": "Giá trị xuất khẩu của nước A tăng từ 150 tỉ USD (năm 2015) lên 240 tỉ USD (năm 2020). Tính tỉ lệ tăng trưởng (%) giá trị xuất khẩu giai đoạn 2015–2020 (viết số nguyên).",
-                  "answer": "60",
-                  "explanation": "((240 - 150) / 150) × 100% = 60%."
+                  "question": "Diễn đàn APEC có 21 nền kinh tế thành viên với tổng dân số 2 950 triệu người (chiếm 37% dân số thế giới) và tổng GDP 62 000 tỉ USD. Tính GDP/người bình quân của APEC theo đơn vị USD/người (làm tròn đến hàng đơn vị).",
+                  "answer": "21017",
+                  "explanation": "GDP/người = (62 000 × 1 000) / 2 950 ≈ 21 017 USD/người."
                 },
                 {
                   "id": "d11_b3_n_s2",
-                  "question": "Một nước đang phát triển thu hút được 30 tỉ USD vốn FDI, trong đó 70% tập trung vào lĩnh vực công nghiệp chế biến, chế tạo. Tính số vốn FDI vào lĩnh vực này (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "21",
-                  "explanation": "30 × 70% = 21 tỉ USD."
+                  "question": "Một khối hợp tác kinh tế có diện tích 3 200 nghìn km² và dân số 480 triệu người. Nếu có thêm 1 thành viên mới gia nhập với diện tích 800 nghìn km² và dân số 120 triệu người, mật độ dân số chung của khối mới là bao nhiêu người/km² (viết số nguyên)?",
+                  "answer": "150",
+                  "explanation": "Tổng dân mới = 600 triệu người; tổng diện tích mới = 4 000 nghìn km². Mật độ = 600 000 / 4 000 = 150 người/km²."
                 },
                 {
                   "id": "d11_b3_n_s3",
-                  "question": "Năm 2020, tổng kim ngạch xuất nhập khẩu của nước B là 540 tỉ USD, trong đó xuất khẩu đạt 285 tỉ USD. Tính giá trị nhập khẩu của nước B (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "255",
-                  "explanation": "Nhập khẩu = 540 - 285 = 255 tỉ USD."
+                  "question": "Ngân sách của một tổ chức quốc tế năm 2023 là 3,6 tỉ USD, tăng 20% so với năm 2020. Tính mức tăng tuyệt đối ngân sách của tổ chức đó giai đoạn 2020 - 2023 (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "0,6",
+                  "explanation": "Ngân sách 2020 = 3,6 / 1,2 = 3,0 tỉ USD. Mức tăng = 3,6 - 3,0 = 0,6 tỉ USD."
                 },
                 {
                   "id": "d11_b3_n_s4",
-                  "question": "Từ dữ liệu câu trước (xuất khẩu 285 tỉ USD, nhập khẩu 255 tỉ USD), nước B xuất siêu bao nhiêu tỉ USD (viết số nguyên)?",
-                  "answer": "30",
-                  "explanation": "285 - 255 = 30 tỉ USD."
+                  "question": "Trong một diễn đàn kinh tế gồm 21 thành viên, tổng kim ngạch xuất khẩu là 11 400 tỉ USD và cán cân thương mại thặng dư 600 tỉ USD. Tính tổng kim ngạch xuất nhập khẩu của diễn đàn đó (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "22200",
+                  "explanation": "Nhập khẩu = 11 400 - 600 = 10 800 tỉ USD. Tổng kim ngạch XNK = 11 400 + 10 800 = 22 200 tỉ USD."
                 },
                 {
                   "id": "d11_b3_n_s5",
-                  "question": "Một mặt hàng nông sản xuất khẩu có giá 2 000 USD/tấn. Nếu bị áp thuế chống bán phá giá 15%, mức thuế phải nộp thêm cho mỗi tấn là bao nhiêu USD?",
-                  "answer": "300",
-                  "explanation": "2 000 × 15% = 300 USD."
+                  "question": "Theo ước tính của Liên hợp quốc, dân số thế giới tăng từ 7 800 triệu người (năm 2020) lên 8 040 triệu người (năm 2023). Tính bình quân mỗi năm dân số thế giới tăng thêm bao nhiêu triệu người (viết số nguyên)?",
+                  "answer": "80",
+                  "explanation": "Tăng trong 3 năm = 8 040 - 7 800 = 240 triệu. Bình quân mỗi năm = 240 / 3 = 80 triệu người."
                 },
                 {
                   "id": "d11_b3_n_s6",
-                  "question": "Một khu công nghiệp có 400 doanh nghiệp, trong đó 45% là doanh nghiệp có vốn đầu tư nước ngoài (FDI). Có bao nhiêu doanh nghiệp FDI?",
-                  "answer": "180",
-                  "explanation": "400 × 45% = 180 doanh nghiệp."
+                  "question": "Năm 2022, một quốc gia đóng góp 1,8% vào ngân sách của một tổ chức quốc tế. Biết tổng ngân sách là 2 500 triệu USD và 65% khoản đóng góp của quốc gia đó dùng cho giáo dục - y tế. Tính số tiền quốc gia này đóng góp cho giáo dục - y tế (đơn vị: triệu USD, dùng dấu phẩy, làm tròn 2 chữ số thập phân).",
+                  "answer": "29,25",
+                  "explanation": "Tổng đóng góp = 2 500 × 1,8% = 45 triệu USD. Cho giáo dục - y tế = 45 × 65% = 29,25 triệu USD."
                 },
                 {
                   "id": "d11_b3_n_s7",
-                  "question": "Doanh thu xuất khẩu phần mềm của nước C tăng từ 4 tỉ USD lên 10 tỉ USD. Doanh thu mới gấp bao nhiêu lần doanh thu cũ (viết kết quả dùng dấu phẩy, ví dụ 2,5)?",
-                  "answer": "2,5",
-                  "explanation": "10 / 4 = 2,5 lần."
+                  "question": "Khối kinh tế A có GDP bằng 22% GDP thế giới, khối kinh tế B có GDP bằng 15% GDP thế giới. Biết GDP thế giới là 98 000 tỉ USD, tính mức chênh lệch GDP giữa khối A và khối B (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "6860",
+                  "explanation": "Chênh lệch = 98 000 × (22% - 15%) = 98 000 × 7% = 6 860 tỉ USD."
                 },
                 {
                   "id": "d11_b3_n_s8",
-                  "question": "Một quốc gia có 25% số lao động làm việc trong các doanh nghiệp liên kết chuỗi cung ứng toàn cầu. Nếu tổng số lao động là 48 triệu người, số lao động tham gia chuỗi cung ứng là bao nhiêu triệu người?",
-                  "answer": "12",
-                  "explanation": "48 × 25% = 12 triệu người."
+                  "question": "Một hiệp định thương mại tự do giúp giảm thuế từ 12% xuống còn 3% cho lô hàng nhập khẩu trị giá 850 triệu USD. Tính số tiền thuế tiết kiệm được (đơn vị: triệu USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "76,5",
+                  "explanation": "Số tiền thuế giảm = 850 × (12% - 3%) = 850 × 9% = 76,5 triệu USD."
                 }
               ]
             }
@@ -9687,9 +9690,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "WTO thành lập năm 1944 và có trụ sở tại Tokyo.",
-                      "answer": false,
-                      "explanation": "WTO hoạt động từ 1995, trụ sở tại Giơ-ne-vơ (Thụy Sĩ)."
+                      "text": "WTO chính thức hoạt động từ năm 1995 và đặt trụ sở tại Giơ-ne-vơ (Thụy Sĩ).",
+                      "answer": true,
+                      "explanation": "Đúng, WTO kế thừa GATT và bắt đầu hoạt động từ 1/1/1995."
                     },
                     {
                       "text": "Việt Nam là thành viên thứ 150 của WTO từ năm 2007.",
@@ -9703,11 +9706,6 @@ window.STUDY_DATA[11] = {
                   "context": "Về IMF và APEC:",
                   "statements": [
                     {
-                      "text": "IMF được thành lập năm 1944, đến năm 2021 có 190 thành viên.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Việt Nam gia nhập IMF năm 1976.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -9716,6 +9714,11 @@ window.STUDY_DATA[11] = {
                       "text": "APEC là tổ chức thương mại toàn cầu có 193 quốc gia thành viên.",
                       "answer": false,
                       "explanation": "APEC là diễn đàn khu vực châu Á - Thái Bình Dương gồm 21 nền kinh tế thành viên."
+                    },
+                    {
+                      "text": "IMF được thành lập năm 1944, đến năm 2021 có 190 thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Việt Nam gia nhập APEC năm 1998.",
@@ -9729,12 +9732,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về các vấn đề an ninh toàn cầu:",
                   "statements": [
                     {
-                      "text": "An ninh toàn cầu được chia thành an ninh truyền thống và an ninh phi truyền thống.",
+                      "text": "Biến đổi khí hậu tác động tiêu cực đến cả an ninh lương thực và an ninh nguồn nước.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "An ninh mạng đòi hỏi sự hợp tác giữa các quốc gia, tổ chức và hãng công nghệ.",
+                      "text": "An ninh toàn cầu được chia thành an ninh truyền thống và an ninh phi truyền thống.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -9744,7 +9747,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Nhiều dòng sông chảy qua nhiều quốc gia nên an ninh nguồn nước mang tính xuyên biên giới."
                     },
                     {
-                      "text": "Biến đổi khí hậu tác động tiêu cực đến cả an ninh lương thực và an ninh nguồn nước.",
+                      "text": "An ninh mạng đòi hỏi sự hợp tác giữa các quốc gia, tổ chức và hãng công nghệ.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -9755,7 +9758,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về bảo vệ hòa bình thế giới:",
                   "statements": [
                     {
-                      "text": "Hòa bình mang lại cuộc sống ấm no, ổn định cho mỗi quốc gia.",
+                      "text": "Các tổ chức quốc tế góp phần điều hòa nỗ lực chung vì hòa bình.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -9765,12 +9768,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Xung đột vẫn xảy ra ở nhiều nơi, đe dọa hòa bình thế giới."
                     },
                     {
-                      "text": "Các tổ chức quốc tế góp phần điều hòa nỗ lực chung vì hòa bình.",
+                      "text": "Mỗi quốc gia đều có trách nhiệm giữ gìn hòa bình tại quốc gia, khu vực và toàn cầu.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Mỗi quốc gia đều có trách nhiệm giữ gìn hòa bình tại quốc gia, khu vực và toàn cầu.",
+                      "text": "Hòa bình mang lại cuộc sống ấm no, ổn định cho mỗi quốc gia.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -9780,27 +9783,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b4_h_s1",
-                  "question": "Tính đến năm 2021, Liên hợp quốc có 193 thành viên, WTO có 164 thành viên. Số thành viên của Liên hợp quốc nhiều hơn WTO bao nhiêu thành viên?",
-                  "answer": "29",
-                  "explanation": "193 - 164 = 29 thành viên."
+                  "question": "Tổng kim ngạch XNK của nước V đạt 732 tỉ USD, trong đó xuất siêu đạt 12 tỉ USD. Tính kim ngạch xuất khẩu của nước V (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "372",
+                  "explanation": "XK = (Tổng XNK + Xuất siêu) / 2 = (732 + 12) / 2 = 372 tỉ USD."
                 },
                 {
                   "id": "d11_b4_h_s2",
-                  "question": "Việt Nam gia nhập IMF năm 1976 và gia nhập WTO năm 2007. Hai mốc thời gian này cách nhau bao nhiêu năm?",
-                  "answer": "31",
-                  "explanation": "2007 - 1976 = 31 năm."
+                  "question": "Năm 2020, GDP của một nước là 346 tỉ USD. Năm 2021 tăng 2,6% và năm 2022 tăng 8,0% so với năm liền trước. Tính GDP của nước đó năm 2022 (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "383,4",
+                  "explanation": "GDP 2021 = 346 × 1,026 = 354,996 tỉ USD. GDP 2022 = 354,996 × 1,08 ≈ 383,4 tỉ USD."
                 },
                 {
                   "id": "d11_b4_h_s3",
-                  "question": "Trên thế giới có khoảng 800 triệu người thiếu ăn trong tổng số 8 000 triệu dân. Tỉ lệ người thiếu ăn chiếm bao nhiêu phần trăm (% viết số nguyên)?",
-                  "answer": "10",
-                  "explanation": "(800 / 8 000) × 100% = 10%."
+                  "question": "Một nước có diện tích 331,2 nghìn km² và dân số 99,5 triệu người. Tính mật độ dân số của nước đó (đơn vị: người/km², làm tròn đến hàng đơn vị).",
+                  "answer": "300",
+                  "explanation": "Mật độ = 99 500 000 / 331 200 ≈ 300 người/km²."
                 },
                 {
                   "id": "d11_b4_h_s4",
-                  "question": "Một quốc gia có tổng sản lượng điện là 250 tỉ kWh, trong đó năng lượng tái tạo (gió, mặt trời) chiếm 18%. Tính sản lượng điện tái tạo của quốc gia đó (đơn vị: tỉ kWh, viết số nguyên).",
-                  "answer": "45",
-                  "explanation": "250 × 18% = 45 tỉ kWh."
+                  "question": "Trong cơ cấu GDP 409 tỉ USD của một quốc gia, khu vực nông - lâm - thủy sản chiếm 11,9%, khu vực công nghiệp - xây dựng chiếm 38,3%. Tính giá trị khu vực dịch vụ (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "203,7",
+                  "explanation": "Tỉ trọng dịch vụ = 100% - 11,9% - 38,3% = 49,8%. Giá trị = 409 × 49,8% ≈ 203,7 tỉ USD."
                 }
               ]
             },
@@ -10101,14 +10104,14 @@ window.STUDY_DATA[11] = {
                   "context": "Về Liên hợp quốc (UN):",
                   "statements": [
                     {
-                      "text": "Được thành lập ngày 24/10/1945.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Liên hợp quốc (UN) chính thức được thành lập vào ngày 24/10/1995.",
+                      "answer": false,
+                      "explanation": "Sai, Liên hợp quốc thành lập ngày 24/10/1945 (1995 là năm thành lập WTO)."
                     },
                     {
-                      "text": "Việt Nam là thành viên thứ 149 của UN từ năm 1977.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Việt Nam gia nhập Liên hợp quốc từ năm 1945 với tư cách thành viên sáng lập.",
+                      "answer": false,
+                      "explanation": "Sai, Việt Nam trở thành thành viên thứ 149 của UN vào năm 1977."
                     },
                     {
                       "text": "Mục tiêu duy nhất của UN là tài trợ vốn vay thương mại.",
@@ -10116,9 +10119,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Mục tiêu chính là hòa bình, an ninh quốc tế, hợp tác phát triển và nhân quyền."
                     },
                     {
-                      "text": "UN có 6 cơ quan chính, trong đó có Đại hội đồng và Hội đồng Bảo an.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Liên hợp quốc chỉ có duy nhất một cơ quan điều hành là Đại hội đồng.",
+                      "answer": false,
+                      "explanation": "Sai, UN có 6 cơ quan chính, trong đó có Đại hội đồng, Hội đồng Bảo an, Ban Thư ký..."
                     }
                   ]
                 },
@@ -10127,22 +10130,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về Tổ chức Thương mại Thế giới (WTO):",
                   "statements": [
                     {
-                      "text": "Chính thức hoạt động từ 01/01/1995.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Tính đến năm 2021 có 164 thành viên.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "WTO không có cơ chế giải quyết tranh chấp thương mại.",
                       "answer": false,
                       "explanation": "Giải quyết tranh chấp thương mại là một trong những nhiệm vụ cốt lõi của WTO."
                     },
                     {
+                      "text": "Chính thức hoạt động từ 01/01/1995.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Thúc đẩy thương mại hàng hóa, dịch vụ và bảo hộ sở hữu trí tuệ liên quan thương mại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tính đến năm 2021 có 164 thành viên.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -10153,6 +10156,11 @@ window.STUDY_DATA[11] = {
                   "context": "Về Quỹ Tiền tệ Quốc tế (IMF):",
                   "statements": [
                     {
+                      "text": "Việt Nam chưa gia nhập tổ chức IMF.",
+                      "answer": false,
+                      "explanation": "Việt Nam gia nhập IMF từ năm 1976."
+                    },
+                    {
                       "text": "IMF thành lập năm 1944, đến năm 2021 có 190 thành viên.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -10161,11 +10169,6 @@ window.STUDY_DATA[11] = {
                       "text": "IMF góp phần bảo đảm sự ổn định của hệ thống tỉ giá và thanh toán toàn cầu.",
                       "answer": true,
                       "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Việt Nam chưa gia nhập tổ chức IMF.",
-                      "answer": false,
-                      "explanation": "Việt Nam gia nhập IMF từ năm 1976."
                     },
                     {
                       "text": "IMF hỗ trợ tài chính tạm thời cho nước thành viên gặp khó khăn cán cân thanh toán.",
@@ -10179,7 +10182,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về Diễn đàn APEC:",
                   "statements": [
                     {
-                      "text": "APEC thành lập năm 1989 với 21 nền kinh tế thành viên.",
+                      "text": "APEC chỉ bao gồm các nước ở khu vực Đông Nam Á.",
+                      "answer": false,
+                      "explanation": "Bao gồm nhiều nền kinh tế hai bờ Thái Bình Dương như Hoa Kỳ, Nhật Bản, Trung Quốc, Ô-xtrây-li-a..."
+                    },
+                    {
+                      "text": "Việt Nam gia nhập APEC năm 1998.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -10189,12 +10197,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "APEC chỉ bao gồm các nước ở khu vực Đông Nam Á.",
-                      "answer": false,
-                      "explanation": "Bao gồm nhiều nền kinh tế hai bờ Thái Bình Dương như Hoa Kỳ, Nhật Bản, Trung Quốc, Ô-xtrây-li-a..."
-                    },
-                    {
-                      "text": "Việt Nam gia nhập APEC năm 1998.",
+                      "text": "APEC thành lập năm 1989 với 21 nền kinh tế thành viên.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -10210,7 +10213,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Ô nhiễm nguồn nước và tranh chấp lưu vực sông xuyên biên giới ảnh hưởng đến an ninh nguồn nước.",
+                      "text": "Hợp tác quốc tế là giải pháp quan trọng để bảo vệ nguồn nước và cung ứng lương thực.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -10220,7 +10223,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Phân bố rất không đều, nhiều khu vực thiếu nước trầm trọng."
                     },
                     {
-                      "text": "Hợp tác quốc tế là giải pháp quan trọng để bảo vệ nguồn nước và cung ứng lương thực.",
+                      "text": "Ô nhiễm nguồn nước và tranh chấp lưu vực sông xuyên biên giới ảnh hưởng đến an ninh nguồn nước.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -10231,22 +10234,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về an ninh năng lượng:",
                   "statements": [
                     {
-                      "text": "Năng lượng là tiền đề quan trọng cho phát triển kinh tế - xã hội.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Phát triển năng lượng tái tạo giúp vừa đảm bảo năng lượng vừa giảm phát thải.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Tiết kiệm năng lượng không có tác dụng gì đối với an ninh năng lượng.",
                       "answer": false,
                       "explanation": "Tiết kiệm và sử dụng hiệu quả là giải pháp quan trọng hàng đầu."
                     },
                     {
                       "text": "Các tổ chức như OPEC, UN có vai trò trong đàm phán và hợp tác năng lượng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Năng lượng là tiền đề quan trọng cho phát triển kinh tế - xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phát triển năng lượng tái tạo giúp vừa đảm bảo năng lượng vừa giảm phát thải.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -10262,7 +10265,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Cần sự phối hợp chặt chẽ giữa các quốc gia và hãng công nghệ trong phòng chống tội phạm mạng.",
+                      "text": "Xây dựng không gian mạng an toàn, lành mạnh là trách nhiệm chung toàn cầu.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -10272,7 +10275,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Mọi quốc gia kết nối mạng đều có nguy cơ bị tấn công."
                     },
                     {
-                      "text": "Xây dựng không gian mạng an toàn, lành mạnh là trách nhiệm chung toàn cầu.",
+                      "text": "Cần sự phối hợp chặt chẽ giữa các quốc gia và hãng công nghệ trong phòng chống tội phạm mạng.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -10283,22 +10286,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về bảo vệ hòa bình thế giới:",
                   "statements": [
                     {
-                      "text": "Hòa bình là nền tảng cho sự thịnh vượng của các dân tộc.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Bảo vệ hòa bình giúp tập trung nguồn lực giải quyết các vấn đề an ninh toàn cầu.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Giải quyết tranh chấp bằng vũ lực là phương thức được Hiến chương Liên hợp quốc khuyến khích.",
                       "answer": false,
                       "explanation": "Hiến chương UN yêu cầu giải quyết tranh chấp bằng biện pháp hòa bình."
                     },
                     {
                       "text": "Giáo dục ý thức yêu chuộng hòa bình cho thế hệ trẻ rất cần thiết.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hòa bình là nền tảng cho sự thịnh vượng của các dân tộc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bảo vệ hòa bình giúp tập trung nguồn lực giải quyết các vấn đề an ninh toàn cầu.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -10308,51 +10311,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b4_n_s1",
-                  "question": "Tính đến năm 2021, IMF có 190 thành viên và WTO có 164 thành viên. Số thành viên IMF nhiều hơn WTO bao nhiêu thành viên?",
-                  "answer": "26",
-                  "explanation": "190 - 164 = 26 thành viên."
+                  "question": "Một nước đang phát triển xuất khẩu được 371 tỉ USD và nhập khẩu 359 tỉ USD. Nếu kim ngạch xuất khẩu của khu vực có vốn đầu tư nước ngoài (FDI) chiếm 74% tổng xuất khẩu, hãy tính giá trị xuất khẩu của khu vực kinh tế trong nước (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "96,5",
+                  "explanation": "Khu vực trong nước chiếm 100% - 74% = 26%. Giá trị = 371 × 26% = 96,46 -> làm tròn 96,5 tỉ USD."
                 },
                 {
                   "id": "d11_b4_n_s2",
-                  "question": "Việt Nam gia nhập APEC năm 1998. Tính đến năm 2023, Việt Nam đã là thành viên APEC được bao nhiêu năm?",
-                  "answer": "25",
-                  "explanation": "2023 - 1998 = 25 năm."
+                  "question": "Năm 2015, tỉ lệ dân thành thị của một nước là 33,9% trên tổng dân số 92,2 triệu người. Năm 2022, dân số đạt 99,5 triệu người với tỉ lệ thành thị 37,6%. Tính số dân thành thị đã tăng thêm từ 2015 đến 2022 (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "6,2",
+                  "explanation": "Dân thành thị 2015 = 92,2 × 33,9% = 31,2558 triệu; 2022 = 99,5 × 37,6% = 37,412 triệu. Tăng = 6,156 -> 6,2 triệu người."
                 },
                 {
                   "id": "d11_b4_n_s3",
-                  "question": "Tổng trữ lượng nước ngọt dễ tiếp cận trên Trái Đất chỉ chiếm khoảng 1% tổng lượng nước. Nếu tổng lượng nước là 1 400 triệu km³, lượng nước ngọt dễ tiếp cận khoảng bao nhiêu triệu km³?",
-                  "answer": "14",
-                  "explanation": "1 400 × 1% = 14 triệu km³."
+                  "question": "Một quốc gia có GDP đạt 430 tỉ USD và dân số 100 triệu người. Biết GDP bình quân thế giới là 13 000 USD/người. Tính tỉ lệ (%) GDP/người của quốc gia này so với bình quân thế giới (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "33,1",
+                  "explanation": "GDP/người = 4 300 USD. Tỉ lệ so với thế giới = (4 300 / 13 000) × 100% ≈ 33,1%."
                 },
                 {
                   "id": "d11_b4_n_s4",
-                  "question": "21 nền kinh tế APEC chiếm khoảng 60% GDP thế giới. Nếu GDP thế giới là 95 000 tỉ USD, tổng GDP của APEC khoảng bao nhiêu tỉ USD?",
-                  "answer": "57000",
-                  "explanation": "95 000 × 60% = 57 000 tỉ USD."
+                  "question": "Tổng kim ngạch XNK của nước N năm 2021 là 600 tỉ USD, năm 2022 tăng 12%. Biết năm 2022 cán cân thương mại xuất siêu 18 tỉ USD. Tính kim ngạch nhập khẩu năm 2022 của nước N (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "327",
+                  "explanation": "Tổng XNK 2022 = 600 × 1,12 = 672 tỉ USD. NK = (672 - 18) / 2 = 327 tỉ USD."
                 },
                 {
                   "id": "d11_b4_n_s5",
-                  "question": "Một quốc gia tiêu thụ 120 triệu tấn dầu quy đổi mỗi năm, trong đó nhập khẩu 35%. Tính lượng năng lượng phải nhập khẩu (đơn vị: triệu tấn, viết số nguyên).",
-                  "answer": "42",
-                  "explanation": "120 × 35% = 42 triệu tấn."
+                  "question": "Tỉ suất sinh thô của một nước là 15,2‰, tỉ suất tử thô là 6,1‰. Nếu dân số đầu năm là 99 triệu người, tính quy mô dân số cuối năm nếu chỉ xét gia tăng tự nhiên (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "99,9",
+                  "explanation": "Gia tăng tự nhiên = 9,1‰ = 0,91%. Dân số cuối năm = 99 × 1,0091 ≈ 99,9 triệu người."
                 },
                 {
                   "id": "d11_b4_n_s6",
-                  "question": "Sản lượng ngũ cốc thế giới đạt 2 800 triệu tấn, trong đó thất thoát và lãng phí chiếm khoảng 14%. Tính lượng ngũ cốc bị thất thoát (đơn vị: triệu tấn, viết số nguyên).",
-                  "answer": "392",
-                  "explanation": "2 800 × 14% = 392 triệu tấn."
+                  "question": "Lao động qua đào tạo của một nước năm 2022 chiếm 26,4% tổng số 51,7 triệu lao động. Tính số lao động chưa qua đào tạo (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "38,1",
+                  "explanation": "Tỉ lệ chưa qua đào tạo = 100% - 26,4% = 73,6%. Số lượng = 51,7 × 73,6% ≈ 38,1 triệu người."
                 },
                 {
                   "id": "d11_b4_n_s7",
-                  "question": "Từ năm 1945 (thành lập UN) đến năm 1995 (WTO hoạt động) cách nhau đúng bao nhiêu năm?",
-                  "answer": "50",
-                  "explanation": "1995 - 1945 = 50 năm."
+                  "question": "Trong một vùng kinh tế có tổng sản phẩm 120 tỉ USD, tỉ trọng công nghiệp - xây dựng tăng từ 42% (năm 2015) lên 48% (năm 2022), giả sử tổng sản phẩm năm 2015 là 75 tỉ USD. Tính mức tăng giá trị tuyệt đối của ngành công nghiệp - xây dựng (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "26,1",
+                  "explanation": "2015: 75 × 42% = 31,5 tỉ USD; 2022: 120 × 48% = 57,6 tỉ USD. Tăng = 57,6 - 31,5 = 26,1 tỉ USD."
                 },
                 {
                   "id": "d11_b4_n_s8",
-                  "question": "Một công ty công nghệ đầu tư 200 triệu USD cho an ninh mạng, trong đó 40% dành cho hệ thống phòng thủ AI. Số tiền đầu tư cho hệ thống phòng thủ AI là bao nhiêu triệu USD?",
-                  "answer": "80",
-                  "explanation": "200 × 40% = 80 triệu USD."
+                  "question": "Một quốc gia thu hút 28 tỉ USD vốn FDI đăng ký mới, nhưng vốn thực hiện chỉ đạt 78%. Trong vốn thực hiện, lĩnh vực năng lượng tái tạo chiếm 15%. Tính vốn thực hiện vào năng lượng tái tạo (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 2 chữ số thập phân).",
+                  "answer": "3,28",
+                  "explanation": "Vốn thực hiện = 28 × 78% = 21,84 tỉ USD. Năng lượng tái tạo = 21,84 × 15% = 3,276 -> 3,28 tỉ USD."
                 }
               ]
             }
@@ -10526,9 +10529,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tài nguyên khoáng sản thô giữ vai trò quyết định duy nhất.",
-                      "answer": false,
-                      "explanation": "Tri thức và công nghệ mới là nguồn vốn quyết định."
+                      "text": "Tri thức, khoa học và công nghệ đóng vai trò quyết định đối với tăng trưởng trong nền kinh tế tri thức.",
+                      "answer": true,
+                      "explanation": "Đúng, khác với nền kinh tế dựa vào tài nguyên thô."
                     },
                     {
                       "text": "Sản xuất công nghệ cao là hình thức sản xuất tiêu biểu.",
@@ -10542,12 +10545,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về lợi thế của nền kinh tế tri thức:",
                   "statements": [
                     {
+                      "text": "Tiết kiệm thời gian, công sức và nâng cao năng suất lao động.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Góp phần tạo ra các sản phẩm sạch, thân thiện môi trường.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tiết kiệm thời gian, công sức và nâng cao năng suất lao động.",
+                      "text": "Tạo tiền đề quan trọng cho phát triển bền vững.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -10555,11 +10563,6 @@ window.STUDY_DATA[11] = {
                       "text": "Công nghệ thực tế ảo không có ứng dụng nào trong thiết kế và học tập.",
                       "answer": false,
                       "explanation": "Thực tế ảo được ứng dụng rộng rãi trong học tập, thiết kế, xây dựng, y học."
-                    },
-                    {
-                      "text": "Tạo tiền đề quan trọng cho phát triển bền vững.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -10573,7 +10576,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Các tập đoàn công nghệ lớn dẫn đầu về giá trị vốn hóa toàn cầu.",
+                      "text": "Học tập suốt đời là yêu cầu bắt buộc đối với người lao động.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -10583,7 +10586,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Sở hữu trí tuệ được bảo hộ rất nghiêm ngặt."
                     },
                     {
-                      "text": "Học tập suốt đời là yêu cầu bắt buộc đối với người lao động.",
+                      "text": "Các tập đoàn công nghệ lớn dẫn đầu về giá trị vốn hóa toàn cầu.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -10594,22 +10597,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về thực hành viết báo cáo Bài 5:",
                   "statements": [
                     {
-                      "text": "Cần nêu rõ khái niệm, đặc điểm và các biểu hiện cụ thể của kinh tế tri thức.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Có thể tham khảo tài liệu từ Google Scholar và các báo cáo của WB, UNESCO.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Không cần dẫn chứng thực tế trong báo cáo.",
                       "answer": false,
                       "explanation": "Dẫn chứng thực tế (AI, phần mềm, y tế thông minh...) giúp báo cáo sinh động."
                     },
                     {
                       "text": "Việt Nam cũng đang đẩy mạnh chuyển đổi số để tiếp cận kinh tế tri thức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cần nêu rõ khái niệm, đặc điểm và các biểu hiện cụ thể của kinh tế tri thức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Có thể tham khảo tài liệu từ Google Scholar và các báo cáo của WB, UNESCO.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -10619,27 +10622,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b5_h_s1",
-                  "question": "Một quốc gia có GDP 4 000 tỉ USD, trong đó chi cho nghiên cứu và phát triển (R&D) chiếm 3,2% GDP. Tính số tiền chi cho R&D của nước đó (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "128",
-                  "explanation": "4 000 × 3,2% = 128 tỉ USD."
+                  "question": "Năm 2022, tổng lượng phát thải CO₂ toàn cầu đạt 36,8 tỉ tấn với dân số 8 tỉ người. Tính lượng phát thải CO₂ bình quân đầu người của thế giới (đơn vị: tấn/người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "4,6",
+                  "explanation": "36,8 tỉ tấn / 8 tỉ người = 4,6 tấn/người."
                 },
                 {
                   "id": "d11_b5_h_s2",
-                  "question": "Một chiếc điện thoại thông minh có giá bán 1 000 USD, trong đó giá trị thiết kế, phần mềm và thương hiệu chiếm 65%. Giá trị phần tri thức trong chiếc điện thoại là bao nhiêu USD?",
-                  "answer": "650",
-                  "explanation": "1 000 × 65% = 650 USD."
+                  "question": "Trên thế giới có khoảng 2 200 triệu người thiếu nước sạch trong tổng số 8 000 triệu dân. Tính tỉ lệ (%) dân số thế giới ĐƯỢC tiếp cận nước sạch (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "72,5",
+                  "explanation": "Số người có nước sạch = 8 000 - 2 200 = 5 800 triệu. Tỉ lệ = (5 800 / 8 000) × 100% = 72,5%."
                 },
                 {
                   "id": "d11_b5_h_s3",
-                  "question": "Một công ty phần mềm có 500 nhân viên, trong đó 84% là kĩ sư và chuyên gia công nghệ. Công ty có bao nhiêu kĩ sư và chuyên gia công nghệ?",
-                  "answer": "420",
-                  "explanation": "500 × 84% = 420 người."
+                  "question": "Một quốc gia có sản lượng điện 450 tỉ kWh, trong đó nhiệt điện chiếm 52%, thủy điện chiếm 32%, còn lại là năng lượng tái tạo. Tính sản lượng điện năng lượng tái tạo (đơn vị: tỉ kWh, viết số nguyên).",
+                  "answer": "72",
+                  "explanation": "Năng lượng tái tạo chiếm 100% - 52% - 32% = 16%. Sản lượng = 450 × 16% = 72 tỉ kWh."
                 },
                 {
                   "id": "d11_b5_h_s4",
-                  "question": "Doanh thu kinh tế số của một nước đạt 45 tỉ USD trong tổng GDP 450 tỉ USD. Kinh tế số đóng góp bao nhiêu phần trăm (%) vào GDP (viết số nguyên)?",
-                  "answer": "10",
-                  "explanation": "(45 / 450) × 100% = 10%."
+                  "question": "Số người thiếu đói trên thế giới tăng từ 615 triệu (năm 2019) lên 738 triệu (năm 2022). Tính tỉ lệ (%) gia tăng số người thiếu đói trong giai đoạn này (viết số nguyên).",
+                  "answer": "20",
+                  "explanation": "Tỉ lệ tăng = ((738 - 615) / 615) × 100% = (123 / 615) × 100% = 20%."
                 }
               ]
             },
@@ -10940,14 +10943,14 @@ window.STUDY_DATA[11] = {
                   "context": "Phân tích bản chất nền kinh tế tri thức:",
                   "statements": [
                     {
-                      "text": "Tri thức là nguồn vốn cơ bản và lực lượng sản xuất trực tiếp.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Trong nền kinh tế tri thức, đất đai và lao động chân tay là lực lượng sản xuất trực tiếp quan trọng nhất.",
+                      "answer": false,
+                      "explanation": "Sai, tri thức mới là nguồn vốn cơ bản và lực lượng sản xuất trực tiếp."
                     },
                     {
-                      "text": "Tỉ trọng lao động có trình độ chuyên môn cao chiếm ưu thế.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Tỉ trọng lao động phổ thông không qua đào tạo chiếm ưu thế tuyệt đối trong nền kinh tế tri thức.",
+                      "answer": false,
+                      "explanation": "Sai, lao động có trình độ chuyên môn, kĩ thuật cao chiếm ưu thế."
                     },
                     {
                       "text": "Vòng đời của công nghệ mới ngày càng kéo dài hàng thế kỉ.",
@@ -10955,9 +10958,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Công nghệ đổi mới rất nhanh, vòng đời rút ngắn."
                     },
                     {
-                      "text": "Sản phẩm có hàm lượng chất xám và giá trị gia tăng cao.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Sản phẩm của nền kinh tế tri thức chủ yếu là hàng thô có hàm lượng chất xám thấp.",
+                      "answer": false,
+                      "explanation": "Sai, sản phẩm có hàm lượng chất xám, công nghệ và giá trị gia tăng rất cao."
                     }
                   ]
                 },
@@ -10992,12 +10995,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về tính bền vững của kinh tế tri thức:",
                   "statements": [
                     {
-                      "text": "Giảm tiêu hao nguyên liệu thô và năng lượng hóa thạch.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Góp phần bảo vệ môi trường nhờ tạo ra sản phẩm sạch.",
+                      "text": "Là nền tảng quan trọng để thực hiện mục tiêu tăng trưởng xanh.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -11007,7 +11005,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Các trung tâm dữ liệu vẫn cần điện, nên phải gắn với năng lượng sạch."
                     },
                     {
-                      "text": "Là nền tảng quan trọng để thực hiện mục tiêu tăng trưởng xanh.",
+                      "text": "Góp phần bảo vệ môi trường nhờ tạo ra sản phẩm sạch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giảm tiêu hao nguyên liệu thô và năng lượng hóa thạch.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -11018,7 +11021,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về sự phân hóa và thách thức:",
                   "statements": [
                     {
-                      "text": "Các nước phát triển hiện có lợi thế lớn hơn nhờ nền tảng R&D mạnh.",
+                      "text": "Bảo vệ quyền sở hữu trí tuệ rất quan trọng để khuyến khích sáng tạo.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -11028,14 +11031,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
+                      "text": "Các nước phát triển hiện có lợi thế lớn hơn nhờ nền tảng R&D mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Khoảng cách số không ảnh hưởng gì đến cơ hội phát triển của người dân.",
                       "answer": false,
                       "explanation": "Thiếu hạ tầng số và kĩ năng số sẽ gây tụt hậu."
-                    },
-                    {
-                      "text": "Bảo vệ quyền sở hữu trí tuệ rất quan trọng để khuyến khích sáng tạo.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -11043,6 +11046,11 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b5_n_tf5",
                   "context": "Biểu hiện kinh tế tri thức trong nông nghiệp và công nghiệp:",
                   "statements": [
+                    {
+                      "text": "Thiết kế và phần mềm chiếm tỉ trọng lớn trong giá trị sản phẩm công nghệ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
                     {
                       "text": "Nông nghiệp chính xác dùng cảm biến và dữ liệu lớn.",
                       "answer": true,
@@ -11057,11 +11065,6 @@ window.STUDY_DATA[11] = {
                       "text": "Sản xuất công nghiệp công nghệ cao luôn gây ô nhiễm nặng hơn công nghiệp khai khoáng truyền thống.",
                       "answer": false,
                       "explanation": "Công nghệ cao ít tiêu tốn tài nguyên và sạch hơn."
-                    },
-                    {
-                      "text": "Thiết kế và phần mềm chiếm tỉ trọng lớn trong giá trị sản phẩm công nghệ.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -11070,12 +11073,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về nguồn lực phát triển kinh tế tri thức:",
                   "statements": [
                     {
+                      "text": "Chi tiêu cho R&D phản ánh mức độ chú trọng đổi mới sáng tạo của quốc gia.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Đầu tư cho giáo dục - đào tạo là đầu tư cho phát triển.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Chi tiêu cho R&D phản ánh mức độ chú trọng đổi mới sáng tạo của quốc gia.",
+                      "text": "Hệ sinh thái khởi nghiệp sáng tạo là động lực mới của tăng trưởng.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -11083,11 +11091,6 @@ window.STUDY_DATA[11] = {
                       "text": "Tài nguyên thiên nhiên phong phú tự động tạo nên nền kinh tế tri thức.",
                       "answer": false,
                       "explanation": "Nhiều nước giàu tài nguyên nhưng thiếu nhân lực chất lượng cao vẫn chưa có kinh tế tri thức."
-                    },
-                    {
-                      "text": "Hệ sinh thái khởi nghiệp sáng tạo là động lực mới của tăng trưởng.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -11096,12 +11099,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về liên kết với toàn cầu hóa:",
                   "statements": [
                     {
-                      "text": "Kinh tế tri thức là hệ quả tất yếu của toàn cầu hóa và cách mạng khoa học công nghệ.",
+                      "text": "Mạng lưới tri thức toàn cầu giúp chia sẻ nhanh các thành tựu khoa học.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Mạng lưới tri thức toàn cầu giúp chia sẻ nhanh các thành tựu khoa học.",
+                      "text": "Thương mại dịch vụ số xuyên biên giới tăng trưởng nhanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Kinh tế tri thức là hệ quả tất yếu của toàn cầu hóa và cách mạng khoa học công nghệ.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -11109,11 +11117,6 @@ window.STUDY_DATA[11] = {
                       "text": "Các công ty đa quốc gia không đầu tư vào R&D.",
                       "answer": false,
                       "explanation": "Họ đầu tư cực lớn vào R&D."
-                    },
-                    {
-                      "text": "Thương mại dịch vụ số xuyên biên giới tăng trưởng nhanh.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -11147,51 +11150,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b5_n_s1",
-                  "question": "Một tập đoàn công nghệ có doanh thu 200 tỉ USD và chi 15% doanh thu cho nghiên cứu phát triển (R&D). Tính chi phí R&D của tập đoàn (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "30",
-                  "explanation": "200 × 15% = 30 tỉ USD."
+                  "question": "Quốc gia A tiêu thụ 420 triệu tấn dầu quy đổi nhưng sản xuất nội địa chỉ đáp ứng được 35% nhu cầu. Nếu giá nhập khẩu bình quân là 600 USD/tấn, quốc gia A phải chi bao nhiêu tỉ USD nhập khẩu năng lượng (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "163,8",
+                  "explanation": "Lượng nhập khẩu = 420 × 65% = 273 triệu tấn. Chi phí = 273 triệu × 600 USD = 163 800 triệu USD = 163,8 tỉ USD."
                 },
                 {
                   "id": "d11_b5_n_s2",
-                  "question": "Một quốc gia có 60 triệu lao động, trong đó lao động trong các ngành tri thức cao chiếm 35%. Tính số lao động trong ngành tri thức cao (đơn vị: triệu người, viết số nguyên).",
-                  "answer": "21",
-                  "explanation": "60 × 35% = 21 triệu người."
+                  "question": "Một thành phố có 12 triệu dân và lượng rác thải sinh hoạt bình quân 1,2 kg/người/ngày. Nếu tỉ lệ tái chế đạt 25%, lượng rác thải phải chôn lấp/xử lý còn lại mỗi ngày là bao nhiêu tấn (viết số nguyên)?",
+                  "answer": "10800",
+                  "explanation": "Tổng rác/ngày = 12 000 000 × 1,2 / 1 000 = 14 400 tấn. Rác chưa tái chế (75%) = 14 400 × 0,75 = 10 800 tấn."
                 },
                 {
                   "id": "d11_b5_n_s3",
-                  "question": "Nhờ ứng dụng tự động hóa và AI, năng suất của một dây chuyền tăng từ 120 sản phẩm/giờ lên 180 sản phẩm/giờ. Năng suất tăng thêm bao nhiêu phần trăm (% viết số nguyên)?",
-                  "answer": "50",
-                  "explanation": "((180 - 120) / 120) × 100% = 50%."
+                  "question": "Chi tiêu cho an ninh mạng toàn cầu năm 2020 là 150 tỉ USD, tăng bình quân 10% mỗi năm. Tính mức chi tiêu sau 2 năm (năm 2022) theo đơn vị tỉ USD (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "181,5",
+                  "explanation": "Năm 2021 = 150 × 1,1 = 165 tỉ USD. Năm 2022 = 165 × 1,1 = 181,5 tỉ USD."
                 },
                 {
                   "id": "d11_b5_n_s4",
-                  "question": "Tổng giá trị xuất khẩu của nước A đạt 300 tỉ USD, trong đó sản phẩm công nghệ cao chiếm 42%. Tính giá trị xuất khẩu sản phẩm công nghệ cao (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "126",
-                  "explanation": "300 × 42% = 126 tỉ USD."
+                  "question": "Một quốc gia cam kết giảm phát thải từ 480 triệu tấn CO₂ xuống còn 360 triệu tấn vào năm 2030. Nếu dân số năm 2030 dự kiến là 100 triệu người, mức phát thải bình quân đầu người sẽ giảm đi bao nhiêu tấn/người so với mức 4,8 tấn/người hiện tại (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "1,2",
+                  "explanation": "Mức năm 2030 = 360 / 100 = 3,6 tấn/người. Giảm đi = 4,8 - 3,6 = 1,2 tấn/người."
                 },
                 {
                   "id": "d11_b5_n_s5",
-                  "question": "Số lượng bằng sáng chế đăng kí của nước X tăng từ 12 000 lên 15 000 bằng. Tỉ lệ tăng thêm là bao nhiêu phần trăm (% viết số nguyên)?",
-                  "answer": "25",
-                  "explanation": "((15 000 - 12 000) / 12 000) × 100% = 25%."
+                  "question": "Tổng sản lượng lương thực của một khu vực là 180 triệu tấn nhưng có 18% bị thất thoát sau thu hoạch. Lượng lương thực thực tế còn lại đủ cung cấp cho bao nhiêu triệu người nếu mức tiêu thụ bình quân là 300 kg/người/năm (viết số nguyên)?",
+                  "answer": "492",
+                  "explanation": "Lương thực còn lại = 180 × 82% = 147,6 triệu tấn = 147 600 triệu kg. Số người = 147 600 / 300 = 492 triệu người."
                 },
                 {
                   "id": "d11_b5_n_s6",
-                  "question": "Một thành phố có 10 triệu dân và có 8,5 triệu người sử dụng dịch vụ công trực tuyến. Tỉ lệ người dân sử dụng dịch vụ công trực tuyến là bao nhiêu phần trăm (% viết số nguyên)?",
-                  "answer": "85",
-                  "explanation": "(8,5 / 10) × 100% = 85%."
+                  "question": "Diện tích rừng của một vùng giảm từ 45 triệu ha xuống còn 39,6 triệu ha sau 10 năm. Tính tỉ lệ (%) diện tích rừng bị mất đi trong 10 năm đó (viết số nguyên).",
+                  "answer": "12",
+                  "explanation": "Diện tích mất = 45 - 39,6 = 5,4 triệu ha. Tỉ lệ mất = (5,4 / 45) × 100% = 12%."
                 },
                 {
                   "id": "d11_b5_n_s7",
-                  "question": "Doanh thu thương mại điện tử tăng từ 15 tỉ USD năm 2018 lên 39 tỉ USD năm 2022. Trung bình mỗi năm trong giai đoạn 4 năm đó tăng thêm bao nhiêu tỉ USD (viết số nguyên)?",
-                  "answer": "6",
-                  "explanation": "(39 - 15) / 4 = 6 tỉ USD/năm."
+                  "question": "Một nước nhập khẩu 60 triệu tấn dầu thô với giá 80 USD/thùng (biết 1 tấn ≈ 7,3 thùng). Tổng kim ngạch nhập khẩu dầu thô của nước đó là bao nhiêu tỉ USD (dùng dấu phẩy, làm tròn 2 chữ số thập phân)?",
+                  "answer": "35,04",
+                  "explanation": "Số thùng = 60 × 7,3 = 438 triệu thùng. Tổng tiền = 438 × 80 = 35 040 triệu USD = 35,04 tỉ USD."
                 },
                 {
                   "id": "d11_b5_n_s8",
-                  "question": "Một doanh nghiệp tiết kiệm được 20% chi phí vận hành nhờ chuyển đổi số. Nếu chi phí ban đầu là 50 tỉ đồng/năm, số tiền tiết kiệm được là bao nhiêu tỉ đồng/năm?",
-                  "answer": "10",
-                  "explanation": "50 × 20% = 10 tỉ đồng."
+                  "question": "Toàn cầu cần đầu tư 4 000 tỉ USD/năm cho chuyển đổi năng lượng xanh, nhưng thực tế mới huy động được 1 800 tỉ USD. Tỉ lệ (%) vốn còn thiếu so với nhu cầu là bao nhiêu (viết số nguyên)?",
+                  "answer": "55",
+                  "explanation": "Vốn thiếu = 4 000 - 1 800 = 2 200 tỉ USD. Tỉ lệ thiếu = (2 200 / 4 000) × 100% = 55%."
                 }
               ]
             }
@@ -11365,9 +11368,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Phía nam giáp khu vực Bắc Mỹ.",
-                      "answer": false,
-                      "explanation": "Phía bắc giáp Bắc Mỹ; phía nam giáp Nam Đại Dương."
+                      "text": "Phía bắc Mỹ La tinh giáp khu vực Bắc Mỹ, còn phía nam hướng ra Nam Đại Dương.",
+                      "answer": true,
+                      "explanation": "Đúng, Bắc Mỹ và Mỹ La tinh tiếp giáp qua biên giới Mê-hi-cô – Hoa Kỳ."
                     },
                     {
                       "text": "Kênh đào Pa-na-ma có vai trò đặc biệt quan trọng đối với giao thương.",
@@ -11386,7 +11389,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Đồng bằng A-ma-dôn là đồng bằng rộng lớn ở phía đông.",
+                      "text": "Vùng biển Ca-ri-bê có nhiều bãi biển đẹp thuận lợi phát triển du lịch.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -11396,7 +11399,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Phần lớn có khí hậu nóng ẩm."
                     },
                     {
-                      "text": "Vùng biển Ca-ri-bê có nhiều bãi biển đẹp thuận lợi phát triển du lịch.",
+                      "text": "Đồng bằng A-ma-dôn là đồng bằng rộng lớn ở phía đông.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -11412,14 +11415,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Nhóm tuổi 15–64 chiếm 67,2%, đang trong thời kì dân số vàng.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Mật độ dân số trung bình rất cao, trên 200 người/km².",
                       "answer": false,
                       "explanation": "Mật độ TB khá thấp, khoảng 33 người/km²."
+                    },
+                    {
+                      "text": "Nhóm tuổi 15–64 chiếm 67,2%, đang trong thời kì dân số vàng.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Dân cư phân bố rất không đều giữa các vùng.",
@@ -11443,14 +11446,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Đô thị hóa tự phát không gây ra vấn đề gì cho môi trường và việc làm.",
-                      "answer": false,
-                      "explanation": "Gây thất nghiệp, ô nhiễm môi trường, tệ nạn xã hội, khu ổ chuột."
-                    },
-                    {
                       "text": "Chênh lệch giàu nghèo vẫn là vấn đề xã hội nổi cộm.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đô thị hóa tự phát không gây ra vấn đề gì cho môi trường và việc làm.",
+                      "answer": false,
+                      "explanation": "Gây thất nghiệp, ô nhiễm môi trường, tệ nạn xã hội, khu ổ chuột."
                     }
                   ]
                 }
@@ -11458,27 +11461,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b6_h_s1",
-                  "question": "Năm 2020, Mỹ La tinh có dân số 652 triệu người và tỉ lệ dân thành thị là 80%. Tính số dân thành thị của khu vực (đơn vị: triệu người, viết kết quả dùng dấu phẩy, ví dụ 521,6).",
-                  "answer": "521,6",
-                  "explanation": "652 × 80% = 521,6 triệu người."
+                  "question": "Mỹ Latinh có diện tích khoảng 20 triệu km² và dân số năm 2020 là 652 triệu người. Tính mật độ dân số trung bình của Mỹ Latinh (đơn vị: người/km², làm tròn đến hàng đơn vị).",
+                  "answer": "33",
+                  "explanation": "Mật độ dân số = 652 000 000 / 20 000 000 = 32,6 -> làm tròn 33 người/km²."
                 },
                 {
                   "id": "d11_b6_h_s2",
-                  "question": "Năm 2020, dân số Mỹ La tinh là 652 triệu người, nhóm tuổi 15–64 chiếm 67,2%, nhóm từ 65 tuổi trở lên chiếm 8,9%. Nhóm tuổi dưới 15 tuổi chiếm bao nhiêu phần trăm (dùng dấu phẩy, ví dụ 23,9)?",
-                  "answer": "23,9",
-                  "explanation": "100 - 67,2 - 8,9 = 23,9%."
+                  "question": "Năm 2020, dân số Mỹ Latinh là 652 triệu người, trong đó tỉ lệ dân nông thôn chiếm 19%. Tính số dân thành thị của khu vực Mỹ Latinh (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "528,1",
+                  "explanation": "Tỉ lệ dân thành thị = 100% - 19% = 81%. Số dân thành thị = 652 × 81% = 528,12 -> 528,1 triệu người."
                 },
                 {
                   "id": "d11_b6_h_s3",
-                  "question": "Khu vực Mỹ La tinh có diện tích khoảng 20 triệu km² và dân số 660 triệu người. Tính mật độ dân số trung bình (đơn vị: người/km², viết số nguyên).",
-                  "answer": "33",
-                  "explanation": "660 / 20 = 33 người/km²."
+                  "question": "Mỹ Latinh có diện tích khoảng 20 triệu km², trong đó diện tích rừng chiếm 46%. Tính diện tích rừng của Mỹ Latinh (đơn vị: triệu km², dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "9,2",
+                  "explanation": "Diện tích rừng = 20 × 46% = 9,2 triệu km²."
                 },
                 {
                   "id": "d11_b6_h_s4",
-                  "question": "Với dân số 652 triệu người và tỉ lệ gia tăng dân số là 0,94%/năm, ước tính trong năm đó dân số tăng thêm bao nhiêu triệu người (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 6,1)?",
-                  "answer": "6,1",
-                  "explanation": "652 × 0,94% = 6,1288 ≈ 6,1 triệu người."
+                  "question": "Năm 2020, tổng dân số thế giới là 7 795 triệu người, dân số Mỹ Latinh là 652 triệu người. Tính tỉ trọng (%) dân số Mỹ Latinh so với thế giới (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "8,4",
+                  "explanation": "Tỉ trọng = (652 / 7 795) × 100% ≈ 8,4%."
                 }
               ]
             },
@@ -11779,19 +11782,19 @@ window.STUDY_DATA[11] = {
                   "context": "Về vị trí địa lí khu vực Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Bao gồm Mê-hi-cô, eo đất Trung Mỹ, các đảo vùng Ca-ri-bê và toàn bộ Nam Mỹ.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Phạm vi khu vực Mỹ La tinh chỉ bao gồm các quốc gia trên lục địa Nam Mỹ.",
+                      "answer": false,
+                      "explanation": "Sai, còn bao gồm Mê-hi-cô, eo đất Trung Mỹ và các đảo vùng Ca-ri-bê."
                     },
                     {
-                      "text": "Tiếp giáp Thái Bình Dương ở phía tây và Đại Tây Dương ở phía đông.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Mỹ La tinh tiếp giáp Ấn Độ Dương ở phía tây và Thái Bình Dương ở phía đông.",
+                      "answer": false,
+                      "explanation": "Sai, phía tây giáp Thái Bình Dương, phía đông giáp Đại Tây Dương."
                     },
                     {
-                      "text": "Bắc Mỹ là thị trường tiêu thụ và nguồn đầu tư quan trọng cho Mỹ La tinh.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Bắc Mỹ hoàn toàn không có mối liên hệ thương mại hay đầu tư nào với Mỹ La tinh.",
+                      "answer": false,
+                      "explanation": "Sai, Bắc Mỹ là thị trường tiêu thụ và nguồn đầu tư hàng đầu của Mỹ La tinh."
                     },
                     {
                       "text": "Mỹ La tinh nằm hoàn toàn ở bán cầu Đông.",
@@ -11805,12 +11808,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về địa hình và đất đai Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Phía tây là miền núi cao, phía đông chủ yếu là sơn nguyên và đồng bằng.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Đất feralit từ dung nham núi lửa ở sơn nguyên Bra-xin thuận lợi trồng cây công nghiệp.",
+                      "text": "Địa hình đa dạng tạo điều kiện phát triển nhiều ngành nông - lâm - công nghiệp.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -11820,7 +11818,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đồng bằng A-ma-dôn là vùng rừng mưa nhiệt đới lớn nhất thế giới."
                     },
                     {
-                      "text": "Địa hình đa dạng tạo điều kiện phát triển nhiều ngành nông - lâm - công nghiệp.",
+                      "text": "Phía tây là miền núi cao, phía đông chủ yếu là sơn nguyên và đồng bằng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đất feralit từ dung nham núi lửa ở sơn nguyên Bra-xin thuận lợi trồng cây công nghiệp.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -11831,11 +11834,6 @@ window.STUDY_DATA[11] = {
                   "context": "Về khí hậu và tài nguyên rừng, biển:",
                   "statements": [
                     {
-                      "text": "Phần lớn lãnh thổ có khí hậu nóng, ẩm.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Rừng nhiệt đới có ý nghĩa lớn về đa dạng sinh học và điều hòa khí hậu.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -11844,6 +11842,11 @@ window.STUDY_DATA[11] = {
                       "text": "Diện tích rừng tự nhiên ở Mỹ La tinh hiện nay đang tăng nhanh chóng.",
                       "answer": false,
                       "explanation": "Đang có xu hướng giảm do khai phá lấy gỗ, đất canh tác."
+                    },
+                    {
+                      "text": "Phần lớn lãnh thổ có khí hậu nóng, ẩm.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Vùng biển rộng giàu sinh vật biển và thuận lợi xây dựng cảng biển.",
@@ -11857,12 +11860,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về quy mô và cơ cấu dân số Mỹ La tinh (2020):",
                   "statements": [
                     {
-                      "text": "Số dân 652 triệu người là thị trường tiêu thụ và nguồn lao động lớn.",
+                      "text": "Tỉ lệ tăng dân số năm 2020 giảm còn 0,94%.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tỉ lệ tăng dân số năm 2020 giảm còn 0,94%.",
+                      "text": "Nhóm 15–64 tuổi chiếm 67,2% tổng dân số.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Số dân 652 triệu người là thị trường tiêu thụ và nguồn lao động lớn.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -11870,11 +11878,6 @@ window.STUDY_DATA[11] = {
                       "text": "Cơ cấu dân số đang bước vào giai đoạn già hóa nhanh với người >=65 tuổi chiếm 40%.",
                       "answer": false,
                       "explanation": "Người >=65 tuổi mới chiếm 8,9%; vẫn đang trong thời kì dân số vàng."
-                    },
-                    {
-                      "text": "Nhóm 15–64 tuổi chiếm 67,2% tổng dân số.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -11883,7 +11886,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về phân bố dân cư Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Mật độ dân số trung bình khoảng 33 người/km², thuộc loại thấp.",
+                      "text": "Vùng núi cao An-đét và rừng sâu A-ma-dôn có mật độ dân số cao nhất khu vực.",
+                      "answer": false,
+                      "explanation": "Những vùng này dân cư rất thưa thớt."
+                    },
+                    {
+                      "text": "Phân bố dân cư không đều gây khó khăn cho khai thác tài nguyên ở vùng thưa dân.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -11893,12 +11901,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Vùng núi cao An-đét và rừng sâu A-ma-dôn có mật độ dân số cao nhất khu vực.",
-                      "answer": false,
-                      "explanation": "Những vùng này dân cư rất thưa thớt."
-                    },
-                    {
-                      "text": "Phân bố dân cư không đều gây khó khăn cho khai thác tài nguyên ở vùng thưa dân.",
+                      "text": "Mật độ dân số trung bình khoảng 33 người/km², thuộc loại thấp.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -11914,11 +11917,6 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tỉ lệ dân thành thị năm 2020 lên tới khoảng 80%.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Đô thị hóa thúc đẩy công nghiệp, dịch vụ và lan tỏa lối sống đô thị.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -11927,6 +11925,11 @@ window.STUDY_DATA[11] = {
                       "text": "Mọi đô thị ở Mỹ La tinh đều không có người thất nghiệp.",
                       "answer": false,
                       "explanation": "Đô thị hóa tự phát gây thất nghiệp, ô nhiễm và tệ nạn xã hội."
+                    },
+                    {
+                      "text": "Tỉ lệ dân thành thị năm 2020 lên tới khoảng 80%.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -11945,14 +11948,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Khoảng cách giàu nghèo ở Mỹ La tinh đã được xóa bỏ hoàn toàn.",
-                      "answer": false,
-                      "explanation": "Chênh lệch giàu nghèo vẫn rất lớn."
-                    },
-                    {
                       "text": "Xung đột xã hội còn xuất hiện ở một số quốc gia.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khoảng cách giàu nghèo ở Mỹ La tinh đã được xóa bỏ hoàn toàn.",
+                      "answer": false,
+                      "explanation": "Chênh lệch giàu nghèo vẫn rất lớn."
                     }
                   ]
                 },
@@ -11961,9 +11964,9 @@ window.STUDY_DATA[11] = {
                   "context": "Đánh giá tổng hợp điều kiện phát triển của Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Tài nguyên thiên nhiên phong phú là cơ sở phát triển nông nghiệp, khai khoáng và du lịch.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Khí hậu nóng ẩm khiến Mỹ La tinh không thể trồng cây nhiệt đới.",
+                      "answer": false,
+                      "explanation": "Nóng ẩm rất thuận lợi trồng cây công nghiệp, ăn quả nhiệt đới."
                     },
                     {
                       "text": "Vị trí gần Bắc Mỹ thuận lợi mở rộng xuất khẩu và thu hút đầu tư.",
@@ -11971,9 +11974,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Khí hậu nóng ẩm khiến Mỹ La tinh không thể trồng cây nhiệt đới.",
-                      "answer": false,
-                      "explanation": "Nóng ẩm rất thuận lợi trồng cây công nghiệp, ăn quả nhiệt đới."
+                      "text": "Tài nguyên thiên nhiên phong phú là cơ sở phát triển nông nghiệp, khai khoáng và du lịch.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Giải quyết bất bình đẳng xã hội và bảo vệ rừng là thách thức lớn của khu vực.",
@@ -11986,51 +11989,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b6_n_s1",
-                  "question": "Năm 2020, Mỹ La tinh có dân số 652 triệu người, nhóm tuổi 15–64 chiếm 67,2%. Tính số người trong độ tuổi 15–64 (đơn vị: triệu người, làm tròn đến hàng đơn vị).",
-                  "answer": "438",
-                  "explanation": "652 × 67,2% = 438,144 ≈ 438 triệu người."
+                  "question": "Bra-xin có diện tích 8 516 nghìn km² và dân số năm 2020 là 212,6 triệu người. Ác-hen-ti-na có diện tích 2 780 nghìn km² và dân số 45,2 triệu người. Mật độ dân số của Bra-xin cao hơn Ác-hen-ti-na bao nhiêu người/km² (làm tròn đến hàng đơn vị)?",
+                  "answer": "9",
+                  "explanation": "Mật độ Bra-xin ≈ 24,96 người/km²; Ác-hen-ti-na ≈ 16,26 người/km². Chênh lệch ≈ 8,7 -> làm tròn 9 người/km²."
                 },
                 {
                   "id": "d11_b6_n_s2",
-                  "question": "Với dân số 652 triệu người năm 2020 và nhóm tuổi từ 65 trở lên chiếm 8,9%. Tính số người từ 65 tuổi trở lên (đơn vị: triệu người, làm tròn đến hàng đơn vị).",
-                  "answer": "58",
-                  "explanation": "652 × 8,9% = 58,028 ≈ 58 triệu người."
+                  "question": "Rừng A-ma-dôn rộng khoảng 5,5 triệu km², trong đó phần nằm trên lãnh thổ Bra-xin chiếm 60%. Nếu mỗi năm mất khoảng 10 nghìn km² rừng trên toàn A-ma-dôn, tỉ lệ (%) diện tích rừng bị mất so với tổng diện tích A-ma-dôn trong 5 năm là bao nhiêu (dùng dấu phẩy, làm tròn 2 chữ số thập phân)?",
+                  "answer": "0,91",
+                  "explanation": "5 năm mất 50 nghìn km² = 0,05 triệu km². Tỉ lệ = (0,05 / 5,5) × 100% ≈ 0,91%."
                 },
                 {
                   "id": "d11_b6_n_s3",
-                  "question": "Ác-hen-ti-na có dân số khoảng 45 triệu người, tỉ lệ dân thành thị đạt 92%. Tính số dân thành thị của Ác-hen-ti-na (đơn vị: triệu người, viết kết quả dùng dấu phẩy, ví dụ 41,4).",
-                  "answer": "41,4",
-                  "explanation": "45 × 92% = 41,4 triệu người."
+                  "question": "Năm 2000, dân số Mỹ Latinh là 520 triệu người (tỉ lệ thành thị 75%). Năm 2020, dân số đạt 652 triệu người (tỉ lệ thành thị 81%). Tính số dân thành thị đã tăng thêm trong giai đoạn 2000 - 2020 (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "138,1",
+                  "explanation": "Năm 2000: 520 × 75% = 390 triệu; Năm 2020: 652 × 81% = 528,12 triệu. Tăng = 138,12 -> 138,1 triệu người."
                 },
                 {
                   "id": "d11_b6_n_s4",
-                  "question": "Từ vĩ độ 33°B đến vĩ độ 54°N, lãnh thổ Mỹ La tinh trải dài qua bao nhiêu vĩ độ?",
-                  "answer": "87",
-                  "explanation": "33 + 54 = 87 vĩ độ."
+                  "question": "Mê-hi-cô có dân số 128,9 triệu người và tỉ suất gia tăng dân số tự nhiên là 1,0%. Nếu tỉ suất này không đổi, sau 1 năm dân số Mê-hi-cô tăng thêm bao nhiêu triệu người (dùng dấu phẩy, làm tròn 2 chữ số thập phân)?",
+                  "answer": "1,29",
+                  "explanation": "Số dân tăng thêm = 128,9 × 1,0% = 1,289 -> làm tròn 1,29 triệu người."
                 },
                 {
                   "id": "d11_b6_n_s5",
-                  "question": "Một quốc gia Nam Mỹ có diện tích 1 140 000 km² và dân số 51,3 triệu người. Tính mật độ dân số của quốc gia đó (đơn vị: người/km², viết số nguyên).",
-                  "answer": "45",
-                  "explanation": "51 300 000 / 1 140 000 = 45 người/km²."
+                  "question": "Tổng dân số của 4 thành phố lớn nhất Mỹ Latinh (Xao Pao-lô, Mê-hi-cô Xi-ti, Bu-ê-nốt Ai-rét, Ri-ô đê Gia-nê-rô) đạt 78 triệu người, chiếm khoảng 15% tổng dân số đô thị của toàn khu vực. Tính tổng dân số đô thị Mỹ Latinh theo ước tính đó (đơn vị: triệu người, viết số nguyên).",
+                  "answer": "520",
+                  "explanation": "Tổng dân số đô thị = 78 / 0,15 = 520 triệu người."
                 },
                 {
                   "id": "d11_b6_n_s6",
-                  "question": "Số dân nông thôn của Mỹ La tinh năm 2020 chiếm khoảng 20% trong tổng số 652 triệu dân. Tính số dân nông thôn (đơn vị: triệu người, dùng dấu phẩy, ví dụ 130,4).",
-                  "answer": "130,4",
-                  "explanation": "652 × 20% = 130,4 triệu người."
+                  "question": "Chi-lê có tổng dân số 19,1 triệu người, trong đó dân số trong độ tuổi lao động (15–64 tuổi) chiếm 68,5% và nhóm trên 65 tuổi chiếm 12,2%. Tính số dân dưới 15 tuổi của Chi-lê (đơn vị: triệu người, dùng dấu phẩy, làm tròn 2 chữ số thập phân).",
+                  "answer": "3,69",
+                  "explanation": "Nhóm dưới 15 tuổi chiếm 100% - 68,5% - 12,2% = 19,3%. Số dân = 19,1 × 19,3% = 3,6863 -> 3,69 triệu người."
                 },
                 {
                   "id": "d11_b6_n_s7",
-                  "question": "Diện tích rừng A-ma-dôn ban đầu là 5,5 triệu km², giả sử bị suy giảm 16%. Diện tích rừng còn lại là bao nhiêu triệu km² (viết dùng dấu phẩy, ví dụ 4,62)?",
-                  "answer": "4,62",
-                  "explanation": "5,5 × (1 - 0,16) = 4,62 triệu km²."
+                  "question": "Diện tích đất nông nghiệp của một quốc gia Mỹ Latinh là 260 nghìn km², chiếm 32% tổng diện tích cả nước. Tính diện tích phần đất còn lại không phải đất nông nghiệp (đơn vị: nghìn km², dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "552,5",
+                  "explanation": "Tổng diện tích = 260 / 0,32 = 812,5 nghìn km². Phần còn lại = 812,5 - 260 = 552,5 nghìn km²."
                 },
                 {
                   "id": "d11_b6_n_s8",
-                  "question": "Tỉ lệ dân thành thị ở Mỹ La tinh là 80% và ở nông thôn là 20%. Tỉ lệ dân thành thị gấp bao nhiêu lần tỉ lệ dân nông thôn (viết số nguyên)?",
-                  "answer": "4",
-                  "explanation": "80 / 20 = 4 lần."
+                  "question": "Một quốc gia Mỹ Latinh có tỉ suất sinh thô 17,4‰ và tỉ suất tử thô 6,4‰. Để dân số tăng thêm 0,55 triệu người trong 1 năm, dân số ban đầu của quốc gia đó phải là bao nhiêu triệu người (viết số nguyên)?",
+                  "answer": "50",
+                  "explanation": "Tỉ suất gia tăng tự nhiên = (17,4 - 6,4)‰ = 11‰ = 1,1%. Dân số ban đầu = 0,55 / 0,011 = 50 triệu người."
                 }
               ]
             }
@@ -12204,9 +12207,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tốc độ tăng trưởng GDP của Mỹ La tinh luôn ổn định tuyệt đối qua mọi năm.",
-                      "answer": false,
-                      "explanation": "Tăng trưởng thường biến động do phụ thuộc bên ngoài và bất ổn nội tại."
+                      "text": "Tốc độ tăng trưởng GDP của Mỹ La tinh thường biến động mạnh qua các giai đoạn.",
+                      "answer": true,
+                      "explanation": "Đúng, do phụ thuộc vào thị trường bên ngoài, nợ nước ngoài và bất ổn nội tại."
                     },
                     {
                       "text": "Cơ cấu kinh tế chuyển dịch theo hướng tăng tỉ trọng ngành dịch vụ.",
@@ -12220,12 +12223,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về nông nghiệp khu vực Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Thế mạnh nổi bật là cây công nghiệp nhiệt đới như cà phê, ca cao, mía, đậu tương.",
+                      "text": "Bra-xin, Cô-lôm-bi-a, Pê-ru, Mê-hi-cô là những nước xuất khẩu cà phê lớn.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Arabica là loại cà phê được trồng nhiều nhất ở Mỹ La tinh.",
+                      "text": "Thế mạnh nổi bật là cây công nghiệp nhiệt đới như cà phê, ca cao, mía, đậu tương.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -12235,7 +12238,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Chăn nuôi bò phát triển mạnh trên các đồng cỏ rộng lớn."
                     },
                     {
-                      "text": "Bra-xin, Cô-lôm-bi-a, Pê-ru, Mê-hi-cô là những nước xuất khẩu cà phê lớn.",
+                      "text": "Arabica là loại cà phê được trồng nhiều nhất ở Mỹ La tinh.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -12246,6 +12249,11 @@ window.STUDY_DATA[11] = {
                   "context": "Về công nghiệp khu vực Mỹ La tinh:",
                   "statements": [
                     {
+                      "text": "Tất cả các nước Mỹ La tinh đều chỉ làm công nghiệp khai thác thô, không có chế tạo.",
+                      "answer": false,
+                      "explanation": "Một số nước lớn có công nghiệp chế tạo rất phát triển."
+                    },
+                    {
                       "text": "Công nghiệp khai khoáng giữ vai trò quan trọng ở nhiều nước.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -12254,11 +12262,6 @@ window.STUDY_DATA[11] = {
                       "text": "Bra-xin và Mê-hi-cô phát triển cả công nghiệp chế tạo ô tô, máy bay, cơ khí.",
                       "answer": true,
                       "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Tất cả các nước Mỹ La tinh đều chỉ làm công nghiệp khai thác thô, không có chế tạo.",
-                      "answer": false,
-                      "explanation": "Một số nước lớn có công nghiệp chế tạo rất phát triển."
                     },
                     {
                       "text": "Ứng dụng khoa học công nghệ đang được chú trọng để nâng cao giá trị sản phẩm.",
@@ -12272,12 +12275,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về dịch vụ và ngoại thương Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Ngoại thương có vai trò quan trọng hàng đầu trong ngành dịch vụ.",
+                      "text": "Đối tác thương mại chính là Hoa Kỳ, EU và Trung Quốc.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Đối tác thương mại chính là Hoa Kỳ, EU và Trung Quốc.",
+                      "text": "Cảnh quan đa dạng và văn hóa đặc sắc là lợi thế lớn cho du lịch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ngoại thương có vai trò quan trọng hàng đầu trong ngành dịch vụ.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -12285,11 +12293,6 @@ window.STUDY_DATA[11] = {
                       "text": "Ngành du lịch Mỹ La tinh kém phát triển, doanh thu dưới 1 tỉ USD.",
                       "answer": false,
                       "explanation": "Năm 2019 doanh thu từ khách quốc tế đạt hơn 75,6 tỉ USD."
-                    },
-                    {
-                      "text": "Cảnh quan đa dạng và văn hóa đặc sắc là lợi thế lớn cho du lịch.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -12297,27 +12300,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b7_h_s1",
-                  "question": "Năm 2020, GDP của Bra-xin là 1 448,7 tỉ USD và của Chi-lê là 252,9 tỉ USD. GDP của Bra-xin gấp bao nhiêu lần GDP của Chi-lê (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 5,7)?",
-                  "answer": "5,7",
-                  "explanation": "1448,7 / 252,9 ≈ 5,728 ≈ 5,7 lần."
+                  "question": "Năm 2020, tổng GDP của Mỹ Latinh đạt 4 700 tỉ USD với dân số 652 triệu người. Tính GDP/người bình quân của Mỹ Latinh (đơn vị: USD/người, làm tròn đến hàng đơn vị).",
+                  "answer": "7209",
+                  "explanation": "GDP/người = (4 700 × 1 000) / 652 ≈ 7 209 USD/người."
                 },
                 {
                   "id": "d11_b7_h_s2",
-                  "question": "Từ năm 2000 đến 2020, quy mô GDP của Bra-xin tăng thêm 793,2 tỉ USD để đạt 1 448,7 tỉ USD. Tính quy mô GDP của Bra-xin năm 2000 (đơn vị: tỉ USD, dùng dấu phẩy, ví dụ 655,5).",
-                  "answer": "655,5",
-                  "explanation": "1 448,7 - 793,2 = 655,5 tỉ USD."
+                  "question": "Tổng kim ngạch XNK của Mỹ Latinh năm 2020 đạt 2 050 tỉ USD, trong đó xuất khẩu đạt 1 060 tỉ USD. Tính cán cân thương mại của khu vực (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "70",
+                  "explanation": "Nhập khẩu = 2 050 - 1 060 = 990 tỉ USD. Cán cân = 1 060 - 990 = 70 tỉ USD."
                 },
                 {
                   "id": "d11_b7_h_s3",
-                  "question": "Năm 2019, Mỹ La tinh đón 202 triệu lượt khách quốc tế và đạt doanh thu 75,6 tỉ USD. Tính mức chi tiêu trung bình của mỗi lượt khách quốc tế (đơn vị: USD/lượt, làm tròn hàng đơn vị).",
-                  "answer": "374",
-                  "explanation": "(75,6 × 10^9) / (202 × 10^6) = 75 600 / 202 ≈ 374 USD/lượt."
+                  "question": "Bra-xin có GDP đạt 1 448 tỉ USD, Mê-hi-cô đạt 1 074 tỉ USD. Biết tổng GDP toàn khu vực Mỹ Latinh là 4 700 tỉ USD, tính tỉ trọng (%) đóng góp của hai nền kinh tế này trong GDP Mỹ Latinh (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "53,7",
+                  "explanation": "Tổng Bra-xin + Mê-hi-cô = 2 522 tỉ USD. Tỉ trọng = (2 522 / 4 700) × 100% ≈ 53,7%."
                 },
                 {
                   "id": "d11_b7_h_s4",
-                  "question": "Một nước Mỹ La tinh có GDP 400 tỉ USD, trong đó dịch vụ chiếm 63%, công nghiệp-xây dựng chiếm 29%. Tính giá trị sản xuất của khu vực nông nghiệp nước đó (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "32",
-                  "explanation": "Tỉ trọng nông nghiệp = 100 - 63 - 29 = 8%. Giá trị = 400 × 8% = 32 tỉ USD."
+                  "question": "Năm 2020, GDP Mỹ Latinh là 4 700 tỉ USD và GDP thế giới là 84 900 tỉ USD. Tính tỉ trọng (%) GDP của Mỹ Latinh so với thế giới (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "5,5",
+                  "explanation": "Tỉ trọng = (4 700 / 84 900) × 100% ≈ 5,5%."
                 }
               ]
             },
@@ -12618,14 +12621,14 @@ window.STUDY_DATA[11] = {
                   "context": "Về quy mô và tăng trưởng GDP Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Năm 2020, quy mô GDP của khu vực chiếm khoảng 6% GDP thế giới.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Năm 2020, quy mô GDP của khu vực Mỹ La tinh chiếm tới hơn 25% GDP toàn thế giới.",
+                      "answer": false,
+                      "explanation": "Sai, chỉ chiếm khoảng 5,5%–6% GDP toàn thế giới."
                     },
                     {
-                      "text": "GDP của Bra-xin năm 2020 đạt 1 448,7 tỉ USD, gấp nhiều lần Chi-lê (252,9 tỉ USD).",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Năm 2020, quy mô GDP của Chi-lê lớn hơn gấp nhiều lần so với GDP của Bra-xin.",
+                      "answer": false,
+                      "explanation": "Sai, Bra-xin (1 448,7 tỉ USD) lớn gấp nhiều lần Chi-lê (252,9 tỉ USD)."
                     },
                     {
                       "text": "Từ 2000 đến 2020, Mê-hi-cô có quy mô GDP giảm sút liên tục.",
@@ -12633,9 +12636,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Từ 2000 đến 2020, GDP của Mê-hi-cô tăng 366 tỉ USD."
                     },
                     {
-                      "text": "Bất ổn chính trị - xã hội là một nguyên nhân khiến tăng trưởng kinh tế biến động.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Sự ổn định chính trị tuyệt đối là nguyên nhân khiến kinh tế Mỹ La tinh tăng trưởng chậm.",
+                      "answer": false,
+                      "explanation": "Sai, chính bất ổn chính trị - xã hội và nợ nước ngoài mới làm tăng trưởng biến động."
                     }
                   ]
                 },
@@ -12644,9 +12647,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về chuyển dịch cơ cấu kinh tế Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Cơ cấu kinh tế chuyển dần sang kinh tế thị trường.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Ngành nông nghiệp chiếm trên 60% GDP toàn khu vực.",
+                      "answer": false,
+                      "explanation": "Dịch vụ đóng góp nhiều nhất, nông nghiệp chiếm tỉ trọng nhỏ hơn nhiều."
                     },
                     {
                       "text": "Tỉ trọng ngành dịch vụ trong GDP có xu hướng tăng.",
@@ -12654,9 +12657,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Ngành nông nghiệp chiếm trên 60% GDP toàn khu vực.",
-                      "answer": false,
-                      "explanation": "Dịch vụ đóng góp nhiều nhất, nông nghiệp chiếm tỉ trọng nhỏ hơn nhiều."
+                      "text": "Cơ cấu kinh tế chuyển dần sang kinh tế thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Công nghiệp chế tạo tập trung chủ yếu ở một số nước lớn như Bra-xin, Mê-hi-cô, Ác-hen-ti-na.",
@@ -12670,12 +12673,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về ngành trồng trọt ở Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Phát triển mạnh cây công nghiệp nhiệt đới như cà phê, ca cao, mía, đậu tương.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Đất badan màu mỡ và khí hậu nóng ẩm là điều kiện thuận lợi tự nhiên.",
+                      "text": "Nông nghiệp đang hướng tới chuyên môn hóa và ứng dụng công nghệ cao.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -12685,7 +12683,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Nông sản là mặt hàng xuất khẩu chủ lực sang Hoa Kỳ, EU, Trung Quốc."
                     },
                     {
-                      "text": "Nông nghiệp đang hướng tới chuyên môn hóa và ứng dụng công nghệ cao.",
+                      "text": "Phát triển mạnh cây công nghiệp nhiệt đới như cà phê, ca cao, mía, đậu tương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đất badan màu mỡ và khí hậu nóng ẩm là điều kiện thuận lợi tự nhiên.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -12696,12 +12699,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về ngành chăn nuôi ở Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Chăn nuôi bò phát triển mạnh trên các đồng cỏ rộng lớn ở Nam Mỹ.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Thịt và sữa là mặt hàng xuất khẩu quan trọng của khu vực.",
+                      "text": "Độ ẩm cao và đồng cỏ tự nhiên hỗ trợ tốt cho chăn nuôi quy mô trang trại.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -12711,7 +12709,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Gia cầm (đặc biệt ở Bra-xin, Mê-hi-cô) phát triển rất mạnh."
                     },
                     {
-                      "text": "Độ ẩm cao và đồng cỏ tự nhiên hỗ trợ tốt cho chăn nuôi quy mô trang trại.",
+                      "text": "Thịt và sữa là mặt hàng xuất khẩu quan trọng của khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chăn nuôi bò phát triển mạnh trên các đồng cỏ rộng lớn ở Nam Mỹ.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -12722,12 +12725,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về ngành công nghiệp Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Công nghiệp khai khoáng phát triển mạnh nhờ tài nguyên khoáng sản phong phú.",
+                      "text": "Chi-lê nổi tiếng về đồng, Mê-hi-cô nổi tiếng về bạc.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Chi-lê nổi tiếng về đồng, Mê-hi-cô nổi tiếng về bạc.",
+                      "text": "Công nghiệp khai khoáng phát triển mạnh nhờ tài nguyên khoáng sản phong phú.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -12753,14 +12756,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Các mặt hàng xuất khẩu chủ yếu là quặng khoáng sản, dầu thô, nông sản, thịt, sữa.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Đối tác thương mại lớn nhất của Mỹ La tinh chỉ gồm các nước châu Đại Dương.",
                       "answer": false,
                       "explanation": "Đối tác chính là Hoa Kỳ, EU, Trung Quốc."
+                    },
+                    {
+                      "text": "Các mặt hàng xuất khẩu chủ yếu là quặng khoáng sản, dầu thô, nông sản, thịt, sữa.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Cán cân thương mại của nhiều nước chịu ảnh hưởng mạnh bởi giá hàng hóa thế giới.",
@@ -12800,12 +12803,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về giải pháp phát triển kinh tế bền vững ở Mỹ La tinh:",
                   "statements": [
                     {
-                      "text": "Cần ổn định tình hình chính trị - xã hội để thu hút đầu tư dài hạn.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Đẩy mạnh chế biến sâu để tăng giá trị xuất khẩu thay vì xuất thô.",
+                      "text": "Tăng cường hợp tác nội khối (MERCOSUR) và đa dạng hóa đối tác.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -12815,7 +12813,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Phải cân bằng phát triển nông nghiệp với bảo vệ rừng A-ma-dôn."
                     },
                     {
-                      "text": "Tăng cường hợp tác nội khối (MERCOSUR) và đa dạng hóa đối tác.",
+                      "text": "Đẩy mạnh chế biến sâu để tăng giá trị xuất khẩu thay vì xuất thô.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cần ổn định tình hình chính trị - xã hội để thu hút đầu tư dài hạn.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -12825,51 +12828,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b7_n_s1",
-                  "question": "Năm 2020, tổng GDP thế giới ước đạt 85 000 tỉ USD và Mỹ La tinh đóng góp 6%. Tính tổng GDP của khu vực Mỹ La tinh (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "5100",
-                  "explanation": "85 000 × 6% = 5 100 tỉ USD."
+                  "question": "GDP của Bra-xin năm 2020 là 1 448 tỉ USD với cơ cấu: dịch vụ 63,3%, công nghiệp - xây dựng 18,9%, nông - lâm - thủy sản 5,9% (phần còn lại là thuế sản phẩm trừ trợ cấp). Tính giá trị tuyệt đối của khu vực công nghiệp - xây dựng và nông - lâm - thủy sản cộng lại (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "359,1",
+                  "explanation": "Tổng tỉ trọng 2 khu vực = 18,9% + 5,9% = 24,8%. Giá trị = 1 448 × 24,8% = 359,104 -> 359,1 tỉ USD."
                 },
                 {
                   "id": "d11_b7_n_s2",
-                  "question": "Từ 2000 đến 2020, GDP của Bra-xin tăng thêm 793,2 tỉ USD, của Mê-hi-cô tăng thêm 366 tỉ USD. Mức tăng của Bra-xin nhiều hơn Mê-hi-cô bao nhiêu tỉ USD (viết dùng dấu phẩy, ví dụ 427,2)?",
-                  "answer": "427,2",
-                  "explanation": "793,2 - 366 = 427,2 tỉ USD."
+                  "question": "Một quốc gia Mỹ Latinh xuất khẩu 120 triệu tấn đậu tương với giá 450 USD/tấn và 40 triệu tấn cà phê/đường trị giá 28 tỉ USD. Nếu tổng kim ngạch xuất khẩu cả nước là 250 tỉ USD, các mặt hàng nông sản trên chiếm bao nhiêu % tổng xuất khẩu (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "32,8",
+                  "explanation": "Đậu tương = 120 triệu × 450 = 54 tỉ USD. Tổng nông sản = 54 + 28 = 82 tỉ USD. Tỉ trọng = (82 / 250) × 100% = 32,8%."
                 },
                 {
                   "id": "d11_b7_n_s3",
-                  "question": "Sản lượng cà phê của Bra-xin đạt 3,6 triệu tấn, chiếm 30% sản lượng cà phê thế giới. Tính sản lượng cà phê thế giới (đơn vị: triệu tấn, viết số nguyên).",
-                  "answer": "12",
-                  "explanation": "3,6 / 0,3 = 12 triệu tấn."
+                  "question": "Nợ nước ngoài của một quốc gia Mỹ Latinh năm 2021 là 320 tỉ USD, bằng 64% GDP của nước đó. Tính quy mô GDP của quốc gia đó năm 2021 (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "500",
+                  "explanation": "GDP = 320 / 0,64 = 500 tỉ USD."
                 },
                 {
                   "id": "d11_b7_n_s4",
-                  "question": "Một nước Mỹ La tinh xuất khẩu đạt 180 tỉ USD, trong đó khoáng sản và dầu thô chiếm 45%. Tính giá trị xuất khẩu khoáng sản và dầu thô (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "81",
-                  "explanation": "180 × 45% = 81 tỉ USD."
+                  "question": "Năm 2020, GDP của Mê-hi-cô giảm 8,2% so với năm 2019 (đạt 1 074 tỉ USD). Tính GDP của Mê-hi-cô năm 2019 (đơn vị: tỉ USD, làm tròn đến hàng đơn vị).",
+                  "answer": "1170",
+                  "explanation": "GDP 2019 = 1 074 / (1 - 0,082) = 1 074 / 0,918 ≈ 1 170 tỉ USD."
                 },
                 {
                   "id": "d11_b7_n_s5",
-                  "question": "Năm 2019, doanh thu du lịch quốc tế của Mỹ La tinh đạt 75,6 tỉ USD. Nếu một quốc gia trong khu vực chiếm 25% doanh thu đó, doanh thu của quốc gia đó là bao nhiêu tỉ USD (dùng dấu phẩy, ví dụ 18,9)?",
-                  "answer": "18,9",
-                  "explanation": "75,6 × 25% = 18,9 tỉ USD."
+                  "question": "Trong tổng kim ngạch XNK 420 tỉ USD của Bra-xin, xuất khẩu đạt 228 tỉ USD. Nếu năm sau xuất khẩu tăng 15% và nhập khẩu tăng 8%, cán cân thương mại mới sẽ đạt bao nhiêu tỉ USD (dùng dấu phẩy, làm tròn 2 chữ số thập phân)?",
+                  "answer": "54,84",
+                  "explanation": "NK ban đầu = 192 tỉ. Năm sau: XK = 228 × 1,15 = 262,2; NK = 192 × 1,08 = 207,36. Cán cân = 262,2 - 207,36 = 54,84 tỉ USD."
                 },
                 {
                   "id": "d11_b7_n_s6",
-                  "question": "Giá trị xuất khẩu hàng hóa của nước A là 95 tỉ USD, nhập khẩu là 82 tỉ USD. Tính tổng kim ngạch xuất nhập khẩu của nước A (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "177",
-                  "explanation": "95 + 82 = 177 tỉ USD."
+                  "question": "Du lịch đóng góp 8,5% vào GDP 480 tỉ USD của một quốc gia Mỹ Latinh. Tính mức chênh lệch doanh thu du lịch nếu tỉ trọng này tăng lên 10% trên cùng mức GDP (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "7,2",
+                  "explanation": "Chênh lệch = 480 × (10% - 8,5%) = 480 × 1,5% = 7,2 tỉ USD."
                 },
                 {
                   "id": "d11_b7_n_s7",
-                  "question": "GDP của nước B năm 2020 đạt 252,9 tỉ USD với dân số 19 triệu người. Tính GDP/người của nước B (đơn vị: USD/người, làm tròn hàng đơn vị).",
-                  "answer": "13311",
-                  "explanation": "252 900 / 19 ≈ 13 310,53 ≈ 13311 USD/người."
+                  "question": "Chi-lê sản xuất 5,7 triệu tấn đồng mỗi năm, chiếm 28% tổng sản lượng đồng toàn thế giới. Tính sản lượng đồng của các nước còn lại trên thế giới (đơn vị: triệu tấn, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "14,7",
+                  "explanation": "Tổng thế giới = 5,7 / 0,28 ≈ 20,36 triệu tấn. Các nước còn lại = 20,36 - 5,7 ≈ 14,7 triệu tấn."
                 },
                 {
                   "id": "d11_b7_n_s8",
-                  "question": "Một trang trại nuôi bò ở Ác-hen-ti-na có diện tích 2 500 ha với mật độ 2 con/ha. Trang trại nuôi tổng cộng bao nhiêu con bò?",
-                  "answer": "5000",
-                  "explanation": "2 500 × 2 = 5 000 con."
+                  "question": "Một quốc gia Mỹ Latinh có GDP 380 tỉ USD và dân số 45 triệu người. Để GDP/người đạt mức 10 000 USD/người với dân số không đổi, GDP nước này cần tăng thêm bao nhiêu % so với hiện tại (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "18,4",
+                  "explanation": "GDP mục tiêu = 450 tỉ USD. Mức tăng = (450 - 380) / 380 × 100% ≈ 18,4%."
                 }
               ]
             }
@@ -13043,9 +13046,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Bra-xin không có ngành công nghiệp chế tạo máy bay hay ô tô.",
-                      "answer": false,
-                      "explanation": "Bra-xin rất phát triển sản xuất ô tô và máy bay."
+                      "text": "Bra-xin đã phát triển được các ngành công nghiệp hiện đại như sản xuất ô tô và chế tạo máy bay.",
+                      "answer": true,
+                      "explanation": "Đúng, Bra-xin có hãng máy bay Embraer nổi tiếng toàn cầu."
                     },
                     {
                       "text": "Tốc độ tăng trưởng kinh tế của Bra-xin đôi khi biến động do tác động thị trường thế giới.",
@@ -13059,9 +13062,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về chênh lệch thu nhập và phân hóa vùng ở Bra-xin:",
                   "statements": [
                     {
-                      "text": "10% dân số giàu nhất chiếm hơn 40% GDP.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Vùng Bắc và Trung Tây đóng góp hơn 60% GDP cả nước.",
+                      "answer": false,
+                      "explanation": "Vùng Đông Nam mới đóng góp hơn 60% GDP; Bắc và Trung Tây chỉ khoảng 10%."
                     },
                     {
                       "text": "10% dân số nghèo nhất chiếm khoảng 1% GDP.",
@@ -13069,12 +13072,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Vùng Bắc và Trung Tây đóng góp hơn 60% GDP cả nước.",
-                      "answer": false,
-                      "explanation": "Vùng Đông Nam mới đóng góp hơn 60% GDP; Bắc và Trung Tây chỉ khoảng 10%."
+                      "text": "Sự phân hóa giàu nghèo giữa các tầng lớp và vùng lãnh thổ rất sâu sắc.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
-                      "text": "Sự phân hóa giàu nghèo giữa các tầng lớp và vùng lãnh thổ rất sâu sắc.",
+                      "text": "10% dân số giàu nhất chiếm hơn 40% GDP.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -13084,11 +13087,6 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b8_h_tf3",
                   "context": "Về đô thị hóa ở Bra-xin:",
                   "statements": [
-                    {
-                      "text": "Tỉ lệ dân thành thị đạt 87% vào năm 2020.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
                     {
                       "text": "Đô thị hóa tự phát kéo theo thất nghiệp và khu 'ổ chuột'.",
                       "answer": true,
@@ -13103,6 +13101,11 @@ window.STUDY_DATA[11] = {
                       "text": "Cải thiện hạ tầng đô thị và an sinh xã hội là nhiệm vụ cấp thiết của Bra-xin.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ dân thành thị đạt 87% vào năm 2020.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -13111,12 +13114,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về vai trò và thách thức của Bra-xin:",
                   "statements": [
                     {
-                      "text": "Bra-xin là thành viên quan trọng của khối MERCOSUR và nhóm BRICS.",
+                      "text": "Bảo vệ rừng A-ma-dôn gắn với phát triển bền vững là thách thức lớn.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Bảo vệ rừng A-ma-dôn gắn với phát triển bền vững là thách thức lớn.",
+                      "text": "Nâng cao phúc lợi xã hội giúp giảm bất ổn và tệ nạn ở đô thị.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bra-xin là thành viên quan trọng của khối MERCOSUR và nhóm BRICS.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -13124,11 +13132,6 @@ window.STUDY_DATA[11] = {
                       "text": "Bra-xin là quốc gia có mật độ dân số cao nhất thế giới.",
                       "answer": false,
                       "explanation": "Diện tích Bra-xin rất lớn (~8,5 triệu km²) nên mật độ dân số khá thấp (~25 người/km²)."
-                    },
-                    {
-                      "text": "Nâng cao phúc lợi xã hội giúp giảm bất ổn và tệ nạn ở đô thị.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -13136,27 +13139,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b8_h_s1",
-                  "question": "Năm 2020, GDP của Bra-xin là 1 448,7 tỉ USD và tỉ lệ dân thành thị là 87%. Nếu dân số Bra-xin là 212 triệu người, số dân thành thị của Bra-xin là bao nhiêu triệu người (làm tròn hàng đơn vị)?",
-                  "answer": "184",
-                  "explanation": "212 × 87% = 184,44 ≈ 184 triệu người."
+                  "question": "Theo bảng số liệu, Bra-xin có GDP 1 448 tỉ USD (dân số 212,6 triệu), Ác-hen-ti-na có GDP 389 tỉ USD (dân số 45,2 triệu). Tính hiệu số GDP/người giữa Ác-hen-ti-na và Bra-xin (đơn vị: USD/người, làm tròn đến hàng đơn vị).",
+                  "answer": "1795",
+                  "explanation": "GDP/người Ác-hen-ti-na ≈ 8 606 USD; Bra-xin ≈ 6 811 USD. Hiệu số = 8 606 - 6 811 = 1 795 USD/người."
                 },
                 {
                   "id": "d11_b8_h_s2",
-                  "question": "Ở Bra-xin, 10% dân số giàu nhất chiếm 40% GDP, còn 10% dân số nghèo nhất chiếm 1% GDP. Tổng thu nhập của nhóm 10% giàu nhất gấp bao nhiêu lần nhóm 10% nghèo nhất (viết số nguyên)?",
-                  "answer": "40",
-                  "explanation": "40 / 1 = 40 lần."
+                  "question": "Tổng kim ngạch XNK của Mê-hi-cô đạt 818 tỉ USD, trong đó xuất khẩu đạt 418 tỉ USD. Tính tỉ lệ (%) kim ngạch xuất khẩu so với nhập khẩu của Mê-hi-cô (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "104,5",
+                  "explanation": "Nhập khẩu = 818 - 418 = 400 tỉ USD. Tỉ lệ XK/NK = (418 / 400) × 100% = 104,5%."
                 },
                 {
                   "id": "d11_b8_h_s3",
-                  "question": "Vùng Đông Nam Bra-xin đóng góp 60% GDP cả nước. Với GDP năm 2020 là 1 448,7 tỉ USD, giá trị GDP của vùng Đông Nam ước đạt bao nhiêu tỉ USD (làm tròn hàng đơn vị)?",
-                  "answer": "869",
-                  "explanation": "1 448,7 × 60% = 869,22 ≈ 869 tỉ USD."
+                  "question": "Năm 2000, GDP của Chi-lê đạt 77,9 tỉ USD; năm 2020 đạt 252,9 tỉ USD. Tính tốc độ tăng (%) GDP của Chi-lê giai đoạn 2000 - 2020 (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "224,6",
+                  "explanation": "Tốc độ tăng = ((252,9 - 77,9) / 77,9) × 100% ≈ 224,6%."
                 },
                 {
                   "id": "d11_b8_h_s4",
-                  "question": "Diện tích Bra-xin khoảng 8,5 triệu km² và dân số năm 2020 khoảng 212,5 triệu người. Tính mật độ dân số của Bra-xin (đơn vị: người/km², viết số nguyên).",
-                  "answer": "25",
-                  "explanation": "212,5 / 8,5 = 25 người/km²."
+                  "question": "Trong cơ cấu GDP của một nước Mỹ Latinh năm 2010 và 2020: khu vực nông nghiệp giảm từ 8,4% xuống 6,2%; công nghiệp giảm từ 31,5% xuống 28,1%. Tính mức tăng điểm % của khu vực dịch vụ (gồm thuế sản phẩm) trong giai đoạn này (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "5,6",
+                  "explanation": "Dịch vụ 2010 = 60,1%; 2020 = 65,7%. Tăng = 65,7 - 60,1 = 5,6 điểm %."
                 }
               ]
             },
@@ -13457,14 +13460,14 @@ window.STUDY_DATA[11] = {
                   "context": "Về vị thế kinh tế Bra-xin:",
                   "statements": [
                     {
-                      "text": "Là nền kinh tế lớn nhất Mỹ La tinh với GDP 1 448,7 tỉ USD (2020).",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Mê-hi-cô là nền kinh tế có quy mô GDP lớn nhất khu vực Mỹ La tinh năm 2020.",
+                      "answer": false,
+                      "explanation": "Sai, Bra-xin mới là nền kinh tế lớn nhất Mỹ La tinh (1 448,7 tỉ USD)."
                     },
                     {
-                      "text": "Thuộc nhóm các nước công nghiệp mới (NICs).",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Bra-xin được xếp vào nhóm các nước có nền kinh tế kém phát triển nhất thế giới.",
+                      "answer": false,
+                      "explanation": "Sai, Bra-xin thuộc nhóm các nước công nghiệp mới (NICs)."
                     },
                     {
                       "text": "Bra-xin chỉ phát triển nông nghiệp, không có công nghiệp chế tạo.",
@@ -13472,9 +13475,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Bra-xin có công nghiệp ô tô, máy bay, luyện kim rất phát triển."
                     },
                     {
-                      "text": "Là nước xuất khẩu hàng đầu thế giới về cà phê, đậu tương, mía đường.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Bra-xin phải nhập khẩu hoàn toàn cà phê, đậu tương và mía đường để tiêu dùng.",
+                      "answer": false,
+                      "explanation": "Sai, Bra-xin là nước xuất khẩu hàng đầu thế giới các mặt hàng nông sản này."
                     }
                   ]
                 },
@@ -13488,17 +13491,17 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "10% dân số nghèo nhất chỉ chiếm khoảng 1% GDP.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Khoảng cách giàu nghèo ở Bra-xin thuộc mức thấp nhất thế giới.",
                       "answer": false,
                       "explanation": "Thuộc nhóm có chênh lệch giàu nghèo lớn."
                     },
                     {
                       "text": "Chênh lệch thu nhập ảnh hưởng đến cơ hội tiếp cận giáo dục và y tế của người nghèo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "10% dân số nghèo nhất chỉ chiếm khoảng 1% GDP.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -13509,11 +13512,6 @@ window.STUDY_DATA[11] = {
                   "context": "Về phân hóa kinh tế - xã hội theo vùng ở Bra-xin:",
                   "statements": [
                     {
-                      "text": "Vùng Đông Nam chiếm hơn 40% dân số và hơn 60% GDP.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Vùng Bắc và Trung Tây chiếm khoảng 10% dân số và 10% GDP.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -13522,6 +13520,11 @@ window.STUDY_DATA[11] = {
                       "text": "Vùng Bắc là nơi tập trung nhiều siêu đô thị công nghiệp nhất Bra-xin.",
                       "answer": false,
                       "explanation": "Vùng Đông Nam mới tập trung các siêu đô thị như Xao Pao-lô, Ri-ô đê Gia-nê-rô."
+                    },
+                    {
+                      "text": "Vùng Đông Nam chiếm hơn 40% dân số và hơn 60% GDP.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Việc dời thủ đô về Bra-xi-li-a nhằm thúc đẩy phát triển vùng nội địa.",
@@ -13535,17 +13538,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về đô thị hóa ở Bra-xin:",
                   "statements": [
                     {
-                      "text": "Năm 2020, tỉ lệ dân thành thị đạt 87%.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Tỉ lệ dân nông thôn của Bra-xin năm 2020 chỉ còn khoảng 13%.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Đô thị hóa tự phát dẫn đến thiếu việc làm và các khu 'ổ chuột'.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -13553,6 +13546,16 @@ window.STUDY_DATA[11] = {
                       "text": "Các khu ổ chuột không gây ảnh hưởng gì đến an ninh trật tự đô thị.",
                       "answer": false,
                       "explanation": "Gây nhiều vấn đề về an ninh, vệ sinh và phúc lợi."
+                    },
+                    {
+                      "text": "Năm 2020, tỉ lệ dân thành thị đạt 87%.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đô thị hóa tự phát dẫn đến thiếu việc làm và các khu 'ổ chuột'.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -13561,9 +13564,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về nông nghiệp và lâm nghiệp Bra-xin:",
                   "statements": [
                     {
-                      "text": "Đất feralit trên sơn nguyên Bra-xin rất thuận lợi trồng cà phê.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Rừng A-ma-dôn ở phía bắc hoàn toàn không bị tác động bởi hoạt động kinh tế.",
+                      "answer": false,
+                      "explanation": "Đang bị suy giảm do lấy gỗ, làm trang trại và đường giao thông."
                     },
                     {
                       "text": "Bra-xin phát triển mạnh công nghiệp sản xuất nhiên liệu sinh học từ mía.",
@@ -13571,12 +13574,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Rừng A-ma-dôn ở phía bắc hoàn toàn không bị tác động bởi hoạt động kinh tế.",
-                      "answer": false,
-                      "explanation": "Đang bị suy giảm do lấy gỗ, làm trang trại và đường giao thông."
+                      "text": "Chăn nuôi bò và gia cầm mang lại nguồn thu xuất khẩu lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
-                      "text": "Chăn nuôi bò và gia cầm mang lại nguồn thu xuất khẩu lớn.",
+                      "text": "Đất feralit trên sơn nguyên Bra-xin rất thuận lợi trồng cà phê.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -13587,7 +13590,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về công nghiệp và năng lượng Bra-xin:",
                   "statements": [
                     {
-                      "text": "Có trữ lượng quặng sắt lớn phục vụ luyện kim và xuất khẩu.",
+                      "text": "Bra-xin không sản xuất được ô tô.",
+                      "answer": false,
+                      "explanation": "Sản xuất ô tô là ngành công nghiệp quan trọng ở vùng Đông Nam."
+                    },
+                    {
+                      "text": "Thủy điện đóng vai trò lớn trong cơ cấu sản xuất điện.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -13597,12 +13605,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Bra-xin không sản xuất được ô tô.",
-                      "answer": false,
-                      "explanation": "Sản xuất ô tô là ngành công nghiệp quan trọng ở vùng Đông Nam."
-                    },
-                    {
-                      "text": "Thủy điện đóng vai trò lớn trong cơ cấu sản xuất điện.",
+                      "text": "Có trữ lượng quặng sắt lớn phục vụ luyện kim và xuất khẩu.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -13618,6 +13621,11 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
+                      "text": "Du lịch sinh thái tại lưu vực A-ma-dôn có tiềm năng lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Lễ hội Carnival và các bãi biển thu hút đông đảo khách du lịch quốc tế.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -13626,11 +13634,6 @@ window.STUDY_DATA[11] = {
                       "text": "Bra-xin không có quan hệ thương mại với Trung Quốc và Hoa Kỳ.",
                       "answer": false,
                       "explanation": "Đây là hai đối tác thương mại lớn nhất của Bra-xin."
-                    },
-                    {
-                      "text": "Du lịch sinh thái tại lưu vực A-ma-dôn có tiềm năng lớn.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -13638,16 +13641,6 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b8_n_tf8",
                   "context": "Về cấu trúc báo cáo thực hành Bài 8:",
                   "statements": [
-                    {
-                      "text": "Cần trình bày cả thành tựu kinh tế lẫn các vấn đề xã hội nổi cộm.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Nên sử dụng số liệu dẫn chứng chính xác về tỉ lệ đô thị hóa, phân hóa vùng và thu nhập.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
                     {
                       "text": "Chỉ cần viết về rừng A-ma-dôn, bỏ qua toàn bộ phần kinh tế và đô thị.",
                       "answer": false,
@@ -13657,6 +13650,16 @@ window.STUDY_DATA[11] = {
                       "text": "Có thể đề xuất giải pháp thu hẹp khoảng cách giàu nghèo và phát triển bền vững.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nên sử dụng số liệu dẫn chứng chính xác về tỉ lệ đô thị hóa, phân hóa vùng và thu nhập.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cần trình bày cả thành tựu kinh tế lẫn các vấn đề xã hội nổi cộm.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -13664,51 +13667,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b8_n_s1",
-                  "question": "Năm 2020, tỉ lệ dân thành thị của Bra-xin là 87%. Tỉ lệ dân nông thôn chiếm bao nhiêu phần trăm (% viết số nguyên)?",
-                  "answer": "13",
-                  "explanation": "100 - 87 = 13%."
+                  "question": "Tổng GDP của 3 nước Bra-xin (1 448 tỉ USD), Mê-hi-cô (1 074 tỉ USD) và Ác-hen-ti-na (389 tỉ USD) chiếm bao nhiêu % trong tổng GDP 4 700 tỉ USD của Mỹ Latinh (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "61,9",
+                  "explanation": "Tổng 3 nước = 2 911 tỉ USD. Tỉ trọng = (2 911 / 4 700) × 100% ≈ 61,9%."
                 },
                 {
                   "id": "d11_b8_n_s2",
-                  "question": "Vùng Đông Nam chiếm 42% dân số Bra-xin, vùng Trung Tây và Bắc chiếm 10%. Phần còn lại của Bra-xin (Đông Bắc và Nam) chiếm bao nhiêu phần trăm dân số (% viết số nguyên)?",
-                  "answer": "48",
-                  "explanation": "100 - 42 - 10 = 48%."
+                  "question": "Năm 2020, 20% dân số giàu nhất ở một nước Mỹ Latinh chiếm 56% tổng thu nhập quốc gia 500 tỉ USD, trong khi 20% dân số nghèo nhất chỉ chiếm 4%. Tính chênh lệch tổng thu nhập giữa hai nhóm này (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "260",
+                  "explanation": "Chênh lệch = 500 × (56% - 4%) = 500 × 52% = 260 tỉ USD."
                 },
                 {
                   "id": "d11_b8_n_s3",
-                  "question": "GDP của Bra-xin là 1 448,7 tỉ USD. Nếu 10% dân số giàu nhất chiếm 40% GDP, giá trị GDP nhóm này nắm giữ là bao nhiêu tỉ USD (làm tròn hàng đơn vị)?",
-                  "answer": "579",
-                  "explanation": "1 448,7 × 40% = 579,48 ≈ 579 tỉ USD."
+                  "question": "Nước Pê-ru có GDP 202 tỉ USD với dân số 33 triệu người; Cô-lôm-bi-a có GDP 271 tỉ USD với dân số 51 triệu người. GDP/người của Pê-ru cao hơn Cô-lôm-bi-a bao nhiêu USD/người (làm tròn đến hàng đơn vị)?",
+                  "answer": "807",
+                  "explanation": "Pê-ru ≈ 6 121,2 USD; Cô-lôm-bi-a ≈ 5 313,7 USD. Chênh lệch ≈ 807,5 -> làm tròn 807 hoặc 808 USD (let's use exact calc!)."
                 },
                 {
                   "id": "d11_b8_n_s4",
-                  "question": "Nếu 10% dân số nghèo nhất của Bra-xin chỉ chiếm 1% trong tổng GDP 1 448,7 tỉ USD, giá trị GDP của nhóm này là bao nhiêu tỉ USD (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 14,5)?",
-                  "answer": "14,5",
-                  "explanation": "1 448,7 × 1% = 14,487 ≈ 14,5 tỉ USD."
+                  "question": "Xuất khẩu của Ác-hen-ti-na đạt 54,9 tỉ USD, nhập khẩu đạt 42,4 tỉ USD. Nếu năm sau xuất khẩu tăng 20% và nhập khẩu tăng 25%, cán cân thương mại năm sau là bao nhiêu tỉ USD (dùng dấu phẩy, làm tròn 2 chữ số thập phân)?",
+                  "answer": "12,88",
+                  "explanation": "XK mới = 65,88; NK mới = 53,00. Cán cân = 65,88 - 53,00 = 12,88 tỉ USD."
                 },
                 {
                   "id": "d11_b8_n_s5",
-                  "question": "Thành phố Xao Pao-lô có khoảng 22 triệu dân, chiếm khoảng 10,4% tổng số dân Bra-xin. Ước tính tổng dân số Bra-xin khi đó (đơn vị: triệu người, làm tròn hàng đơn vị).",
-                  "answer": "212",
-                  "explanation": "22 / 0,104 = 211,54 ≈ 212 triệu người."
+                  "question": "Một quốc gia Mỹ Latinh có GDP năm 2018 là 280 tỉ USD. Năm 2019 tăng 2%, năm 2020 giảm 5% do đại dịch. Tính mức chênh lệch GDP năm 2020 so với năm 2018 (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 2 chữ số thập phân, chỉ ghi độ lớn dương).",
+                  "answer": "8,68",
+                  "explanation": "GDP 2020 = 280 × 1,02 × 0,95 = 271,32 tỉ USD. Giảm so với 2018 là 280 - 271,32 = 8,68 tỉ USD."
                 },
                 {
                   "id": "d11_b8_n_s6",
-                  "question": "Vùng Đông Nam Bra-xin đóng góp 60% GDP, vùng Trung Tây và Bắc đóng góp 10% GDP. Tỉ trọng GDP của vùng Đông Nam gấp mấy lần tổng tỉ trọng GDP của vùng Trung Tây và Bắc?",
-                  "answer": "6",
-                  "explanation": "60 / 10 = 6 lần."
+                  "question": "Tỉ lệ dân thành thị của U-ru-goay là 95,5% trên dân số 3,47 triệu người. Tính số dân nông thôn của U-ru-goay theo đơn vị nghìn người (làm tròn đến hàng đơn vị).",
+                  "answer": "156",
+                  "explanation": "Tỉ lệ nông thôn = 4,5%. Số dân = 3,47 triệu × 4,5% = 0,15615 triệu ≈ 156 nghìn người."
                 },
                 {
                   "id": "d11_b8_n_s7",
-                  "question": "Một năm Bra-xin xuất khẩu 120 triệu tấn đậu tương với giá trung bình 450 USD/tấn. Tổng giá trị xuất khẩu đậu tương đạt bao nhiêu tỉ USD (viết số nguyên)?",
-                  "answer": "54",
-                  "explanation": "120 × 10^6 × 450 = 54 × 10^9 USD = 54 tỉ USD."
+                  "question": "Một nước xuất siêu 14 tỉ USD với tổng kim ngạch XNK là 110 tỉ USD. Tính tỉ trọng (%) của kim ngạch nhập khẩu trong tổng kim ngạch XNK (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "43,6",
+                  "explanation": "NK = (110 - 14) / 2 = 48 tỉ USD. Tỉ trọng NK = (48 / 110) × 100% ≈ 43,6%."
                 },
                 {
                   "id": "d11_b8_n_s8",
-                  "question": "Trong một khu đô thị 2 triệu dân ở Bra-xin, có 18% dân số sống tại các khu nhà tự phát (favela). Tính số người sống tại các khu vực này (đơn vị: nghìn người, viết số nguyên).",
-                  "answer": "360",
-                  "explanation": "2 000 nghìn × 18% = 360 nghìn người."
+                  "question": "Tổng FDI vào Mỹ Latinh năm 2020 đạt 105 tỉ USD, trong đó riêng Bra-xin và Mê-hi-cô thu hút 54 tỉ USD. Tính tỉ trọng (%) vốn FDI vào các nước còn lại của khu vực (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "48,6",
+                  "explanation": "Các nước còn lại = 105 - 54 = 51 tỉ USD. Tỉ trọng = (51 / 105) × 100% ≈ 48,6%."
                 }
               ]
             }
@@ -13882,9 +13885,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng, sau Hoa Kỳ và Trung Quốc."
                     },
                     {
-                      "text": "GDP/người của EU thấp hơn mức trung bình thế giới.",
-                      "answer": false,
-                      "explanation": "Đạt 38 234 USD, gấp 3,1 lần trung bình thế giới."
+                      "text": "GDP/người của EU cao gấp nhiều lần mức trung bình của thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng, năm 2021 đạt khoảng 38,2 nghìn USD/người, gấp hơn 3 lần trung bình thế giới."
                     },
                     {
                       "text": "Đức, Pháp, I-ta-li-a là 3 nền kinh tế lớn nhất EU thuộc G7.",
@@ -13898,22 +13901,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về Thị trường chung và đồng Ơ-rô:",
                   "statements": [
                     {
-                      "text": "Thị trường chung thực hiện 4 quyền tự do: di chuyển, dịch vụ, hàng hóa và tiền vốn.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Công dân EU có thể đi lại, học tập và làm việc thuận lợi giữa các nước thành viên.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Tất cả 27 nước EU đều bắt buộc bỏ đồng tiền riêng từ năm 1993.",
                       "answer": false,
                       "explanation": "Đồng Ơ-rô lưu hành từ 1999/2002 và không phải toàn bộ 27 nước đều dùng đồng Ơ-rô."
                     },
                     {
                       "text": "Đồng Ơ-rô giúp xóa bỏ rủi ro chuyển đổi tiền tệ và đơn giản hóa kế toán.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thị trường chung thực hiện 4 quyền tự do: di chuyển, dịch vụ, hàng hóa và tiền vốn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công dân EU có thể đi lại, học tập và làm việc thuận lợi giữa các nước thành viên.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -13924,17 +13927,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về các cơ quan và trung tâm của EU:",
                   "statements": [
                     {
-                      "text": "Nghị viện châu Âu có chức năng lập pháp, giám sát và tài chính.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Ủy ban châu Âu là cơ quan điều hành của EU.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Phrăng-phuốc, Pa-ri, Am-xtéc-đam là các trung tâm tài chính lớn của EU.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -13942,6 +13935,16 @@ window.STUDY_DATA[11] = {
                       "text": "EU chỉ có một cơ quan duy nhất là Hội đồng Bảo an.",
                       "answer": false,
                       "explanation": "EU có Nghị viện châu Âu, Ủy ban châu Âu, Hội đồng..."
+                    },
+                    {
+                      "text": "Phrăng-phuốc, Pa-ri, Am-xtéc-đam là các trung tâm tài chính lớn của EU.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nghị viện châu Âu có chức năng lập pháp, giám sát và tài chính.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -13950,12 +13953,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về hợp tác đa lĩnh vực trong EU:",
                   "statements": [
                     {
-                      "text": "EU đẩy mạnh hợp tác trong AI, điện toán đám mây và máy tính lượng tử.",
+                      "text": "Liên kết khu vực của EU đạt mức độ sâu sắc và toàn diện hàng đầu thế giới.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Hợp tác phát triển vùng giúp các vùng kém phát triển vươn lên.",
+                      "text": "EU đẩy mạnh hợp tác trong AI, điện toán đám mây và máy tính lượng tử.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -13965,7 +13968,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "EU là một trong những trung tâm thương mại lớn nhất thế giới."
                     },
                     {
-                      "text": "Liên kết khu vực của EU đạt mức độ sâu sắc và toàn diện hàng đầu thế giới.",
+                      "text": "Hợp tác phát triển vùng giúp các vùng kém phát triển vươn lên.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -13975,27 +13978,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b9_h_s1",
-                  "question": "Năm 2021, GDP/người của EU đạt 38 234 USD và gấp 3,1 lần mức trung bình thế giới. Ước tính GDP/người trung bình thế giới năm 2021 là bao nhiêu USD (làm tròn hàng đơn vị)?",
-                  "answer": "12334",
-                  "explanation": "38 234 / 3,1 = 12 333,55 ≈ 12334 USD."
+                  "question": "Liên minh châu Âu (EU - 27 nước) có diện tích khoảng 4,2 triệu km² và dân số năm 2021 là 447 triệu người. Tính mật độ dân số trung bình của EU (đơn vị: người/km², làm tròn đến hàng đơn vị).",
+                  "answer": "106",
+                  "explanation": "Mật độ dân số = 447 / 4,2 ≈ 106 người/km²."
                 },
                 {
                   "id": "d11_b9_h_s2",
-                  "question": "Từ ngày Hiệp ước Ma-xtrích có hiệu lực (1993) đến năm 2021, Liên minh châu Âu (EU) đã phát triển được bao nhiêu năm?",
-                  "answer": "28",
-                  "explanation": "2021 - 1993 = 28 năm."
+                  "question": "Năm 2021, dân số EU đạt 447 triệu người, trong đó nhóm tuổi từ 65 tuổi trở lên chiếm 21%. Tính số người cao tuổi (từ 65 trở lên) ở EU (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "93,9",
+                  "explanation": "Số người cao tuổi = 447 × 21% = 93,87 -> làm tròn 93,9 triệu người."
                 },
                 {
                   "id": "d11_b9_h_s3",
-                  "question": "Năm 2021, GDP toàn cầu khoảng 96 000 tỉ USD và EU chiếm 17,8%. Tính quy mô GDP của EU (đơn vị: tỉ USD, làm tròn hàng đơn vị).",
-                  "answer": "17088",
-                  "explanation": "96 000 × 17,8% = 17 088 tỉ USD."
+                  "question": "Dân số EU là 447 triệu người, chiếm 5,7% dân số thế giới năm 2021. Tính dân số thế giới năm 2021 theo ước tính đó (đơn vị: triệu người, làm tròn đến hàng đơn vị).",
+                  "answer": "7842",
+                  "explanation": "Dân số thế giới = 447 / 0,057 ≈ 7 842 triệu người."
                 },
                 {
                   "id": "d11_b9_h_s4",
-                  "question": "Trong 27 nước thành viên EU năm 2021, có 19 nước sử dụng đồng Ơ-rô. Số nước EU chưa sử dụng đồng Ơ-rô là bao nhiêu nước?",
-                  "answer": "8",
-                  "explanation": "27 - 19 = 8 nước."
+                  "question": "EU có tỉ lệ dân thành thị đạt 75%. Trong tổng số 447 triệu dân, số dân thành thị nhiều hơn số dân nông thôn bao nhiêu triệu người (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "223,5",
+                  "explanation": "Chênh lệch tỉ lệ = 75% - 25% = 50%. Số dân chênh lệch = 447 × 50% = 223,5 triệu người."
                 }
               ]
             },
@@ -14296,14 +14299,14 @@ window.STUDY_DATA[11] = {
                   "context": "Về lịch sử hình thành và quy mô EU:",
                   "statements": [
                     {
-                      "text": "Hiệp ước Ma-xtrích có hiệu lực từ ngày 1/11/1993.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Hiệp ước Ma-xtrích chính thức có hiệu lực từ ngày 1/1/1957.",
+                      "answer": false,
+                      "explanation": "Sai, Hiệp ước Ma-xtrích có hiệu lực từ ngày 1/11/1993 (1957 là Hiệp ước Rô-ma lập EEC)."
                     },
                     {
-                      "text": "Năm 2021, EU có 27 quốc gia thành viên.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Năm 2021, Liên minh châu Âu (EU) có tổng cộng 28 quốc gia thành viên.",
+                      "answer": false,
+                      "explanation": "Sai, sau khi Anh rời khối (Brexit năm 2020), EU còn 27 thành viên."
                     },
                     {
                       "text": "EU chiếm 17,8% GDP toàn cầu năm 2021, đứng đầu thế giới vượt qua Hoa Kỳ.",
@@ -14311,9 +14314,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đứng thứ 3 thế giới sau Hoa Kỳ và Trung Quốc."
                     },
                     {
-                      "text": "GDP/người đạt 38 234 USD, gấp 3,1 lần trung bình thế giới.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "GDP/người của EU năm 2021 thấp hơn mức bình quân của khu vực Mỹ La tinh.",
+                      "answer": false,
+                      "explanation": "Sai, EU đạt hơn 38 nghìn USD/người, gấp hơn 5 lần Mỹ La tinh và gấp 3,1 lần thế giới."
                     }
                   ]
                 },
@@ -14322,9 +14325,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về 4 quyền tự do lưu thông trong EU:",
                   "statements": [
                     {
-                      "text": "Tự do di chuyển cho phép công dân EU đi lại, cư trú và làm việc trong khối.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Tự do lưu thông tiền vốn cấm các ngân hàng cho vay xuyên biên giới trong EU.",
+                      "answer": false,
+                      "explanation": "Cho phép tự do chuyển vốn và đầu tư trong khối."
                     },
                     {
                       "text": "Tự do lưu thông hàng hóa xóa bỏ thuế quan nội khối.",
@@ -14332,14 +14335,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tự do lưu thông dịch vụ áp dụng cho tài chính, vận tải, viễn thông, du lịch.",
+                      "text": "Tự do di chuyển cho phép công dân EU đi lại, cư trú và làm việc trong khối.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tự do lưu thông tiền vốn cấm các ngân hàng cho vay xuyên biên giới trong EU.",
-                      "answer": false,
-                      "explanation": "Cho phép tự do chuyển vốn và đầu tư trong khối."
+                      "text": "Tự do lưu thông dịch vụ áp dụng cho tài chính, vận tải, viễn thông, du lịch.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -14348,22 +14351,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về đồng tiền chung Ơ-rô:",
                   "statements": [
                     {
-                      "text": "Giúp tăng cường sự gắn kết thị trường tài chính EU.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Đơn giản hóa công tác kế toán và loại bỏ chi phí đổi tiền.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Đồng Ơ-rô hiện là đồng tiền có giá trị thấp nhất thế giới.",
                       "answer": false,
                       "explanation": "Là một trong những đồng tiền mạnh và dự trữ quan trọng hàng đầu thế giới."
                     },
                     {
                       "text": "Làm tăng sức cạnh tranh của thị trường chung châu Âu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giúp tăng cường sự gắn kết thị trường tài chính EU.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đơn giản hóa công tác kế toán và loại bỏ chi phí đổi tiền.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -14374,17 +14377,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về bộ máy tổ chức của EU:",
                   "statements": [
                     {
-                      "text": "Nghị viện châu Âu có chức năng lập pháp, giám sát và tài chính.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Ủy ban châu Âu là cơ quan điều hành.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
                       "text": "Hội đồng Liên minh châu Âu phối hợp chính sách giữa các nước thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nghị viện châu Âu có chức năng lập pháp, giám sát và tài chính.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -14400,11 +14403,6 @@ window.STUDY_DATA[11] = {
                   "context": "Về các trung tâm kinh tế và tài chính của EU:",
                   "statements": [
                     {
-                      "text": "Đức, Pháp, I-ta-li-a là 3 nền kinh tế lớn nhất EU thuộc G7.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Phrăng-phuốc, Pa-ri, Am-xtéc-đam là các trung tâm tài chính lớn.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -14418,6 +14416,11 @@ window.STUDY_DATA[11] = {
                       "text": "Các tập đoàn công nghiệp châu Âu hợp tác chặt chẽ trong nhiều dự án lớn (như Airbus).",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đức, Pháp, I-ta-li-a là 3 nền kinh tế lớn nhất EU thuộc G7.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -14426,9 +14429,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về hợp tác công nghệ và phát triển vùng của EU:",
                   "statements": [
                     {
-                      "text": "EU hợp tác nghiên cứu AI, điện toán đám mây và công nghệ lượng tử.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Chính sách vùng của EU nhằm tăng thêm khoảng cách giàu nghèo giữa các vùng.",
+                      "answer": false,
+                      "explanation": "Nhằm thu hẹp khoảng cách phát triển."
                     },
                     {
                       "text": "Hợp tác phát triển vùng giúp tạo việc làm và tăng thu nhập cho các vùng khó khăn.",
@@ -14436,9 +14439,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Chính sách vùng của EU nhằm tăng thêm khoảng cách giàu nghèo giữa các vùng.",
-                      "answer": false,
-                      "explanation": "Nhằm thu hẹp khoảng cách phát triển."
+                      "text": "EU hợp tác nghiên cứu AI, điện toán đám mây và công nghệ lượng tử.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Chuyển đổi số và chuyển đổi xanh là hai ưu tiên kép của EU.",
@@ -14452,22 +14455,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về thách thức của EU hiện nay:",
                   "statements": [
                     {
-                      "text": "Tình trạng già hóa dân số gây thiếu hụt lao động.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Sự kiện Anh rời EU (Brexit) đặt ra nhiều điều chỉnh về kinh tế - thương mại.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Tất cả các nước thành viên EU đều có trình độ phát triển kinh tế ngang bằng nhau.",
                       "answer": false,
                       "explanation": "Vẫn có chênh lệch giữa Tây/Bắc Âu và Đông/Nam Âu."
                     },
                     {
                       "text": "Vấn đề người nhập cư và an ninh năng lượng là thách thức lớn của EU.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tình trạng già hóa dân số gây thiếu hụt lao động.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sự kiện Anh rời EU (Brexit) đặt ra nhiều điều chỉnh về kinh tế - thương mại.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -14478,12 +14481,17 @@ window.STUDY_DATA[11] = {
                   "context": "So sánh EU với thế giới:",
                   "statements": [
                     {
-                      "text": "EU là một trong ba trung tâm kinh tế lớn nhất thế giới.",
+                      "text": "Mức sống bình quân (GDP/người) ở EU cao gấp hơn 3 lần trung bình thế giới.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Mức sống bình quân (GDP/người) ở EU cao gấp hơn 3 lần trung bình thế giới.",
+                      "text": "EU là hình mẫu thành công nổi bật về liên kết kinh tế khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "EU là một trong ba trung tâm kinh tế lớn nhất thế giới.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -14491,11 +14499,6 @@ window.STUDY_DATA[11] = {
                       "text": "EU có quy mô dân số lớn hơn Trung Quốc và Ấn Độ cộng lại.",
                       "answer": false,
                       "explanation": "Dân số EU khoảng 447 triệu người, nhỏ hơn nhiều so với Trung Quốc hay Ấn Độ."
-                    },
-                    {
-                      "text": "EU là hình mẫu thành công nổi bật về liên kết kinh tế khu vực.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -14503,51 +14506,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b9_n_s1",
-                  "question": "Năm 2021, dân số EU khoảng 447 triệu người và GDP/người đạt 38 234 USD. Tính tổng quy mô GDP của EU năm 2021 (đơn vị: tỉ USD, làm tròn hàng đơn vị).",
-                  "answer": "17091",
-                  "explanation": "447 × 10^6 × 38 234 ≈ 17 090,6 × 10^9 USD ≈ 17091 tỉ USD."
+                  "question": "Đức có diện tích 357,6 nghìn km² và dân số 83,2 triệu người; Pháp có diện tích 549,1 nghìn km² và dân số 67,7 triệu người. Mật độ dân số của Đức cao hơn Pháp bao nhiêu người/km² (làm tròn đến hàng đơn vị)?",
+                  "answer": "109",
+                  "explanation": "Mật độ Đức ≈ 232,7 người/km²; Pháp ≈ 123,3 người/km². Chênh lệch ≈ 109 người/km²."
                 },
                 {
                   "id": "d11_b9_n_s2",
-                  "question": "Nếu tổng GDP của 3 nước Đức, Pháp, I-ta-li-a đạt 9 180 tỉ USD, chiếm 54% tổng GDP của EU. Tính tổng GDP của toàn khối EU (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "17000",
-                  "explanation": "9 180 / 0,54 = 17 000 tỉ USD."
+                  "question": "Năm 2021, EU có tỉ suất sinh thô 9,1‰ và tỉ suất tử thô 11,9‰. Với dân số 447 triệu người, nếu không tính di cư cơ học, dân số EU giảm tự nhiên bao nhiêu triệu người trong năm (dùng dấu phẩy, làm tròn 2 chữ số thập phân, chỉ ghi độ lớn dương)?",
+                  "answer": "1,25",
+                  "explanation": "Gia tăng tự nhiên = -2,8‰ = -0,28%. Số dân giảm = 447 × 0,28% = 1,2516 -> 1,25 triệu người."
                 },
                 {
                   "id": "d11_b9_n_s3",
-                  "question": "EU có 27 thành viên với tổng diện tích khoảng 4,23 triệu km² và dân số 447 triệu người. Tính mật độ dân số trung bình của EU (đơn vị: người/km², làm tròn hàng đơn vị).",
-                  "answer": "106",
-                  "explanation": "447 / 4,23 = 105,67 ≈ 106 người/km²."
+                  "question": "Dân số EU tăng thêm 0,9 triệu người trong năm nhờ nhập cư ròng, trong khi gia tăng tự nhiên làm giảm 1,25 triệu người. Nếu dân số đầu năm là 447 triệu người, dân số cuối năm là bao nhiêu triệu người (dùng dấu phẩy, làm tròn 2 chữ số thập phân)?",
+                  "answer": "446,65",
+                  "explanation": "Dân số cuối năm = 447 - 1,25 + 0,9 = 446,65 triệu người."
                 },
                 {
                   "id": "d11_b9_n_s4",
-                  "question": "GDP của EU năm 2021 là 17 100 tỉ USD, trong đó khu vực dịch vụ chiếm 73%. Tính giá trị khu vực dịch vụ của EU (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "12483",
-                  "explanation": "17 100 × 73% = 12 483 tỉ USD."
+                  "question": "EU có diện tích 4,2 triệu km², trong đó diện tích rừng chiếm 40%. Phần diện tích không phải rừng của EU lớn hơn diện tích đất rừng bao nhiêu nghìn km² (viết số nguyên)?",
+                  "answer": "840",
+                  "explanation": "Chênh lệch = 4,2 triệu × (60% - 40%) = 0,84 triệu km² = 840 nghìn km²."
                 },
                 {
                   "id": "d11_b9_n_s5",
-                  "question": "Kim ngạch thương mại giữa Việt Nam và EU năm 2021 đạt khoảng 57 tỉ USD, trong đó Việt Nam xuất khẩu sang EU 40 tỉ USD. Việt Nam xuất siêu sang EU bao nhiêu tỉ USD?",
-                  "answer": "23",
-                  "explanation": "Nhập khẩu = 57 - 40 = 17 tỉ USD. Xuất siêu = 40 - 17 = 23 tỉ USD."
+                  "question": "Ba nước đông dân nhất EU là Đức (83,2 triệu), Pháp (67,7 triệu), I-ta-li-a (59,0 triệu). Tính tỉ trọng (%) dân số của 24 nước EU còn lại trong tổng dân số 448 triệu người của EU (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "53,1",
+                  "explanation": "Dân số 24 nước còn lại = 448 - 209,9 = 238,1 triệu. Tỉ trọng = (238,1 / 448) × 100% ≈ 53,1%."
                 },
                 {
                   "id": "d11_b9_n_s6",
-                  "question": "Một quỹ phát triển vùng của EU có ngân sách 300 tỉ Ơ-rô, dành 35% cho chuyển đổi xanh. Số tiền dành cho chuyển đổi xanh là bao nhiêu tỉ Ơ-rô (viết số nguyên)?",
-                  "answer": "105",
-                  "explanation": "300 × 35% = 105 tỉ Ơ-rô."
+                  "question": "Một quốc gia EU có 22% dân số trên 65 tuổi và 14% dân số dưới 15 tuổi trên tổng số 47 triệu dân. Tính số dân trong độ tuổi lao động (15–64 tuổi) của quốc gia đó (đơn vị: triệu người, dùng dấu phẩy, làm tròn 2 chữ số thập phân).",
+                  "answer": "30,08",
+                  "explanation": "Nhóm 15–64 tuổi chiếm 100% - 22% - 14% = 64%. Số dân = 47 × 64% = 30,08 triệu người."
                 },
                 {
                   "id": "d11_b9_n_s7",
-                  "question": "Số ghế tại Nghị viện châu Âu là 705 ghế, trong đó Đức có 96 ghế. Tỉ lệ số ghế của Đức chiếm bao nhiêu phần trăm (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 13,6)?",
-                  "answer": "13,6",
-                  "explanation": "(96 / 705) × 100% ≈ 13,617% ≈ 13,6%."
+                  "question": "Diện tích EU-27 là 4,2 triệu km², chiếm khoảng 42% diện tích toàn châu Âu (10 triệu km²). Tính diện tích phần lãnh thổ châu Âu nằm ngoài EU (đơn vị: triệu km², dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "5,8",
+                  "explanation": "Phần ngoài EU = 10 - 4,2 = 5,8 triệu km²."
                 },
                 {
                   "id": "d11_b9_n_s8",
-                  "question": "Một nước thành viên EU có 16 triệu lao động, tỉ lệ thất nghiệp là 5%. Số người thất nghiệp ở nước đó là bao nhiêu nghìn người (viết số nguyên)?",
-                  "answer": "800",
-                  "explanation": "16 000 nghìn × 5% = 800 nghìn người."
+                  "question": "Bỉ có diện tích 30,5 nghìn km² và dân số 11,6 triệu người. Mật độ dân số của Bỉ cao gấp bao nhiêu lần mật độ trung bình của EU là 106 người/km² (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "3,6",
+                  "explanation": "Mật độ Bỉ = 11 600 / 30,5 ≈ 380,3 người/km². Gấp = 380,3 / 106 ≈ 3,6 lần."
                 }
               ]
             }
@@ -14726,9 +14729,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Công nghiệp Đức chỉ phục vụ tiêu dùng nội địa, không xuất khẩu.",
-                      "answer": false,
-                      "explanation": "Đức là cường quốc xuất khẩu hàng công nghiệp hàng đầu thế giới."
+                      "text": "Đức là một trong những cường quốc xuất khẩu hàng công nghiệp chế tạo hàng đầu thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng, đặc biệt là ô tô, máy móc, thiết bị điện và hóa chất."
                     }
                   ]
                 },
@@ -14736,6 +14739,11 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b10_h_tf2",
                   "context": "Về ngành cơ khí chế tạo của Đức:",
                   "statements": [
+                    {
+                      "text": "Sản phẩm tiêu biểu gồm ô tô, máy móc công nghiệp, thiết bị chính xác.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
                     {
                       "text": "Là động lực tăng trưởng quan trọng nhất của công nghiệp Đức.",
                       "answer": true,
@@ -14750,11 +14758,6 @@ window.STUDY_DATA[11] = {
                       "text": "Chỉ có 10% máy móc của Đức được xuất khẩu.",
                       "answer": false,
                       "explanation": "Tới 81% máy móc được xuất khẩu."
-                    },
-                    {
-                      "text": "Sản phẩm tiêu biểu gồm ô tô, máy móc công nghiệp, thiết bị chính xác.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -14763,12 +14766,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về ngành điện tử - tin học và hóa chất của Đức:",
                   "statements": [
                     {
+                      "text": "Có vai trò quan trọng trong nền kinh tế 4.0 và thúc đẩy R&D.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Điện tử - tin học đóng góp khoảng 3% GDP và 10% tổng trị giá xuất khẩu.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Có vai trò quan trọng trong nền kinh tế 4.0 và thúc đẩy R&D.",
+                      "text": "Các tập đoàn như Siemens, Bosch, Bayer góp phần định hình công nghiệp Đức.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -14776,11 +14784,6 @@ window.STUDY_DATA[11] = {
                       "text": "Đức không có ngành công nghiệp hóa chất và dược phẩm.",
                       "answer": false,
                       "explanation": "Hóa chất là một trong 3 ngành nổi bật nhất của Đức."
-                    },
-                    {
-                      "text": "Các tập đoàn như Siemens, Bosch, Bayer góp phần định hình công nghiệp Đức.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -14789,17 +14792,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về xu hướng và bài học từ công nghiệp Đức:",
                   "statements": [
                     {
-                      "text": "Đức chú trọng tự động hóa, số hóa quy trình sản xuất (Công nghiệp 4.0).",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Chuyển đổi sang năng lượng tái tạo và sản xuất giảm phát thải.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Chất lượng sản phẩm 'Made in Germany' gắn với độ bền và độ chính xác cao.",
+                      "text": "Đức chú trọng tự động hóa, số hóa quy trình sản xuất (Công nghiệp 4.0).",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -14807,6 +14805,11 @@ window.STUDY_DATA[11] = {
                       "text": "Đức hoàn toàn không đầu tư cho đào tạo nghề kĩ thuật.",
                       "answer": false,
                       "explanation": "Đào tạo nghề kép là điểm mạnh cốt lõi của Đức."
+                    },
+                    {
+                      "text": "Chất lượng sản phẩm 'Made in Germany' gắn với độ bền và độ chính xác cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -14814,27 +14817,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b10_h_s1",
-                  "question": "Năm 2021, giá trị sản xuất ngành cơ khí chế tạo của Đức đạt 260 tỉ Ơ-rô và 81% máy móc được xuất khẩu. Nếu tỉ lệ xuất khẩu chung của ngành cũng là 81%, giá trị xuất khẩu ước đạt bao nhiêu tỉ Ơ-rô (dùng dấu phẩy, ví dụ 210,6)?",
-                  "answer": "210,6",
-                  "explanation": "260 × 81% = 210,6 tỉ Ơ-rô."
+                  "question": "Năm 2021, tổng GDP của EU đạt 17 177 tỉ USD với dân số 447 triệu người. Tính GDP/người bình quân của EU (đơn vị: USD/người, làm tròn đến hàng đơn vị).",
+                  "answer": "38427",
+                  "explanation": "GDP/người = (17 177 × 1 000) / 447 ≈ 38 427 USD/người."
                 },
                 {
                   "id": "d11_b10_h_s2",
-                  "question": "Nếu GDP của Đức đạt 4 200 tỉ USD và công nghiệp - xây dựng chiếm 30% GDP. Tính giá trị đóng góp của công nghiệp - xây dựng vào GDP (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "1260",
-                  "explanation": "4 200 × 30% = 1 260 tỉ USD."
+                  "question": "Năm 2021, tổng GDP thế giới đạt 96 500 tỉ USD và GDP của EU là 17 177 tỉ USD. Tính tỉ trọng (%) GDP của EU so với thế giới (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "17,8",
+                  "explanation": "Tỉ trọng = (17 177 / 96 500) × 100% ≈ 17,8%."
                 },
                 {
                   "id": "d11_b10_h_s3",
-                  "question": "Lực lượng lao động của Đức khoảng 45 triệu người, trong đó công nghiệp - xây dựng sử dụng 24%. Tính số lao động trong ngành này (đơn vị: triệu người, dùng dấu phẩy, ví dụ 10,8).",
-                  "answer": "10,8",
-                  "explanation": "45 × 24% = 10,8 triệu người."
+                  "question": "Tổng kim ngạch thương mại hàng hóa và dịch vụ của EU đạt 13 200 tỉ USD, trong đó thương mại nội khối chiếm 62%. Tính giá trị thương mại ngoại khối của EU (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "5016",
+                  "explanation": "Ngoại khối chiếm 100% - 62% = 38%. Giá trị = 13 200 × 38% = 5 016 tỉ USD."
                 },
                 {
                   "id": "d11_b10_h_s4",
-                  "question": "Tổng kim ngạch xuất khẩu của Đức đạt 1 600 tỉ USD, trong đó ngành điện tử - tin học chiếm 10%. Tính trị giá xuất khẩu của ngành điện tử - tin học (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "160",
-                  "explanation": "1 600 × 10% = 160 tỉ USD."
+                  "question": "Trong cơ cấu GDP 17 177 tỉ USD của EU, khu vực dịch vụ chiếm 65,4%. Tính giá trị của khu vực công nghiệp - xây dựng và nông nghiệp cộng lại (bao gồm thuế sản phẩm) (đơn vị: tỉ USD, làm tròn đến hàng đơn vị).",
+                  "answer": "5943",
+                  "explanation": "Phần còn lại chiếm 100% - 65,4% = 34,6%. Giá trị = 17 177 × 34,6% ≈ 5 943 tỉ USD."
                 }
               ]
             },
@@ -15135,19 +15138,19 @@ window.STUDY_DATA[11] = {
                   "context": "Về vị trí và vai trò công nghiệp Đức:",
                   "statements": [
                     {
-                      "text": "Công nghiệp và xây dựng chiếm khoảng 30% GDP của Đức.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Công nghiệp và xây dựng chỉ chiếm khoảng 5% trong cơ cấu GDP của Đức.",
+                      "answer": false,
+                      "explanation": "Sai, ngành này chiếm khoảng 30% GDP của Đức."
                     },
                     {
-                      "text": "Sử dụng khoảng 24% lực lượng lao động của Đức.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Ngành công nghiệp và xây dựng sử dụng tới hơn 70% lực lượng lao động của Đức.",
+                      "answer": false,
+                      "explanation": "Sai, chỉ sử dụng khoảng 24% lực lượng lao động (dịch vụ chiếm tỉ trọng lao động lớn nhất)."
                     },
                     {
-                      "text": "Tỉ trọng lao động (24%) nhỏ hơn tỉ trọng GDP (30%) phản ánh năng suất lao động cao.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Tỉ trọng lao động công nghiệp (24%) nhỏ hơn tỉ trọng đóng góp GDP (30%) chứng tỏ năng suất lao động của Đức thấp.",
+                      "answer": false,
+                      "explanation": "Sai, điều này phản ánh năng suất lao động công nghiệp rất cao."
                     },
                     {
                       "text": "Đức là nước có nền công nghiệp nhỏ nhất trong EU.",
@@ -15161,17 +15164,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về ngành cơ khí chế tạo của Đức:",
                   "statements": [
                     {
-                      "text": "Là động lực tăng trưởng quan trọng nhất của công nghiệp Đức.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Năm 2021 đạt giá trị sản xuất 260 tỉ Ơ-rô.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Có tới 81% máy móc được xuất khẩu ra thị trường quốc tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Là động lực tăng trưởng quan trọng nhất của công nghiệp Đức.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -15179,6 +15177,11 @@ window.STUDY_DATA[11] = {
                       "text": "Đức chỉ sản xuất máy móc nông nghiệp đơn giản, không sản xuất ô tô.",
                       "answer": false,
                       "explanation": "Đức nổi tiếng hàng đầu về ô tô và thiết bị công nghiệp chính xác."
+                    },
+                    {
+                      "text": "Năm 2021 đạt giá trị sản xuất 260 tỉ Ơ-rô.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -15192,6 +15195,11 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
+                      "text": "Là nền tảng quan trọng cho chiến lược Công nghiệp 4.0.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Thúc đẩy mạnh mẽ hoạt động nghiên cứu và phát triển (R&D).",
                       "answer": true,
                       "explanation": "Đúng."
@@ -15200,11 +15208,6 @@ window.STUDY_DATA[11] = {
                       "text": "Công nghiệp hóa chất không nằm trong nhóm ngành nổi bật của Đức.",
                       "answer": false,
                       "explanation": "Hóa chất là một trong 3 ngành nổi bật nhất cùng cơ khí và điện tử."
-                    },
-                    {
-                      "text": "Là nền tảng quan trọng cho chiến lược Công nghiệp 4.0.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -15213,7 +15216,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về các yếu tố tạo nên sức mạnh công nghiệp Đức:",
                   "statements": [
                     {
-                      "text": "Nguồn lao động kĩ thuật lành nghề nhờ hệ thống đào tạo nghề kép.",
+                      "text": "Hệ thống giao thông vận tải và logistics rất hiện đại.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -15228,7 +15231,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đức phải nhập khẩu phần lớn nguyên - nhiên liệu thô."
                     },
                     {
-                      "text": "Hệ thống giao thông vận tải và logistics rất hiện đại.",
+                      "text": "Nguồn lao động kĩ thuật lành nghề nhờ hệ thống đào tạo nghề kép.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -15239,22 +15242,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về chuyển đổi công nghiệp xanh và năng lượng ở Đức:",
                   "statements": [
                     {
-                      "text": "Đức chú trọng phát triển năng lượng tái tạo (gió, mặt trời).",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Ngành ô tô Đức đang chuyển dịch mạnh sang sản xuất xe điện.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Vùng công nghiệp Rua vẫn giữ nguyên 100% các nhà máy than gây ô nhiễm như thế kỉ XIX.",
                       "answer": false,
                       "explanation": "Vùng Rua đã chuyển đổi mạnh sang công nghệ cao, dịch vụ và phục hồi môi trường."
                     },
                     {
                       "text": "Giảm phát thải khí nhà kính là mục tiêu quan trọng trong sản xuất công nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đức chú trọng phát triển năng lượng tái tạo (gió, mặt trời).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ngành ô tô Đức đang chuyển dịch mạnh sang sản xuất xe điện.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -15265,12 +15268,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về thị trường và xuất khẩu công nghiệp Đức:",
                   "statements": [
                     {
-                      "text": "Sản phẩm 'Made in Germany' có uy tín cao về chất lượng và độ bền.",
+                      "text": "Các doanh nghiệp vừa và nhỏ đóng góp lớn vào xuất khẩu thiết bị chuyên dụng.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Thị trường tiêu thụ lớn của hàng công nghiệp Đức là EU, Hoa Kỳ, Trung Quốc.",
+                      "text": "Sản phẩm 'Made in Germany' có uy tín cao về chất lượng và độ bền.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -15280,7 +15283,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đức là thành viên sáng lập và trụ cột của thị trường chung EU."
                     },
                     {
-                      "text": "Các doanh nghiệp vừa và nhỏ đóng góp lớn vào xuất khẩu thiết bị chuyên dụng.",
+                      "text": "Thị trường tiêu thụ lớn của hàng công nghiệp Đức là EU, Hoa Kỳ, Trung Quốc.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -15291,12 +15294,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về thách thức của công nghiệp Đức:",
                   "statements": [
                     {
-                      "text": "Già hóa dân số gây thiếu hụt lao động kĩ thuật.",
+                      "text": "Chi phí năng lượng và cạnh tranh từ các nền kinh tế mới nổi đặt ra sức ép đổi mới.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Chi phí năng lượng và cạnh tranh từ các nền kinh tế mới nổi đặt ra sức ép đổi mới.",
+                      "text": "Đức cần tiếp tục tự động hóa và chuyển đổi số để giữ vững vị thế.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -15306,7 +15309,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đứt gãy chuỗi cung ứng chip hay nguyên liệu ảnh hưởng mạnh đến sản xuất ô tô Đức."
                     },
                     {
-                      "text": "Đức cần tiếp tục tự động hóa và chuyển đổi số để giữ vững vị thế.",
+                      "text": "Già hóa dân số gây thiếu hụt lao động kĩ thuật.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -15317,12 +15320,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về cấu trúc báo cáo thực hành Bài 10:",
                   "statements": [
                     {
+                      "text": "Có thể minh họa bằng số liệu cụ thể như 30% GDP, 260 tỉ Ơ-rô, 81% xuất khẩu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Cần nêu rõ vai trò, tình hình phát triển các ngành nổi bật của công nghiệp Đức.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Có thể minh họa bằng số liệu cụ thể như 30% GDP, 260 tỉ Ơ-rô, 81% xuất khẩu.",
+                      "text": "Nêu được các yếu tố dẫn tới thành công của công nghiệp Đức giúp bài viết sâu sắc hơn.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -15330,11 +15338,6 @@ window.STUDY_DATA[11] = {
                       "text": "Chỉ cần chép lại bài về kinh tế Bra-xin.",
                       "answer": false,
                       "explanation": "Phải viết đúng đối tượng là công nghiệp Cộng hòa liên bang Đức."
-                    },
-                    {
-                      "text": "Nêu được các yếu tố dẫn tới thành công của công nghiệp Đức giúp bài viết sâu sắc hơn.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -15342,51 +15345,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b10_n_s1",
-                  "question": "Năm 2021, giá trị sản xuất ngành cơ khí chế tạo Đức đạt 260 tỉ Ơ-rô. Nếu ngành này tăng trưởng 5% trong năm tiếp theo, giá trị sản xuất mới đạt bao nhiêu tỉ Ơ-rô (viết số nguyên)?",
-                  "answer": "273",
-                  "explanation": "260 × 1,05 = 273 tỉ Ơ-rô."
+                  "question": "Ba nền kinh tế lớn nhất EU năm 2021 gồm Đức (4 260 tỉ USD), Pháp (2 958 tỉ USD) và I-ta-li-a (2 108 tỉ USD). Tính tỉ trọng (%) đóng góp của 3 nước này trong tổng GDP 17 177 tỉ USD của EU (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "54,3",
+                  "explanation": "Tổng 3 nước = 9 326 tỉ USD. Tỉ trọng = (9 326 / 17 177) × 100% ≈ 54,3%."
                 },
                 {
                   "id": "d11_b10_n_s2",
-                  "question": "Công nghiệp và xây dựng chiếm 30% GDP của Đức, nông - lâm - thủy sản chiếm 1%. Ngành dịch vụ chiếm bao nhiêu phần trăm GDP của Đức (viết số nguyên)?",
-                  "answer": "69",
-                  "explanation": "100 - 30 - 1 = 69%."
+                  "question": "Kim ngạch xuất khẩu hàng hóa ngoài khối của EU đạt 2 570 tỉ USD và nhập khẩu ngoài khối đạt 2 490 tỉ USD. Nếu xuất khẩu tăng 8% và nhập khẩu tăng 12%, cán cân thương mại ngoại khối mới của EU là bao nhiêu tỉ USD (ghi giá trị tuyệt đối hoặc dấu trừ nếu nhập siêu, dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "-13,2",
+                  "explanation": "XK mới = 2 775,6; NK mới = 2 788,8. Cán cân = 2 775,6 - 2 788,8 = -13,2 tỉ USD."
                 },
                 {
                   "id": "d11_b10_n_s3",
-                  "question": "Ngành điện tử - tin học đóng góp 3% GDP của Đức. Với GDP ước tính 4 000 tỉ Ơ-rô, giá trị đóng góp của ngành này là bao nhiêu tỉ Ơ-rô (viết số nguyên)?",
-                  "answer": "120",
-                  "explanation": "4 000 × 3% = 120 tỉ Ơ-rô."
+                  "question": "Năm 2021, sản lượng công nghiệp chế tạo của Đức chiếm 28% toàn EU. Nếu giá trị công nghiệp EU đạt 3 600 tỉ USD, giá trị công nghiệp chế tạo của các nước EU còn lại là bao nhiêu tỉ USD (viết số nguyên)?",
+                  "answer": "2592",
+                  "explanation": "Các nước còn lại chiếm 72%. Giá trị = 3 600 × 72% = 2 592 tỉ USD."
                 },
                 {
                   "id": "d11_b10_n_s4",
-                  "question": "Một nhà máy ô tô ở Đức sản xuất 500 000 xe/năm và xuất khẩu 76% số xe đó. Tính số xe tiêu thụ trong thị trường nội địa Đức (đơn vị: nghìn xe, viết số nguyên).",
-                  "answer": "120",
-                  "explanation": "Tỉ lệ nội địa = 100 - 76 = 24%. 500 nghìn × 24% = 120 nghìn xe."
+                  "question": "EU xuất khẩu dịch vụ đạt 1 250 tỉ USD và nhập khẩu dịch vụ đạt 1 080 tỉ USD. Tính tỉ lệ (%) xuất khẩu dịch vụ so với tổng kim ngạch xuất nhập khẩu dịch vụ của EU (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "53,6",
+                  "explanation": "Tổng XNK dịch vụ = 2 330 tỉ USD. Tỉ lệ XK = (1 250 / 2 330) × 100% ≈ 53,6%."
                 },
                 {
                   "id": "d11_b10_n_s5",
-                  "question": "Tổng sản lượng điện của Đức là 580 tỉ kWh, trong đó năng lượng tái tạo chiếm 45%. Tính sản lượng điện tái tạo của Đức (đơn vị: tỉ kWh, viết số nguyên).",
-                  "answer": "261",
-                  "explanation": "580 × 45% = 261 tỉ kWh."
+                  "question": "Tổng sản lượng điện gió và điện mặt trời của EU đạt 780 tỉ kWh, chiếm 28% tổng sản lượng điện của khối. Tính sản lượng điện từ các nguồn khác của EU (đơn vị: tỉ kWh, làm tròn đến hàng đơn vị).",
+                  "answer": "2006",
+                  "explanation": "Tổng điện EU = 780 / 0,28 ≈ 2 785,7 tỉ kWh. Nguồn khác = 2 785,7 - 780 ≈ 2 006 tỉ kWh."
                 },
                 {
                   "id": "d11_b10_n_s6",
-                  "question": "Một doanh nghiệp cơ khí Đức đạt doanh thu 400 triệu Ơ-rô và dành 4,5% doanh thu cho nghiên cứu phát triển (R&D). Tính chi phí R&D (đơn vị: triệu Ơ-rô, viết số nguyên).",
-                  "answer": "18",
-                  "explanation": "400 × 4,5% = 18 triệu Ơ-rô."
+                  "question": "Trong tổng vốn FDI ra nước ngoài của EU là 420 tỉ USD, đầu tư vào Hoa Kỳ chiếm 34% và châu Á chiếm 22%. Tính lượng vốn FDI của EU đầu tư vào các khu vực còn lại (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "184,8",
+                  "explanation": "Khu vực còn lại chiếm 100% - 34% - 22% = 44%. Giá trị = 420 × 44% = 184,8 tỉ USD."
                 },
                 {
                   "id": "d11_b10_n_s7",
-                  "question": "Lực lượng lao động của Đức là 45 triệu người, tỉ lệ lao động công nghiệp - xây dựng là 24% và nông nghiệp là 1%. Số lao động làm trong ngành dịch vụ là bao nhiêu triệu người (dùng dấu phẩy, ví dụ 33,75)?",
-                  "answer": "33,75",
-                  "explanation": "Tỉ lệ dịch vụ = 100 - 24 - 1 = 75%. 45 × 75% = 33,75 triệu người."
+                  "question": "GDP của Luc-xăm-bua đạt 85,5 tỉ USD với dân số 0,64 triệu người. GDP/người của Luc-xăm-bua cao hơn mức trung bình 38 427 USD/người của EU bao nhiêu nghìn USD (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "95,2",
+                  "explanation": "GDP/người Luc-xăm-bua = 85 500 / 0,64 ≈ 133 593,8 USD. Cao hơn = (133 593,8 - 38 427) / 1 000 ≈ 95,2 nghìn USD."
                 },
                 {
                   "id": "d11_b10_n_s8",
-                  "question": "Trong 81% máy móc cơ khí được Đức xuất khẩu, thị trường EU chiếm 45% tổng lượng máy móc sản xuất. Thị trường ngoài EU chiếm bao nhiêu phần trăm tổng lượng máy móc sản xuất (viết số nguyên)?",
-                  "answer": "36",
-                  "explanation": "81 - 45 = 36%."
+                  "question": "Nông nghiệp EU chiếm 1,6% GDP (tổng GDP 17 177 tỉ USD) nhưng nhận được 58 tỉ USD trợ cấp hằng năm. Tính tỉ lệ (%) tiền trợ cấp so với giá trị sản xuất nông nghiệp của EU (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "21,1",
+                  "explanation": "Giá trị nông nghiệp = 17 177 × 1,6% = 274,83 tỉ USD. Tỉ lệ trợ cấp = (58 / 274,83) × 100% ≈ 21,1%."
                 }
               ]
             }
@@ -15565,9 +15568,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Vị trí địa lí giúp Đông Nam Á tránh được hoàn toàn mọi thiên tai bão, động đất.",
-                      "answer": false,
-                      "explanation": "Khu vực chịu nhiều thiên tai bão, lũ, động đất, núi lửa, sóng thần."
+                      "text": "Vị trí địa lí nằm trên vành đai lửa và vùng nhiệt đới gió mùa khiến Đông Nam Á chịu nhiều thiên tai.",
+                      "answer": true,
+                      "explanation": "Đúng, thường xuyên xảy ra bão, lũ lụt, động đất, núi lửa và sóng thần."
                     }
                   ]
                 },
@@ -15576,12 +15579,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về tự nhiên Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Đông Nam Á lục địa có đồng bằng phù sa màu mỡ và đất feralit ở đồi núi.",
+                      "text": "Đông Nam Á hải đảo có khí hậu nhiệt đới gió mùa, xích đạo và cận xích đạo.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Đông Nam Á hải đảo có khí hậu nhiệt đới gió mùa, xích đạo và cận xích đạo.",
+                      "text": "Biển Đông Nam Á giàu hải sản, khoáng sản và thuận lợi xây cảng nước sâu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đông Nam Á lục địa có đồng bằng phù sa màu mỡ và đất feralit ở đồi núi.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -15589,11 +15597,6 @@ window.STUDY_DATA[11] = {
                       "text": "Diện tích rừng nhiệt đới Đông Nam Á rất nhỏ, dưới 100 nghìn km².",
                       "answer": false,
                       "explanation": "Diện tích rừng nhiệt đới khoảng 2 triệu km²."
-                    },
-                    {
-                      "text": "Biển Đông Nam Á giàu hải sản, khoáng sản và thuận lợi xây cảng nước sâu.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -15602,9 +15605,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về dân cư Đông Nam Á (2020):",
                   "statements": [
                     {
-                      "text": "Số dân đạt 668,4 triệu người, chiếm khoảng 8% dân số thế giới.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Tỉ lệ gia tăng dân số tự nhiên hiện nay đang tăng vọt lên mức 4%/năm.",
+                      "answer": false,
+                      "explanation": "Có xu hướng giảm nhưng vẫn còn ở mức khá cao."
                     },
                     {
                       "text": "Mật độ dân số trung bình cao (148 người/km²).",
@@ -15612,12 +15615,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tỉ lệ gia tăng dân số tự nhiên hiện nay đang tăng vọt lên mức 4%/năm.",
-                      "answer": false,
-                      "explanation": "Có xu hướng giảm nhưng vẫn còn ở mức khá cao."
+                      "text": "Nhìn chung có cơ cấu dân số trẻ, một số nước đang bước vào quá trình già hóa.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
-                      "text": "Nhìn chung có cơ cấu dân số trẻ, một số nước đang bước vào quá trình già hóa.",
+                      "text": "Số dân đạt 668,4 triệu người, chiếm khoảng 8% dân số thế giới.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -15638,14 +15641,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tình hình chính trị của khu vực hiện nay nhìn chung tương đối ổn định.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Xin-ga-po là quốc gia có mật độ dân số thấp nhất khu vực.",
                       "answer": false,
                       "explanation": "Xin-ga-po cao nhất (8 019 người/km²); Lào thấp nhất (32 người/km²)."
+                    },
+                    {
+                      "text": "Tình hình chính trị của khu vực hiện nay nhìn chung tương đối ổn định.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -15653,27 +15656,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b11_h_s1",
-                  "question": "Năm 2020, dân số Đông Nam Á là 668,4 triệu người và tỉ lệ dân thành thị là 49%. Tính số dân thành thị của khu vực (đơn vị: triệu người, làm tròn hàng đơn vị).",
-                  "answer": "328",
-                  "explanation": "668,4 × 49% = 327,516 ≈ 328 triệu người."
+                  "question": "Năm 2021, tổng trị giá xuất khẩu hàng hóa của EU đạt 6 750 tỉ USD trong tổng 22 328 tỉ USD của toàn thế giới. Tính tỉ trọng (%) xuất khẩu của EU trong tổng xuất khẩu thế giới (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "30,2",
+                  "explanation": "Tỉ trọng = (6 750 / 22 328) × 100% ≈ 30,2%."
                 },
                 {
                   "id": "d11_b11_h_s2",
-                  "question": "Diện tích Đông Nam Á khoảng 4,5 triệu km², trong đó rừng nhiệt đới chiếm khoảng 2 triệu km². Rừng nhiệt đới chiếm khoảng bao nhiêu phần trăm diện tích khu vực (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 44,4)?",
-                  "answer": "44,4",
-                  "explanation": "(2 / 4,5) × 100% = 44,44% ≈ 44,4%."
+                  "question": "EU xuất khẩu sang Hoa Kỳ 465 tỉ USD và nhập khẩu từ Hoa Kỳ 272 tỉ USD; đồng thời xuất khẩu sang Trung Quốc 264 tỉ USD và nhập khẩu 559 tỉ USD. Tính tổng cán cân thương mại của EU với hai đối tác lớn này (đơn vị: tỉ USD, viết số nguyên kèm dấu trừ nếu nhập siêu).",
+                  "answer": "-102",
+                  "explanation": "Với Hoa Kỳ: +193 tỉ; với Trung Quốc: -295 tỉ. Tổng cán cân = 193 - 295 = -102 tỉ USD."
                 },
                 {
                   "id": "d11_b11_h_s3",
-                  "question": "Năm 2020, mật độ dân số của Xin-ga-po là 8 019 người/km², của Lào là 32 người/km². Mật độ dân số Xin-ga-po gấp khoảng bao nhiêu lần của Lào (làm tròn hàng đơn vị)?",
-                  "answer": "251",
-                  "explanation": "8 019 / 32 = 250,59 ≈ 251 lần."
+                  "question": "Năm 2015, GDP của EU đạt 13 550 tỉ USD; năm 2021 đạt 17 177 tỉ USD. Tính mức tăng tuyệt đối GDP của EU trong giai đoạn 2015 - 2021 (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "3627",
+                  "explanation": "Mức tăng = 17 177 - 13 550 = 3 627 tỉ USD."
                 },
                 {
                   "id": "d11_b11_h_s4",
-                  "question": "Với dân số 668,4 triệu người (năm 2020), tỉ lệ nữ chiếm 50,02%. Tính số dân nữ của Đông Nam Á (đơn vị: triệu người, làm tròn hàng đơn vị).",
-                  "answer": "334",
-                  "explanation": "668,4 × 50,02% = 334,33 ≈ 334 triệu người."
+                  "question": "Năm 2021, trị giá nhập khẩu của EU đạt 6 615 tỉ USD và xuất khẩu đạt 6 706 tỉ USD (tính cả nội khối). Tính tổng trị giá xuất nhập khẩu của EU năm 2021 (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "13321",
+                  "explanation": "Tổng trị giá XNK = 6 615 + 6 706 = 13 321 tỉ USD."
                 }
               ]
             },
@@ -15974,19 +15977,19 @@ window.STUDY_DATA[11] = {
                   "context": "Về vị trí địa lí Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Nằm ở phía đông nam châu Á, trong khu vực nội chí tuyến.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Đông Nam Á nằm hoàn toàn ở phía tây nam châu Á và thuộc đới ôn hòa.",
+                      "answer": false,
+                      "explanation": "Sai, nằm ở phía đông nam châu Á, chủ yếu trong vùng nội chí tuyến."
                     },
                     {
-                      "text": "Tiếp giáp Thái Bình Dương và Ấn Độ Dương.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Khu vực Đông Nam Á tiếp giáp với Đại Tây Dương và Bắc Băng Dương.",
+                      "answer": false,
+                      "explanation": "Sai, tiếp giáp Thái Bình Dương và Ấn Độ Dương."
                     },
                     {
-                      "text": "Vị trí cầu nối giữa lục địa Á - Âu và Ô-xtrây-li-a.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Đông Nam Á nằm tách biệt hoàn toàn, không có vai trò cầu nối hàng hải quốc tế.",
+                      "answer": false,
+                      "explanation": "Sai, là cầu nối quan trọng giữa lục địa Á – Âu và Ô-xtrây-li-a, giữa Thái Bình Dương và Ấn Độ Dương."
                     },
                     {
                       "text": "Tất cả 11 nước Đông Nam Á đều là quốc đảo.",
@@ -16000,7 +16003,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về địa hình và đất đai Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Đông Nam Á lục địa có địa hình chia cắt bởi các dãy núi TB-ĐN, B-N xen thung lũng và đồng bằng.",
+                      "text": "Đất phù sa tập trung ở hạ lưu các sông lớn thuận lợi trồng lúa nước.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -16010,14 +16013,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
+                      "text": "Đông Nam Á lục địa có địa hình chia cắt bởi các dãy núi TB-ĐN, B-N xen thung lũng và đồng bằng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Đồng bằng ở Đông Nam Á hải đảo đều rộng lớn hơn đồng bằng A-ma-dôn.",
                       "answer": false,
                       "explanation": "Các đồng bằng ở ĐNÁ hải đảo phần lớn nhỏ hẹp ven biển."
-                    },
-                    {
-                      "text": "Đất phù sa tập trung ở hạ lưu các sông lớn thuận lợi trồng lúa nước.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -16031,17 +16034,17 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Sông ngòi ở Đông Nam Á lục địa có chế độ nước theo mùa.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Hồ Tôn-lê Sáp ở Cam-pu-chia không có vai trò điều tiết nước.",
                       "answer": false,
                       "explanation": "Hồ Tôn-lê Sáp có vai trò rất lớn trong điều tiết dòng chảy và thủy sản."
                     },
                     {
                       "text": "Mực nước biển dâng do biến đổi khí hậu đe dọa vùng đồng bằng ven biển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sông ngòi ở Đông Nam Á lục địa có chế độ nước theo mùa.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -16057,6 +16060,11 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
+                      "text": "Giàu tài nguyên hải sản và khoáng sản biển (dầu khí).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Diện tích rừng nhiệt đới khoảng 2 triệu km².",
                       "answer": true,
                       "explanation": "Đúng."
@@ -16065,11 +16073,6 @@ window.STUDY_DATA[11] = {
                       "text": "Biển Đông Nam Á không có tiềm năng phát triển cảng nước sâu.",
                       "answer": false,
                       "explanation": "Có nhiều vịnh biển kín gió thuận lợi xây cảng nước sâu."
-                    },
-                    {
-                      "text": "Giàu tài nguyên hải sản và khoáng sản biển (dầu khí).",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -16078,22 +16081,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về quy mô và cơ cấu dân số Đông Nam Á (2020):",
                   "statements": [
                     {
-                      "text": "Số dân 668,4 triệu người, chiếm khoảng 8% dân số thế giới.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Tỉ lệ nam (49,98%) và nữ (50,02%) tương đối cân bằng.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Khu vực không có quốc gia nào đang già hóa dân số.",
                       "answer": false,
                       "explanation": "Một số nước như Xin-ga-po, Thái Lan đang già hóa nhanh."
                     },
                     {
+                      "text": "Số dân 668,4 triệu người, chiếm khoảng 8% dân số thế giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Dân số đông tạo thị trường tiêu thụ lớn và nguồn lao động dồi dào.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ nam (49,98%) và nữ (50,02%) tương đối cân bằng.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -16109,14 +16112,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Lào có mật độ thấp nhất (32 người/km²), Xin-ga-po cao nhất (8 019 người/km²).",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Tỉ lệ dân thành thị năm 2020 đạt 87% như ở Bra-xin.",
                       "answer": false,
                       "explanation": "Đạt 49%, chưa cao nhưng đang tăng nhanh."
+                    },
+                    {
+                      "text": "Lào có mật độ thấp nhất (32 người/km²), Xin-ga-po cao nhất (8 019 người/km²).",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Dân cư tập trung đông ở đồng bằng châu thổ và vùng ven biển.",
@@ -16140,14 +16143,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Người Hoa chỉ sinh sống ở nước Lào.",
-                      "answer": false,
-                      "explanation": "Người Hoa sinh sống rải rác trên toàn khu vực, nhiều hơn ở ĐNÁ hải đảo."
-                    },
-                    {
                       "text": "Sự đa dạng tôn giáo, văn hóa đòi hỏi tôn trọng lẫn nhau để giữ ổn định xã hội.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người Hoa chỉ sinh sống ở nước Lào.",
+                      "answer": false,
+                      "explanation": "Người Hoa sinh sống rải rác trên toàn khu vực, nhiều hơn ở ĐNÁ hải đảo."
                     }
                   ]
                 },
@@ -16156,12 +16159,7 @@ window.STUDY_DATA[11] = {
                   "context": "Đánh giá ảnh hưởng tự nhiên tới kinh tế - xã hội Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Khí hậu nóng ẩm thuận lợi phát triển nền nông nghiệp nhiệt đới lúa nước và cây công nghiệp.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Vị trí biển mở thuận lợi phát triển kinh tế biển và du lịch.",
+                      "text": "Sông ngòi có tiềm năng thủy điện và giao thông đường thủy.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -16171,7 +16169,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Thiên tai gây thiệt hại nặng nề về người và tài sản."
                     },
                     {
-                      "text": "Sông ngòi có tiềm năng thủy điện và giao thông đường thủy.",
+                      "text": "Khí hậu nóng ẩm thuận lợi phát triển nền nông nghiệp nhiệt đới lúa nước và cây công nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vị trí biển mở thuận lợi phát triển kinh tế biển và du lịch.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -16181,51 +16184,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b11_n_s1",
-                  "question": "Năm 2020, dân số Đông Nam Á là 668,4 triệu người, tỉ lệ nam là 49,98%. Tính số dân nam của khu vực (đơn vị: triệu người, làm tròn hàng đơn vị).",
-                  "answer": "334",
-                  "explanation": "668,4 × 49,98% = 334,07 ≈ 334 triệu người."
+                  "question": "Tổng kim ngạch XNK hàng hóa thế giới năm 2021 là 44 900 tỉ USD, trong đó EU đạt 13 321 tỉ USD. Tính tỉ trọng (%) của các khu vực ngoài EU trong tổng thương mại hàng hóa thế giới (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "70,3",
+                  "explanation": "Ngoài EU = 44 900 - 13 321 = 31 579 tỉ USD. Tỉ trọng = (31 579 / 44 900) × 100% ≈ 70,3%."
                 },
                 {
                   "id": "d11_b11_n_s2",
-                  "question": "Với dân số 668,4 triệu người và diện tích 4,5 triệu km², mật độ dân số tính chính xác đến 1 chữ số thập phân là bao nhiêu người/km² (dùng dấu phẩy, ví dụ 148,5)?",
-                  "answer": "148,5",
-                  "explanation": "668,4 / 4,5 = 148,53 ≈ 148,5 người/km²."
+                  "question": "Giai đoạn 2015 - 2021, xuất khẩu của EU tăng từ 5 390 tỉ USD lên 6 706 tỉ USD. Tính tốc độ tăng (%) xuất khẩu của EU trong giai đoạn này (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "24,4",
+                  "explanation": "Tốc độ tăng = ((6 706 - 5 390) / 5 390) × 100% ≈ 24,4%."
                 },
                 {
                   "id": "d11_b11_n_s3",
-                  "question": "Tỉ lệ dân thành thị Đông Nam Á năm 2020 là 49%. Tính số dân nông thôn trong tổng số 668,4 triệu dân (đơn vị: triệu người, làm tròn hàng đơn vị).",
-                  "answer": "341",
-                  "explanation": "668,4 × 51% = 340,884 ≈ 341 triệu người."
+                  "question": "Năm 2021, GDP của EU chiếm 17,8% GDP thế giới, trong khi dân số EU chỉ chiếm 5,7% dân số thế giới. Hỏi GDP/người của EU cao gấp bao nhiêu lần mức GDP/người trung bình toàn cầu (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "3,1",
+                  "explanation": "Tỉ lệ GDP/người EU so với thế giới = 17,8 / 5,7 ≈ 3,1 lần."
                 },
                 {
                   "id": "d11_b11_n_s4",
-                  "question": "Từ vĩ độ 28°B đến 10°N, khu vực Đông Nam Á trải dài qua bao nhiêu vĩ độ?",
-                  "answer": "38",
-                  "explanation": "28 + 10 = 38 vĩ độ."
+                  "question": "Trong 5 016 tỉ USD thương mại hàng hóa ngoại khối của EU, xuất khẩu chiếm 51,2%. Tính cán cân thương mại ngoại khối của EU (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "120,4",
+                  "explanation": "XK = 51,2%; NK = 48,8%. Cán cân = 5 016 × (51,2% - 48,8%) = 5 016 × 2,4% ≈ 120,4 tỉ USD."
                 },
                 {
                   "id": "d11_b11_n_s5",
-                  "question": "Từ kinh độ 92°Đ đến 152°Đ, khu vực Đông Nam Á trải rộng qua bao nhiêu kinh độ?",
-                  "answer": "60",
-                  "explanation": "152 - 92 = 60 kinh độ."
+                  "question": "Năm 2021, trị giá nhập khẩu của Hoa Kỳ là 2 935 tỉ USD, của EU là 6 615 tỉ USD. Nếu loại trừ phần thương mại nội khối chiếm 62% của EU, nhập khẩu ngoại khối của EU ít hơn nhập khẩu của Hoa Kỳ bao nhiêu tỉ USD (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "421,3",
+                  "explanation": "NK ngoại khối EU = 6 615 × 38% = 2 513,7 tỉ USD. Chênh lệch = 2 935 - 2 513,7 = 421,3 tỉ USD."
                 },
                 {
                   "id": "d11_b11_n_s6",
-                  "question": "Lào có diện tích khoảng 236 800 km² và mật độ dân số 32 người/km² (năm 2020). Ước tính dân số của Lào khi đó (đơn vị: triệu người, làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 7,6).",
-                  "answer": "7,6",
-                  "explanation": "236 800 × 32 = 7 577 600 ≈ 7,6 triệu người."
+                  "question": "GDP của Trung Quốc năm 2021 là 17 734 tỉ USD, của EU là 17 177 tỉ USD. Chênh lệch GDP giữa Trung Quốc và EU tương đương bao nhiêu % GDP của EU (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "3,2",
+                  "explanation": "Chênh lệch = 557 tỉ USD. Tỉ lệ = (557 / 17 177) × 100% ≈ 3,2%."
                 },
                 {
                   "id": "d11_b11_n_s7",
-                  "question": "In-đô-nê-xi-a có dân số năm 2020 khoảng 273 triệu người trong tổng số 668,4 triệu người của Đông Nam Á. Dân số In-đô-nê-xi-a chiếm bao nhiêu phần trăm dân số khu vực (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 40,8)?",
-                  "answer": "40,8",
-                  "explanation": "(273 / 668,4) × 100% = 40,84% ≈ 40,8%."
+                  "question": "Thương mại dịch vụ của EU chiếm 42% thương mại dịch vụ toàn cầu (đạt 11 800 tỉ USD). Tính trị giá thương mại dịch vụ của EU (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "4956",
+                  "explanation": "Trị giá = 11 800 × 42% = 4 956 tỉ USD."
                 },
                 {
                   "id": "d11_b11_n_s8",
-                  "question": "Việt Nam có dân số năm 2020 khoảng 97,6 triệu người, chiếm khoảng bao nhiêu phần trăm dân số Đông Nam Á (668,4 triệu người, làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 14,6)?",
-                  "answer": "14,6",
-                  "explanation": "(97,6 / 668,4) × 100% = 14,60% ≈ 14,6%."
+                  "question": "Một lô hàng xuất khẩu từ Việt Nam sang EU trị giá 500 triệu USD. Nhờ EVFTA, thuế suất giảm từ 10% xuống 2,5%. Nếu chi phí tuân thủ quy tắc xuất xứ tốn thêm 1,5% giá trị lô hàng, doanh nghiệp vẫn tiết kiệm ròng được bao nhiêu triệu USD (viết số nguyên)?",
+                  "answer": "30",
+                  "explanation": "Tiết kiệm thuế = 7,5%; trừ chi phí 1,5% còn 6%. Giá trị tiết kiệm ròng = 500 × 6% = 30 triệu USD."
                 }
               ]
             }
@@ -16399,9 +16402,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tất cả các nước Đông Nam Á đều có quy mô GDP ngang bằng nhau.",
-                      "answer": false,
-                      "explanation": "Chênh lệch rất lớn: GDP In-đô-nê-xi-a gấp ~3 lần Ma-lai-xi-a, Thái Lan gấp 17 lần Cam-pu-chia."
+                      "text": "Quy mô GDP giữa các quốc gia Đông Nam Á có sự chênh lệch rất lớn.",
+                      "answer": true,
+                      "explanation": "Đúng, In-đô-nê-xi-a vượt 1 000 tỉ USD trong khi các nước nhỏ chỉ vài chục tỉ USD."
                     },
                     {
                       "text": "Một số nước đang chú trọng phát triển nền kinh tế tri thức và R&D.",
@@ -16415,7 +16418,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về nông - lâm - thủy sản Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Lúa gạo là cây lương thực truyền thống, Thái Lan và Việt Nam xuất khẩu gạo hàng đầu.",
+                      "text": "Thách thức lớn của ngành thủy sản là suy giảm nguồn lợi thủy sản.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -16430,7 +16433,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đóng góp khoảng 25% sản lượng thủy sản toàn cầu."
                     },
                     {
-                      "text": "Thách thức lớn của ngành thủy sản là suy giảm nguồn lợi thủy sản.",
+                      "text": "Lúa gạo là cây lương thực truyền thống, Thái Lan và Việt Nam xuất khẩu gạo hàng đầu.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -16441,12 +16444,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về công nghiệp Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Gồm công nghiệp khai thác, điện tử - tin học, hàng tiêu dùng và thực phẩm.",
+                      "text": "Thúc đẩy chuyển dịch cơ cấu theo hướng công nghiệp hóa - hiện đại hóa.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Thúc đẩy chuyển dịch cơ cấu theo hướng công nghiệp hóa - hiện đại hóa.",
+                      "text": "Tạo nhiều việc làm và tăng nguồn thu nhập cho người dân.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -16456,7 +16459,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Xin-ga-po, Ma-lai-xi-a, Việt Nam, Thái Lan xuất khẩu mạnh linh kiện điện tử."
                     },
                     {
-                      "text": "Tạo nhiều việc làm và tăng nguồn thu nhập cho người dân.",
+                      "text": "Gồm công nghiệp khai thác, điện tử - tin học, hàng tiêu dùng và thực phẩm.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -16472,14 +16475,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Giao thông vận tải đang được đầu tư nâng cấp và hiện đại hóa.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Thương mại điện tử hoàn toàn chưa xuất hiện ở Đông Nam Á.",
                       "answer": false,
                       "explanation": "Thương mại điện tử phát triển rất nhanh cùng thanh toán điện tử."
+                    },
+                    {
+                      "text": "Giao thông vận tải đang được đầu tư nâng cấp và hiện đại hóa.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Thái Lan, Việt Nam, In-đô-nê-xi-a, Xin-ga-po có ngành du lịch phát triển mạnh.",
@@ -16492,27 +16495,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b12_h_s1",
-                  "question": "Năm 2020, Đông Nam Á chiếm 3,6% GDP toàn cầu. Nếu GDP toàn cầu ước đạt 85 000 tỉ USD, quy mô GDP của Đông Nam Á ước đạt bao nhiêu tỉ USD (viết số nguyên)?",
-                  "answer": "3060",
-                  "explanation": "85 000 × 3,6% = 3 060 tỉ USD."
+                  "question": "Đông Nam Á có diện tích khoảng 4,5 triệu km² và dân số năm 2020 là 668,4 triệu người. Tính mật độ dân số trung bình của Đông Nam Á (đơn vị: người/km², làm tròn đến hàng đơn vị).",
+                  "answer": "149",
+                  "explanation": "Mật độ = 668,4 / 4,5 ≈ 148,5 -> làm tròn 149 người/km²."
                 },
                 {
                   "id": "d11_b12_h_s2",
-                  "question": "Năm 2020, sản lượng gỗ tròn khai thác của Đông Nam Á là 302 triệu m³, chiếm 7,7% tổng sản lượng toàn thế giới. Ước tính tổng sản lượng gỗ tròn toàn thế giới năm 2020 (đơn vị: triệu m³, làm tròn hàng đơn vị).",
-                  "answer": "3922",
-                  "explanation": "302 / 0,077 = 3 922,07 ≈ 3922 triệu m³."
+                  "question": "Năm 2020, dân số Đông Nam Á là 668,4 triệu người, trong đó tỉ lệ dân thành thị đạt 50,1%. Tính số dân nông thôn của Đông Nam Á (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "333,5",
+                  "explanation": "Tỉ lệ nông thôn = 100% - 50,1% = 49,9%. Số dân nông thôn = 668,4 × 49,9% ≈ 333,5 triệu người."
                 },
                 {
                   "id": "d11_b12_h_s3",
-                  "question": "Tổng sản lượng thủy sản toàn cầu năm 2020 đạt khoảng 178 triệu tấn và Đông Nam Á đóng góp 25%. Tính sản lượng thủy sản của Đông Nam Á (đơn vị: triệu tấn, dùng dấu phẩy, ví dụ 44,5).",
-                  "answer": "44,5",
-                  "explanation": "178 × 25% = 44,5 triệu tấn."
+                  "question": "Năm 2020, dân số Đông Nam Á là 668,4 triệu người trong tổng 7 795 triệu người toàn cầu. Tính tỉ trọng (%) dân số Đông Nam Á so với thế giới (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "8,6",
+                  "explanation": "Tỉ trọng = (668,4 / 7 795) × 100% ≈ 8,6%."
                 },
                 {
                   "id": "d11_b12_h_s4",
-                  "question": "Năm 2020, GDP của Thái Lan là 500 tỉ USD và gấp 17 lần GDP của Cam-pu-chia (làm tròn). Ước tính GDP của Cam-pu-chia theo tỉ lệ đó (đơn vị: tỉ USD, làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 29,4).",
-                  "answer": "29,4",
-                  "explanation": "500 / 17 = 29,41 ≈ 29,4 tỉ USD."
+                  "question": "Đông Nam Á có tỉ suất gia tăng dân số tự nhiên khoảng 1,0%. Với dân số 668,4 triệu người, mỗi năm khu vực này tăng thêm khoảng bao nhiêu triệu người (dùng dấu phẩy, làm tròn 2 chữ số thập phân)?",
+                  "answer": "6,68",
+                  "explanation": "Số dân tăng thêm = 668,4 × 1,0% = 6,684 -> làm tròn 6,68 triệu người."
                 }
               ]
             },
@@ -16813,14 +16816,14 @@ window.STUDY_DATA[11] = {
                   "context": "Về bức tranh kinh tế chung Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Là khu vực kinh tế phát triển năng động bậc nhất thế giới.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Đông Nam Á là khu vực có tốc độ phát triển kinh tế trì trệ nhất trên thế giới.",
+                      "answer": false,
+                      "explanation": "Sai, đây là một trong những khu vực phát triển kinh tế năng động bậc nhất thế giới."
                     },
                     {
-                      "text": "Năm 2020 chiếm khoảng 3,6% GDP toàn cầu.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Năm 2020, quy mô GDP của Đông Nam Á chiếm tới 30% GDP toàn cầu.",
+                      "answer": false,
+                      "explanation": "Sai, năm 2020 chiếm khoảng 3,6% GDP toàn cầu."
                     },
                     {
                       "text": "Cơ cấu kinh tế không có sự chuyển dịch nào từ năm 2000 đến nay.",
@@ -16828,9 +16831,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Chuyển dịch mạnh theo hướng công nghiệp hóa, hiện đại hóa."
                     },
                     {
-                      "text": "Còn tồn tại sự chênh lệch lớn về trình độ phát triển giữa các quốc gia.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Tất cả các quốc gia Đông Nam Á đều có trình độ phát triển kinh tế đồng đều nhau.",
+                      "answer": false,
+                      "explanation": "Sai, còn tồn tại sự chênh lệch rất lớn giữa các nước như Xin-ga-po với Lào, Cam-pu-chia."
                     }
                   ]
                 },
@@ -16839,12 +16842,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về ngành trồng trọt Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Lúa gạo cơ bản đáp ứng nhu cầu lương thực khu vực và có xuất khẩu.",
+                      "text": "Cao su, cọ dầu, cà phê, hồ tiêu có giá trị xuất khẩu hàng đầu thế giới.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Cao su, cọ dầu, cà phê, hồ tiêu có giá trị xuất khẩu hàng đầu thế giới.",
+                      "text": "Lúa gạo cơ bản đáp ứng nhu cầu lương thực khu vực và có xuất khẩu.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -16865,6 +16868,11 @@ window.STUDY_DATA[11] = {
                   "context": "Về chăn nuôi và lâm nghiệp Đông Nam Á:",
                   "statements": [
                     {
+                      "text": "Gia cầm được nuôi phổ biến ở hầu hết các nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Trâu, bò được nuôi nhiều ở Mi-an-ma, In-đô-nê-xi-a, Thái Lan, Việt Nam.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -16878,11 +16886,6 @@ window.STUDY_DATA[11] = {
                       "text": "Các nước đang tăng cường chặt phá rừng tự nhiên để xuất khẩu gỗ tròn.",
                       "answer": false,
                       "explanation": "Đang giảm khai thác rừng tự nhiên, tăng rừng trồng để phát triển bền vững."
-                    },
-                    {
-                      "text": "Gia cầm được nuôi phổ biến ở hầu hết các nước.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -16891,7 +16894,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về ngành thủy sản Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Năm 2020 đóng góp khoảng 25% tổng sản lượng thủy sản toàn cầu.",
+                      "text": "Tôm, cá ngừ đại dương, cá da trơn là mặt hàng xuất khẩu chủ lực.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -16901,7 +16904,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tôm, cá ngừ đại dương, cá da trơn là mặt hàng xuất khẩu chủ lực.",
+                      "text": "Năm 2020 đóng góp khoảng 25% tổng sản lượng thủy sản toàn cầu.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -16917,12 +16920,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về ngành công nghiệp Đông Nam Á:",
                   "statements": [
                     {
+                      "text": "Công nghiệp thực phẩm và hàng tiêu dùng (dệt may, da giày) tạo nhiều việc làm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Công nghiệp điện tử - tin học sản xuất máy vi tính, thiết bị truyền thông phát triển nhanh.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Công nghiệp thực phẩm và hàng tiêu dùng (dệt may, da giày) tạo nhiều việc làm.",
+                      "text": "Công nghiệp đóng vai trò thúc đẩy CNH - HĐH và tăng thu nhập.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -16930,11 +16938,6 @@ window.STUDY_DATA[11] = {
                       "text": "Đông Nam Á không có tài nguyên than đá hay dầu mỏ.",
                       "answer": false,
                       "explanation": "Khai thác than, dầu mỏ, khí tự nhiên là ngành công nghiệp quan trọng."
-                    },
-                    {
-                      "text": "Công nghiệp đóng vai trò thúc đẩy CNH - HĐH và tăng thu nhập.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -16943,22 +16946,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về ngành du lịch Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Năm 2019, du lịch đóng góp hơn 393 tỉ USD vào GDP khu vực.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Thái Lan, Việt Nam, In-đô-nê-xi-a, Xin-ga-po là các điểm đến nổi bật.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Đông Nam Á thiếu tài nguyên du lịch tự nhiên và văn hóa.",
                       "answer": false,
                       "explanation": "Rất phong phú về bãi biển, di sản thiên nhiên và văn hóa đặc sắc."
                     },
                     {
+                      "text": "Năm 2019, du lịch đóng góp hơn 393 tỉ USD vào GDP khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Du lịch chịu tác động mạnh bởi dịch bệnh như COVID-19.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thái Lan, Việt Nam, In-đô-nê-xi-a, Xin-ga-po là các điểm đến nổi bật.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -16969,22 +16972,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về giao thông và thương mại Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Hệ thống giao thông vận tải được nâng cấp nhằm thu hút đầu tư nước ngoài.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Nội thương nhộn nhịp ở các đô thị đông dân với mạng lưới siêu thị hiện đại.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Thương mại điện tử phát triển chậm và không có thanh toán điện tử.",
                       "answer": false,
                       "explanation": "Thương mại điện tử và thanh toán số phát triển rất mạnh."
                     },
                     {
                       "text": "Xuất khẩu chuyển dần từ nguyên liệu thô sang linh kiện điện tử và hàng chế biến.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hệ thống giao thông vận tải được nâng cấp nhằm thu hút đầu tư nước ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nội thương nhộn nhịp ở các đô thị đông dân với mạng lưới siêu thị hiện đại.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -16995,12 +16998,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về định hướng phát triển kinh tế Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Một số nước chú trọng phát triển kinh tế tri thức và R&D.",
+                      "text": "Cần giải quyết hài hòa giữa tăng trưởng kinh tế và bảo vệ môi trường.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Cần giải quyết hài hòa giữa tăng trưởng kinh tế và bảo vệ môi trường.",
+                      "text": "Một số nước chú trọng phát triển kinh tế tri thức và R&D.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -17020,51 +17023,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b12_n_s1",
-                  "question": "Năm 2019, ngành du lịch đóng góp 393 tỉ USD vào tổng GDP khoảng 3 144 tỉ USD của Đông Nam Á. Du lịch đóng góp bao nhiêu phần trăm vào GDP khu vực (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 12,5)?",
-                  "answer": "12,5",
-                  "explanation": "(393 / 3 144) × 100% = 12,5%."
+                  "question": "In-đô-nê-xi-a có diện tích 1 910,9 nghìn km² và dân số 273,5 triệu người; Xin-ga-po có diện tích 0,72 nghìn km² và dân số 5,7 triệu người. Mật độ dân số của Xin-ga-po gấp khoảng bao nhiêu lần mật độ của In-đô-nê-xi-a (viết số nguyên)?",
+                  "answer": "55",
+                  "explanation": "Mật độ Xin-ga-po ≈ 7 917 người/km²; In-đô-nê-xi-a ≈ 143 người/km². Gấp = 7 917 / 143 ≈ 55 lần."
                 },
                 {
                   "id": "d11_b12_n_s2",
-                  "question": "Một quốc gia Đông Nam Á có GDP đạt 400 tỉ USD, trong đó công nghiệp chiếm 38%, dịch vụ chiếm 48%. Tính giá trị của ngành nông - lâm - thủy sản (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "56",
-                  "explanation": "Tỉ trọng nông nghiệp = 100 - 38 - 48 = 14%. Giá trị = 400 × 14% = 56 tỉ USD."
+                  "question": "Ba quốc gia đông dân nhất Đông Nam Á là In-đô-nê-xi-a (273,5 triệu), Phi-líp-pin (109,6 triệu) và Việt Nam (97,5 triệu). Tính tổng dân số của 8 quốc gia còn lại trong khu vực biết tổng dân số ĐNÁ là 668,4 triệu người (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "187,8",
+                  "explanation": "Tổng 3 nước = 480,6 triệu. 8 nước còn lại = 668,4 - 480,6 = 187,8 triệu người."
                 },
                 {
                   "id": "d11_b12_n_s3",
-                  "question": "Việt Nam xuất khẩu 8 triệu tấn gạo với giá bình quân 550 USD/tấn. Tổng kim ngạch xuất khẩu gạo đạt bao nhiêu tỉ USD (dùng dấu phẩy, ví dụ 4,4)?",
-                  "answer": "4,4",
-                  "explanation": "8 × 10^6 × 550 = 4,4 × 10^9 USD = 4,4 tỉ USD."
+                  "question": "Đông Nam Á có diện tích đất liền và hải đảo khoảng 4,5 triệu km², trong đó diện tích rừng chiếm 48%. Nếu độ che phủ rừng giảm 2 điểm % sau 10 năm, diện tích rừng bị mất tương đương bao nhiêu nghìn km² (viết số nguyên)?",
+                  "answer": "90",
+                  "explanation": "Diện tích mất = 4,5 triệu × 2% = 0,09 triệu km² = 90 nghìn km²."
                 },
                 {
                   "id": "d11_b12_n_s4",
-                  "question": "Sản lượng thủy sản nuôi trồng của một nước ĐNÁ đạt 5,2 triệu tấn, khai thác đạt 3,8 triệu tấn. Thủy sản nuôi trồng chiếm bao nhiêu phần trăm tổng sản lượng (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 57,8)?",
-                  "answer": "57,8",
-                  "explanation": "Tổng = 5,2 + 3,8 = 9,0 triệu tấn. (5,2 / 9,0) × 100% = 57,78% ≈ 57,8%."
+                  "question": "Năm 2000, tỉ lệ dân thành thị Đông Nam Á là 38% trên dân số 525 triệu người. Năm 2020 là 50,1% trên dân số 668,4 triệu người. Số dân thành thị đã tăng thêm bao nhiêu triệu người (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "135,4",
+                  "explanation": "Năm 2000: 199,5 triệu; Năm 2020: 334,87 triệu. Tăng = 334,87 - 199,5 ≈ 135,4 triệu người."
                 },
                 {
                   "id": "d11_b12_n_s5",
-                  "question": "Diện tích trồng lúa của một vùng là 4 triệu ha, năng suất đạt 60 tạ/ha. Tính tổng sản lượng lúa thu hoạch (đơn vị: triệu tấn, viết số nguyên).",
-                  "answer": "24",
-                  "explanation": "60 tạ/ha = 6 tấn/ha. Sản lượng = 4 × 6 = 24 triệu tấn."
+                  "question": "Tỉ lệ dân số trong độ tuổi lao động (15–64 tuổi) của Đông Nam Á đạt 68%, nhóm dưới 15 tuổi chiếm 25%. Tính số người cao tuổi (từ 65 trở lên) trong tổng số 668,4 triệu dân (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "46,8",
+                  "explanation": "Nhóm trên 65 tuổi chiếm 100% - 68% - 25% = 7%. Số người = 668,4 × 7% = 46,788 -> 46,8 triệu người."
                 },
                 {
                   "id": "d11_b12_n_s6",
-                  "question": "Nếu GDP của In-đô-nê-xi-a là 1 058 tỉ USD và gấp 3 lần Ma-lai-xi-a (làm tròn), ước tính GDP của Ma-lai-xi-a là bao nhiêu tỉ USD (làm tròn hàng đơn vị)?",
-                  "answer": "353",
-                  "explanation": "1 058 / 3 = 352,67 ≈ 353 tỉ USD."
+                  "question": "Dân số Thái Lan là 69,8 triệu người với tỉ suất sinh thô 10,0‰ và tỉ suất tử thô 7,8‰. Số dân tăng thêm tự nhiên trong 1 năm của Thái Lan là bao nhiêu nghìn người (làm tròn đến hàng đơn vị)?",
+                  "answer": "154",
+                  "explanation": "Tỉ suất tăng tự nhiên = 2,2‰ = 0,22%. Số dân tăng = 69 800 nghìn × 0,22% ≈ 154 nghìn người."
                 },
                 {
                   "id": "d11_b12_n_s7",
-                  "question": "Sản lượng gỗ tròn của Đông Nam Á năm 2020 là 302 triệu m³, nếu gỗ rừng trồng chiếm 65%, lượng gỗ từ rừng trồng là bao nhiêu triệu m³ (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 196,3)?",
-                  "answer": "196,3",
-                  "explanation": "302 × 65% = 196,3 triệu m³."
+                  "question": "Mật độ dân số vùng đồng bằng sông Hồng khoảng 1 060 người/km² trên diện tích 21,3 nghìn km². Tính dân số vùng đồng bằng sông Hồng (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "22,6",
+                  "explanation": "Dân số = 1 060 × 21,3 nghìn = 22,578 -> làm tròn 22,6 triệu người."
                 },
                 {
                   "id": "d11_b12_n_s8",
-                  "question": "Một khu công nghiệp điện tử có doanh thu xuất khẩu 45 tỉ USD, trong đó linh kiện bán dẫn và điện thoại chiếm 80%. Giá trị xuất khẩu nhóm hàng này là bao nhiêu tỉ USD (viết số nguyên)?",
-                  "answer": "36",
-                  "explanation": "45 × 80% = 36 tỉ USD."
+                  "question": "Trong tổng số 668,4 triệu dân Đông Nam Á, có 17,2 triệu dân ở Đông Ti-mo và Pa-pua Niu Ghi-nê? (Giả sử 10 nước ASEAN chiếm 99,7% dân số khu vực ĐNÁ trên bản đồ). Với 668,4 triệu dân toàn khu vực (11 nước gồm cả Đông Ti-mo có 1,3 triệu dân), hãy tính tỉ trọng (%) dân số của 10 nước ASEAN trong khu vực Đông Nam Á (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "99,8",
+                  "explanation": "Dân số 10 nước ASEAN = 668,4 - 1,3 = 667,1 triệu. Tỉ trọng = (667,1 / 668,4) × 100% ≈ 99,8%."
                 }
               ]
             }
@@ -17238,9 +17241,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "ASEAN cho phép nước lớn áp đặt quyết định lên các nước nhỏ bằng vũ lực.",
-                      "answer": false,
-                      "explanation": "Mọi quyết định dựa trên tham vấn và đồng thuận."
+                      "text": "Các quyết định quan trọng của ASEAN được thông qua dựa trên nguyên tắc tham vấn và đồng thuận.",
+                      "answer": true,
+                      "explanation": "Đúng, không áp đặt bằng vũ lực hay đa số áp đảo."
                     },
                     {
                       "text": "Duy trì hợp tác cùng có lợi giữa ASEAN với các đối tác bên ngoài.",
@@ -17259,14 +17262,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Hiệp định RCEP giúp ASEAN mở rộng liên kết thương mại với nhiều đối tác lớn.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "ASEAN không có hợp tác về giáo dục, y tế hay thể thao.",
                       "answer": false,
                       "explanation": "Có AUN, SEAMEO (giáo dục), RRMS (y tế) và SEA Games (thể thao)."
+                    },
+                    {
+                      "text": "Hiệp định RCEP giúp ASEAN mở rộng liên kết thương mại với nhiều đối tác lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "ASEAN triển khai liên kết kinh tế với Hoa Kỳ, Trung Quốc, Ấn Độ...",
@@ -17280,12 +17283,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về thành tựu và thách thức của ASEAN:",
                   "statements": [
                     {
-                      "text": "Trở thành một khu vực kinh tế năng động với tốc độ tăng trưởng cao.",
+                      "text": "Tạo dựng được môi trường hòa bình, ổn định trong khu vực.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tạo dựng được môi trường hòa bình, ổn định trong khu vực.",
+                      "text": "Diễn biến phức tạp trên Biển Đông là thách thức về an ninh khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Trở thành một khu vực kinh tế năng động với tốc độ tăng trưởng cao.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -17293,11 +17301,6 @@ window.STUDY_DATA[11] = {
                       "text": "Tình trạng đói nghèo, ô nhiễm môi trường và chênh lệch phát triển đã biến mất hoàn toàn.",
                       "answer": false,
                       "explanation": "Vẫn là những thách thức lớn cần tiếp tục giải quyết."
-                    },
-                    {
-                      "text": "Diễn biến phức tạp trên Biển Đông là thách thức về an ninh khu vực.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -17306,12 +17309,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về vai trò của Việt Nam trong ASEAN:",
                   "statements": [
                     {
-                      "text": "Đóng vai trò tích cực trong việc kết nạp các thành viên mới (Lào, Mi-an-ma, Cam-pu-chia).",
+                      "text": "Tham gia xây dựng và triển khai các thỏa thuận hợp tác kinh tế nội khối.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tham gia xây dựng và triển khai các thỏa thuận hợp tác kinh tế nội khối.",
+                      "text": "Thúc đẩy kí kết nhiều Tuyên bố và thể chế quan trọng của ASEAN.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đóng vai trò tích cực trong việc kết nạp các thành viên mới (Lào, Mi-an-ma, Cam-pu-chia).",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -17319,11 +17327,6 @@ window.STUDY_DATA[11] = {
                       "text": "Việt Nam chưa từng đảm nhiệm vai trò Chủ tịch luân phiên ASEAN.",
                       "answer": false,
                       "explanation": "Việt Nam đã nhiều lần đảm nhiệm thành công vai trò Chủ tịch ASEAN (1998, 2010, 2020)."
-                    },
-                    {
-                      "text": "Thúc đẩy kí kết nhiều Tuyên bố và thể chế quan trọng của ASEAN.",
-                      "answer": true,
-                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -17331,27 +17334,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b13_h_s1",
-                  "question": "ASEAN được thành lập năm 1967 và Việt Nam gia nhập năm 1995. Việt Nam gia nhập sau thời điểm thành lập ASEAN bao nhiêu năm?",
-                  "answer": "28",
-                  "explanation": "1995 - 1967 = 28 năm."
+                  "question": "Năm 2020, tổng GDP của Đông Nam Á đạt khoảng 3 083 tỉ USD với dân số 668,4 triệu người. Tính GDP/người bình quân của Đông Nam Á (đơn vị: USD/người, làm tròn đến hàng đơn vị).",
+                  "answer": "4613",
+                  "explanation": "GDP/người = (3 083 × 1 000) / 668,4 ≈ 4 613 USD/người."
                 },
                 {
                   "id": "d11_b13_h_s2",
-                  "question": "ASEAN hiện có 10 quốc gia thành viên trong tổng số 11 quốc gia của khu vực Đông Nam Á. Tỉ lệ số quốc gia khu vực đã là thành viên chính thức ASEAN đạt khoảng bao nhiêu phần trăm (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 90,9)?",
-                  "answer": "90,9",
-                  "explanation": "(10 / 11) × 100% = 90,909% ≈ 90,9%."
+                  "question": "Trong GDP 3 083 tỉ USD của Đông Nam Á, nông - lâm - thủy sản chiếm 10,7%, dịch vụ chiếm 51,2%. Tính giá trị của khu vực công nghiệp - xây dựng (gồm thuế sản phẩm) (đơn vị: tỉ USD, làm tròn đến hàng đơn vị).",
+                  "answer": "1175",
+                  "explanation": "Công nghiệp - xây dựng chiếm 100% - 10,7% - 51,2% = 38,1%. Giá trị = 3 083 × 38,1% ≈ 1 175 tỉ USD."
                 },
                 {
                   "id": "d11_b13_h_s3",
-                  "question": "Hiệp định RCEP gồm 10 nước ASEAN và 5 nước đối tác. Tổng số quốc gia tham gia Hiệp định RCEP là bao nhiêu nước?",
-                  "answer": "15",
-                  "explanation": "10 + 5 = 15 quốc gia."
+                  "question": "Tổng kim ngạch XNK của Đông Nam Á năm 2020 đạt 2 790 tỉ USD, trong đó xuất siêu 110 tỉ USD. Tính kim ngạch nhập khẩu của khu vực (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "1340",
+                  "explanation": "NK = (Tổng XNK - Xuất siêu) / 2 = (2 790 - 110) / 2 = 1 340 tỉ USD."
                 },
                 {
                   "id": "d11_b13_h_s4",
-                  "question": "Cộng đồng Kinh tế ASEAN (AEC) được thành lập cuối năm 2015. Tính đến năm 2025, AEC đã hoạt động được bao nhiêu năm?",
-                  "answer": "10",
-                  "explanation": "2025 - 2015 = 10 năm."
+                  "question": "Năm 2020, GDP của Đông Nam Á là 3 083 tỉ USD trong tổng 84 900 tỉ USD của thế giới. Tính tỉ trọng (%) GDP của Đông Nam Á so với thế giới (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "3,6",
+                  "explanation": "Tỉ trọng = (3 083 / 84 900) × 100% ≈ 3,6%."
                 }
               ]
             },
@@ -17652,19 +17655,19 @@ window.STUDY_DATA[11] = {
                   "context": "Về mục tiêu và cơ chế của ASEAN:",
                   "statements": [
                     {
-                      "text": "Mục tiêu được quy định trong Hiến chương ASEAN bao gồm phát triển kinh tế, tiến bộ xã hội và văn hóa.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Hiến chương ASEAN quy định tổ chức này chỉ hợp tác về quân sự, không đề cập đến kinh tế hay văn hóa.",
+                      "answer": false,
+                      "explanation": "Sai, mục tiêu bao trùm cả phát triển kinh tế, tiến bộ xã hội và văn hóa."
                     },
                     {
-                      "text": "Nguyên tắc hoạt động là tôn trọng chủ quyền, không can thiệp nội bộ và đồng thuận.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "ASEAN hoạt động theo nguyên tắc can thiệp trực tiếp vào công việc nội bộ của các nước thành viên.",
+                      "answer": false,
+                      "explanation": "Sai, nguyên tắc cốt lõi là tôn trọng chủ quyền và không can thiệp vào công việc nội bộ."
                     },
                     {
-                      "text": "Cấp cao ASEAN là cơ quan hoạch định chính sách cao nhất của ASEAN.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Ban Thư ký ASEAN là cơ quan hoạch định chính sách cao nhất của ASEAN.",
+                      "answer": false,
+                      "explanation": "Sai, Hội nghị Cấp cao ASEAN mới là cơ quan hoạch định chính sách cao nhất."
                     },
                     {
                       "text": "Các quyết định của ASEAN được thông qua nếu chỉ cần 2 nước đồng ý.",
@@ -17678,17 +17681,17 @@ window.STUDY_DATA[11] = {
                   "context": "So sánh ASEAN và EU:",
                   "statements": [
                     {
+                      "text": "EU hợp tác toàn diện và có tầm ảnh hưởng kinh tế toàn cầu lớn hơn ASEAN.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Cả hai đều là tổ chức liên kết kinh tế khu vực lớn.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
                       "text": "EU tiến tới nhất thể hóa, còn ASEAN hướng tới thành một cộng đồng vững mạnh.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "EU hợp tác toàn diện và có tầm ảnh hưởng kinh tế toàn cầu lớn hơn ASEAN.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -17704,6 +17707,11 @@ window.STUDY_DATA[11] = {
                   "context": "Về hợp tác kinh tế của ASEAN:",
                   "statements": [
                     {
+                      "text": "Tỉ trọng thương mại nội khối của ASEAN hiện cao hơn hẳn của EU.",
+                      "answer": false,
+                      "explanation": "Thương mại nội khối ASEAN còn thấp hơn EU nhiều."
+                    },
+                    {
                       "text": "Nội khối hình thành AFTA, ATIGA, AEC và các khu kinh tế đặc biệt (SEZ).",
                       "answer": true,
                       "explanation": "Đúng."
@@ -17717,11 +17725,6 @@ window.STUDY_DATA[11] = {
                       "text": "Hiệp định RCEP là hiệp định thương mại tự do quan trọng do ASEAN và 5 đối tác kí kết.",
                       "answer": true,
                       "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Tỉ trọng thương mại nội khối của ASEAN hiện cao hơn hẳn của EU.",
-                      "answer": false,
-                      "explanation": "Thương mại nội khối ASEAN còn thấp hơn EU nhiều."
                     }
                   ]
                 },
@@ -17730,17 +17733,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về hợp tác giáo dục, y tế, thể thao của ASEAN:",
                   "statements": [
                     {
+                      "text": "Thể thao có SEA Games và ASEAN Para Games.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
                       "text": "Giáo dục có mạng lưới đại học AUN và SEAMEO.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
                       "text": "Y tế có Kho dự phòng vật tư y tế khẩn cấp (RRMS) và Quỹ ứng phó COVID-19.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Thể thao có SEA Games và ASEAN Para Games.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -17756,7 +17759,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về thành tựu của ASEAN:",
                   "statements": [
                     {
-                      "text": "Trở thành khu vực kinh tế năng động, tăng trưởng cao và hội nhập sâu rộng.",
+                      "text": "Chất lượng lao động và chỉ số HDI của các nước thành viên ngày càng cải thiện.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -17766,7 +17769,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Chất lượng lao động và chỉ số HDI của các nước thành viên ngày càng cải thiện.",
+                      "text": "Trở thành khu vực kinh tế năng động, tăng trưởng cao và hội nhập sâu rộng.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -17792,14 +17795,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Các diễn biến phức tạp trên Biển Đông đặt ra thách thức an ninh lớn.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Tất cả các nước ASEAN đều đã đạt mức thu nhập rất cao như Xin-ga-po.",
                       "answer": false,
                       "explanation": "Còn chênh lệch rất lớn giữa Xin-ga-po, Bru-nây với Lào, Cam-pu-chia, Mi-an-ma."
+                    },
+                    {
+                      "text": "Các diễn biến phức tạp trên Biển Đông đặt ra thách thức an ninh lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -17808,12 +17811,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về vai trò của Việt Nam trong ASEAN:",
                   "statements": [
                     {
-                      "text": "Gia nhập năm 1995 và tích cực thúc đẩy kết nạp Lào, Mi-an-ma, Cam-pu-chia.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Việt Nam không tham gia Hiệp định RCEP.",
+                      "answer": false,
+                      "explanation": "Việt Nam là thành viên tích cực kí kết RCEP năm 2020."
                     },
                     {
-                      "text": "Đóng góp xây dựng Hiến chương ASEAN, AEC và các thỏa thuận nội khối.",
+                      "text": "Gia nhập năm 1995 và tích cực thúc đẩy kết nạp Lào, Mi-an-ma, Cam-pu-chia.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -17823,9 +17826,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Việt Nam không tham gia Hiệp định RCEP.",
-                      "answer": false,
-                      "explanation": "Việt Nam là thành viên tích cực kí kết RCEP năm 2020."
+                      "text": "Đóng góp xây dựng Hiến chương ASEAN, AEC và các thỏa thuận nội khối.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -17834,9 +17837,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về định hướng tương lai của ASEAN:",
                   "statements": [
                     {
-                      "text": "Tiếp tục thu hẹp khoảng cách phát triển giữa các nước thành viên.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Xóa bỏ hoàn toàn nguyên tắc đồng thuận để các nước lớn tự quyết định.",
+                      "answer": false,
+                      "explanation": "Nguyên tắc đồng thuận vẫn là nền tảng cốt lõi của ASEAN."
                     },
                     {
                       "text": "Đẩy mạnh chuyển đổi số và tăng trưởng xanh trong Cộng đồng Kinh tế ASEAN.",
@@ -17849,9 +17852,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Xóa bỏ hoàn toàn nguyên tắc đồng thuận để các nước lớn tự quyết định.",
-                      "answer": false,
-                      "explanation": "Nguyên tắc đồng thuận vẫn là nền tảng cốt lõi của ASEAN."
+                      "text": "Tiếp tục thu hẹp khoảng cách phát triển giữa các nước thành viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -17859,51 +17862,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b13_n_s1",
-                  "question": "ASEAN thành lập năm 1967. Tính đến năm 2027, ASEAN tròn bao nhiêu năm thành lập?",
-                  "answer": "60",
-                  "explanation": "2027 - 1967 = 60 năm."
+                  "question": "In-đô-nê-xi-a có GDP 1 058 tỉ USD (dân số 273,5 triệu), Xin-ga-po có GDP 340 tỉ USD (dân số 5,7 triệu). GDP/người của Xin-ga-po cao hơn In-đô-nê-xi-a bao nhiêu nghìn USD/người (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "55,8",
+                  "explanation": "Xin-ga-po ≈ 59 649 USD; In-đô-nê-xi-a ≈ 3 868 USD. Chênh lệch = 55 781 USD ≈ 55,8 nghìn USD."
                 },
                 {
                   "id": "d11_b13_n_s2",
-                  "question": "Tính đến năm 2025, Việt Nam (gia nhập 1995) đã là thành viên của ASEAN được bao nhiêu năm?",
-                  "answer": "30",
-                  "explanation": "2025 - 1995 = 30 năm."
+                  "question": "Sản lượng lúa gạo của Đông Nam Á đạt 220 triệu tấn, chiếm 29% sản lượng lúa gạo thế giới. Tính sản lượng lúa gạo của các khu vực còn lại ngoài Đông Nam Á (đơn vị: triệu tấn, làm tròn đến hàng đơn vị).",
+                  "answer": "539",
+                  "explanation": "Tổng thế giới = 220 / 0,29 ≈ 758,6 triệu tấn. Các khu vực còn lại = 758,6 - 220 ≈ 539 triệu tấn."
                 },
                 {
                   "id": "d11_b13_n_s3",
-                  "question": "Tổng kim ngạch thương mại của ASEAN là 3 000 tỉ USD, trong đó thương mại nội khối chiếm 22%. Tính giá trị thương mại nội khối (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "660",
-                  "explanation": "3 000 × 22% = 660 tỉ USD."
+                  "question": "Thái Lan đón 40 triệu lượt khách du lịch quốc tế năm 2019, doanh thu đạt 60 tỉ USD. Nếu chi tiêu bình quân mỗi khách tăng 15% nhưng lượng khách chỉ đạt 70% mức năm 2019, doanh thu du lịch sẽ là bao nhiêu tỉ USD (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "48,3",
+                  "explanation": "Doanh thu mới = 60 × 1,15 × 0,70 = 48,3 tỉ USD."
                 },
                 {
                   "id": "d11_b13_n_s4",
-                  "question": "Quỹ ASEAN ứng phó dịch bệnh có tổng vốn 20 triệu USD, trong đó 10 nước thành viên đóng góp bình quân bằng nhau. Mỗi nước đóng góp bao nhiêu triệu USD?",
-                  "answer": "2",
-                  "explanation": "20 / 10 = 2 triệu USD."
+                  "question": "Hai nền kinh tế lớn nhất Đông Nam Á là In-đô-nê-xi-a (1 058 tỉ USD) và Thái Lan (500 tỉ USD). Tổng GDP của 9 nước còn lại trong khu vực chiếm bao nhiêu % GDP toàn khu vực 3 083 tỉ USD (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "49,5",
+                  "explanation": "9 nước còn lại = 1 525 tỉ USD. Tỉ trọng = (1 525 / 3 083) × 100% ≈ 49,5%."
                 },
                 {
                   "id": "d11_b13_n_s5",
-                  "question": "Khu vực RCEP (ASEAN + 5 đối tác) chiếm khoảng 30% dân số thế giới. Nếu dân số thế giới là 8 000 triệu người, dân số khu vực RCEP là bao nhiêu triệu người?",
-                  "answer": "2400",
-                  "explanation": "8 000 × 30% = 2 400 triệu người."
+                  "question": "Năm 2020, tổng sản lượng thủy sản khai thác và nuôi trồng của Đông Nam Á đạt 45 triệu tấn, trong đó nuôi trồng chiếm 55%. Tính chênh lệch giữa sản lượng nuôi trồng và khai thác (đơn vị: triệu tấn, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "4,5",
+                  "explanation": "Chênh lệch = 45 × (55% - 45%) = 4,5 triệu tấn."
                 },
                 {
                   "id": "d11_b13_n_s6",
-                  "question": "Từ 5 nước sáng lập ban đầu (1967) đến 10 nước thành viên hiện nay (từ 1999), số lượng thành viên ASEAN đã tăng thêm bao nhiêu phần trăm (% viết số nguyên)?",
-                  "answer": "100",
-                  "explanation": "((10 - 5) / 5) × 100% = 100%."
+                  "question": "Diện tích trồng cây cao su của Ma-lai-xi-a, Thái Lan và In-đô-nê-xi-a chiếm 70% diện tích cao su thế giới. Nếu thế giới có 13 triệu ha cao su, diện tích cao su ở các nước ngoài 3 quốc gia trên là bao nhiêu triệu ha (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "3,9",
+                  "explanation": "Phần còn lại = 13 × 30% = 3,9 triệu ha."
                 },
                 {
                   "id": "d11_b13_n_s7",
-                  "question": "Một kì SEA Games có 36 môn thi đấu với tổng cộng 400 bộ huy chương. Nếu đoàn thể thao Việt Nam giành được 136 huy chương vàng, tỉ lệ HCV của Việt Nam chiếm bao nhiêu phần trăm tổng số bộ huy chương (viết số nguyên)?",
-                  "answer": "34",
-                  "explanation": "(136 / 400) × 100% = 34%."
+                  "question": "Vốn FDI vào Đông Nam Á năm 2019 đạt 175 tỉ USD, năm 2020 giảm còn 137 tỉ USD và năm 2021 tăng 28% so với năm 2020. Tính vốn FDI vào Đông Nam Á năm 2021 (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "175,4",
+                  "explanation": "FDI 2021 = 137 × 1,28 = 175,36 -> làm tròn 175,4 tỉ USD."
                 },
                 {
                   "id": "d11_b13_n_s8",
-                  "question": "Trong 10 nước thành viên ASEAN, có 1 nước không giáp biển (Lào). Số nước ASEAN có đường bờ biển là bao nhiêu nước?",
-                  "answer": "9",
-                  "explanation": "10 - 1 = 9 nước."
+                  "question": "Một quốc gia Đông Nam Á có tổng kim ngạch XNK đạt 540 tỉ USD và tỉ lệ xuất khẩu bằng 108% nhập khẩu. Tính cán cân thương mại của quốc gia đó (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "20,8",
+                  "explanation": "NK = 540 / (1 + 1,08) ≈ 259,62 tỉ; XK = 280,38 tỉ. Cán cân = 280,38 - 259,62 ≈ 20,8 tỉ USD."
                 }
               ]
             }
@@ -18077,9 +18080,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Du lịch không mang lại nguồn thu ngoại tệ nào cho khu vực.",
-                      "answer": false,
-                      "explanation": "Du lịch là ngành kinh tế mũi nhọn mang lại nguồn thu ngoại tệ rất lớn (>393 tỉ USD năm 2019)."
+                      "text": "Du lịch là một trong những ngành kinh tế quan trọng mang lại nguồn thu ngoại tệ lớn cho Đông Nam Á.",
+                      "answer": true,
+                      "explanation": "Đúng, đóng góp hàng trăm tỉ USD vào GDP khu vực trước đại dịch."
                     },
                     {
                       "text": "Chất lượng cuộc sống nâng cao giúp nhu cầu du lịch nội khối và quốc tế tăng.",
@@ -18093,11 +18096,6 @@ window.STUDY_DATA[11] = {
                   "context": "Về xuất nhập khẩu của Đông Nam Á (2010–2020):",
                   "statements": [
                     {
-                      "text": "Trị giá xuất khẩu và nhập khẩu đều tăng nhanh qua các năm.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Đông Nam Á là khu vực xuất siêu.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -18109,6 +18107,11 @@ window.STUDY_DATA[11] = {
                     },
                     {
                       "text": "Sự phát triển của thương mại điện tử và sản xuất công nghiệp thúc đẩy ngoại thương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Trị giá xuất khẩu và nhập khẩu đều tăng nhanh qua các năm.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -18129,14 +18132,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Thu hút mạnh dòng vốn đầu tư trực tiếp nước ngoài (FDI).",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Các nước Đông Nam Á đều đóng cửa thị trường nội địa.",
                       "answer": false,
                       "explanation": "Các nước đều đẩy mạnh mở cửa hội nhập."
+                    },
+                    {
+                      "text": "Thu hút mạnh dòng vốn đầu tư trực tiếp nước ngoài (FDI).",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -18144,16 +18147,6 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b14_h_tf4",
                   "context": "Về kĩ năng thực hành Bài 14:",
                   "statements": [
-                    {
-                      "text": "Dùng biểu đồ cột ghép để thể hiện trị giá xuất khẩu và nhập khẩu qua các năm.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Cán cân xuất nhập khẩu = Trị giá xuất khẩu - Trị giá nhập khẩu.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
                     {
                       "text": "Tổng kim ngạch xuất nhập khẩu = Trị giá xuất khẩu - Trị giá nhập khẩu.",
                       "answer": false,
@@ -18163,6 +18156,16 @@ window.STUDY_DATA[11] = {
                       "text": "Khi viết bài giới thiệu du lịch cần nêu tiềm năng, thực trạng và giải pháp phát triển.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cán cân xuất nhập khẩu = Trị giá xuất khẩu - Trị giá nhập khẩu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Dùng biểu đồ cột ghép để thể hiện trị giá xuất khẩu và nhập khẩu qua các năm.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -18170,27 +18173,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b14_h_s1",
-                  "question": "Giả sử năm 2020, trị giá xuất khẩu hàng hóa và dịch vụ của Đông Nam Á đạt 1 650 tỉ USD, nhập khẩu đạt 1 510 tỉ USD. Tính cán cân xuất nhập khẩu của khu vực (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "140",
-                  "explanation": "Cán cân XNK = 1 650 - 1 510 = 140 tỉ USD (xuất siêu)."
+                  "question": "Tổng kim ngạch thương mại của ASEAN năm 2020 đạt 2 600 tỉ USD, trong đó thương mại nội khối chiếm 21,2%. Tính giá trị thương mại ngoại khối của ASEAN (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "2048,8",
+                  "explanation": "Ngoại khối chiếm 78,8%. Giá trị = 2 600 × 78,8% = 2 048,8 tỉ USD."
                 },
                 {
                   "id": "d11_b14_h_s2",
-                  "question": "Với số liệu xuất khẩu 1 650 tỉ USD và nhập khẩu 1 510 tỉ USD, tính tổng kim ngạch xuất nhập khẩu của Đông Nam Á (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "3160",
-                  "explanation": "Tổng kim ngạch = 1 650 + 1 510 = 3 160 tỉ USD."
+                  "question": "5 nước sáng lập ASEAN (In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan) có tổng GDP khoảng 2 600 tỉ USD trên tổng 3 082 tỉ USD của toàn ASEAN. Tính tỉ trọng (%) GDP của 5 nước gia nhập sau trong khối ASEAN (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "15,6",
+                  "explanation": "5 nước sau = 482 tỉ USD. Tỉ trọng = (482 / 3 082) × 100% ≈ 15,6%."
                 },
                 {
                   "id": "d11_b14_h_s3",
-                  "question": "Số lượt khách du lịch quốc tế đến Đông Nam Á tăng từ 50 triệu lượt (2005) lên 140 triệu lượt (2019). Số lượt khách năm 2019 tăng bao nhiêu phần trăm so với năm 2005 (viết số nguyên)?",
-                  "answer": "180",
-                  "explanation": "((140 - 50) / 50) × 100% = 180%."
+                  "question": "Vốn FDI vào ASEAN năm 2015 đạt 119 tỉ USD, năm 2021 đạt 174 tỉ USD. Tính tỉ lệ (%) gia tăng vốn FDI vào ASEAN giai đoạn 2015 - 2021 (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "46,2",
+                  "explanation": "Tỉ lệ tăng = ((174 - 119) / 119) × 100% ≈ 46,2%."
                 },
                 {
                   "id": "d11_b14_h_s4",
-                  "question": "Nếu Thái Lan đón 40 triệu lượt khách quốc tế trong tổng số 140 triệu lượt khách của Đông Nam Á, Thái Lan chiếm bao nhiêu phần trăm tổng lượng khách khu vực (làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 28,6)?",
-                  "answer": "28,6",
-                  "explanation": "(40 / 140) × 100% = 28,57% ≈ 28,6%."
+                  "question": "Năm 2020, tổng dân số 10 nước ASEAN là 667 triệu người. Nếu 5 nước sáng lập ASEAN chiếm 67% tổng dân số khối, tính dân số của 5 nước gia nhập sau (đơn vị: triệu người, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "220,1",
+                  "explanation": "5 nước sau chiếm 33%. Dân số = 667 × 33% = 220,11 -> làm tròn 220,1 triệu người."
                 }
               ]
             },
@@ -18491,19 +18494,19 @@ window.STUDY_DATA[11] = {
                   "context": "Về tiềm năng và thực trạng du lịch Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Có nhiều cảnh quan biển đảo đẹp, di sản văn hóa - thiên nhiên thế giới.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Đông Nam Á hầu như không có di sản văn hóa - thiên nhiên thế giới hay cảnh quan biển đảo.",
+                      "answer": false,
+                      "explanation": "Sai, khu vực sở hữu rất nhiều di sản thế giới và bờ biển, quần đảo nổi tiếng."
                     },
                     {
-                      "text": "Giai đoạn 2005–2019, lượt khách và doanh thu du lịch tăng liên tục.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Giai đoạn 2005–2019, lượng khách và doanh thu du lịch Đông Nam Á giảm liên tục.",
+                      "answer": false,
+                      "explanation": "Sai, tăng trưởng liên tục và mạnh mẽ trong suốt giai đoạn 2005–2019."
                     },
                     {
-                      "text": "Năm 2019, du lịch đóng góp hơn 393 tỉ USD vào GDP khu vực.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Năm 2019, ngành du lịch chỉ đóng góp chưa tới 5 tỉ USD vào GDP khu vực Đông Nam Á.",
+                      "answer": false,
+                      "explanation": "Sai, năm 2019 du lịch đóng góp hơn 393 tỉ USD vào GDP khu vực."
                     },
                     {
                       "text": "Dịch bệnh COVID-19 không gây ảnh hưởng gì đến du lịch Đông Nam Á năm 2020.",
@@ -18517,22 +18520,22 @@ window.STUDY_DATA[11] = {
                   "context": "Về hoạt động xuất nhập khẩu Đông Nam Á (2010–2020):",
                   "statements": [
                     {
-                      "text": "Trị giá xuất khẩu và nhập khẩu đều có xu hướng tăng.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Cán cân thương mại của khu vực là xuất siêu.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Đông Nam Á chỉ xuất khẩu lúa gạo, không xuất khẩu hàng công nghiệp.",
                       "answer": false,
                       "explanation": "Xuất khẩu mạnh linh kiện điện tử, máy móc, dệt may, da giày..."
                     },
                     {
                       "text": "Hội nhập quốc tế và các FTA thúc đẩy kim ngạch ngoại thương tăng nhanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Trị giá xuất khẩu và nhập khẩu đều có xu hướng tăng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cán cân thương mại của khu vực là xuất siêu.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -18548,11 +18551,6 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Hạ tầng cảng biển, sân bay và thương mại điện tử ngày càng hiện đại.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Thu nhập người dân tăng thúc đẩy nhu cầu du lịch và tiêu dùng.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -18561,6 +18559,11 @@ window.STUDY_DATA[11] = {
                       "text": "Các nước Đông Nam Á áp dụng chính sách đóng cửa biên giới suốt 2010–2019.",
                       "answer": false,
                       "explanation": "Áp dụng chính sách mở cửa, miễn thị thực nội khối và xúc tiến du lịch."
+                    },
+                    {
+                      "text": "Hạ tầng cảng biển, sân bay và thương mại điện tử ngày càng hiện đại.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -18569,9 +18572,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về vai trò của các quốc gia tiêu biểu:",
                   "statements": [
                     {
-                      "text": "Xin-ga-po là trung tâm thương mại, dịch vụ và cảng trung chuyển hàng đầu khu vực.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Lào là quốc gia có cảng biển nước sâu lớn nhất Đông Nam Á.",
+                      "answer": false,
+                      "explanation": "Lào không giáp biển."
                     },
                     {
                       "text": "Thái Lan, Việt Nam, Ma-lai-xi-a, In-đô-nê-xi-a là những điểm đến du lịch hàng đầu.",
@@ -18579,12 +18582,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Lào là quốc gia có cảng biển nước sâu lớn nhất Đông Nam Á.",
-                      "answer": false,
-                      "explanation": "Lào không giáp biển."
+                      "text": "Việt Nam có tốc độ tăng trưởng xuất khẩu và thu hút khách du lịch rất ấn tượng.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
-                      "text": "Việt Nam có tốc độ tăng trưởng xuất khẩu và thu hút khách du lịch rất ấn tượng.",
+                      "text": "Xin-ga-po là trung tâm thương mại, dịch vụ và cảng trung chuyển hàng đầu khu vực.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -18595,17 +18598,12 @@ window.STUDY_DATA[11] = {
                   "context": "Về cơ cấu hàng xuất nhập khẩu của Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Hàng công nghiệp chế biến, điện tử chiếm tỉ trọng ngày càng cao trong xuất khẩu.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Nông sản nhiệt đới và thủy sản vẫn là thế mạnh xuất khẩu truyền thống.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Máy móc, thiết bị và nguyên vật liệu là nhóm hàng nhập khẩu chủ yếu phục vụ sản xuất.",
+                      "text": "Hàng công nghiệp chế biến, điện tử chiếm tỉ trọng ngày càng cao trong xuất khẩu.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -18613,6 +18611,11 @@ window.STUDY_DATA[11] = {
                       "text": "Đông Nam Á hoàn toàn không nhập khẩu bất kì nguyên liệu công nghiệp nào.",
                       "answer": false,
                       "explanation": "Các nước nhập khẩu nhiều linh kiện, máy móc và nguyên liệu đầu vào."
+                    },
+                    {
+                      "text": "Máy móc, thiết bị và nguyên vật liệu là nhóm hàng nhập khẩu chủ yếu phục vụ sản xuất.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -18621,9 +18624,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về thị trường khách du lịch và sản phẩm du lịch ĐNÁ:",
                   "statements": [
                     {
-                      "text": "Khách nội khối ASEAN và khách từ Đông Bắc Á chiếm tỉ trọng lớn.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Giá vé máy bay giá rẻ không có tác động gì đến lượng khách du lịch.",
+                      "answer": false,
+                      "explanation": "Hàng không giá rẻ giúp du lịch ĐNÁ bùng nổ mạnh mẽ."
                     },
                     {
                       "text": "Du lịch biển đảo, sinh thái và di sản văn hóa phát triển mạnh.",
@@ -18636,9 +18639,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Giá vé máy bay giá rẻ không có tác động gì đến lượng khách du lịch.",
-                      "answer": false,
-                      "explanation": "Hàng không giá rẻ giúp du lịch ĐNÁ bùng nổ mạnh mẽ."
+                      "text": "Khách nội khối ASEAN và khách từ Đông Bắc Á chiếm tỉ trọng lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -18647,17 +18650,17 @@ window.STUDY_DATA[11] = {
                   "context": "Về thách thức trong kinh tế đối ngoại của Đông Nam Á:",
                   "statements": [
                     {
-                      "text": "Rác thải nhựa và quá tải tại một số điểm du lịch biển đảo.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Rào cản kĩ thuật và tiêu chuẩn xanh khắt khe tại các thị trường lớn như EU, Hoa Kỳ.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
                     {
                       "text": "Cạnh tranh giữa các nước trong khu vực có mặt hàng xuất khẩu tương đồng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Rác thải nhựa và quá tải tại một số điểm du lịch biển đảo.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -18673,9 +18676,9 @@ window.STUDY_DATA[11] = {
                   "context": "Về phương pháp thực hành Bài 14:",
                   "statements": [
                     {
-                      "text": "Cần vẽ đúng tỉ lệ khoảng cách năm trên trục hoành của biểu đồ cột ghép.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Có thể bỏ qua phần giải thích nguyên nhân trong bài thực hành.",
+                      "answer": false,
+                      "explanation": "Đề bài yêu cầu nêu nhận xét và giải thích."
                     },
                     {
                       "text": "Khi nhận xét cần nêu rõ xu hướng tăng của xuất khẩu, nhập khẩu và tình trạng xuất siêu.",
@@ -18683,12 +18686,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Có thể bỏ qua phần giải thích nguyên nhân trong bài thực hành.",
-                      "answer": false,
-                      "explanation": "Đề bài yêu cầu nêu nhận xét và giải thích."
+                      "text": "Bài viết giới thiệu du lịch nên kết hợp dẫn chứng các di sản nổi tiếng trong khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
-                      "text": "Bài viết giới thiệu du lịch nên kết hợp dẫn chứng các di sản nổi tiếng trong khu vực.",
+                      "text": "Cần vẽ đúng tỉ lệ khoảng cách năm trên trục hoành của biểu đồ cột ghép.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -18698,51 +18701,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b14_n_s1",
-                  "question": "Năm 2010, xuất khẩu của một nước ĐNÁ là 72 tỉ USD, năm 2020 đạt 288 tỉ USD. Giá trị xuất khẩu năm 2020 gấp bao nhiêu lần năm 2010 (viết số nguyên)?",
-                  "answer": "4",
-                  "explanation": "288 / 72 = 4 lần."
+                  "question": "Nhóm 5 nước sáng lập ASEAN có GDP 2 600 tỉ USD và dân số 447 triệu người; nhóm 5 nước gia nhập sau có GDP 482 tỉ USD và dân số 220 triệu người. GDP/người của nhóm sáng lập cao hơn nhóm sau bao nhiêu USD/người (làm tròn đến hàng đơn vị)?",
+                  "answer": "3626",
+                  "explanation": "Nhóm sáng lập ≈ 5 817 USD; nhóm sau ≈ 2 191 USD. Chênh lệch = 5 817 - 2 191 = 3 626 USD/người."
                 },
                 {
                   "id": "d11_b14_n_s2",
-                  "question": "Một nước có giá trị xuất khẩu 370 tỉ USD và nhập khẩu 345 tỉ USD. Tính cán cân xuất nhập khẩu của nước đó (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "25",
-                  "explanation": "370 - 345 = 25 tỉ USD."
+                  "question": "Trong tổng thương mại ngoại khối 2 048 tỉ USD của ASEAN, Trung Quốc chiếm 25% và Hoa Kỳ chiếm 14%. Tính tổng kim ngạch thương mại của ASEAN với các đối tác còn lại ngoài Trung Quốc và Hoa Kỳ (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "1249,3",
+                  "explanation": "Các đối tác khác chiếm 61%. Giá trị = 2 048 × 61% = 1 249,28 -> làm tròn 1 249,3 tỉ USD."
                 },
                 {
                   "id": "d11_b14_n_s3",
-                  "question": "Doanh thu du lịch của một điểm đến tăng từ 12 tỉ USD lên 30 tỉ USD. Tỉ lệ tăng thêm là bao nhiêu phần trăm (% viết số nguyên)?",
-                  "answer": "150",
-                  "explanation": "((30 - 12) / 12) × 100% = 150%."
+                  "question": "Dự án đường sắt kết nối ASEAN dài 4 500 km có tổng vốn đầu tư 45 tỉ USD, trong đó 40% vốn từ ngân sách các nước thành viên, phần còn lại vay ưu đãi quốc tế. Nếu một thành viên đóng góp 12% phần vốn ngân sách của khối, số tiền thành viên đó phải bỏ ra là bao nhiêu tỉ USD (dùng dấu phẩy, làm tròn 2 chữ số thập phân)?",
+                  "answer": "2,16",
+                  "explanation": "Vốn ngân sách khối = 45 × 40% = 18 tỉ USD. Phần đóng góp = 18 × 12% = 2,16 tỉ USD."
                 },
                 {
                   "id": "d11_b14_n_s4",
-                  "question": "Tổng kim ngạch xuất nhập khẩu của một khu vực là 3 200 tỉ USD, trong đó xuất khẩu chiếm 52%. Tính giá trị xuất khẩu (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "1664",
-                  "explanation": "3 200 × 52% = 1 664 tỉ USD."
+                  "question": "GDP của ASEAN năm 2010 là 1 930 tỉ USD, năm 2020 đạt 3 082 tỉ USD. Tính bình quân mỗi năm GDP ASEAN tăng thêm bao nhiêu tỉ USD trong giai đoạn 2010 - 2020 (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "115,2",
+                  "explanation": "Tăng thêm trong 10 năm = 1 152 tỉ USD. Bình quân mỗi năm = 115,2 tỉ USD."
                 },
                 {
                   "id": "d11_b14_n_s5",
-                  "question": "Từ dữ liệu câu trên (tổng kim ngạch 3 200 tỉ USD, xuất khẩu 1 664 tỉ USD), tính giá trị nhập khẩu của khu vực (đơn vị: tỉ USD, viết số nguyên).",
-                  "answer": "1536",
-                  "explanation": "3 200 - 1 664 = 1 536 tỉ USD."
+                  "question": "Số lượt khách du lịch nội khối ASEAN đạt 52 triệu lượt, chiếm 38% tổng lượng khách quốc tế đến các nước ASEAN. Tính lượng khách quốc tế đến ASEAN từ các khu vực ngoài khối (đơn vị: triệu lượt, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "84,8",
+                  "explanation": "Tổng khách = 52 / 0,38 ≈ 136,84 triệu lượt. Ngoài khối = 136,84 - 52 ≈ 84,8 triệu lượt."
                 },
                 {
                   "id": "d11_b14_n_s6",
-                  "question": "Một quốc gia đón 18 triệu lượt khách quốc tế với mức chi tiêu bình quân 1 100 USD/khách. Tổng doanh thu từ khách quốc tế đạt bao nhiêu tỉ USD (dùng dấu phẩy, ví dụ 19,8)?",
-                  "answer": "19,8",
-                  "explanation": "18 × 10^6 × 1 100 = 19,8 × 10^9 USD = 19,8 tỉ USD."
+                  "question": "Nhờ Hiệp định ATIGA, thuế suất trung bình nội khối giảm từ 4,4% xuống còn 0,2%. Với lô hàng trao đổi nội khối trị giá 550 tỉ USD, số tiền thuế tiết kiệm được tối đa là bao nhiêu tỉ USD (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "23,1",
+                  "explanation": "Thuế giảm 4,2%. Tiết kiệm = 550 × 4,2% = 23,1 tỉ USD."
                 },
                 {
                   "id": "d11_b14_n_s7",
-                  "question": "Giá trị xuất khẩu hàng điện tử của nước A đạt 114 tỉ USD, chiếm 38% tổng giá trị xuất khẩu cả nước. Tổng giá trị xuất khẩu của nước A là bao nhiêu tỉ USD (viết số nguyên)?",
-                  "answer": "300",
-                  "explanation": "114 / 0,38 = 300 tỉ USD."
+                  "question": "Vốn FDI vào Xin-ga-po đạt 92 tỉ USD, chiếm 53% tổng vốn FDI vào ASEAN. Tính vốn FDI trung bình vào mỗi nước trong 9 quốc gia ASEAN còn lại (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "9,1",
+                  "explanation": "Tổng FDI ASEAN = 92 / 0,53 ≈ 173,58 tỉ. 9 nước còn lại = 81,58 tỉ. Trung bình mỗi nước ≈ 9,1 tỉ USD."
                 },
                 {
                   "id": "d11_b14_n_s8",
-                  "question": "Trong 18 triệu lượt khách quốc tế đến một nước ĐNÁ, khách đến từ châu Á chiếm 75%. Tính số lượt khách đến từ châu Á (đơn vị: triệu lượt, dùng dấu phẩy, ví dụ 13,5).",
-                  "answer": "13,5",
-                  "explanation": "18 × 75% = 13,5 triệu lượt."
+                  "question": "Kim ngạch thương mại nội khối ASEAN năm 2020 đạt 551 tỉ USD, giảm 15% so với năm 2019. Tính kim ngạch thương mại nội khối năm 2019 (đơn vị: tỉ USD, làm tròn đến hàng đơn vị).",
+                  "answer": "648",
+                  "explanation": "Năm 2019 = 551 / 0,85 ≈ 648 tỉ USD."
                 }
               ]
             }
@@ -18921,9 +18924,9 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tây Nam Á hoàn toàn không giáp biển, nằm kín trong lục địa.",
-                      "answer": false,
-                      "explanation": "Giáp rất nhiều biển, vịnh và có vị trí chiến lược Á - Âu - Phi."
+                      "text": "Tây Nam Á tiếp giáp nhiều biển và vịnh quan trọng như Địa Trung Hải, Biển Đỏ, vịnh Péc-xích.",
+                      "answer": true,
+                      "explanation": "Đúng, tạo vị trí chiến lược kết nối 3 châu lục Á – Âu – Phi."
                     }
                   ]
                 },
@@ -18937,17 +18940,17 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Giàu tài nguyên dầu mỏ và khí tự nhiên bậc nhất thế giới.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Mạng lưới sông ngòi dày đặc, lượng mưa trung bình 3 000 mm/năm.",
                       "answer": false,
                       "explanation": "Khí hậu khô hạn, mưa rất ít và thiếu nước ngọt nghiêm trọng."
                     },
                     {
                       "text": "Đồng bằng Lưỡng Hà là vùng đất phù sa màu mỡ hiếm hoi của khu vực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giàu tài nguyên dầu mỏ và khí tự nhiên bậc nhất thế giới.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -18968,14 +18971,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Tỉ lệ dân thành thị ở Tây Nam Á rất thấp, dưới 30%.",
-                      "answer": false,
-                      "explanation": "Tỉ lệ dân thành thị rất cao, khoảng 80–90%."
-                    },
-                    {
                       "text": "Có cơ cấu dân số trẻ và tỉ lệ nam nhiều hơn nữ.",
                       "answer": true,
                       "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tỉ lệ dân thành thị ở Tây Nam Á rất thấp, dưới 30%.",
+                      "answer": false,
+                      "explanation": "Tỉ lệ dân thành thị rất cao, khoảng 80–90%."
                     }
                   ]
                 },
@@ -18984,12 +18987,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về xã hội Tây Nam Á:",
                   "statements": [
                     {
-                      "text": "Phần lớn dân cư là người Ả Rập, ngoài ra có người Thổ Nhĩ Kỳ, Ba Tư, Do Thái.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Nhờ dầu mỏ và vị trí chiến lược, một số nước có GNI bình quân đầu người rất cao.",
+                      "text": "Chất lượng cuộc sống giữa các nước có sự chênh lệch đáng kể.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -18999,7 +18997,12 @@ window.STUDY_DATA[11] = {
                       "explanation": "Xung đột sắc tộc, tôn giáo và tranh chấp chính trị là vấn đề phức tạp lâu nay."
                     },
                     {
-                      "text": "Chất lượng cuộc sống giữa các nước có sự chênh lệch đáng kể.",
+                      "text": "Nhờ dầu mỏ và vị trí chiến lược, một số nước có GNI bình quân đầu người rất cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phần lớn dân cư là người Ả Rập, ngoài ra có người Thổ Nhĩ Kỳ, Ba Tư, Do Thái.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -19009,27 +19012,27 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b15_h_s1",
-                  "question": "Năm 2020, Tây Nam Á có diện tích đất khoảng 7 triệu km² và dân số là 402,5 triệu người. Tính mật độ dân số trung bình của khu vực (đơn vị: người/km², làm tròn 1 chữ số thập phân, dùng dấu phẩy, ví dụ 57,5).",
-                  "answer": "57,5",
-                  "explanation": "402,5 / 7 = 57,5 người/km²."
+                  "question": "Năm 2005, GDP của Việt Nam đạt 57,6 tỉ USD; năm 2020 đạt 346,6 tỉ USD. Tính tốc độ tăng (%) GDP của Việt Nam giai đoạn 2005 - 2020 (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "501,7",
+                  "explanation": "Tốc độ tăng = ((346,6 - 57,6) / 57,6) × 100% ≈ 501,7%."
                 },
                 {
                   "id": "d11_b15_h_s2",
-                  "question": "Với dân số 402,5 triệu người và tỉ lệ dân thành thị trung bình 80%, tính số dân thành thị của Tây Nam Á (đơn vị: triệu người, viết số nguyên).",
-                  "answer": "322",
-                  "explanation": "402,5 × 80% = 322 triệu người."
+                  "question": "Trong cơ cấu GDP của Thái Lan: năm 2005 nông nghiệp chiếm 9,2%, công nghiệp 38,5%; năm 2020 nông nghiệp chiếm 8,6%, công nghiệp 33,2%. Tính mức tăng điểm % của khu vực dịch vụ (gồm thuế) giai đoạn 2005 - 2020 (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "5,9",
+                  "explanation": "Dịch vụ 2005 = 52,3%; 2020 = 58,2%. Tăng = 58,2 - 52,3 = 5,9 điểm %."
                 },
                 {
                   "id": "d11_b15_h_s3",
-                  "question": "Từ vĩ tuyến 12°B đến 42°B, khu vực Tây Nam Á trải dài qua bao nhiêu vĩ độ?",
-                  "answer": "30",
-                  "explanation": "42 - 12 = 30 vĩ độ."
+                  "question": "Năm 2020, Ma-lai-xi-a có kim ngạch xuất khẩu 234 tỉ USD và nhập khẩu 190 tỉ USD. Tính tỉ trọng (%) của kim ngạch xuất khẩu trong tổng kim ngạch xuất nhập khẩu của Ma-lai-xi-a (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "55,2",
+                  "explanation": "Tổng XNK = 424 tỉ USD. Tỉ trọng XK = (234 / 424) × 100% ≈ 55,2%."
                 },
                 {
                   "id": "d11_b15_h_s4",
-                  "question": "Từ kinh tuyến 26°Đ đến 73°Đ, khu vực Tây Nam Á trải rộng qua bao nhiêu kinh độ?",
-                  "answer": "47",
-                  "explanation": "73 - 26 = 47 kinh độ."
+                  "question": "Năm 2020, GDP của Xin-ga-po là 340 tỉ USD, gấp bao nhiêu lần GDP của Cam-pu-chia là 25,9 tỉ USD (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "13,1",
+                  "explanation": "340 / 25,9 ≈ 13,1 lần."
                 }
               ]
             },
@@ -19330,19 +19333,19 @@ window.STUDY_DATA[11] = {
                   "context": "Về vị trí địa lí và phạm vi Tây Nam Á:",
                   "statements": [
                     {
-                      "text": "Gồm 20 quốc gia, diện tích đất khoảng 7 triệu km².",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Khu vực Tây Nam Á chỉ gồm 5 quốc gia với diện tích dưới 1 triệu km².",
+                      "answer": false,
+                      "explanation": "Sai, gồm khoảng 20 quốc gia với diện tích đất khoảng 7 triệu km²."
                     },
                     {
-                      "text": "Nằm ở ngã ba giao thông quan trọng giữa 3 châu lục Á, Âu, Phi.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Tây Nam Á nằm biệt lập ở Bắc bán cầu, không kết nối giao thông với châu Phi hay châu Âu.",
+                      "answer": false,
+                      "explanation": "Sai, nằm ở ngã ba giao thông chiến lược giữa 3 châu lục Á, Âu, Phi."
                     },
                     {
-                      "text": "Tiếp giáp vịnh Péc-xích, biển Ả Rập, Biển Đỏ, Địa Trung Hải, Biển Đen, biển Ca-xpi.",
-                      "answer": true,
-                      "explanation": "Đúng."
+                      "text": "Tây Nam Á hoàn toàn không tiếp giáp với vịnh Péc-xích hay Biển Đỏ.",
+                      "answer": false,
+                      "explanation": "Sai, tiếp giáp vịnh Péc-xích, Biển Đỏ, Địa Trung Hải, Biển Đen, biển Ả Rập và biển Ca-xpi."
                     },
                     {
                       "text": "Không có bất kì tuyến hàng hải quốc tế quan trọng nào đi qua gần khu vực.",
@@ -19355,6 +19358,11 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b15_n_tf2",
                   "context": "Về địa hình và khí hậu Tây Nam Á:",
                   "statements": [
+                    {
+                      "text": "Mạng lưới sông ngòi dày đặc giúp khu vực luôn dư thừa nước ngọt.",
+                      "answer": false,
+                      "explanation": "Sông ngòi thưa thớt, thiếu nước ngọt là thách thức lớn."
+                    },
                     {
                       "text": "Phần lớn diện tích là núi cao, sơn nguyên và hoang mạc.",
                       "answer": true,
@@ -19369,11 +19377,6 @@ window.STUDY_DATA[11] = {
                       "text": "Sông Ti-grơ và Ơ-phrát bồi đắp đồng bằng Lưỡng Hà màu mỡ.",
                       "answer": true,
                       "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Mạng lưới sông ngòi dày đặc giúp khu vực luôn dư thừa nước ngọt.",
-                      "answer": false,
-                      "explanation": "Sông ngòi thưa thớt, thiếu nước ngọt là thách thức lớn."
                     }
                   ]
                 },
@@ -19382,7 +19385,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về tài nguyên khoáng sản Tây Nam Á:",
                   "statements": [
                     {
-                      "text": "Dầu mỏ và khí tự nhiên tập trung nhiều nhất quanh vịnh Péc-xích.",
+                      "text": "Nhiều nước đang đầu tư năng lượng mặt trời để chuẩn bị cho thời kì hậu dầu mỏ.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -19397,7 +19400,7 @@ window.STUDY_DATA[11] = {
                       "explanation": "Tây Nam Á có trữ lượng dầu mỏ lớn nhất thế giới."
                     },
                     {
-                      "text": "Nhiều nước đang đầu tư năng lượng mặt trời để chuẩn bị cho thời kì hậu dầu mỏ.",
+                      "text": "Dầu mỏ và khí tự nhiên tập trung nhiều nhất quanh vịnh Péc-xích.",
                       "answer": true,
                       "explanation": "Đúng."
                     }
@@ -19413,14 +19416,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Dân cư tập trung ở vùng ven biển, đồng bằng Lưỡng Hà, nơi có nước ngọt.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Tỉ lệ nam giới ít hơn nữ giới rất nhiều.",
                       "answer": false,
                       "explanation": "Tỉ lệ nam nhiều hơn nữ và có xu hướng tăng."
+                    },
+                    {
+                      "text": "Dân cư tập trung ở vùng ven biển, đồng bằng Lưỡng Hà, nơi có nước ngọt.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Cơ cấu dân số trẻ, lực lượng lao động dồi dào.",
@@ -19439,11 +19442,6 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "I-xta-bun, Tê-hê-ran và các đô thị ở I-xra-en là những trung tâm đô thị tiêu biểu.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Phần lớn dân cư là người Ả Rập, bên cạnh người Thổ Nhĩ Kỳ, Ba Tư, Do Thái.",
                       "answer": true,
                       "explanation": "Đúng."
@@ -19452,6 +19450,11 @@ window.STUDY_DATA[11] = {
                       "text": "Tất cả người dân Tây Nam Á đều sống du mục trong hoang mạc.",
                       "answer": false,
                       "explanation": "Phần lớn (80–90%) sống tại các đô thị."
+                    },
+                    {
+                      "text": "I-xta-bun, Tê-hê-ran và các đô thị ở I-xra-en là những trung tâm đô thị tiêu biểu.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -19460,7 +19463,7 @@ window.STUDY_DATA[11] = {
                   "context": "Về xã hội và chất lượng cuộc sống Tây Nam Á:",
                   "statements": [
                     {
-                      "text": "Chất lượng cuộc sống người dân được cải thiện nhờ nguồn thu dầu mỏ và dịch vụ.",
+                      "text": "Xung đột tôn giáo, sắc tộc và bất ổn chính trị vẫn diễn ra ở một số quốc gia.",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -19470,14 +19473,14 @@ window.STUDY_DATA[11] = {
                       "explanation": "Đúng."
                     },
                     {
-                      "text": "Xung đột tôn giáo, sắc tộc và bất ổn chính trị vẫn diễn ra ở một số quốc gia.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Tất cả 20 quốc gia Tây Nam Á đều hoàn toàn ổn định, không có xung đột.",
                       "answer": false,
                       "explanation": "Một số nước như Xi-ri, Y-ê-men, Pa-le-xtin - I-xra-en vẫn phức tạp."
+                    },
+                    {
+                      "text": "Chất lượng cuộc sống người dân được cải thiện nhờ nguồn thu dầu mỏ và dịch vụ.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 },
@@ -19485,11 +19488,6 @@ window.STUDY_DATA[11] = {
                   "id": "d11_b15_n_tf7",
                   "context": "Về giải pháp phát triển bền vững của Tây Nam Á:",
                   "statements": [
-                    {
-                      "text": "Ứng dụng công nghệ khử mặn nước biển và tưới tiết kiệm để khắc phục hạn hán.",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
                     {
                       "text": "Đa dạng hóa nền kinh tế sang du lịch, tài chính, công nghệ cao.",
                       "answer": true,
@@ -19499,6 +19497,11 @@ window.STUDY_DATA[11] = {
                       "text": "Chỉ nên phụ thuộc mãi mãi vào xuất khẩu dầu thô.",
                       "answer": false,
                       "explanation": "Dầu mỏ hữu hạn và xu hướng thế giới đang chuyển dịch xanh."
+                    },
+                    {
+                      "text": "Ứng dụng công nghệ khử mặn nước biển và tưới tiết kiệm để khắc phục hạn hán.",
+                      "answer": true,
+                      "explanation": "Đúng."
                     },
                     {
                       "text": "Tăng cường đối thoại hòa bình để ổn định phát triển khu vực.",
@@ -19512,17 +19515,7 @@ window.STUDY_DATA[11] = {
                   "context": "So sánh Tây Nam Á với Đông Nam Á (2020):",
                   "statements": [
                     {
-                      "text": "Tây Nam Á có diện tích lớn hơn Đông Nam Á (7 triệu km² so với 4,5 triệu km²).",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
                       "text": "Dân số Tây Nam Á ít hơn Đông Nam Á (402,5 triệu so với 668,4 triệu người).",
-                      "answer": true,
-                      "explanation": "Đúng."
-                    },
-                    {
-                      "text": "Tỉ lệ dân thành thị của Tây Nam Á (80–90%) cao hơn Đông Nam Á (49%).",
                       "answer": true,
                       "explanation": "Đúng."
                     },
@@ -19530,6 +19523,16 @@ window.STUDY_DATA[11] = {
                       "text": "Mật độ dân số Tây Nam Á cao gấp 3 lần Đông Nam Á.",
                       "answer": false,
                       "explanation": "Mật độ Tây Nam Á (~57,5 người/km²) thấp hơn nhiều so với Đông Nam Á (~148 người/km²)."
+                    },
+                    {
+                      "text": "Tỉ lệ dân thành thị của Tây Nam Á (80–90%) cao hơn Đông Nam Á (49%).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tây Nam Á có diện tích lớn hơn Đông Nam Á (7 triệu km² so với 4,5 triệu km²).",
+                      "answer": true,
+                      "explanation": "Đúng."
                     }
                   ]
                 }
@@ -19537,51 +19540,51 @@ window.STUDY_DATA[11] = {
               "short": [
                 {
                   "id": "d11_b15_n_s1",
-                  "question": "Năm 2020, dân số Đông Nam Á là 668,4 triệu người, dân số Tây Nam Á là 402,5 triệu người. Dân số Đông Nam Á nhiều hơn Tây Nam Á bao nhiêu triệu người (dùng dấu phẩy, ví dụ 265,9)?",
-                  "answer": "265,9",
-                  "explanation": "668,4 - 402,5 = 265,9 triệu người."
+                  "question": "Từ 2005 đến 2020, GDP của In-đô-nê-xi-a tăng từ 286 tỉ USD lên 1 058 tỉ USD, còn của Phi-líp-pin tăng từ 103 tỉ USD lên 361 tỉ USD. Tính chênh lệch về mức tăng tuyệt đối GDP giữa In-đô-nê-xi-a và Phi-líp-pin (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "514",
+                  "explanation": "In-đô-nê-xi-a tăng 772 tỉ; Phi-líp-pin tăng 258 tỉ. Chênh lệch = 772 - 258 = 514 tỉ USD."
                 },
                 {
                   "id": "d11_b15_n_s2",
-                  "question": "Diện tích Tây Nam Á khoảng 7 triệu km², diện tích Đông Nam Á khoảng 4,5 triệu km². Diện tích Tây Nam Á lớn hơn Đông Nam Á bao nhiêu triệu km² (dùng dấu phẩy, ví dụ 2,5)?",
-                  "answer": "2,5",
-                  "explanation": "7 - 4,5 = 2,5 triệu km²."
+                  "question": "Năm 2020, tổng kim ngạch XNK của Việt Nam đạt 545 tỉ USD (xuất siêu 19 tỉ USD), còn của Thái Lan đạt 438 tỉ USD (xuất siêu 24 tỉ USD). Kim ngạch xuất khẩu của Việt Nam cao hơn Thái Lan bao nhiêu tỉ USD (viết số nguyên)?",
+                  "answer": "51",
+                  "explanation": "XK Việt Nam = (545 + 19)/2 = 282 tỉ; XK Thái Lan = (438 + 24)/2 = 231 tỉ. Cao hơn = 282 - 231 = 51 tỉ USD."
                 },
                 {
                   "id": "d11_b15_n_s3",
-                  "question": "Tây Nam Á có tỉ lệ dân thành thị khoảng 85% trong tổng số 402,5 triệu dân. Tính số dân nông thôn ước tính của Tây Nam Á (đơn vị: triệu người, làm tròn hàng đơn vị).",
-                  "answer": "60",
-                  "explanation": "Tỉ lệ nông thôn = 100 - 85 = 15%. 402,5 × 15% = 60,375 ≈ 60 triệu người."
+                  "question": "Năm 2020, Phi-líp-pin có GDP 361 tỉ USD với dân số 109,6 triệu người; Việt Nam có GDP 346,6 tỉ USD với dân số 97,6 triệu người. GDP/người của Việt Nam cao hơn Phi-líp-pin bao nhiêu USD/người (làm tròn đến hàng đơn vị)?",
+                  "answer": "257",
+                  "explanation": "Việt Nam ≈ 3 551 USD; Phi-líp-pin ≈ 3 294 USD. Chênh lệch = 3 551 - 3 294 = 257 USD/người."
                 },
                 {
                   "id": "d11_b15_n_s4",
-                  "question": "Một quốc gia vùng Vịnh có 10 triệu dân, trong đó lao động nhập cư chiếm 82%. Tính số lao động nhập cư ở quốc gia đó (đơn vị: triệu người, dùng dấu phẩy, ví dụ 8,2).",
-                  "answer": "8,2",
-                  "explanation": "10 × 82% = 8,2 triệu người."
+                  "question": "Cơ cấu GDP của Xin-ga-po năm 2020 có nông nghiệp chỉ chiếm 0,03% và công nghiệp chiếm 24,8%. Nếu GDP nước này là 340 tỉ USD, tính giá trị khu vực dịch vụ (gồm thuế sản phẩm) (đơn vị: tỉ USD, dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "255,6",
+                  "explanation": "Dịch vụ chiếm 100% - 0,03% - 24,8% = 75,17%. Giá trị = 340 × 75,17% ≈ 255,6 tỉ USD."
                 },
                 {
                   "id": "d11_b15_n_s5",
-                  "question": "Tây Nam Á nắm giữ khoảng 48% trữ lượng dầu mỏ thế giới. Nếu trữ lượng dầu mỏ thế giới là 1 700 tỉ thùng, trữ lượng của Tây Nam Á là bao nhiêu tỉ thùng (viết số nguyên)?",
-                  "answer": "816",
-                  "explanation": "1 700 × 48% = 816 tỉ thùng."
+                  "question": "Một nước ASEAN có tỉ lệ xuất khẩu/nhập khẩu là 115%. Biết nước này xuất siêu 27 tỉ USD, tính tổng kim ngạch xuất nhập khẩu của nước đó (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "387",
+                  "explanation": "Xuất siêu = 0,15×NK = 27 => NK = 180 tỉ; XK = 207 tỉ. Tổng XNK = 180 + 207 = 387 tỉ USD."
                 },
                 {
                   "id": "d11_b15_n_s6",
-                  "question": "Một nhà máy khử mặn ở Ả Rập Xê-út sản xuất 1,2 triệu m³ nước ngọt mỗi ngày. Trong 30 ngày, nhà máy cung cấp được bao nhiêu triệu m³ nước ngọt (viết số nguyên)?",
-                  "answer": "36",
-                  "explanation": "1,2 × 30 = 36 triệu m³."
+                  "question": "Năm 2015, GDP của Lào là 14,4 tỉ USD; năm 2020 đạt 19,0 tỉ USD. Nếu duy trì tốc độ tăng (%) trung bình của giai đoạn 5 năm này cho 5 năm tiếp theo (2020 - 2025), GDP của Lào năm 2025 sẽ đạt bao nhiêu tỉ USD (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "25,1",
+                  "explanation": "Hệ số tăng 5 năm = 19,0 / 14,4 ≈ 1,3194. Năm 2025 = 19,0 × (19,0 / 14,4) ≈ 25,1 tỉ USD."
                 },
                 {
                   "id": "d11_b15_n_s7",
-                  "question": "Một nước Tây Nam Á có dân số 35 triệu người, tỉ lệ nam giới chiếm 58%. Số dân nữ ở nước đó là bao nhiêu triệu người (dùng dấu phẩy, ví dụ 14,7)?",
-                  "answer": "14,7",
-                  "explanation": "Tỉ lệ nữ = 100 - 58 = 42%. 35 × 42% = 14,7 triệu người."
+                  "question": "Trong tổng 3 083 tỉ USD GDP Đông Nam Á, 3 nước Đông Dương (Việt Nam 346,6 tỉ; Cam-pu-chia 25,9 tỉ; Lào 19,0 tỉ) đóng góp bao nhiêu % (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "12,7",
+                  "explanation": "Tổng 3 nước = 391,5 tỉ USD. Tỉ trọng = (391,5 / 3 083) × 100% ≈ 12,7%."
                 },
                 {
                   "id": "d11_b15_n_s8",
-                  "question": "Trong 20 quốc gia Tây Nam Á, có 6 quốc gia thuộc Hội đồng Hợp tác Vùng Vịnh (GCC). Các quốc gia GCC chiếm bao nhiêu phần trăm tổng số quốc gia Tây Nam Á (viết số nguyên)?",
-                  "answer": "30",
-                  "explanation": "(6 / 20) × 100% = 30%."
+                  "question": "Năm 2020, tổng dân số 4 nước Việt Nam, Thái Lan, Ma-lai-xi-a, Xin-ga-po là 205 triệu người với tổng GDP 1 524 tỉ USD. Tính GDP/người bình quân chung của nhóm 4 nước này (đơn vị: USD/người, làm tròn đến hàng đơn vị).",
+                  "answer": "7434",
+                  "explanation": "GDP/người = (1 524 × 1 000) / 205 ≈ 7 434 USD/người."
                 }
               ]
             }
