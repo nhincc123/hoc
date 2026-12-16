@@ -31,6 +31,7 @@
  *        levels: { hieu: { mc, tf, short }, nho: { mc, tf, short } } // Sinh câu hỏi bám sát ma trận
  *      }
  */
+window.STUDY_DATA = window.STUDY_DATA || {};
 window.STUDY_DATA[11] = {
   "id": 11,
   "name": "Lớp 11",
