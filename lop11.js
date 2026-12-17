@@ -31,6 +31,7 @@
  *        levels: { hieu: { mc, tf, short }, nho: { mc, tf, short } } // Sinh câu hỏi bám sát ma trận
  *      }
  * - CHUẨN ĐỘ KHÓ CÂU HỎI (BẮT BUỘC):
+ *   + Trắc nghiệm nhiều lựa chọn (`mc` — MỌI MÔN): CẤM viết đáp án đúng dài/giải thích chi tiết hơn hẳn 3 đáp án nhiễu (tránh đoán mò theo độ dài). Bốn phương án A/B/C/D phải có độ dài, cấu trúc ngữ pháp và mức độ chi tiết tương đương nhau — hoặc chủ động để đáp án đúng ngắn hơn các phương án nhiễu.
  *   + Đúng/Sai (`tf` — MỌI MÔN): Bắt buộc viết nhận định sắc bén, có bẫy khái niệm/nhân quả/số liệu theo chuẩn THPT 2025. Phải đảo mẫu đáp án khó đoán (troll), KHÔNG lặp lại mãi Đ-Đ-S-Đ; phải xen kẽ đa dạng cả Đ-Đ-Đ-Đ (4 Đúng), S-S-S-S (4 Sai), S-Đ-Đ-S, Đ-S-S-Đ, S-S-Đ-Đ, Đ-S-Đ-S, v.v.
  *   + Trả lời ngắn (`short` — môn hasCalculation: true): Bắt buộc ra bài toán nhiều bước (2–3 bước) sát đề thi trên lớp như tính cán cân XNK & tổng kim ngạch, mật độ dân số (người/km²), GDP/người (quy đổi tỉ USD & triệu người ra USD/người), tỉ trọng (%) hoặc chênh lệch tỉ USD so với thế giới, tỉ lệ/quy mô dân số thành thị – nông thôn, tốc độ tăng trưởng & mức tăng GDP, cơ cấu ngành. Luôn ghi rõ quy tắc làm tròn và dấu phẩy thập phân (vd 12,5).
  */
@@ -20618,8 +20619,6896 @@ window.STUDY_DATA[11] = {
       "id": "ktpl",
       "name": "Kinh tế – Pháp luật",
       "hasCalculation": false,
-      "lessons": [],
-      "matrices": []
+      "lessons": [
+        {
+          "id": "bai1",
+          "title": "Bài 1: Cạnh tranh trong nền kinh tế thị trường",
+          "summaryHtml": "<h3 class=\"font-bold text-slate-900 text-base mb-2\">1. Khái niệm cạnh tranh</h3><p class=\"mb-2\"><strong>Cạnh tranh</strong> là sự ganh đua, đấu tranh giữa các chủ thể kinh tế trong sản xuất, kinh doanh hàng hoá nhằm giành những điều kiện thuận lợi để thu được nhiều lợi nhuận.</p><h3 class=\"font-bold text-slate-900 text-base mb-2\">2. Nguyên nhân dẫn đến cạnh tranh</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li>Sự tồn tại nhiều chủ sở hữu với tư cách là những đơn vị kinh tế độc lập, tự do sản xuất, kinh doanh.</li><li>Mỗi chủ thể có điều kiện sản xuất và lợi ích riêng khác nhau, từ đó phát sinh nhu cầu phải ganh đua để giành lợi thế, chiếm lĩnh thị trường và tối đa hoá lợi nhuận.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">3. Vai trò của cạnh tranh trong nền kinh tế</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Đối với sản xuất:</strong> Thúc đẩy người sản xuất năng động, nhạy bén, thường xuyên cải tiến kĩ thuật, áp dụng công nghệ mới, nâng cao tay nghề người lao động, hợp lí hoá sản xuất, phân bổ và sử dụng hiệu quả các nguồn lực.</li><li><strong>Đối với nền kinh tế:</strong> Tạo động lực cho sự phát triển kinh tế; thúc đẩy tăng trưởng kinh tế, nâng cao năng lực cạnh tranh của nền kinh tế; góp phần phân bố nguồn lực xã hội một cách hợp lí, tạo ra môi trường để các chủ thể kinh tế phát huy hết khả năng sáng tạo.</li><li><strong>Đối với người tiêu dùng:</strong> Giúp người tiêu dùng có nhiều sự lựa chọn hơn về hàng hoá, dịch vụ với chất lượng ngày càng tốt hơn, mẫu mã phong phú hơn và giá cả hợp lí hơn.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">4. Cạnh tranh không lành mạnh</h3><p class=\"mb-2\"><strong>Cạnh tranh không lành mạnh</strong> là những hành vi cạnh tranh trái với quy định của pháp luật, các nguyên tắc thiện chí, trung thực, tập quán thương mại và các chuẩn mực khác trong kinh doanh, gây thiệt hại đến quyền và lợi ích hợp pháp của doanh nghiệp khác hoặc người tiêu dùng, làm tổn hại đến môi trường kinh doanh.</p><p class=\"mb-2\"><strong>Các biểu hiện thường gặp:</strong> Chỉ dẫn gây nhầm lẫn; xâm phạm thông tin bí mật trong kinh doanh; ép buộc trong kinh doanh; gièm pha doanh nghiệp khác; gây rối hoạt động kinh doanh của doanh nghiệp khác; lôi kéo khách hàng bất chính; bán hàng hoá, cung ứng dịch vụ dưới giá thành toàn bộ dẫn đến loại bỏ đối thủ cạnh tranh; các hành vi cạnh tranh không lành mạnh khác bị cấm theo quy định của pháp luật.</p><p class=\"mb-2\"><strong>Hậu quả của cạnh tranh không lành mạnh:</strong> Làm tổn hại môi trường kinh doanh; gây lãng phí nguồn lực xã hội; xâm hại quyền và lợi ích hợp pháp của các chủ thể kinh tế và người tiêu dùng; làm giảm lòng tin của xã hội vào thị trường.</p><div class=\"bg-purple-50 border-2 border-purple-300 rounded-xl p-4 my-4 shadow-sm\"><div class=\"flex items-center gap-2 mb-2 pb-2 border-b border-purple-200\"><span class=\"inline-block w-2.5 h-2.5 rounded-full bg-purple-600\"></span><h4 class=\"font-bold text-purple-900 uppercase tracking-wide text-sm\">EM CẦN NHỚ (BẢNG TÍM SGK — BÀI 1)</h4></div><div class=\"text-purple-950 text-sm leading-relaxed space-y-2\"><p><strong>• Cạnh tranh</strong> là sự ganh đua, đấu tranh giữa các chủ thể kinh tế trong sản xuất, kinh doanh hàng hoá nhằm giành những điều kiện thuận lợi để thu được nhiều lợi nhuận.</p><p><strong>• Nguyên nhân dẫn đến cạnh tranh:</strong> Sự tồn tại nhiều chủ sở hữu với tư cách là những đơn vị kinh tế độc lập, tự do sản xuất, kinh doanh, có điều kiện sản xuất và lợi ích riêng khác nhau.</p><p><strong>• Vai trò của cạnh tranh:</strong> Thúc đẩy lực lượng sản xuất phát triển, nâng cao chất lượng hàng hoá, tối ưu hoá nguồn lực xã hội; tạo động lực tăng trưởng kinh tế và mang lại nhiều lợi ích thiết thực (chất lượng tốt, mẫu mã đa dạng, giá cả hợp lí) cho người tiêu dùng.</p><p><strong>• Cạnh tranh không lành mạnh</strong> là những hành vi trái pháp luật, trái nguyên tắc thiện chí, trung thực, tập quán thương mại và các chuẩn mực kinh doanh, gây thiệt hại cho đối thủ, người tiêu dùng và làm tổn hại môi trường kinh doanh (như gièm pha đối thủ, xâm phạm bí mật kinh doanh, chỉ dẫn gây nhầm lẫn, bán dưới giá thành nhằm loại bỏ đối thủ, gây rối hoạt động kinh doanh...).</p><p><strong>• Trách nhiệm của công dân:</strong> Cạnh tranh lành mạnh, tuân thủ pháp luật và chuẩn mực đạo đức; phê phán, đấu tranh và không tiếp tay cho các hành vi cạnh tranh không lành mạnh.</p></div></div>",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "ktpl11_b1_h_mc1",
+                  "question": "Trong nền kinh tế thị trường, cạnh tranh được hiểu là gì?",
+                  "options": [
+                    "Sự hỗ trợ tài chính hoàn toàn miễn phí của Nhà nước dành cho mọi doanh nghiệp đang thua lỗ, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Việc người tiêu dùng từ chối mua mọi sản phẩm trong nước để chuyển sang dùng hàng ngoại nhập, khi thiếu sự quản lí của pháp luật.",
+                    "Sự thoả thuận ngầm giữa các doanh nghiệp nhằm cùng ấn định mức giá bán cao nhất để chia nhau thị phần, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Sự ganh đua, đấu tranh giữa các chủ thể kinh tế trong sản xuất, kinh doanh hàng hoá nhằm giành những điều kiện thuận lợi để thu được nhiều lợi nhuận."
+                  ],
+                  "correct": 3,
+                  "explanation": "Theo đúng định nghĩa SGK KTPL 11: cạnh tranh là sự ganh đua, đấu tranh giữa các chủ thể kinh tế trong sản xuất, kinh doanh hàng hoá nhằm giành điều kiện thuận lợi để thu nhiều lợi nhuận."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc2",
+                  "question": "Nguyên nhân sâu xa dẫn đến sự tồn tại của cạnh tranh trong nền kinh tế thị trường là gì?",
+                  "options": [
+                    "Mong muốn duy nhất của các doanh nghiệp là làm từ thiện và chia sẻ lợi nhuận cho đối thủ, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Sự tồn tại nhiều chủ sở hữu với tư cách là những đơn vị kinh tế độc lập, tự do sản xuất, kinh doanh, có điều kiện sản xuất và lợi ích riêng khác nhau.",
+                    "Sự khan hiếm tuyệt đối của tài nguyên thiên nhiên và sự can thiệp hành chính của Nhà nước, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Việc mọi doanh nghiệp đều có cùng trình độ công nghệ, cùng vốn đầu tư và cùng mục tiêu sản xuất, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường."
+                  ],
+                  "correct": 1,
+                  "explanation": "Do có nhiều chủ sở hữu độc lập, tự do kinh doanh, có điều kiện sản xuất và lợi ích riêng khác nhau nên họ tất yếu phải ganh đua để giành lợi thế."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc3",
+                  "question": "Nhận định nào sau đây thể hiện đúng vai trò của cạnh tranh đối với người sản xuất?",
+                  "options": [
+                    "Làm triệt tiêu hoàn toàn động lực sáng tạo mẫu mã mới trên thị trường, theo cơ chế tự do tuyệt đối.",
+                    "Thúc đẩy người sản xuất năng động, nhạy bén, thường xuyên cải tiến kĩ thuật, áp dụng công nghệ mới và hợp lí hoá sản xuất.",
+                    "Khuyến khích doanh nghiệp giữ nguyên công nghệ lạc hậu để tiết kiệm chi phí đầu tư ban đầu, mà không cần đổi mới công nghệ.",
+                    "Giúp mọi doanh nghiệp dù yếu kém vẫn chắc chắn duy trì được lợi nhuận ổn định lâu dài, khi thiếu sự quản lí của pháp luật."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cạnh tranh buộc người sản xuất phải đổi mới công nghệ, nâng cao tay nghề, hợp lí hoá sản xuất để hạ chi phí và tăng chất lượng."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc4",
+                  "question": "Đối với người tiêu dùng, cạnh tranh lành mạnh mang lại lợi ích trực tiếp nào sau đây?",
+                  "options": [
+                    "Người tiêu dùng buộc phải mua hàng độc quyền với giá cao hơn, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Người tiêu dùng không cần quan tâm đến nguồn gốc xuất xứ hàng hoá, khi thiếu sự quản lí của pháp luật.",
+                    "Người tiêu dùng bị hạn chế quyền tiếp cận thông tin về sản phẩm, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Người tiêu dùng có nhiều sự lựa chọn về hàng hoá, dịch vụ với chất lượng tốt hơn, mẫu mã phong phú và giá cả hợp lí hơn."
+                  ],
+                  "correct": 3,
+                  "explanation": "Cạnh tranh lành mạnh giúp tăng sự lựa chọn, nâng chất lượng, đa dạng mẫu mã và giữ giá cả hợp lí cho người tiêu dùng."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc5",
+                  "question": "Hành vi nào sau đây là biểu hiện của cạnh tranh không lành mạnh?",
+                  "options": [
+                    "Tung tin đồn sai sự thật, gièm pha chất lượng sản phẩm của đối thủ trên mạng xã hội để lôi kéo khách hàng.",
+                    "Giảm giá bán thông qua việc ứng dụng trí tuệ nhân tạo để tối ưu hoá quy trình giao hàng, trên cùng phân khúc thị trường.",
+                    "Tổ chức chương trình chăm sóc khách hàng sau bán hàng chuyên nghiệp hơn đối thủ, khi thiếu sự quản lí của pháp luật.",
+                    "Nghiên cứu và đăng kí bảo hộ nhãn hiệu sản phẩm mới tại cơ quan có thẩm quyền, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại."
+                  ],
+                  "correct": 0,
+                  "explanation": "Gièm pha doanh nghiệp khác là hành vi cạnh tranh không lành mạnh bị pháp luật nghiêm cấm."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc6",
+                  "question": "Hành vi sử dụng bao bì, tên thương mại gần giống với nhãn hiệu nổi tiếng để khiến người mua nhầm lẫn thuộc dạng cạnh tranh không lành mạnh nào?",
+                  "options": [
+                    "Ép buộc trong kinh doanh.",
+                    "Xâm phạm bí mật kinh doanh.",
+                    "Gây rối hoạt động kinh doanh.",
+                    "Chỉ dẫn gây nhầm lẫn."
+                  ],
+                  "correct": 3,
+                  "explanation": "Làm giống bao bì, tên gọi, kiểu dáng để khách hàng nhầm lẫn là hành vi chỉ dẫn gây nhầm lẫn."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc7",
+                  "question": "Một công ty trả tiền cho nhân viên cũ của đối thủ để lấy toàn bộ công thức sản xuất và danh sách khách hàng chưa được công bố. Đây là hành vi gì?",
+                  "options": [
+                    "Mở rộng mạng lưới phân phối, trên cùng phân khúc thị trường.",
+                    "Học hỏi kinh nghiệm quản trị lành mạnh, bất chấp chuẩn mực đạo đức.",
+                    "Xâm phạm thông tin bí mật trong kinh doanh.",
+                    "Hợp tác chuyển giao công nghệ hợp pháp."
+                  ],
+                  "correct": 2,
+                  "explanation": "Thu thập, sử dụng thông tin bí mật trong kinh doanh của doanh nghiệp khác khi không được phép là xâm phạm bí mật kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc8",
+                  "question": "Bán hàng hoá dưới giá thành toàn bộ nhằm mục đích loại bỏ đối thủ cạnh tranh khỏi thị trường sẽ dẫn đến hậu quả nào?",
+                  "options": [
+                    "Giúp tối ưu hoá nguồn lực xã hội một cách bền vững, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Khiến các doanh nghiệp nhỏ khác dễ dàng gia nhập thị trường, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Tạo môi trường cạnh tranh minh bạch, bình đẳng hơn, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng.",
+                    "Gây rối loạn thị trường, làm tổn hại doanh nghiệp làm ăn chân chính và có thể dẫn tới độc quyền gây thiệt hại lâu dài cho người tiêu dùng."
+                  ],
+                  "correct": 3,
+                  "explanation": "Bán dưới giá thành toàn bộ để triệt hạ đối thủ là cạnh tranh không lành mạnh, về lâu dài dễ dẫn tới độc quyền và thiệt hại cho người tiêu dùng."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc9",
+                  "question": "Hậu quả nào sau đây KHÔNG phải do cạnh tranh không lành mạnh gây ra?",
+                  "options": [
+                    "Làm tổn hại môi trường kinh doanh, bất chấp chuẩn mực đạo đức.",
+                    "Thúc đẩy phân bổ nguồn lực xã hội hợp lí và bền vững hơn.",
+                    "Gây lãng phí nguồn lực xã hội, trên cùng phân khúc thị trường.",
+                    "Xâm hại quyền và lợi ích hợp pháp của doanh nghiệp khác và người tiêu dùng."
+                  ],
+                  "correct": 1,
+                  "explanation": "Phân bổ nguồn lực xã hội hợp lí là vai trò tích cực của cạnh tranh lành mạnh, không phải hậu quả của cạnh tranh không lành mạnh."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc10",
+                  "question": "Trong nền kinh tế thị trường, ai là người được khuyến khích phát huy tính năng động, sáng tạo để đáp ứng nhu cầu ngày càng cao của xã hội nhờ cạnh tranh?",
+                  "options": [
+                    "Chỉ có người tiêu dùng nước ngoài, bất chấp chuẩn mực đạo đức.",
+                    "Chỉ có các cơ quan quản lí thuế.",
+                    "Các chủ thể tham gia sản xuất, kinh doanh.",
+                    "Chỉ có các doanh nghiệp nhà nước, trên cùng phân khúc thị trường."
+                  ],
+                  "correct": 2,
+                  "explanation": "Cạnh tranh là động lực thúc đẩy mọi chủ thể kinh tế tham gia sản xuất, kinh doanh năng động và sáng tạo."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc11",
+                  "question": "Hành vi dùng vũ lực hoặc đe doạ để ép khách hàng, đại lí phải cắt đứt hợp đồng với đối thủ là hành vi nào?",
+                  "options": [
+                    "Liên kết chuỗi cung ứng.",
+                    "Quảng cáo so sánh trung thực.",
+                    "Khuyến mại hợp pháp.",
+                    "Ép buộc trong kinh doanh."
+                  ],
+                  "correct": 3,
+                  "explanation": "Đe doạ hoặc cưỡng ép khách hàng, đối tác không giao dịch với doanh nghiệp khác là hành vi ép buộc trong kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b1_h_mc12",
+                  "question": "Khi phát hiện một cửa hàng cạnh tranh với mình đăng thông tin giả mạo về an toàn thực phẩm của đối thủ, cách ứng xử đúng đắn của công dân là gì?",
+                  "options": [
+                    "Chia sẻ thêm để nhiều người biết và tránh xa đối thủ, khi thiếu sự quản lí của pháp luật.",
+                    "Không tiếp tay lan truyền thông tin sai sự thật, đồng thời lên án hoặc báo cơ quan chức năng xử lí.",
+                    "Tạo tài khoản ảo để đăng bài phản công tương tự, theo cơ chế tự do tuyệt đối.",
+                    "Im lặng và tự động giảm giá dưới giá thành để giữ khách, trên cùng phân khúc thị trường."
+                  ],
+                  "correct": 1,
+                  "explanation": "Công dân có trách nhiệm không tiếp tay và kịp thời phản ánh hành vi cạnh tranh không lành mạnh cho cơ quan có thẩm quyền."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b1_h_tf1",
+                  "context": "Tình huống: Năm 2026, trên thị trường xe điện và gọi xe công nghệ tại Việt Nam, các hãng liên tục nâng cấp pin, tối ưu thuật toán điều phối AI và tặng mã giảm giá cho khách hàng mới.",
+                  "statements": [
+                    {
+                      "text": "Cạnh tranh giữa các hãng giúp người tiêu dùng có nhiều lựa chọn tốt hơn với giá cả hợp lí.",
+                      "answer": true,
+                      "explanation": "Đúng, đây là vai trò tích cực của cạnh tranh đối với người tiêu dùng."
+                    },
+                    {
+                      "text": "Nguyên nhân của cuộc đua này xuất phát từ việc các hãng là những chủ thể kinh tế độc lập, có lợi ích riêng.",
+                      "answer": true,
+                      "explanation": "Đúng, đây là nguyên nhân dẫn đến cạnh tranh."
+                    },
+                    {
+                      "text": "Mọi chương trình khuyến mại, giảm giá cho khách hàng đều bị coi là bán phá giá trái pháp luật.",
+                      "answer": false,
+                      "explanation": "Sai, khuyến mại hợp pháp khác với bán dưới giá thành toàn bộ nhằm loại bỏ đối thủ."
+                    },
+                    {
+                      "text": "Việc nâng cấp công nghệ pin và tối ưu thuật toán AI là biểu hiện của cạnh tranh lành mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng, đây là biện pháp nâng cao chất lượng dịch vụ và năng suất."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b1_h_tf2",
+                  "context": "Tình huống: Một thương hiệu trà sữa mới mở thuê nhiều tài khoản ảo trên mạng xã hội năm 2026 để đồng loạt đánh giá 1 sao và bịa chuyện quán đối diện dùng nguyên liệu quá hạn.",
+                  "statements": [
+                    {
+                      "text": "Đây là hành vi cạnh tranh lành mạnh vì chỉ diễn ra trên không gian mạng.",
+                      "answer": false,
+                      "explanation": "Sai, dù diễn ra trên mạng xã hội thì gièm pha đối thủ vẫn là cạnh tranh không lành mạnh."
+                    },
+                    {
+                      "text": "Pháp luật chỉ xử lí hành vi này nếu quán đối diện bị phá sản hoàn toàn.",
+                      "answer": false,
+                      "explanation": "Sai, pháp luật nghiêm cấm hành vi cạnh tranh không lành mạnh ngay khi nó gây rối hoặc xâm hại lợi ích hợp pháp."
+                    },
+                    {
+                      "text": "Người tiêu dùng cũng chịu thiệt vì bị tiếp nhận thông tin sai lệch khi lựa chọn.",
+                      "answer": true,
+                      "explanation": "Đúng, thông tin giả làm méo mó quyết định tiêu dùng."
+                    },
+                    {
+                      "text": "Hành vi này xâm phạm quyền và lợi ích hợp pháp của doanh nghiệp đối diện.",
+                      "answer": true,
+                      "explanation": "Đúng, nó gây thiệt hại trực tiếp đến uy tín và doanh thu của đối thủ."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b1_h_tf3",
+                  "context": "Tình huống: Doanh nghiệp X đầu tư dây chuyền tự động hoá để hạ giá thành sản phẩm 15% so với thị trường, nhờ đó bán được nhiều hàng và mở rộng thị phần.",
+                  "statements": [
+                    {
+                      "text": "Hạ giá bán nhờ cải tiến công nghệ là hành vi cạnh tranh không lành mạnh.",
+                      "answer": false,
+                      "explanation": "Sai, đây là cạnh tranh lành mạnh dựa trên nâng cao năng suất."
+                    },
+                    {
+                      "text": "Hành vi của doanh nghiệp X góp phần thúc đẩy lực lượng sản xuất phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng, đổi mới công nghệ là động lực phát triển lực lượng sản xuất."
+                    },
+                    {
+                      "text": "Doanh nghiệp X vi phạm pháp luật vì làm các đối thủ giữ công nghệ cũ gặp khó khăn.",
+                      "answer": false,
+                      "explanation": "Sai, sự đào thải đối thủ lạc hậu qua năng suất là quy luật tất yếu của cạnh tranh lành mạnh."
+                    },
+                    {
+                      "text": "Người tiêu dùng được hưởng lợi từ việc tiếp cận sản phẩm có giá hợp lí hơn.",
+                      "answer": true,
+                      "explanation": "Đúng, chi phí giảm giúp giá bán cạnh tranh hơn."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b1_h_tf4",
+                  "context": "Tình huống: Trong một diễn đàn kinh doanh, bốn bạn học sinh bàn về khái niệm và hậu quả của cạnh tranh không lành mạnh.",
+                  "statements": [
+                    {
+                      "text": "Mọi hành vi ganh đua để thu lợi nhuận cao hơn đều trái với đạo đức kinh doanh.",
+                      "answer": false,
+                      "explanation": "Sai, chỉ những hành vi trái pháp luật, trái nguyên tắc trung thực, thiện chí mới là cạnh tranh không lành mạnh."
+                    },
+                    {
+                      "text": "Cạnh tranh không lành mạnh làm giảm niềm tin của xã hội đối với thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng, niềm tin của người tiêu dùng và nhà đầu tư bị suy giảm."
+                    },
+                    {
+                      "text": "Cạnh tranh không lành mạnh luôn giúp thị trường phát triển nhanh hơn trong dài hạn.",
+                      "answer": false,
+                      "explanation": "Sai, nó làm méo mó môi trường kinh doanh và gây lãng phí nguồn lực."
+                    },
+                    {
+                      "text": "Lôi kéo khách hàng bất chính bằng thông tin gây hiểu nhầm là cạnh tranh không lành mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng, đây là biểu hiện điển hình bị pháp luật cấm."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "ktpl11_b1_n_mc1",
+                  "question": "Năm 2026, một nền tảng thương mại điện tử nhỏ tung tính năng dùng AI tự động sao chép thiết kế gian hàng, mô tả sản phẩm và gắn logo na ná một thương hiệu thời trang Việt uy tín để kéo lưu lượng truy cập. Xét dưới góc độ KTPL 11, điều gì khiến hành vi này vừa vi phạm pháp luật vừa gây hại cho chính hệ sinh thái thị trường?",
+                  "options": [
+                    "Đây là ứng dụng công nghệ hợp pháp vì AI không bị điều chỉnh bởi quy tắc cạnh tranh, khi thiếu sự quản lí của pháp luật.",
+                    "Chỉ vi phạm khi thương hiệu gốc giảm trên 50% doanh thu trong quý, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Đây là chỉ dẫn gây nhầm lẫn và lợi dụng uy tín của chủ thể khác, làm suy giảm động lực sáng tạo và niềm tin của người tiêu dùng.",
+                    "Hành vi này giúp người tiêu dùng mua được hàng giống hàng hiệu với giá rẻ hơn nên hoàn toàn tích cực, trên cùng phân khúc thị trường."
+                  ],
+                  "correct": 2,
+                  "explanation": "Dù sử dụng công cụ AI hiện đại, việc bắt chước logo, giao diện để gây nhầm lẫn vẫn là cạnh tranh không lành mạnh, bóp méo môi trường kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc2",
+                  "question": "Một chuỗi cửa hàng tiện lợi lớn quyết định bán một mặt hàng thiết yếu dưới giá thành toàn bộ tại khu vực có 3 tiệm tạp hoá nhỏ trong vòng 6 tháng với ghi chú nội bộ 'dọn sạch mặt bằng cạnh tranh', sau đó tăng giá lên cao hơn mặt bằng chung. Điểm mấu chốt để phân biệt chiến lược này với chương trình khuyến mại hợp pháp là gì?",
+                  "options": [
+                    "Việc tăng giá sau đó là quyền tuyệt đối của doanh nghiệp nên không cần xét giai đoạn bán lỗ, theo cơ chế tự do tuyệt đối.",
+                    "Khuyến mại hợp pháp thường bị giới hạn cho nhóm khách hàng dưới 25 tuổi, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Mục đích loại bỏ đối thủ cạnh tranh bằng cách bán dưới giá thành toàn bộ thay vì kích cầu tiêu dùng hay xả hàng tồn kho chính đáng.",
+                    "Chỉ có doanh nghiệp nước ngoài mới có thể phạm lỗi bán phá giá, khi thiếu sự quản lí của pháp luật."
+                  ],
+                  "correct": 2,
+                  "explanation": "Theo SGK và Luật Cạnh tranh, bán dưới giá thành toàn bộ dẫn đến hoặc có khả năng dẫn đến loại bỏ đối thủ là hành vi cạnh tranh không lành mạnh."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc3",
+                  "question": "Giữa hai công ty phần mềm A và B cùng tham gia đấu thầu dự án chuyển đổi số năm 2026: Công ty A phát hiện một lỗi bảo mật thật sự trong sản phẩm cũ của B. Cách hành xử nào vừa thể hiện cạnh tranh lành mạnh vừa đảm bảo chuẩn mực đạo đức?",
+                  "options": [
+                    "Tập trung chứng minh năng lực bảo mật, tiêu chuẩn kiểm định độc lập của sản phẩm mình.",
+                    "Thuê KOL công nghệ livestream bóc phốt lỗi của B để tạo hiệu ứng truyền thông.",
+                    "Dùng lỗi đó để ép B phải rút lui khỏi gói thầu nếu không muốn bị công khai.",
+                    "Gửi email nặc danh kèm hình ảnh phóng đại tới khách hàng của B ngay trước giờ mở thầu."
+                  ],
+                  "correct": 0,
+                  "explanation": "Không lợi dụng thông tin để gièm pha hay ép buộc đối thủ; cạnh tranh lành mạnh dựa trên thực lực và quy trình minh bạch."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc4",
+                  "question": "Một nhân viên thiết kế rời công ty X sang làm cho công ty Y đối thủ. Trong buổi phỏng vấn, sếp công ty Y ngỏ ý tăng gấp đôi lương nếu bạn giao nộp bộ dữ liệu nghiên cứu thị trường chưa công bố của công ty X. Nếu xét ranh giới pháp luật và đạo đức cạnh tranh, người nhân viên cần nhận thức thế nào?",
+                  "options": [
+                    "Chụp ảnh lại thay vì gửi file gốc để tránh dấu vết kĩ thuật số, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Được phép giao nộp vì mình là người trực tiếp góp công thu thập dữ liệu đó, khi thiếu sự quản lí của pháp luật.",
+                    "Từ chối, vì việc tiết lộ và sử dụng thông tin bí mật trong kinh doanh của đối thủ là hành vi cạnh tranh không lành mạnh.",
+                    "Chỉ gửi cho công ty Y nếu công ty X chưa trả đủ thưởng cuối năm, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại."
+                  ],
+                  "correct": 2,
+                  "explanation": "Thông tin chưa công bố thuộc sở hữu của công ty X; việc tiết lộ, mua bán để cạnh tranh là xâm phạm bí mật kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc5",
+                  "question": "Một quán cà phê quảng cáo: '100% nguyên liệu hữu cơ sạch nhất khu vực, quán khác toàn pha hoá chất'. Dù quán có dùng hạt cà phê sạch thật, yếu tố nào khiến câu quảng cáo này rơi vào cạnh tranh không lành mạnh?",
+                  "options": [
+                    "Khẳng định '100% hữu cơ' chưa có giấy phép nhập khẩu, bất chấp chuẩn mực đạo đức.",
+                    "Đưa thông tin so sánh không có cơ sở và gièm pha, hạ uy tín của các doanh nghiệp khác.",
+                    "Quán không ghi rõ giờ mở cửa trong nội dung quảng cáo.",
+                    "Giá cà phê của quán cao hơn mặt bằng chung, trên cùng phân khúc thị trường."
+                  ],
+                  "correct": 1,
+                  "explanation": "Gièm pha, ám chỉ sai sự thật làm xấu hình ảnh đối thủ cạnh tranh là hành vi bị cấm dù doanh nghiệp có ưu điểm thật."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc6",
+                  "question": "Năm 2026, một số KOL livestream bán mỹ phẩm đồng loạt nhận hợp đồng ẩn để khen sản phẩm hãng A và chê bai thậm tệ hãng B mà không công khai đó là nội dung quảng cáo trả tiền. Hệ luỵ dài hạn nhất đối với thị trường là gì?",
+                  "options": [
+                    "Các hãng mỹ phẩm sẽ giảm hẳn việc sản xuất sản phẩm mới, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Gây nhiễu loạn thông tin, làm xói mòn niềm tin của người tiêu dùng và trừng phạt bất công những doanh nghiệp làm ăn trung thực.",
+                    "Chỉ ảnh hưởng tới doanh thu cá nhân của các KOL, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Không có hệ luỵ vì người tiêu dùng luôn tự kiểm chứng được chất lượng, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cạnh tranh không lành mạnh bóp méo niềm tin thị trường và tạo bất bình đẳng giữa doanh nghiệp trung thực và gian dối."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc7",
+                  "question": "Khi đánh giá một thị trường có sự cạnh tranh gay gắt về công nghệ xanh năm 2026 (như pin tái chế, bao bì sinh học), nhận định nào phản ánh ĐÚNG NHẤT quy luật hai mặt của cạnh tranh?",
+                  "options": [
+                    "Cạnh tranh vừa là động lực buộc doanh nghiệp đổi mới sáng tạo để sống sót, vừa tiềm ẩn nguy cơ phát sinh hành vi gian dối nếu thiếu kiểm soát pháp luật và đạo đức.",
+                    "Cạnh tranh càng gay gắt thì doanh nghiệp càng chắc chắn phải vi phạm pháp luật, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng.",
+                    "Chỉ có thể có đổi mới công nghệ khi Nhà nước xoá bỏ hoàn toàn sự cạnh tranh, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Người tiêu dùng không đóng vai trò gì trong việc định hướng cạnh tranh lành mạnh, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả."
+                  ],
+                  "correct": 0,
+                  "explanation": "Cạnh tranh tạo động lực tích cực mạnh mẽ nhưng luôn cần khuôn khổ pháp luật và đạo đức để ngăn ngừa cạnh tranh không lành mạnh."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc8",
+                  "question": "Một hãng vận tải công nghệ ký hợp đồng yêu cầu tài xế không được mở ứng dụng của đối thủ, nếu phát hiện sẽ khoá tài khoản vĩnh viễn dù tài xế không phải nhân viên toàn thời gian hưởng lương cứng. Tình huống này đặt ra câu hỏi gì về cạnh tranh?",
+                  "options": [
+                    "Tài xế luôn có nghĩa vụ tuyệt đối dù không có lương cứng, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Chính sách này chắc chắn giúp giảm cước phí cho hành khách về lâu dài, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Ranh giới giữa bảo vệ chất lượng dịch vụ và hành vi ép buộc, cản trở cạnh tranh gây thiệt hại cho đối tác và đối thủ.",
+                    "Đây là hình thức chăm sóc khách hàng đặc biệt, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả."
+                  ],
+                  "correct": 2,
+                  "explanation": "Áp đặt điều kiện độc quyền bất hợp lí để ngăn đối tác giao dịch với đối thủ có thể dẫn đến hạn chế cạnh tranh hoặc ép buộc trong kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc9",
+                  "question": "Một bạn học sinh nói: 'Cạnh tranh chỉ có ở giữa người bán với người bán thôi, còn người mua không tham gia cạnh tranh'. Nhận xét nào sau đây phản bác chính xác nhất?",
+                  "options": [
+                    "Cạnh tranh chỉ tồn tại trong ngành công nghiệp nặng, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng.",
+                    "Người mua chỉ cạnh tranh khi đi siêu thị dịp Tết, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Cạnh tranh diễn ra giữa các chủ thể kinh tế nói chung: người bán cạnh tranh nhau để bán được hàng giá tốt nhất, người mua cũng cạnh tranh nhau để mua được hàng hiếm hoặc giá rẻ nhất.",
+                    "Người mua không bao giờ muốn mua hàng giá rẻ hơn, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả."
+                  ],
+                  "correct": 2,
+                  "explanation": "Theo lí thuyết kinh tế thị trường, cạnh tranh tồn tại giữa người bán với nhau, giữa người mua với nhau và giữa người bán với người mua."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc10",
+                  "question": "Trong đợt mở bán vé concert lớn năm 2026, một nhóm đầu cơ dùng bot tự động gom hàng nghìn vé rồi bán lại gấp 3 lần giá gốc. Dù đây là hành vi kiếm lời từ chênh lệch, vì sao xã hội lên án?",
+                  "options": [
+                    "Vì việc dùng bot là phương pháp quảng cáo miễn phí, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Vì người tổ chức concert không thu được tiền từ vé gốc, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Vì nó làm sai lệch cơ hội tiếp cận công bằng của người tiêu dùng và gây rối loạn thị trường vé.",
+                    "Vì vé concert không thuộc danh mục hàng hoá, dịch vụ, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng."
+                  ],
+                  "correct": 2,
+                  "explanation": "Dùng công cụ tự động gây méo mó phân bổ nguồn cung làm tổn hại quyền lợi người tiêu dùng và trật tự thị trường."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc11",
+                  "question": "Tại sao việc các doanh nghiệp 'bắt tay ngầm' ấn định giá cao thay vì cạnh tranh lại đi ngược lại lợi ích của nền kinh tế thị trường?",
+                  "options": [
+                    "Vì khiến người lao động có quá nhiều thời gian nghỉ ngơi, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Vì triệt tiêu động lực cải tiến kĩ thuật, tước bỏ quyền lựa chọn giá hợp lí của người tiêu dùng và gây phân bổ nguồn lực kém hiệu quả.",
+                    "Vì làm giảm lượng tiền mặt lưu thông, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Vì làm tăng số lượng doanh nghiệp khởi nghiệp mới, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng."
+                  ],
+                  "correct": 1,
+                  "explanation": "Thoả thuận hạn chế cạnh tranh làm mất đi động lực sáng tạo và gây thiệt hại trực tiếp cho người tiêu dùng lẫn hiệu quả phân bổ nguồn lực."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc12",
+                  "question": "Một cửa hàng sửa chữa điện thoại uy tín thấy đối thủ mới mở gần đó dùng chiêu hạ giá 40% nhờ tráo linh kiện kém chất lượng. Trong tình thế phân vân giữa giữ chữ tín và sợ mất khách, quyết định nào mang lại lợi thế bền vững theo đúng vai trò tích cực của cạnh tranh?",
+                  "options": [
+                    "Thuê người tới gây rối trước cửa tiệm đối thủ vào giờ cao điểm, khi thiếu sự quản lí của pháp luật.",
+                    "Cũng tráo linh kiện rẻ hơn để hạ giá bằng đối thủ, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Minh bạch quy trình sửa chữa cho khách quan sát trực tiếp, cam kết bảo hành rõ ràng và nâng cao tay nghề kĩ thuật.",
+                    "Đóng cửa tiệm vì không thể cạnh tranh với hàng kém chất lượng, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại."
+                  ],
+                  "correct": 2,
+                  "explanation": "Lấy chất lượng, minh bạch và tay nghề làm lợi thế là con đường cạnh tranh lành mạnh bền vững, xây dựng niềm tin khách hàng."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc13",
+                  "question": "Khi so sánh 'cạnh tranh lành mạnh' và 'cạnh tranh không lành mạnh', tiêu chí phân biệt cốt lõi nhất là gì?",
+                  "options": [
+                    "Quy mô vốn lớn hay nhỏ của doanh nghiệp, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Mức doanh thu tuyệt đối mà doanh nghiệp đạt được trong năm, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Việc hành vi đó có tuân thủ pháp luật, nguyên tắc thiện chí, trung thực, tập quán thương mại và chuẩn mực đạo đức kinh doanh hay không.",
+                    "Việc doanh nghiệp có sử dụng công nghệ số hay không, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng."
+                  ],
+                  "correct": 2,
+                  "explanation": "Pháp luật và chuẩn mực thiện chí, trung thực, đạo đức kinh doanh là ranh giới cốt lõi phân biệt hai loại cạnh tranh."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc14",
+                  "question": "Một hãng sản xuất đồ uống tung chiến dịch 'Đổi vỏ chai nhựa lấy giảm giá' và công bố minh bạch tỉ lệ nhựa tái chế thật. Về mặt kinh tế, động thái này thể hiện điều gì?",
+                  "options": [
+                    "Hành vi ép buộc khách hàng phải mua thêm nước mới được bỏ rác, trên cùng phân khúc thị trường.",
+                    "Sự lãng phí nguồn lực xã hội vì tốn thêm chi phí thu gom, khi thiếu sự quản lí của pháp luật.",
+                    "Hành vi gây rối thị trường bao bì nhựa, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Cạnh tranh lành mạnh gắn với đổi mới giá trị và trách nhiệm môi trường, giúp thu hút nhóm khách hàng tiêu dùng xanh."
+                  ],
+                  "correct": 3,
+                  "explanation": "Cạnh tranh bằng giá trị bền vững và minh bạch giúp vừa tăng sức hút thương hiệu vừa tạo lợi ích xã hội."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc15",
+                  "question": "Doanh nghiệp A bị tố cáo lôi kéo nhân sự chủ chốt của doanh nghiệp B. Hành vi này được xem là bình thường hay cạnh tranh không lành mạnh?",
+                  "options": [
+                    "Luôn luôn hợp pháp kể cả khi ép nhân sự mang theo toàn bộ mã nguồn độc quyền.",
+                    "Bình thường nếu mời chào bằng lương thưởng, môi trường làm việc tốt đúng luật.",
+                    "Chỉ hợp pháp đối với doanh nghiệp có vốn nhà nước, trên cùng phân khúc thị trường.",
+                    "Luôn luôn là cạnh tranh không lành mạnh vì mọi nhân sự đều thuộc sở hữu trọn đời của công ty B."
+                  ],
+                  "correct": 1,
+                  "explanation": "Thị trường lao động mở cho phép thu hút nhân tài bằng đãi ngộ; ranh giới vi phạm là thủ đoạn bất chính hoặc xâm phạm bí mật kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc16",
+                  "question": "Yếu tố nào sau đây thúc đẩy người sản xuất phân bổ nguồn lực hợp lí nhất trong nền kinh tế thị trường?",
+                  "options": [
+                    "Áp lực cạnh tranh đòi hỏi phải giảm chi phí đầu vào và hướng nguồn lực tới những ngành, sản phẩm xã hội cần nhất.",
+                    "Sự trợ cấp không điều kiện từ ngân sách, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Tâm lí làm theo phong trào mà không tính toán hiệu quả, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Chỉ tiêu hành chính cố định không thay đổi trong nhiều năm, khi thiếu sự quản lí của pháp luật."
+                  ],
+                  "correct": 0,
+                  "explanation": "Cạnh tranh ép doanh nghiệp tối ưu chi phí và dịch chuyển nguồn lực vào nơi có hiệu quả cao, đáp ứng nhu cầu thị trường."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc17",
+                  "question": "Trong trường hợp một doanh nghiệp nhỏ ở Việt Nam muốn cạnh tranh với các sàn xuyên biên giới giá siêu rẻ năm 2026, hướng đi nào phù hợp nhất với vai trò tích cực của cạnh tranh?",
+                  "options": [
+                    "Kêu gọi người tiêu dùng tẩy chay mọi sản phẩm sản xuất ở nước ngoài bất kể chất lượng, khi thiếu sự quản lí của pháp luật.",
+                    "Bán dưới giá thành vô thời hạn dù không có vốn dự phòng, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Làm giả giấy tờ kiểm định chất lượng để giảm chi phí, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Cải thiện tốc độ giao hàng nội địa, cá nhân hoá dịch vụ hậu mãi, nâng chất lượng sản phẩm và xây dựng uy tín thương hiệu thật."
+                  ],
+                  "correct": 3,
+                  "explanation": "Tập trung vào lợi thế chất lượng, tốc độ, dịch vụ và uy tín là chiến lược cạnh tranh lành mạnh và khả thi."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc18",
+                  "question": "Một công ty thực phẩm dùng hình ảnh người mặc áo blouse trắng giả làm bác sĩ để khẳng định sản phẩm của mình 'tốt gấp 10 lần hãng đối thủ'. Đây là sự kết hợp của những sai phạm nào?",
+                  "options": [
+                    "Quảng cáo sáng tạo và khuyến khích tiêu dùng, trên cùng phân khúc thị trường.",
+                    "Quảng cáo gian dối gây nhầm lẫn và gièm pha đối thủ cạnh tranh không lành mạnh.",
+                    "Hỗ trợ truyền thông y tế cộng đồng, khi thiếu sự quản lí của pháp luật.",
+                    "Liên doanh, liên kết kinh tế, theo cơ chế tự do tuyệt đối."
+                  ],
+                  "correct": 1,
+                  "explanation": "Giả danh chuyên gia y tế để đánh tráo niềm tin và hạ thấp đối thủ là hành vi vi phạm cả luật quảng cáo lẫn luật cạnh tranh."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc19",
+                  "question": "Vì sao học sinh THPT cũng cần hiểu và thực hiện đúng trách nhiệm công dân về cạnh tranh?",
+                  "options": [
+                    "Vì pháp luật bắt buộc mọi học sinh phải đăng kí hộ kinh doanh, trên cùng phân khúc thị trường.",
+                    "Vì chỉ cần học thuộc để thi, không có ứng dụng thực tế nào.",
+                    "Vì học sinh THPT là lực lượng quản lí thị trường chính, theo cơ chế tự do tuyệt đối.",
+                    "Vì học sinh là người tiêu dùng hằng ngày và là chủ thể kinh tế tương lai."
+                  ],
+                  "correct": 3,
+                  "explanation": "Hiểu đúng cạnh tranh giúp học sinh trở thành người tiêu dùng thông thái và chủ thể kinh doanh có trách nhiệm sau này."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc20",
+                  "question": "Một nền tảng đặt phòng đăng giá phòng khách sạn thấp bất thường trên trang tìm kiếm, nhưng khi khách bấm thanh toán thì cộng thêm hàng loạt phụ phí bắt buộc khiến giá thực tế cao hơn đối thủ. Xét dưới góc độ cạnh tranh, điều này gây tác hại gì?",
+                  "options": [
+                    "Làm sai lệch thông tin giá cả, gây nhầm lẫn cho người tiêu dùng và tạo lợi thế bất công so với các nền tảng niêm yết giá minh bạch.",
+                    "Giúp khách hàng rèn luyện tính kiên nhẫn, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng.",
+                    "Giúp giảm áp lực lạm phát toàn xã hội, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Là cách chia sẻ lợi nhuận công bằng với khách sạn, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường."
+                  ],
+                  "correct": 0,
+                  "explanation": "Ẩn phí để tạo ấn tượng giá rẻ giả tạo là hành vi thiếu trung thực, làm méo mó sự so sánh cạnh tranh trên thị trường."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc21",
+                  "question": "Câu tục ngữ 'Thương trường như chiến trường' nếu hiểu theo hướng tích cực trong nền kinh tế hiện đại nên gắn liền với điều kiện nào?",
+                  "options": [
+                    "Không bao giờ hợp tác với bất kì đối tác nào, khi thiếu sự quản lí của pháp luật.",
+                    "Dùng mọi thủ đoạn để triệt hạ đối thủ.",
+                    "Giấu kín toàn bộ thông tin về thành phần sản phẩm, theo cơ chế tự do tuyệt đối.",
+                    "Ganh đua quyết liệt về năng suất, chất lượng, sáng tạo nhưng luôn trong khuôn khổ pháp luật và đạo đức kinh doanh."
+                  ],
+                  "correct": 3,
+                  "explanation": "Cạnh tranh quyết liệt nhưng phải lành mạnh, tuân thủ luật pháp và đạo đức."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc22",
+                  "question": "Một doanh nghiệp sản xuất phần cứng bị đối thủ liên tục gửi yêu cầu đặt hàng ảo rồi huỷ vào phút chót để làm nghẽn kho và đội chi phí vận hành. Đây là hành vi nào?",
+                  "options": [
+                    "Cạnh tranh lành mạnh bằng thử nghiệm thị trường.",
+                    "Gây rối hoạt động kinh doanh của doanh nghiệp khác.",
+                    "Xâm phạm bí mật kinh doanh, trên cùng phân khúc thị trường.",
+                    "Chỉ dẫn gây nhầm lẫn, theo cơ chế tự do tuyệt đối."
+                  ],
+                  "correct": 1,
+                  "explanation": "Đặt hàng ảo gây đình trệ kho vận, làm gián đoạn hoạt động kinh doanh của đối thủ là hành vi gây rối hoạt động kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc23",
+                  "question": "Nếu một quốc gia có môi trường cạnh tranh minh bạch và lành mạnh, tác động vĩ mô nào dễ xảy ra nhất?",
+                  "options": [
+                    "Giá cả mọi mặt hàng tăng đột biến không kiểm soát, khi thiếu sự quản lí của pháp luật.",
+                    "Số lượng hàng hoá trên thị trường sụt giảm mạnh, mà không cần đổi mới công nghệ.",
+                    "Nguồn vốn đầu tư nước ngoài rút đi vì thiếu độc quyền, theo cơ chế tự do tuyệt đối.",
+                    "Năng lực cạnh tranh quốc gia được nâng cao, thúc đẩy tăng trưởng kinh tế bền vững và sáng tạo công nghệ."
+                  ],
+                  "correct": 3,
+                  "explanation": "Cạnh tranh lành mạnh nâng cao năng lực cạnh tranh của nền kinh tế và thúc đẩy tăng trưởng."
+                },
+                {
+                  "id": "ktpl11_b1_n_mc24",
+                  "question": "Người bạn cùng lớp rủ bạn nhận tiền công 200.000đ để dùng 5 tài khoản ảo bình luận 'quán A bán đồ ăn có dị vật' dù chưa bao giờ đến quán đó. Lựa chọn đúng đắn và có trách nhiệm nhất là gì?",
+                  "options": [
+                    "Làm nhưng không ghi rõ tên quán A mà chỉ nói bóng gió địa chỉ, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Nhận làm vì số tiền nhỏ không đủ gây phá sản cho quán A, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Từ chối và giải thích rằng đó là hành vi tiếp tay cho cạnh tranh không lành mạnh, có thể gây thiệt hại cho quán và vi phạm pháp luật.",
+                    "Chỉ làm nếu bạn kia chia thêm 100.000đ, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng."
+                  ],
+                  "correct": 2,
+                  "explanation": "Tiếp tay tung tin giả trên mạng xã hội là hành vi gièm pha, vi phạm pháp luật và đạo đức."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b1_n_tf1",
+                  "context": "Tình huống: Một hãng xe điện mới năm 2026 công bố minh bạch kết quả kiểm định an toàn pin từ tổ chức độc lập, đồng thời giảm giá bán 10% nhờ tối ưu hoá chuỗi cung ứng pin nội địa.",
+                  "statements": [
+                    {
+                      "text": "Việc tối ưu chuỗi cung ứng để hạ giá là biểu hiện của cạnh tranh lành mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng, hạ chi phí bằng năng suất và công nghệ là lành mạnh."
+                    },
+                    {
+                      "text": "Minh bạch kết quả kiểm định giúp người tiêu dùng có căn cứ đánh giá chất lượng.",
+                      "answer": true,
+                      "explanation": "Đúng, thông tin trung thực bảo vệ quyền lợi người mua."
+                    },
+                    {
+                      "text": "Hành vi này là bán phá giá trái pháp luật vì giá bán giảm tới 10%.",
+                      "answer": false,
+                      "explanation": "Sai, giảm giá nhờ giảm chi phí sản xuất hợp lí không phải bán dưới giá thành nhằm loại bỏ đối thủ."
+                    },
+                    {
+                      "text": "Động thái này tạo áp lực buộc các hãng xe khác phải tiếp tục cải tiến công nghệ.",
+                      "answer": true,
+                      "explanation": "Đúng, cạnh tranh lành mạnh lan toả động lực đổi mới toàn ngành."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b1_n_tf2",
+                  "context": "Tình huống: Bốn nhận định về hành vi 'đặt hàng ảo để bom hàng' nhằm vào shop đối thủ trên sàn thương mại điện tử năm 2026.",
+                  "statements": [
+                    {
+                      "text": "Nó làm lãng phí chi phí vận chuyển, nhân lực đóng gói và nguồn lực xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng, trực tiếp gây lãng phí và thiệt hại tài chính."
+                    },
+                    {
+                      "text": "Người tiêu dùng không hề liên quan đến hậu quả của việc cạnh tranh xấu này.",
+                      "answer": false,
+                      "explanation": "Sai, chi phí rủi ro tăng lên thường bị cộng vào giá bán chung của thị trường."
+                    },
+                    {
+                      "text": "Shop bị hại vẫn không chịu thiệt hại nếu nhân viên tự chịu tiền ship.",
+                      "answer": false,
+                      "explanation": "Sai, chi phí, thời gian và hàng hoàn đều gây thiệt hại thực tế cho shop và cả người giao hàng."
+                    },
+                    {
+                      "text": "Hành vi này chỉ là trò đùa trên mạng, không thuộc phạm vi cạnh tranh không lành mạnh.",
+                      "answer": false,
+                      "explanation": "Sai, đây là hành vi gây rối hoạt động kinh doanh của doanh nghiệp khác."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b1_n_tf3",
+                  "context": "Tình huống: Tại một thị trấn, chỉ có 1 công ty độc quyền cung cấp dịch vụ internet tốc độ cao trong nhiều năm. Năm 2026, 2 công ty mới gia nhập thị trường.",
+                  "statements": [
+                    {
+                      "text": "Sự cạnh tranh này chắc chắn làm giảm hoàn toàn chất lượng mạng ở thị trấn.",
+                      "answer": false,
+                      "explanation": "Sai, cạnh tranh lành mạnh thường thúc đẩy cải thiện chất lượng dịch vụ."
+                    },
+                    {
+                      "text": "Để giữ khách, cả 3 công ty đều bắt buộc phải nâng cấp đường truyền thay vì thoả thuận tăng giá chung.",
+                      "answer": true,
+                      "explanation": "Đúng, thoả thuận tăng giá làm hại người tiêu dùng; cạnh tranh lành mạnh thúc đẩy nâng chất lượng."
+                    },
+                    {
+                      "text": "Trước năm 2026, do thiếu cạnh tranh nên người dân ít có động lực được hưởng giá tốt hơn.",
+                      "answer": true,
+                      "explanation": "Đúng, độc quyền làm giảm sức ép phải nâng chất lượng và hạ giá."
+                    },
+                    {
+                      "text": "Khi có thêm 2 công ty, sự tồn tại nhiều chủ thể độc lập sẽ hình thành cạnh tranh.",
+                      "answer": true,
+                      "explanation": "Đúng, nhiều chủ sở hữu độc lập là nguyên nhân dẫn đến cạnh tranh."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b1_n_tf4",
+                  "context": "Tình huống: Phân vân đạo đức — Công ty A phát hiện một lỗ hổng lớn trong hệ thống thanh toán của chính mình. Nếu công bố ngay, giá cổ phiếu sẽ giảm; nếu giấu để âm thầm vá lỗi, khách hàng có nguy cơ mất tiền trong 48 giờ tới.",
+                  "statements": [
+                    {
+                      "text": "Trong mọi tình huống, lợi nhuận ngắn hạn phải đặt cao hơn an toàn tài sản của khách hàng.",
+                      "answer": false,
+                      "explanation": "Sai, đạo đức và pháp luật yêu cầu tôn trọng quyền lợi hợp pháp của người tiêu dùng."
+                    },
+                    {
+                      "text": "Giấu thông tin để giữ hình ảnh cạnh tranh ngắn hạn là biểu hiện của cạnh tranh lành mạnh.",
+                      "answer": false,
+                      "explanation": "Sai, che giấu rủi ro nghiêm trọng gây thiệt hại cho khách hàng là thiếu trung thực và vô đạo đức."
+                    },
+                    {
+                      "text": "Chủ động cảnh báo và tạm khoá tính năng rủi ro giúp bảo vệ niềm tin dài hạn của người tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng, minh bạch và bảo vệ khách hàng là nền tảng uy tín bền vững."
+                    },
+                    {
+                      "text": "Cách xử lí minh bạch góp phần xây dựng môi trường kinh doanh đáng tin cậy hơn.",
+                      "answer": true,
+                      "explanation": "Đúng, góp phần giữ vững chuẩn mực và niềm tin thị trường."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b1_n_tf5",
+                  "context": "Tình huống: Một doanh nghiệp thời trang trong nước sử dụng hình ảnhAI tạo ra gần giống mẫu áo vừa ra mắt của nhà thiết kế độc lập khác và bán rẻ hơn 60%.",
+                  "statements": [
+                    {
+                      "text": "Việc lợi dụng chất xám sáng tạo của người khác làm nản lòng các nhà thiết kế chân chính.",
+                      "answer": true,
+                      "explanation": "Đúng, làm suy yếu động lực đổi mới sáng tạo trên thị trường."
+                    },
+                    {
+                      "text": "Người tiêu dùng chọn hàng rẻ do hiểu lầm nguồn gốc cũng bị xâm phạm quyền lợi.",
+                      "answer": true,
+                      "explanation": "Đúng, thông tin không trung thực làm sai lệch quyết định mua hàng."
+                    },
+                    {
+                      "text": "Do có dùng AI chỉnh sửa 5% chi tiết nên không bao giờ bị coi là gây nhầm lẫn.",
+                      "answer": false,
+                      "explanation": "Sai, chỉ cần khiến khách hàng nhầm lẫn về nguồn gốc/thiết kế và xâm phạm quyền lợi hợp pháp là vi phạm."
+                    },
+                    {
+                      "text": "Mọi sản phẩm có giá rẻ hơn đối thủ 60% đều là vi phạm pháp luật.",
+                      "answer": false,
+                      "explanation": "Sai, giá rẻ nhờ tối ưu sản xuất hợp pháp và không nhái thiết kế thì hoàn toàn bình thường."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b1_n_tf6",
+                  "context": "Tình huống: Một công ty nông sản A kí hợp đồng bao tiêu với nông dân, cam kết hỗ trợ giống sạch để tạo sản phẩm truy xuất nguồn gốc, cạnh tranh với thương hiệu ngoại nhập.",
+                  "statements": [
+                    {
+                      "text": "Hợp tác với nông dân để nâng chuẩn chất lượng là hướng cạnh tranh lành mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng, nâng cao chất lượng và giá trị gia tăng cho sản phẩm."
+                    },
+                    {
+                      "text": "Điều này không giúp ích gì cho việc sử dụng hiệu quả nguồn lực xã hội.",
+                      "answer": false,
+                      "explanation": "Sai, giúp phân bổ và nâng hiệu quả đất đai, lao động nông nghiệp."
+                    },
+                    {
+                      "text": "Người tiêu dùng có thêm lựa chọn an toàn với nguồn gốc rõ ràng.",
+                      "answer": true,
+                      "explanation": "Đúng, mang lại lợi ích trực tiếp cho người tiêu dùng."
+                    },
+                    {
+                      "text": "Chỉ doanh nghiệp lớn có vốn nghìn tỉ mới có thể cạnh tranh lành mạnh.",
+                      "answer": false,
+                      "explanation": "Sai, mọi quy mô doanh nghiệp đều có thể cạnh tranh bằng chất lượng và chữ tín."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b1_n_tf7",
+                  "context": "Tình huống: Trong đại hội cổ đông, ban lãnh đạo tranh luận về việc có nên mua dữ liệu số điện thoại khách hàng rò rỉ trên mạng để gọi quảng cáo cạnh tranh trực tiếp với đối thủ hay không.",
+                  "statements": [
+                    {
+                      "text": "Mua dữ liệu rò rỉ là hành vi xâm phạm bí mật kinh doanh và quyền riêng tư cá nhân.",
+                      "answer": true,
+                      "explanation": "Đúng, vừa vi phạm quy định bảo vệ dữ liệu cá nhân vừa cạnh tranh không lành mạnh."
+                    },
+                    {
+                      "text": "Nếu chỉ dùng để nhắn tin chúc mừng và tặng mã giảm giá thì hoàn toàn vô hại.",
+                      "answer": false,
+                      "explanation": "Sai, nguồn gốc dữ liệu bất hợp pháp vẫn làm hành vi đó sai phạm."
+                    },
+                    {
+                      "text": "Lợi thế cạnh tranh xây dựng trên dữ liệu đánh cắp là lợi thế bền vững.",
+                      "answer": false,
+                      "explanation": "Sai, tiềm ẩn rủi ro pháp lí và mất uy tín nghiêm trọng."
+                    },
+                    {
+                      "text": "Doanh nghiệp làm ăn chân chính nên thu thập khách hàng qua trải nghiệm và sự đồng thuận tự nguyện.",
+                      "answer": true,
+                      "explanation": "Đúng, đảm bảo trung thực và tôn trọng khách hàng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b1_n_tf8",
+                  "context": "Tình huống: Đánh giá câu nói 'Cạnh tranh là bản chất của kinh tế thị trường nên pháp luật không nên can thiệp bất cứ điều gì'.",
+                  "statements": [
+                    {
+                      "text": "Phát biểu này đúng hoàn toàn vì thị trường tự do sẽ tự xử lí mọi gian lận.",
+                      "answer": false,
+                      "explanation": "Sai, thiếu pháp luật sẽ khiến cạnh tranh không lành mạnh và độc quyền bùng phát."
+                    },
+                    {
+                      "text": "Nhà nước cần ban hành luật cạnh tranh để bảo vệ những chủ thể làm ăn trung thực.",
+                      "answer": true,
+                      "explanation": "Đúng, pháp luật tạo sân chơi công bằng."
+                    },
+                    {
+                      "text": "Cạnh tranh không lành mạnh không bao giờ làm tổn hại đến uy tín nền kinh tế quốc gia.",
+                      "answer": false,
+                      "explanation": "Sai, môi trường kinh doanh thiếu minh bạch làm suy giảm uy tín và sức hút đầu tư."
+                    },
+                    {
+                      "text": "Người tiêu dùng sẽ được bảo vệ tốt hơn khi có sự giám sát đối với cạnh tranh không lành mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng, hạn chế hàng giả, thông tin sai lệch và thao túng giá."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            }
+          }
+        },
+        {
+          "id": "bai2",
+          "title": "Bài 2: Cung – cầu trong nền kinh tế thị trường",
+          "summaryHtml": "<h3 class=\"font-bold text-slate-900 text-base mb-2\">1. Khái niệm cung và các yếu tố ảnh hưởng đến cung</h3><p class=\"mb-2\"><strong>Cung</strong> là số lượng hàng hoá, dịch vụ mà người bán có khả năng và sẵn sàng bán ở các mức giá khác nhau trong một thời kì nhất định.</p><p class=\"mb-2\"><strong>Các yếu tố ảnh hưởng đến cung:</strong> Giá cả của hàng hoá, dịch vụ đó; chi phí sản xuất (giá yếu tố đầu vào); trình độ công nghệ; số lượng người bán trên thị trường; kì vọng của người sản xuất về giá cả tương lai; chính sách của Nhà nước (thuế, trợ cấp...); điều kiện tự nhiên (thời tiết, thiên tai...).</p><h3 class=\"font-bold text-slate-900 text-base mb-2\">2. Khái niệm cầu và các yếu tố ảnh hưởng đến cầu</h3><p class=\"mb-2\"><strong>Cầu</strong> là lượng hàng hoá, dịch vụ mà người tiêu dùng có khả năng mua và sẵn sàng mua ở các mức giá khác nhau trong một thời kì nhất định.</p><p class=\"mb-2\"><strong>Các yếu tố ảnh hưởng đến cầu:</strong> Giá cả của hàng hoá, dịch vụ đó; thu nhập của người tiêu dùng; thị hiếu, sở thích; giá cả của hàng hoá liên quan (hàng hoá thay thế, hàng hoá bổ sung); số lượng người mua; kì vọng của người tiêu dùng về giá cả và thu nhập trong tương lai.</p><h3 class=\"font-bold text-slate-900 text-base mb-2\">3. Mối quan hệ cung – cầu trong nền kinh tế thị trường</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Cung – cầu tác động lẫn nhau:</strong> Khi cầu tăng làm sản xuất mở rộng → cung tăng; khi cầu giảm làm sản xuất thu hẹp → cung giảm.</li><li><strong>Cung – cầu ảnh hưởng đến giá cả thị trường:</strong> Khi cung lớn hơn cầu → giá cả giảm xuống; khi cung nhỏ hơn cầu → giá cả tăng lên; khi cung bằng cầu → giá cả thị trường cân bằng (ổn định).</li><li><strong>Giá cả ảnh hưởng đến cung – cầu:</strong> Khi giá tăng → khuyến khích mở rộng sản xuất (cung tăng) nhưng làm người tiêu dùng giảm mua (cầu giảm); khi giá giảm → cung giảm nhưng cầu tăng.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">4. Vai trò của quan hệ cung – cầu</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Đối với chủ thể sản xuất, kinh doanh:</strong> Là căn cứ để quyết định mở rộng hay thu hẹp sản xuất, kinh doanh nhằm thu được lợi nhuận cao nhất; lựa chọn thời điểm và mặt hàng sản xuất phù hợp.</li><li><strong>Đối với chủ thể tiêu dùng:</strong> Là căn cứ để lựa chọn mua hàng hoá phù hợp với nhu cầu và khả năng thanh toán (mua khi cung lớn hơn cầu để có giá hợp lí...).</li><li><strong>Đối với Nhà nước:</strong> Là căn cứ để ban hành các chính sách điều tiết thị trường hợp lí (ổn định giá cả, kích cầu, hỗ trợ sản xuất, chống đầu cơ tích trữ...).</li></ul><div class=\"bg-purple-50 border-2 border-purple-300 rounded-xl p-4 my-4 shadow-sm\"><div class=\"flex items-center gap-2 mb-2 pb-2 border-b border-purple-200\"><span class=\"inline-block w-2.5 h-2.5 rounded-full bg-purple-600\"></span><h4 class=\"font-bold text-purple-900 uppercase tracking-wide text-sm\">EM CẦN NHỚ (BẢNG TÍM SGK — BÀI 2)</h4></div><div class=\"text-purple-950 text-sm leading-relaxed space-y-2\"><p><strong>• Cung</strong> là số lượng hàng hoá, dịch vụ mà người bán có khả năng và sẵn sàng bán ở các mức giá khác nhau trong một thời kì nhất định. Các yếu tố ảnh hưởng đến cung gồm: giá cả, chi phí sản xuất, công nghệ, số lượng người bán, chính sách thuế/trợ cấp, kì vọng giá, điều kiện tự nhiên.</p><p><strong>• Cầu</strong> là lượng hàng hoá, dịch vụ mà người tiêu dùng có khả năng mua và sẵn sàng mua ở các mức giá khác nhau trong một thời kì nhất định. Các yếu tố ảnh hưởng đến cầu gồm: giá cả, thu nhập, thị hiếu, giá hàng hoá liên quan (thay thế, bổ sung), số lượng người mua, kì vọng tương lai.</p><p><strong>• Mối quan hệ cung – cầu:</strong> Cung và cầu có mối quan hệ chặt chẽ, tác động qua lại lẫn nhau; đồng thời ảnh hưởng đến giá cả thị trường (cung &lt; cầu → giá tăng; cung &gt; cầu → giá giảm; cung = cầu → giá ổn định) và chịu sự tác động ngược lại từ giá cả.</p><p><strong>• Vai trò của quan hệ cung – cầu:</strong> Giúp <em>người sản xuất</em> quyết định mở rộng hay thu hẹp sản xuất; giúp <em>người tiêu dùng</em> lựa chọn mua hàng phù hợp nhu cầu và túi tiền; giúp <em>Nhà nước</em> đề ra biện pháp, chính sách điều tiết thị trường hiệu quả.</p></div></div>",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "ktpl11_b2_h_mc1",
+                  "question": "Trong kinh tế học, 'cung' được định nghĩa là gì?",
+                  "options": [
+                    "Tổng số hàng hoá đang tồn trong kho của tất cả các gia đình, trong một chu kì sản xuất nhất định.",
+                    "Số lượng hàng hoá, dịch vụ mà người bán có khả năng và sẵn sàng bán ở các mức giá khác nhau trong một thời kì nhất định.",
+                    "Số lượng hàng hoá mà người tiêu dùng mơ ước sở hữu nhưng chưa có tiền mua, bất kể khả năng thanh toán thực tế.",
+                    "Lượng tiền mặt mà Ngân hàng Nhà nước phát hành hằng năm, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cung phải gắn với cả 'có khả năng bán' và 'sẵn sàng bán' ở các mức giá khác nhau trong một thời kì nhất định."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc2",
+                  "question": "Yếu tố nào sau đây thể hiện đúng bản chất của 'cầu'?",
+                  "options": [
+                    "Chỉ cần có nhiều tiền tiết kiệm trong ngân hàng, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Chỉ cần có nhu cầu và sở thích đối với sản phẩm, bất kể chi phí đầu vào, trình độ công nghệ hay thời tiết có biến động.",
+                    "Vừa có nhu cầu, sẵn sàng mua, vừa phải có khả năng thanh toán ở các mức giá khác nhau trong một thời kì nhất định.",
+                    "Số lượng sản phẩm mà doanh nghiệp bắt buộc phải sản xuất theo chỉ tiêu, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi."
+                  ],
+                  "correct": 2,
+                  "explanation": "Cầu đòi hỏi đồng thời 'có khả năng mua' (thanh toán) và 'sẵn sàng mua'."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc3",
+                  "question": "Trong điều kiện các yếu tố khác không đổi, khi cung nhỏ hơn cầu trên thị trường thì giá cả sẽ biến động như thế nào?",
+                  "options": [
+                    "Giá cả có xu hướng tăng lên.",
+                    "Giá cả giảm xuống dưới giá trị, theo dự đoán chủ quan ngắn hạn.",
+                    "Giá cả giữ nguyên không đổi, khi các yếu tố khác không đổi.",
+                    "Giá cả trở về bằng 0, tại mọi mức giá trên thị trường."
+                  ],
+                  "correct": 0,
+                  "explanation": "Khi cung < cầu (khan hiếm hàng hoá), người mua cạnh tranh nhau khiến giá cả tăng lên."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc4",
+                  "question": "Khi cung lớn hơn cầu trên thị trường, điều gì thường xảy ra?",
+                  "options": [
+                    "Các doanh nghiệp đồng loạt mở rộng quy mô sản xuất, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi.",
+                    "Giá cả thị trường giảm xuống, buộc người sản xuất cân nhắc thu hẹp sản xuất hoặc giảm giá bán.",
+                    "Người tiêu dùng lập tức ngừng mua hàng hoàn toàn, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Giá cả thị trường tăng vọt không kiểm soát, bất kể khả năng thanh toán thực tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cung > cầu dẫn đến dư thừa hàng hoá, giá cả giảm xuống."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc5",
+                  "question": "Yếu tố nào sau đây ảnh hưởng trực tiếp đến CUNG của mặt hàng rau sạch?",
+                  "options": [
+                    "Thị hiếu thời trang của giới trẻ, tại mọi mức giá trên thị trường.",
+                    "Chi phí phân bón, hạt giống và điều kiện thời tiết.",
+                    "Thu nhập trung bình của khách du lịch nước ngoài, khi các yếu tố khác không đổi.",
+                    "Giá bán của xe máy điện, theo dự đoán chủ quan ngắn hạn."
+                  ],
+                  "correct": 1,
+                  "explanation": "Chi phí đầu vào và điều kiện tự nhiên là yếu tố trực tiếp tác động đến cung nông sản."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc6",
+                  "question": "Khi thu nhập bình quân của người dân tăng lên đáng kể, cầu đối với các dịch vụ du lịch, giải trí thường biến động như thế nào?",
+                  "options": [
+                    "Tăng lên.",
+                    "Giảm mạnh, khi các yếu tố khác không đổi.",
+                    "Không thể xác định vì thu nhập không ảnh hưởng tới cầu.",
+                    "Giảm về 0."
+                  ],
+                  "correct": 0,
+                  "explanation": "Thu nhập tăng làm tăng khả năng thanh toán, thúc đẩy cầu đối với hàng hoá/dịch vụ thông thường và cao cấp."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc7",
+                  "question": "Khi giá xăng tăng mạnh trong năm 2026, cầu đối với xe máy điện (hàng hoá thay thế) có xu hướng thế nào?",
+                  "options": [
+                    "Biến mất khỏi thị trường, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi.",
+                    "Tăng lên do người tiêu dùng chuyển sang phương tiện thay thế tiết kiệm chi phí hơn.",
+                    "Không hề thay đổi trong mọi trường hợp, bất kể chi phí đầu vào, trình độ công nghệ hay thời tiết có biến động.",
+                    "Giảm mạnh theo xăng, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Giá hàng hoá thay thế tăng làm tăng cầu đối với hàng hoá kia (xe máy điện thay thế xe xăng)."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc8",
+                  "question": "Khi giá cả thị trường của một mặt hàng nông sản tăng cao, người sản xuất thường có phản ứng gì?",
+                  "options": [
+                    "Mở rộng sản xuất để gia tăng lượng cung nhằm thu thêm lợi nhuận.",
+                    "Ngừng bán hàng hoá vĩnh viễn, bất kể khả năng thanh toán thực tế.",
+                    "Đốt bỏ hàng hoá để giữ môi trường, trong một chu kì sản xuất nhất định.",
+                    "Thu hẹp diện tích trồng trọt ngay lập tức, khi các yếu tố khác không đổi."
+                  ],
+                  "correct": 0,
+                  "explanation": "Giá tăng tạo động lực lợi nhuận khiến người bán mở rộng sản xuất, tăng lượng cung."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc9",
+                  "question": "Quan hệ cung – cầu có vai trò gì đối với chủ thể tiêu dùng?",
+                  "options": [
+                    "Là căn cứ giúp người tiêu dùng lựa chọn mua hàng hoá phù hợp với nhu cầu và khả năng thanh toán.",
+                    "Giúp người tiêu dùng thay thế Nhà nước điều tiết giá xăng dầu, bất kể chi phí đầu vào, trình độ công nghệ hay thời tiết có biến động.",
+                    "Bắt buộc người tiêu dùng phải mua hàng đúng lúc giá cao nhất, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi.",
+                    "Giúp người tiêu dùng ấn định mức thuế thu nhập doanh nghiệp, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Hiểu cung – cầu giúp người tiêu dùng chọn thời điểm và mặt hàng mua hợp lí."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc10",
+                  "question": "Nhà nước dựa vào việc theo dõi quan hệ cung – cầu nhằm mục đích nào sau đây?",
+                  "options": [
+                    "Đề ra các biện pháp, chính sách điều tiết thị trường hợp lí.",
+                    "Cấm tuyệt đối mọi hoạt động mua bán trên thị trường.",
+                    "Đảm bảo mọi doanh nghiệp tư nhân đều có lợi nhuận như nhau.",
+                    "Xoá bỏ quy luật cạnh tranh giữa các công ty, khi các yếu tố khác không đổi."
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhà nước sử dụng thông tin cung – cầu để điều tiết vĩ mô và ổn định thị trường."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc11",
+                  "question": "Vào dịp sau Tết Nguyên đán, khi lượng cung hoa tươi vẫn còn nhiều nhưng nhu cầu mua sắm giảm mạnh, người bán thường giảm giá để xả hàng. Đây là minh hoạ cho trường hợp nào?",
+                  "options": [
+                    "Cung lớn hơn cầu → giá giảm.",
+                    "Cung nhỏ hơn cầu → giá tăng.",
+                    "Cung bằng cầu → giá tăng.",
+                    "Giá cả không chịu ảnh hưởng của cung – cầu."
+                  ],
+                  "correct": 0,
+                  "explanation": "Cầu giảm trong khi cung vẫn lớn tạo dư thừa, kéo giá cả đi xuống."
+                },
+                {
+                  "id": "ktpl11_b2_h_mc12",
+                  "question": "Khi người tiêu dùng dự đoán giá vàng hoặc giá gạo sẽ tăng mạnh vào tháng tới (kì vọng tương lai), cầu hiện tại thường có xu hướng gì?",
+                  "options": [
+                    "Chuyển toàn bộ sang mua hàng xa xỉ.",
+                    "Giảm xuống ngay lập tức.",
+                    "Giữ nguyên tuyệt đối.",
+                    "Tăng lên do tâm lí mua trước để tích trữ."
+                  ],
+                  "correct": 3,
+                  "explanation": "Kì vọng giá tương lai tăng thường đẩy cầu hiện tại tăng lên."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b2_h_tf1",
+                  "context": "Tình huống: Một doanh nghiệp sản xuất cà phê hoà tan nhận thấy thị hiếu giới trẻ năm 2026 chuyển mạnh sang cà phê ít đường, tiện lợi mang đi nên quyết định đầu tư thêm dây chuyền sản xuất dòng sản phẩm này.",
+                  "statements": [
+                    {
+                      "text": "Nếu cầu tăng mạnh nhưng doanh nghiệp chưa kịp mở rộng sản xuất (cung < cầu), giá sản phẩm có thể tăng lên.",
+                      "answer": true,
+                      "explanation": "Đúng, cung < cầu tạo sức ép tăng giá."
+                    },
+                    {
+                      "text": "Thị hiếu của người tiêu dùng là một trong những yếu tố ảnh hưởng đến cầu.",
+                      "answer": true,
+                      "explanation": "Đúng, thị hiếu thay đổi trực tiếp kéo cầu tăng."
+                    },
+                    {
+                      "text": "Mọi người dân thích uống cà phê ít đường đều được tính là 'cầu' kể cả khi họ không có khả năng chi trả.",
+                      "answer": false,
+                      "explanation": "Sai, cầu phải gắn liền với khả năng thanh toán."
+                    },
+                    {
+                      "text": "Quyết định mở rộng sản xuất của doanh nghiệp thể hiện vai trò định hướng của quan hệ cung – cầu đối với người sản xuất.",
+                      "answer": true,
+                      "explanation": "Đúng, người sản xuất căn cứ vào cầu tăng để mở rộng cung."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b2_h_tf2",
+                  "context": "Tình huống: Do ảnh hưởng của bão lớn ở miền Trung năm 2026, diện tích rau màu bị ngập úng nặng khiến lượng rau đưa ra chợ giảm một nửa.",
+                  "statements": [
+                    {
+                      "text": "Nhà nước có thể dựa vào tín hiệu này để hỗ trợ vận chuyển rau từ vùng khác nhằm bình ổn giá.",
+                      "answer": true,
+                      "explanation": "Đúng, thể hiện vai trò điều tiết thị trường của Nhà nước."
+                    },
+                    {
+                      "text": "Việc giá rau tăng sẽ không bao giờ ảnh hưởng đến quyết định mua của người tiêu dùng.",
+                      "answer": false,
+                      "explanation": "Sai, giá tăng thường làm giảm lượng cầu hoặc khiến người mua chọn loại rau thay thế rẻ hơn."
+                    },
+                    {
+                      "text": "Khi lượng cung giảm đột ngột trong khi nhu cầu ăn uống không giảm, giá rau xanh trên thị trường thường giảm.",
+                      "answer": false,
+                      "explanation": "Sai, cung < cầu khiến giá rau tăng lên."
+                    },
+                    {
+                      "text": "Điều kiện tự nhiên (bão lũ) là yếu tố làm thay đổi lượng cung rau xanh.",
+                      "answer": true,
+                      "explanation": "Đúng, thiên tai làm sụt giảm mạnh nguồn cung nông sản."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b2_h_tf3",
+                  "context": "Tình huống: Giá vé máy bay dịp cao điểm hè tăng cao do nhu cầu du lịch tăng đột biến, một số gia đình quyết định chuyển sang đi tàu hoả hoặc ô tô tự lái.",
+                  "statements": [
+                    {
+                      "text": "Quan hệ cung – cầu không có ích gì cho người tiêu dùng khi lên kế hoạch du lịch.",
+                      "answer": false,
+                      "explanation": "Sai, người tiêu dùng có thể đặt sớm hoặc chọn mùa thấp điểm để có giá hợp lí."
+                    },
+                    {
+                      "text": "Việc các gia đình chuyển sang đi tàu hoả cho thấy giá cả tác động ngược lại đến cầu.",
+                      "answer": true,
+                      "explanation": "Đúng, giá máy bay cao làm giảm lượng cầu máy bay và tăng cầu phương tiện thay thế."
+                    },
+                    {
+                      "text": "Giá vé máy bay tăng là biểu hiện của tình trạng cung vượt quá cầu.",
+                      "answer": false,
+                      "explanation": "Sai, giá tăng dịp cao điểm do cầu vượt cung."
+                    },
+                    {
+                      "text": "Tàu hoả và ô tô là những lựa chọn thay thế cho máy bay trong tình huống này.",
+                      "answer": true,
+                      "explanation": "Đúng, đây là các phương tiện vận chuyển thay thế nhau."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b2_h_tf4",
+                  "context": "Tình huống: Bốn nhận định tổng quát về mối quan hệ giữa giá cả và cung – cầu trong kinh tế thị trường.",
+                  "statements": [
+                    {
+                      "text": "Giá cả giảm thường làm giảm động lực sản xuất của người bán đối với mặt hàng đó.",
+                      "answer": true,
+                      "explanation": "Đúng, lợi nhuận thu hẹp khiến người bán cân nhắc giảm cung."
+                    },
+                    {
+                      "text": "Giá cả tăng luôn khiến lượng cầu tăng theo tỉ lệ thuận.",
+                      "answer": false,
+                      "explanation": "Sai, thông thường giá tăng làm lượng cầu giảm."
+                    },
+                    {
+                      "text": "Chi phí nguyên vật liệu tăng làm ảnh hưởng trực tiếp đến cung của doanh nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng, chi phí đầu vào tăng khiến cung có xu hướng thu hẹp."
+                    },
+                    {
+                      "text": "Khi cung bằng cầu thì giá cả thị trường có xu hướng ổn định.",
+                      "answer": true,
+                      "explanation": "Đúng, trạng thái cân bằng cung – cầu giữ giá ổn định."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "ktpl11_b2_n_mc1",
+                  "question": "Một sinh viên năm nhất rất muốn mua một chiếc laptop AI đời mới giá 35 triệu đồng để học lập trình nhưng hiện chỉ có 8 triệu đồng tiết kiệm và chưa đủ điều kiện trả góp. Theo khái niệm KTPL 11, mong muốn này có được tính là 'cầu' trên thị trường laptop cao cấp không?",
+                  "options": [
+                    "Không, vì cầu đòi hỏi vừa sẵn sàng mua vừa phải có khả năng thanh toán ở mức giá đó.",
+                    "Chỉ được tính là cung chứ không phải cầu, trong một chu kì sản xuất nhất định.",
+                    "Có, vì bạn ấy có nhu cầu thực sự cấp thiết, khi các yếu tố khác không đổi.",
+                    "Có, vì sản phẩm đang được bày bán rộng rãi, bất kể khả năng thanh toán thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Phân biệt rõ 'nhu cầu/mong muốn' và 'cầu' (phải có khả năng thanh toán)."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc2",
+                  "question": "Năm 2026, khi giá điện sinh hoạt và giá xăng có đợt điều chỉnh, nhiều hộ gia đình lắp đặt điện mặt trời áp mái và mua xe điện. Mối quan hệ giữa xăng và xe điện, giữa xe điện và bộ sạc pin lần lượt là gì?",
+                  "options": [
+                    "Cùng là hàng hoá bổ sung.",
+                    "Độc lập – Độc lập.",
+                    "Bổ sung – Thay thế.",
+                    "Thay thế – Bổ sung."
+                  ],
+                  "correct": 3,
+                  "explanation": "Xe điện thay thế xe xăng; bộ sạc pin là hàng hoá bổ sung đi kèm với xe điện."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc3",
+                  "question": "Một cửa hàng găm hàng tích trữ khẩu trang hoặc thuốc men khi có tin đồn dịch bệnh để chờ giá tăng gấp 5 lần mới bán. Dưới góc độ quan hệ cung – cầu và đạo đức kinh doanh, hành vi này gây tác động gì?",
+                  "options": [
+                    "Giúp thị trường cân bằng cung – cầu nhanh hơn, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Tạo ra sự khan hiếm giả tạo làm cầu vượt cung ảo, đẩy giá tăng vọt và gây thiệt hại cho người dân.",
+                    "Thể hiện sự năng động đáng khuyến khích của doanh nghiệp, bất kể khả năng thanh toán thực tế.",
+                    "Không ảnh hưởng gì đến giá cả thị trường, bất kể chi phí đầu vào, trình độ công nghệ hay thời tiết có biến động."
+                  ],
+                  "correct": 1,
+                  "explanation": "Đầu cơ tích trữ bóp méo nguồn cung thực tế, đẩy giá bất hợp lí và trái chuẩn mực đạo đức, pháp luật."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc4",
+                  "question": "Khi công nghệ AI và tự động hoá giúp giảm 30% chi phí sản xuất linh kiện điện tử trong khi thu nhập và thị hiếu người dùng không đổi, điều gì có xu hướng xảy ra trên thị trường?",
+                  "options": [
+                    "Cung giảm mạnh, đẩy giá tăng vọt.",
+                    "Cung tăng, kéo giá cả có xu hướng giảm xuống.",
+                    "Cầu giảm về 0, bất kể khả năng thanh toán thực tế.",
+                    "Giá cả đứng yên tuyệt đối vì công nghệ không liên quan tới cung."
+                  ],
+                  "correct": 1,
+                  "explanation": "Chi phí giảm giúp doanh nghiệp tăng cung ở mọi mức giá, từ đó tạo áp lực giảm giá thị trường."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc5",
+                  "question": "Vào mùa vụ vải thiều năm 2026, sản lượng thu hoạch tăng kỷ lục nhưng chi phí vận chuyển xuất khẩu bị tắc nghẽn cục bộ khiến giá tại vườn giảm mạnh. Yếu tố nào gây ra tình trạng 'được mùa mất giá'?",
+                  "options": [
+                    "Giá cả thị trường hoàn toàn tách rời khỏi cung – cầu.",
+                    "Nông dân không muốn bán hàng, bất kể khả năng thanh toán thực tế.",
+                    "Cầu tăng vượt xa cung, khi các yếu tố khác không đổi.",
+                    "Cung nội địa tạm thời lớn hơn rất nhiều so với cầu nội địa."
+                  ],
+                  "correct": 3,
+                  "explanation": "Nguồn cung tập trung quá lớn trong thời gian ngắn khi kênh tiêu thụ tắc nghẽn tạo dư thừa → giá giảm."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc6",
+                  "question": "Một bạn học sinh thắc mắc: 'Nếu giá thịt lợn tăng mà nhiều hộ chăn nuôi lại e ngại không mở rộng đàn ngay, thì có trái với lí thuyết cung – cầu không?'. Cách giải thích nào hợp lí nhất?",
+                  "options": [
+                    "Không trái, vì cung còn phụ thuộc vào độ trễ sản xuất, kì vọng giá tương lai, chi phí thức ăn chăn nuôi và rủi ro dịch bệnh.",
+                    "Trái hoàn toàn, vì giá tăng thì cung phải tăng ngay lập tức trong ngày, bất kể khả năng thanh toán thực tế.",
+                    "Vì người chăn nuôi không bao giờ quan tâm đến lợi nhuận, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Vì thịt lợn không phải là hàng hoá trên thị trường, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi."
+                  ],
+                  "correct": 0,
+                  "explanation": "Ngoài giá hiện tại, cung còn chịu tác động bởi chi phí đầu vào, kì vọng, rủi ro và thời gian chu kì sản xuất."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc7",
+                  "question": "Khi Nhà nước giảm thuế VAT hoặc trợ cấp lãi suất cho doanh nghiệp sản xuất hàng thiết yếu, mục tiêu chính đối với quan hệ cung – cầu là gì?",
+                  "options": [
+                    "Triệt tiêu hoàn toàn vai trò của doanh nghiệp tư nhân, bất kể khả năng thanh toán thực tế.",
+                    "Khuyến khích tăng cung, hạ chi phí và kích thích cầu để bình ổn giá cả và tăng trưởng.",
+                    "Làm tăng giá bán lẻ để thu thêm thuế, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Kìm hãm sản xuất để giảm lượng hàng trên thị trường, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi."
+                  ],
+                  "correct": 1,
+                  "explanation": "Chính sách thuế, trợ cấp là công cụ Nhà nước dùng để điều tiết cung – cầu."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc8",
+                  "question": "Tình huống đạo đức: Một chủ vườn thấy tin đồn giả trên mạng rằng sắp mất điện diện rộng cả tháng, nên định tranh thủ tăng giá quạt sạc và pin dự phòng gấp đôi dù giá nhập không đổi. Lựa chọn nào đúng?",
+                  "options": [
+                    "Tăng gấp đôi ngay vì 'thuận mua vừa bán' là quy luật thị trường, tại mọi mức giá trên thị trường.",
+                    "Bán kèm điều kiện khách phải mua thêm 5 món đồ không cần thiết, khi các yếu tố khác không đổi.",
+                    "Giấu hết hàng đi rồi nói hết hàng để nâng giá gấp 3, bất kể khả năng thanh toán thực tế.",
+                    "Giữ mức giá hợp lí dựa trên chi phí thực tế, không lợi dụng tâm lí hoang mang để trục lợi bất chính."
+                  ],
+                  "correct": 3,
+                  "explanation": "Không lợi dụng thông tin sai lệch hay hoảng loạn của người tiêu dùng để trục lợi là yêu cầu của đạo đức kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc9",
+                  "question": "Trên thị trường nhà ở tại các đô thị lớn năm 2026, căn hộ cao cấp dư thừa trong khi nhà ở xã hội giá vừa túi tiền lại rất khan hiếm. Đây là minh hoạ cho điều gì?",
+                  "options": [
+                    "Cung – cầu có thể mất cân đối cục bộ theo từng phân khúc, đòi hỏi Nhà nước điều tiết chính sách.",
+                    "Mọi phân khúc hàng hoá đều luôn ở trạng thái cung bằng cầu, bất kể khả năng thanh toán thực tế.",
+                    "Giá nhà ở xã hội chắc chắn cao hơn căn hộ cao cấp, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi.",
+                    "Người dân không có nhu cầu nhà ở giá rẻ, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Cung – cầu không chỉ xét tổng lượng mà còn phải khớp đúng phân khúc nhu cầu và khả năng thanh toán."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc10",
+                  "question": "Nếu giá của máy in giảm mạnh, cầu đối với hộp mực in (hàng hoá bổ sung) thường biến động như thế nào?",
+                  "options": [
+                    "Biến mất hoàn toàn.",
+                    "Không liên quan đến nhau.",
+                    "Giảm xuống mạnh.",
+                    "Tăng lên."
+                  ],
+                  "correct": 3,
+                  "explanation": "Hai hàng hoá bổ sung đi kèm nhau: giá máy in giảm → mua nhiều máy in hơn → cầu mực in tăng."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc11",
+                  "question": "Tại sao trong mùa giảm giá lớn cuối năm, nhiều người tiêu dùng mua những món đồ không thực sự cần thiết chỉ vì giá rẻ? Xét dưới góc độ vai trò của cung – cầu đối với người tiêu dùng, điều này cho thấy:",
+                  "options": [
+                    "Người tiêu dùng bị giá cả tác động đến lượng cầu nhưng chưa cân nhắc đầy đủ nhu cầu thực tế và khả năng thanh toán hợp lí.",
+                    "Cung – cầu luôn khiến người tiêu dùng mua sắm mù quáng, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi.",
+                    "Người tiêu dùng đã vận dụng tốt nhất vai trò của cung – cầu, bất kể chi phí đầu vào, trình độ công nghệ hay thời tiết có biến động.",
+                    "Mọi chương trình giảm giá đều phải bị cấm, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Vận dụng tốt cung – cầu nghĩa là mua hợp lí với nhu cầu và túi tiền, tránh chạy theo giá rẻ gây lãng phí."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc12",
+                  "question": "Khi một chuỗi trà sữa nổi tiếng ra mắt mẫu ly giới hạn gây 'sốt' trên mạng xã hội năm 2026 khiến người xếp hàng đông gấp 4 lần khả năng pha chế, tình trạng nào đang xảy ra?",
+                  "options": [
+                    "Cung bằng cầu, trong một chu kì sản xuất nhất định.",
+                    "Giá nguyên liệu giảm về 0.",
+                    "Cầu vượt cung do yếu tố thị hiếu tăng đột biến.",
+                    "Cung lớn hơn cầu, bất kể khả năng thanh toán thực tế."
+                  ],
+                  "correct": 2,
+                  "explanation": "Hiệu ứng thị hiếu đẩy cầu tăng đột biến vượt khả năng đáp ứng (cung) trong ngắn hạn."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc13",
+                  "question": "Đối với doanh nghiệp khởi nghiệp, việc bỏ qua bước khảo sát cung – cầu trước khi dồn hết vốn mở quán ăn có rủi ro gì lớn nhất?",
+                  "options": [
+                    "Khách hàng sẽ tự động tìm đến dù không có nhu cầu.",
+                    "Có thể rơi vào tình trạng cung vượt xa cầu dẫn đến thua lỗ.",
+                    "Giá thuê mặt bằng chắc chắn giảm một nửa, khi các yếu tố khác không đổi.",
+                    "Sẽ được Nhà nước tự động đền bù toàn bộ vốn."
+                  ],
+                  "correct": 1,
+                  "explanation": "Phân tích cung – cầu là căn cứ sống còn để quyết định quy mô, địa điểm và sản phẩm kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc14",
+                  "question": "Trong trường hợp chi phí vận chuyển quốc tế tăng mạnh do căng thẳng địa chính trị năm 2026, yếu tố nào của hàng hoá nhập khẩu chịu tác động trực tiếp đầu tiên?",
+                  "options": [
+                    "Chi phí đầu vào, làm giảm cung hoặc đẩy giá bán lên cao.",
+                    "Thị hiếu người tiêu dùng, trong một chu kì sản xuất nhất định.",
+                    "Quy định nghỉ lễ của trường học, bất kể khả năng thanh toán thực tế.",
+                    "Số lượng dân số nước nhập khẩu, khi các yếu tố khác không đổi."
+                  ],
+                  "correct": 0,
+                  "explanation": "Cước vận chuyển là chi phí đầu vào làm dịch chuyển cung và gây sức ép tăng giá."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc15",
+                  "question": "Khi giá cà phê nhân xuất khẩu lập đỉnh, nhiều hộ nông dân chặt bỏ cây hồ tiêu đang cho thu hoạch để ồ ạt trồng cà phê theo phong trào. Rủi ro kinh tế gì có thể xảy ra sau 3–4 năm?",
+                  "options": [
+                    "Không có rủi ro nào vì cung và cầu luôn tự bằng nhau, bất kể khả năng thanh toán thực tế.",
+                    "Giá cà phê chắc chắn tăng mãi mãi không bao giờ giảm.",
+                    "Nguy cơ cung cà phê vượt quá cầu dẫn đến rớt giá, còn hồ tiêu lại trở nên khan hiếm.",
+                    "Nhà nước sẽ cấm người dân uống cà phê, trong một chu kì sản xuất nhất định."
+                  ],
+                  "correct": 2,
+                  "explanation": "Phản ứng ồ ạt theo giá hiện tại dễ dẫn tới chu kì dư cung và rớt giá khi cây cho thu hoạch."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc16",
+                  "question": "Khi phân tích 'số lượng người mua' tăng lên do mở rộng kênh bán hàng trực tuyến toàn quốc, cầu đối với sản phẩm của doanh nghiệp thay đổi thế nào?",
+                  "options": [
+                    "Không có bất kì thay đổi nào, khi các yếu tố khác không đổi.",
+                    "Tăng lên do mở rộng quy mô thị trường người mua.",
+                    "Giảm xuống do phải đóng gói hàng.",
+                    "Chuyển thành cung, tại mọi mức giá trên thị trường."
+                  ],
+                  "correct": 1,
+                  "explanation": "Số lượng người mua tăng làm tăng cầu thị trường."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc17",
+                  "question": "Nhà nước xả kho dự trữ gạo quốc gia trong tình huống thiên tai nghiêm trọng nhằm tác động trực tiếp vào yếu tố nào của thị trường?",
+                  "options": [
+                    "Ép các doanh nghiệp phá sản, khi các yếu tố khác không đổi.",
+                    "Tăng thêm cầu đầu cơ, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Tăng nguồn cung thực tế để hạ nhiệt giá cả và đảm bảo an ninh lương thực.",
+                    "Giảm bớt thu nhập của người dân, bất kể khả năng thanh toán thực tế."
+                  ],
+                  "correct": 2,
+                  "explanation": "Xả kho dự trữ làm tăng cung ngay lập tức, cân bằng lại thị trường và bình ổn giá."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc18",
+                  "question": "Đâu là sự khác biệt giữa 'lượng cung' và 'cung'?",
+                  "options": [
+                    "Cung là toàn bộ khả năng và sự sẵn sàng bán ở các mức giá khác nhau.",
+                    "Cung là dành cho người mua, lượng cung dành cho người bán, trong một chu kì sản xuất nhất định.",
+                    "Hai khái niệm hoàn toàn không liên quan tới người bán, khi các yếu tố khác không đổi.",
+                    "Lượng cung luôn lớn hơn tổng cung thị trường, bất kể khả năng thanh toán thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đúng chuẩn kinh tế học: cung gắn với các mức giá khác nhau, lượng cung gắn với một mức giá cụ thể."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc19",
+                  "question": "Một bạn học sinh cho rằng: 'Người sản xuất chỉ cần nhìn thấy cung < cầu là tăng giá tối đa, bất chấp chất lượng'. Phản biện nào đúng nhất?",
+                  "options": [
+                    "Tăng giá vô lí và lơ là chất lượng sẽ làm mất uy tín thương hiệu, đẩy người tiêu dùng sang hàng thay thế và thu hút đối thủ mới nhảy vào chia thị phần.",
+                    "Người sản xuất không bao giờ được phép tăng giá dù chi phí tăng, khi cơ chế giá cả không còn chịu tác động qua lại của người mua bán.",
+                    "Chất lượng không ảnh hưởng đến quyết định mua lại của khách hàng, bất kể chi phí đầu vào, trình độ công nghệ hay thời tiết có biến động.",
+                    "Đúng vậy, vì khi hàng hiếm thì khách hàng không có quyền phàn nàn, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Giá cao quá mức sẽ tự kích thích đối thủ mới và làm suy giảm cầu trung thành trong dài hạn."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc20",
+                  "question": "Khi lãi suất vay mua nhà giảm xuống, chi phí tài chính cho người mua thấp hơn. Điều này thường tác động như thế nào đến cầu nhà ở?",
+                  "options": [
+                    "Kích thích cầu nhà ở tăng lên.",
+                    "Triệt tiêu nhu cầu thuê nhà ngay lập tức.",
+                    "Làm giảm khả năng thanh toán của người mua.",
+                    "Làm chi phí xây dựng tăng gấp đôi."
+                  ],
+                  "correct": 0,
+                  "explanation": "Điều kiện tài chính thuận lợi giúp tăng khả năng chi trả → đẩy cầu nhà ở tăng."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc21",
+                  "question": "Tại sao người bán thường tổ chức 'đặt trước (pre-order)' cho các sản phẩm công nghệ mới năm 2026?",
+                  "options": [
+                    "Để tránh nộp thuế, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Để chứng minh rằng cung không phụ thuộc vào cầu.",
+                    "Để đo lường chính xác hơn lượng cầu thực tế và chủ động điều chỉnh quy mô cung, tránh tồn kho hoặc thiếu hụt.",
+                    "Để ép người tiêu dùng bỏ tiền mà không giao hàng, bất kể khả năng thanh toán thực tế."
+                  ],
+                  "correct": 2,
+                  "explanation": "Pre-order giúp doanh nghiệp dự báo cầu, lên kế hoạch cung hiệu quả và tối ưu nguồn lực."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc22",
+                  "question": "Trong trường hợp thị trường một mặt hàng có cả 'cầu thực' để tiêu dùng và 'cầu ảo' do đầu cơ lướt sóng đẩy giá, hệ quả dễ xảy ra nhất khi bong bóng đầu cơ vỡ là gì?",
+                  "options": [
+                    "Chất lượng hàng hoá tự động tăng lên, khi cơ chế giá cả không còn chịu tác động qua lại của người mua bán.",
+                    "Thu nhập mọi người dân đều tăng gấp đôi, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Cung đổ ra bán tháo ồ ạt vượt xa cầu thực, khiến giá sụt giảm mạnh và gây thiệt hại nặng nề cho người mua cuối cùng.",
+                    "Giá cả ổn định bền vững ở mức đỉnh, bất kể chi phí đầu vào, trình độ công nghệ hay thời tiết có biến động."
+                  ],
+                  "correct": 2,
+                  "explanation": "Cầu ảo tan biến làm lộ rõ tình trạng dư cung, khiến giá lao dốc."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc23",
+                  "question": "Nếu người tiêu dùng tại Việt Nam ngày càng ưu tiên sản phẩm đóng gói thân thiện môi trường, doanh nghiệp nào thích ứng tốt nhất với quy luật cung – cầu?",
+                  "options": [
+                    "Doanh nghiệp tiếp tục dùng túi nilon khó phân huỷ vì rẻ hơn 100 đồng, bất kể khả năng thanh toán thực tế.",
+                    "Doanh nghiệp giấu thông tin về chất liệu bao bì, trong một chu kì sản xuất nhất định.",
+                    "Doanh nghiệp ngừng bán hàng cho tới khi mọi người quay lại dùng nilon.",
+                    "Doanh nghiệp chủ động chuyển đổi bao bì xanh để đón đầu sự dịch chuyển thị hiếu và cầu thị trường."
+                  ],
+                  "correct": 3,
+                  "explanation": "Đón đầu thay đổi thị hiếu giúp doanh nghiệp cung ứng đúng mặt hàng có cầu tăng trưởng."
+                },
+                {
+                  "id": "ktpl11_b2_n_mc24",
+                  "question": "Kết luận nào sau đây phản ánh đúng nhất ý nghĩa của việc nắm vững quy luật cung – cầu đối với mỗi cá nhân?",
+                  "options": [
+                    "Giúp ra quyết định tiêu dùng thông minh, lựa chọn định hướng sản xuất kinh doanh hoặc nghề nghiệp phù hợp nhu cầu xã hội.",
+                    "Chỉ giúp người làm kinh doanh, không có ích cho học sinh, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Giúp chắc chắn làm giàu nhanh chóng bằng cách đầu cơ tích trữ, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi.",
+                    "Giúp loại bỏ hoàn toàn mọi rủi ro trên thị trường, bất kể chi phí đầu vào, trình độ công nghệ hay thời tiết có biến động."
+                  ],
+                  "correct": 0,
+                  "explanation": "Quy luật cung – cầu giúp cả người tiêu dùng, người sản xuất và người lao động đưa ra quyết định sáng suốt hơn."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b2_n_tf1",
+                  "context": "Tình huống: Trước tin đồn sai sự thật rằng một ngân hàng nhỏ gặp sự cố rút tiền năm 2026, hàng loạt khách hàng ồ ạt kéo đến đòi rút tiền và đổi sang mua vàng khiến giá vàng trong nước bật tăng.",
+                  "statements": [
+                    {
+                      "text": "Nhà nước cần cung cấp thông tin minh bạch và điều tiết kịp thời để ổn định tâm lí, cân bằng cung – cầu.",
+                      "answer": true,
+                      "explanation": "Đúng, thể hiện vai trò điều tiết của Nhà nước."
+                    },
+                    {
+                      "text": "Việc lan truyền tin đồn chưa kiểm chứng để trục lợi từ chênh lệch giá vàng là hành vi đáng khuyến khích.",
+                      "answer": false,
+                      "explanation": "Sai, gây bất ổn thị trường và trái pháp luật, đạo đức."
+                    },
+                    {
+                      "text": "Kì vọng và tâm lí lo ngại có thể làm cầu vàng tăng đột biến trong ngắn hạn.",
+                      "answer": true,
+                      "explanation": "Đúng, kì vọng rủi ro làm tăng nhu cầu trú ẩn vào vàng."
+                    },
+                    {
+                      "text": "Khi cầu vàng tăng mạnh mà nguồn cung vàng không đổi, giá vàng có xu hướng tăng.",
+                      "answer": true,
+                      "explanation": "Đúng, cầu > cung đẩy giá lên."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b2_n_tf2",
+                  "context": "Tình huống: Một startup công nghệ tung thiết bị đeo sức khoẻ tích hợp AI nhưng bán đắt hơn đối thủ 2 lần dù tính năng tương đương, kết quả tồn kho lớn.",
+                  "statements": [
+                    {
+                      "text": "Việc tồn kho lớn cho thấy lượng cung của startup vượt xa lượng cầu ở mức giá đó.",
+                      "answer": true,
+                      "explanation": "Đúng, cung > cầu ở mức giá cao."
+                    },
+                    {
+                      "text": "Startup có thể chỉ cần tăng gấp đôi quảng cáo mà không cần xem lại giá bán hay giá trị sản phẩm.",
+                      "answer": false,
+                      "explanation": "Sai, phải cân đối giá cả, chất lượng và nhu cầu thực tế."
+                    },
+                    {
+                      "text": "Giá bán cao là một yếu tố làm giảm lượng cầu của người tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng, giá cao khiến nhiều khách hàng không sẵn sàng mua."
+                    },
+                    {
+                      "text": "Không ai có thể vận dụng cung – cầu để dự đoán trước rủi ro này.",
+                      "answer": false,
+                      "explanation": "Sai, khảo sát thị trường và so sánh đối thủ giúp dự báo trước sức mua."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b2_n_tf3",
+                  "context": "Tình huống: Bốn nhận định phân biệt hàng hoá thay thế và hàng hoá bổ sung trong đời sống năm 2026.",
+                  "statements": [
+                    {
+                      "text": "Khi giá điện thoại tăng vọt khiến người dân mua ít đi, cầu đối với ốp lưng điện thoại thường tăng mạnh.",
+                      "answer": false,
+                      "explanation": "Sai, hàng bổ sung đi kèm sẽ giảm cầu theo."
+                    },
+                    {
+                      "text": "Điện thoại thông minh và ứng dụng trả phí chạy trên điện thoại là hàng hoá bổ sung.",
+                      "answer": true,
+                      "explanation": "Đúng, sử dụng kết hợp với nhau."
+                    },
+                    {
+                      "text": "Cà phê pha sẵn đóng chai và trà đóng chai là hai hàng hoá thay thế nhau.",
+                      "answer": true,
+                      "explanation": "Đúng, có thể dùng thay cho nhau."
+                    },
+                    {
+                      "text": "Giá hàng hoá thay thế giảm thường kéo giảm cầu đối với mặt hàng gốc.",
+                      "answer": true,
+                      "explanation": "Đúng, người tiêu dùng chuyển sang hàng thay thế rẻ hơn."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b2_n_tf4",
+                  "context": "Tình huống: Sau khi áp dụng thuế bảo vệ môi trường mới, chi phí sản xuất túi nilon khó phân huỷ tăng mạnh.",
+                  "statements": [
+                    {
+                      "text": "Chính sách thuế của Nhà nước không bao giờ có tác dụng điều tiết hành vi tiêu dùng.",
+                      "answer": false,
+                      "explanation": "Sai, thuế là công cụ điều tiết cung – cầu hiệu quả."
+                    },
+                    {
+                      "text": "Điều này có xu hướng làm giảm cung túi nilon khó phân huỷ.",
+                      "answer": true,
+                      "explanation": "Đúng, lợi nhuận giảm buộc người sản xuất điều chỉnh thu hẹp."
+                    },
+                    {
+                      "text": "Chính sách thuế của Nhà nước là yếu tố ảnh hưởng đến cung.",
+                      "answer": true,
+                      "explanation": "Đúng, thuế làm tăng chi phí sản xuất."
+                    },
+                    {
+                      "text": "Nó tạo cơ hội thúc đẩy cầu và cung đối với túi vải, túi sinh học thay thế.",
+                      "answer": true,
+                      "explanation": "Đúng, tạo dịch chuyển sang sản phẩm thay thế thân thiện môi trường."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b2_n_tf5",
+                  "context": "Tình huống: Vào đêm trước một cơn bão lớn, nhiều người dân mua vừa đủ thực phẩm cho 3 ngày, nhưng một số cửa hàng tự ý tăng giá mì tôm gấp đôi.",
+                  "statements": [
+                    {
+                      "text": "Cầu thực phẩm tăng mạnh trước bão khiến áp lực giá tăng lên.",
+                      "answer": true,
+                      "explanation": "Đúng, cầu tăng đột ngột trong khi cung chưa kịp bổ sung."
+                    },
+                    {
+                      "text": "Nếu các siêu thị lớn giữ giá bình ổn và tăng lượng cung dự trữ thì sẽ giảm được hiện tượng sốt giá.",
+                      "answer": true,
+                      "explanation": "Đúng, bổ sung cung giúp giữ cân bằng."
+                    },
+                    {
+                      "text": "Người dân mua tích trữ quá mức không cần thiết càng làm tình trạng khan hiếm cục bộ trầm trọng hơn.",
+                      "answer": true,
+                      "explanation": "Đúng, đẩy cầu ảo tăng cao không cần thiết."
+                    },
+                    {
+                      "text": "Hành vi lợi dụng thiên tai tăng giá gấp đôi để trục lợi phù hợp với đạo đức kinh doanh.",
+                      "answer": false,
+                      "explanation": "Sai, đây là trục lợi bất chính, trái đạo đức kinh doanh."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b2_n_tf6",
+                  "context": "Tình huống: Bốn nhận định về biểu hiện của mối quan hệ cung – cầu và giá cả.",
+                  "statements": [
+                    {
+                      "text": "Khi cung < cầu, giá cả thường tăng cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Khi cung > cầu, người sản xuất thường tiếp tục mở rộng sản xuất ồ ạt.",
+                      "answer": false,
+                      "explanation": "Sai, cung > cầu làm giá giảm, người sản xuất thường thu hẹp sản xuất."
+                    },
+                    {
+                      "text": "Khi giá cả giảm, lượng cầu thường tăng lên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giá cả thị trường ổn định nhất khi cung và cầu cân bằng nhau.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b2_n_tf7",
+                  "context": "Tình huống: Một huyện chuyên trồng thanh long nhận thấy giá xuất khẩu tăng cao trong 2 năm liền, nên quyết định mở rộng ồ ạt diện tích mà không có hợp đồng bao tiêu.",
+                  "statements": [
+                    {
+                      "text": "Nên kết hợp theo dõi tín hiệu cung – cầu và kí hợp đồng bao tiêu bền vững.",
+                      "answer": true,
+                      "explanation": "Đúng, giảm thiểu rủi ro biến động giá."
+                    },
+                    {
+                      "text": "Quyết định này hoàn toàn không có rủi ro dư cung trong tương lai.",
+                      "answer": false,
+                      "explanation": "Sai, nếu cung tăng vượt xa cầu quốc tế sẽ dẫn đến rớt giá."
+                    },
+                    {
+                      "text": "Động thái này xuất phát từ tác động của giá cả lên cung.",
+                      "answer": true,
+                      "explanation": "Đúng, giá cao khuyến khích mở rộng cung."
+                    },
+                    {
+                      "text": "Khi rớt giá, chỉ có người tiêu dùng bị thiệt còn nông dân không bị ảnh hưởng.",
+                      "answer": false,
+                      "explanation": "Sai, nông dân là người chịu thiệt hại trực tiếp về thu nhập."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b2_n_tf8",
+                  "context": "Tình huống: Xét tính đúng/sai của các phát biểu về 'cầu có khả năng thanh toán'.",
+                  "statements": [
+                    {
+                      "text": "Hàng hoá miễn phí do Nhà nước phát hoàn toàn không vận hành theo quy luật cung – cầu thương mại.",
+                      "answer": true,
+                      "explanation": "Đúng, không có giao dịch giá cả mua bán."
+                    },
+                    {
+                      "text": "Ước muốn mua một chiếc siêu xe của người không có tiền không phải là cầu.",
+                      "answer": true,
+                      "explanation": "Đúng, thiếu khả năng thanh toán."
+                    },
+                    {
+                      "text": "Thu nhập tăng là yếu tố làm mở rộng khả năng thanh toán của người tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng, thu nhập tác động trực tiếp đến cầu."
+                    },
+                    {
+                      "text": "Khả năng thanh toán không bao giờ phụ thuộc vào mức giá của hàng hoá.",
+                      "answer": false,
+                      "explanation": "Sai, giá càng cao thì số người có khả năng thanh toán càng ít."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            }
+          }
+        },
+        {
+          "id": "bai3",
+          "title": "Bài 3: Lạm phát",
+          "summaryHtml": "<h3 class=\"font-bold text-slate-900 text-base mb-2\">1. Khái niệm lạm phát</h3><p class=\"mb-2\"><strong>Lạm phát</strong> là sự tăng mức giá chung của các hàng hoá, dịch vụ trong nền kinh tế (thường tính bằng chỉ số giá tiêu dùng – CPI) một cách liên tục trong một thời gian nhất định.</p><h3 class=\"font-bold text-slate-900 text-base mb-2\">2. Các loại hình lạm phát</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Lạm phát vừa phải:</strong> Mức độ tăng giá ở một con số hằng năm (từ 0% đến dưới 10%). Giá cả tăng chậm, nền kinh tế ổn định và có thể kiểm soát được.</li><li><strong>Lạm phát phi mã:</strong> Mức độ tăng giá ở hai đến ba con số hằng năm (từ 10% đến dưới 1 000%). Giá cả tăng nhanh, gây bất ổn nghiêm trọng cho đời sống và kinh tế, đồng tiền mất giá nhanh.</li><li><strong>Siêu lạm phát:</strong> Mức độ tăng giá từ bốn con số trở lên hằng năm (từ 1 000% trở lên). Đồng tiền mất giá cực nhanh, nền kinh tế rơi vào khủng hoảng sâu sắc.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">3. Nguyên nhân dẫn đến lạm phát</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Chi phí đẩy:</strong> Chi phí sản xuất (giá nguyên vật liệu, năng lượng, tiền lương, vận chuyển...) tăng lên làm doanh nghiệp buộc phải tăng giá bán hàng hoá, dịch vụ.</li><li><strong>Cầu kéo:</strong> Tổng cầu trong nền kinh tế tăng vượt quá tổng cung hàng hoá, dịch vụ khiến mức giá chung bị kéo tăng lên.</li><li><strong>Phát hành tiền vượt mức cần thiết:</strong> Lượng cung tiền trong lưu thông tăng nhanh hơn tốc độ tăng trưởng sản lượng hàng hoá làm đồng tiền mất giá.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">4. Hậu quả của lạm phát</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li>Giá cả hàng hoá, dịch vụ tăng cao làm giảm sức mua của đồng tiền và làm giảm thu nhập thực tế của người lao động (đặc biệt người có thu nhập cố định).</li><li>Gây khó khăn cho hoạt động sản xuất, kinh doanh do chi phí đầu vào tăng, khó lập kế hoạch tài chính dài hạn.</li><li>Làm tăng lãi suất, tăng rủi ro đầu tư, phân hoá giàu nghèo sâu sắc hơn; gây bất ổn về kinh tế – xã hội nếu lạm phát ở mức cao (phi mã, siêu lạm phát).</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">5. Vai trò của Nhà nước trong việc kiểm soát và kiềm chế lạm phát</h3><p class=\"mb-2\">Nhà nước sử dụng đồng bộ các công cụ vĩ mô: chính sách tiền tệ thận trọng (điều chỉnh lãi suất, kiểm soát lượng cung tiền), chính sách tài khoá (tiết kiệm chi tiêu công, điều chỉnh thuế), tăng cường sản xuất, đảm bảo nguồn cung hàng hoá thiết yếu và kiểm tra, xử lí các hành vi đầu cơ, găm hàng, tăng giá bất hợp lí.</p><div class=\"bg-purple-50 border-2 border-purple-300 rounded-xl p-4 my-4 shadow-sm\"><div class=\"flex items-center gap-2 mb-2 pb-2 border-b border-purple-200\"><span class=\"inline-block w-2.5 h-2.5 rounded-full bg-purple-600\"></span><h4 class=\"font-bold text-purple-900 uppercase tracking-wide text-sm\">EM CẦN NHỚ (BẢNG TÍM SGK — BÀI 3)</h4></div><div class=\"text-purple-950 text-sm leading-relaxed space-y-2\"><p><strong>• Lạm phát</strong> là sự tăng mức giá chung của các hàng hoá, dịch vụ trong nền kinh tế (thường tính bằng chỉ số giá tiêu dùng – CPI) một cách liên tục trong một thời gian nhất định.</p><p><strong>• Các loại hình lạm phát:</strong> <em>Lạm phát vừa phải</em> (tăng một con số: dưới 10%/năm); <em>Lạm phát phi mã</em> (tăng 2–3 con số: từ 10% đến dưới 1 000%/năm); <em>Siêu lạm phát</em> (tăng từ 1 000%/năm trở lên).</p><p><strong>• Nguyên nhân chủ yếu:</strong> Chi phí đẩy (giá đầu vào tăng), cầu kéo (tổng cầu tăng vượt tổng cung), phát hành tiền vượt mức cần thiết trong lưu thông.</p><p><strong>• Hậu quả:</strong> Làm đồng tiền mất giá, giảm sức mua và thu nhập thực tế; ảnh hưởng tiêu cực đến sản xuất, kinh doanh và đời sống xã hội khi lạm phát tăng cao.</p><p><strong>• Trách nhiệm của Nhà nước và công dân:</strong> Nhà nước kiểm soát cung tiền, điều tiết lãi suất, thuế, đảm bảo nguồn cung và ổn định thị trường. Công dân cần ủng hộ, chấp hành các chủ trương, chính sách kiềm chế lạm phát; tiêu dùng tiết kiệm, hợp lí và không tiếp tay đầu cơ tích trữ.</p></div></div>",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "ktpl11_b3_h_mc1",
+                  "question": "Lạm phát là gì?",
+                  "options": [
+                    "Sự tăng mức giá chung của các hàng hoá, dịch vụ trong nền kinh tế một cách liên tục trong một thời gian nhất định.",
+                    "Sự tăng giá tạm thời của một mặt hàng duy nhất trong một buổi sáng, mà không ảnh hưởng đến sức mua.",
+                    "Việc ngân hàng giảm lãi suất tiền gửi trong 1 tuần, giúp đồng tiền tự động giữ nguyên giá trị thực tế qua nhiều năm liền.",
+                    "Sự sụt giảm liên tục của giá cả tất cả hàng hoá trên thị trường, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ."
+                  ],
+                  "correct": 0,
+                  "explanation": "Lạm phát phải là mức giá CHUNG tăng lên một cách LIÊN TỤC trong một thời gian nhất định."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc2",
+                  "question": "Chỉ số nào thường được sử dụng phổ biến nhất để đo lường mức độ lạm phát?",
+                  "options": [
+                    "Chỉ số phát triển con người (HDI).",
+                    "Tổng số doanh nghiệp mới thành lập.",
+                    "Chỉ số giá tiêu dùng (CPI).",
+                    "Tỉ lệ thất nghiệp cơ cấu."
+                  ],
+                  "correct": 2,
+                  "explanation": "CPI (Consumer Price Index) đo biến động giá giỏ hàng hoá, dịch vụ tiêu dùng."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc3",
+                  "question": "Lạm phát vừa phải là loại hình lạm phát có mức độ tăng giá hằng năm ở mức nào?",
+                  "options": [
+                    "Luôn âm dưới 0%, mà không ảnh hưởng đến sức mua.",
+                    "Từ 10% đến dưới 1 000%, trong thời gian dài nhiều năm liền.",
+                    "Từ 1 000% trở lên, theo biến động mùa vụ ngắn hạn.",
+                    "Từ 0% đến dưới 10% (một con số)."
+                  ],
+                  "correct": 3,
+                  "explanation": "Lạm phát vừa phải là lạm phát một con số (dưới 10%/năm)."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc4",
+                  "question": "Khi mức giá chung tăng từ 10% đến dưới 1 000% mỗi năm, nền kinh tế đang đối mặt với loại hình lạm phát nào?",
+                  "options": [
+                    "Giảm phát, mà không ảnh hưởng đến sức mua.",
+                    "Lạm phát vừa phải.",
+                    "Siêu lạm phát.",
+                    "Lạm phát phi mã."
+                  ],
+                  "correct": 3,
+                  "explanation": "Từ 10% đến dưới 1 000%/năm là lạm phát phi mã."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc5",
+                  "question": "Mức độ tăng giá chung từ 1 000% trở lên mỗi năm được gọi là gì?",
+                  "options": [
+                    "Lạm phát ổn định.",
+                    "Siêu lạm phát.",
+                    "Thiểu phát.",
+                    "Lạm phát vừa phải."
+                  ],
+                  "correct": 1,
+                  "explanation": "Siêu lạm phát là mức tăng giá từ 4 con số (≥ 1 000%) trở lên."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc6",
+                  "question": "Giá xăng dầu thế giới tăng vọt làm chi phí vận chuyển và sản xuất hàng loạt mặt hàng tăng theo, kéo mức giá chung tăng lên. Đây là nguyên nhân lạm phát nào?",
+                  "options": [
+                    "Lạm phát do chi phí đẩy.",
+                    "Lạm phát do người tiêu dùng tiết kiệm.",
+                    "Lạm phát do công nghệ giảm giá.",
+                    "Lạm phát do cầu kéo."
+                  ],
+                  "correct": 0,
+                  "explanation": "Chi phí đầu vào tăng đẩy giá bán lên gọi là lạm phát do chi phí đẩy."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc7",
+                  "question": "Khi tổng cầu trong nền kinh tế tăng vượt quá khả năng cung ứng hàng hoá và dịch vụ, dẫn đến mặt bằng giá chung tăng lên là lạm phát do nguyên nhân gì?",
+                  "options": [
+                    "Chi phí đẩy.",
+                    "Cầu kéo.",
+                    "Tự nhiên.",
+                    "Giảm phát."
+                  ],
+                  "correct": 1,
+                  "explanation": "Tổng cầu > tổng cung kéo giá cả đi lên gọi là lạm phát do cầu kéo."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc8",
+                  "question": "Khi lạm phát tăng cao nhưng tiền lương danh nghĩa không đổi, điều gì xảy ra đối với người lao động?",
+                  "options": [
+                    "Chất lượng cuộc sống chắc chắn tăng vọt.",
+                    "Không có bất kì tác động nào.",
+                    "Sức mua tăng gấp đôi, mà không ảnh hưởng đến sức mua.",
+                    "Sức mua và thu nhập thực tế giảm xuống."
+                  ],
+                  "correct": 3,
+                  "explanation": "Giá cả tăng làm cùng một số tiền lương mua được ít hàng hoá hơn (thu nhập thực tế giảm)."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc9",
+                  "question": "Hậu quả nào sau đây KHÔNG phải do lạm phát cao gây ra?",
+                  "options": [
+                    "Đồng tiền mất giá nhanh, mà không ảnh hưởng đến sức mua.",
+                    "Ổn định bền vững sức mua của người hưởng lương cố định.",
+                    "Khó khăn cho doanh nghiệp trong lập kế hoạch tài chính dài hạn.",
+                    "Phân hoá giàu nghèo sâu sắc hơn."
+                  ],
+                  "correct": 1,
+                  "explanation": "Người hưởng lương cố định là nhóm chịu thiệt hại nặng nhất khi lạm phát tăng cao."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc10",
+                  "question": "Biện pháp nào sau đây thường được Nhà nước sử dụng để kiềm chế lạm phát?",
+                  "options": [
+                    "Khuyến khích các cửa hàng tự do găm hàng tăng giá, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Kiểm soát chặt chẽ lượng cung tiền, điều hành lãi suất hợp lí và đảm bảo nguồn cung hàng hoá thiết yếu.",
+                    "In thêm thật nhiều tiền mặt để phát cho mọi người dân, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Đóng cửa tất cả các ngân hàng thương mại, giúp đồng tiền tự động giữ nguyên giá trị thực tế qua nhiều năm liền."
+                  ],
+                  "correct": 1,
+                  "explanation": "Kiểm soát cung tiền, điều hành lãi suất và bảo đảm nguồn cung là biện pháp kiềm chế lạm phát kinh điển."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc11",
+                  "question": "Trước tình hình giá cả sinh hoạt tăng, trách nhiệm của mỗi công dân là gì?",
+                  "options": [
+                    "Từ chối sử dụng đồng tiền quốc gia, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Mua gom thật nhiều hàng thiết yếu để bán lại giá cao, khi chỉ số CPI giữ ở mức ổn định.",
+                    "Lan truyền tin đồn sắp tăng giá để mọi người hoảng loạn mua tích trữ, mà không ảnh hưởng đến sức mua.",
+                    "Chi tiêu tiết kiệm, hợp lí; chấp hành và ủng hộ các chính sách bình ổn giá, kiềm chế lạm phát của Nhà nước."
+                  ],
+                  "correct": 3,
+                  "explanation": "Tiêu dùng tiết kiệm, hợp lí và không tiếp tay đầu cơ là trách nhiệm thiết thực của công dân."
+                },
+                {
+                  "id": "ktpl11_b3_h_mc12",
+                  "question": "Vì sao lạm phát vừa phải (dưới 10%, thường khoảng 2–4% ở nhiều nước) không được coi là thảm hoạ kinh tế?",
+                  "options": [
+                    "Vì nó xoá bỏ mọi rủi ro kinh doanh, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Vì nó vẫn nằm trong tầm kiểm soát, khuyến khích chi tiêu và đầu tư sản xuất thay vì găm tiền mặt.",
+                    "Vì nó làm đồng tiền mất giá hoàn toàn, khi chỉ số CPI giữ ở mức ổn định.",
+                    "Vì nó làm mọi người đều trở nên giàu có ngay lập tức, xét trên phạm vi toàn nền kinh tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Lạm phát vừa phải tạo động lực cho doanh nghiệp mở rộng sản xuất và người dân chi tiêu hợp lí."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b3_h_tf1",
+                  "context": "Tình huống: Năm 2026, ở một quốc gia giả định, giá lương thực, thực phẩm, điện và nhà ở đều tăng nhẹ khoảng 3,2% so với năm trước.",
+                  "statements": [
+                    {
+                      "text": "Đây là biểu hiện của lạm phát vừa phải.",
+                      "answer": true,
+                      "explanation": "Đúng, mức tăng 3,2% nằm ở mức một con số (dưới 10%)."
+                    },
+                    {
+                      "text": "Tình huống này thuộc loại siêu lạm phát gây sụp đổ tiền tệ.",
+                      "answer": false,
+                      "explanation": "Sai, siêu lạm phát là từ 1 000%/năm trở lên."
+                    },
+                    {
+                      "text": "Nhà nước vẫn cần theo dõi chỉ số giá tiêu dùng (CPI) để không cho lạm phát vượt ngưỡng.",
+                      "answer": true,
+                      "explanation": "Đúng, luôn cần kiểm soát lạm phát chủ động."
+                    },
+                    {
+                      "text": "Sức mua của đồng tiền có giảm nhẹ so với năm trước nhưng kinh tế vẫn trong tầm kiểm soát.",
+                      "answer": true,
+                      "explanation": "Đúng, lạm phát vừa phải vẫn giữ sự ổn định tương đối."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b3_h_tf2",
+                  "context": "Tình huống: Một quán ăn tăng giá tô phở từ 40.000đ lên 45.000đ do giá thịt bò, gas và tiền thuê mặt bằng đều tăng.",
+                  "statements": [
+                    {
+                      "text": "Nếu mức giá chung toàn nền kinh tế tăng do chi phí đầu vào tăng tương tự thì đó là lạm phát chi phí đẩy.",
+                      "answer": true,
+                      "explanation": "Đúng, giá yếu tố đầu vào tăng đẩy giá bán chung lên."
+                    },
+                    {
+                      "text": "Doanh nghiệp và hộ kinh doanh có thể tối ưu chi phí vận hành để hạn chế tăng giá.",
+                      "answer": true,
+                      "explanation": "Đúng, giảm lãng phí giúp giảm áp lực lên người tiêu dùng."
+                    },
+                    {
+                      "text": "Chỉ riêng một quán phở tăng giá đã đủ kết luận cả nước bị lạm phát phi mã.",
+                      "answer": false,
+                      "explanation": "Sai, lạm phát phải là mức giá chung toàn nền kinh tế tăng liên tục."
+                    },
+                    {
+                      "text": "Chi phí sản xuất tăng hoàn toàn không ảnh hưởng đến đời sống của người tiêu dùng.",
+                      "answer": false,
+                      "explanation": "Sai, chi phí đẩy thường chuyển một phần sang giá bán lẻ."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b3_h_tf3",
+                  "context": "Tình huống: Ngân hàng trung ương một nước nới lỏng tiền tệ, in thêm quá nhiều tiền mặt khiến lượng tiền lưu thông vượt xa tốc độ tăng trưởng hàng hoá, giá cả tăng 25%/năm.",
+                  "statements": [
+                    {
+                      "text": "Trong trường hợp này, việc in thêm tiền nữa sẽ giúp giải quyết hoàn toàn lạm phát.",
+                      "answer": false,
+                      "explanation": "Sai, càng in tiền càng đẩy lạm phát tăng cao hơn."
+                    },
+                    {
+                      "text": "Nguyên nhân trực tiếp là do phát hành tiền vượt mức cần thiết trong lưu thông.",
+                      "answer": true,
+                      "explanation": "Đúng, tiền nhiều hơn hàng làm đồng tiền mất giá."
+                    },
+                    {
+                      "text": "Người có thu nhập cố định (như người hưởng lương hưu) không bị ảnh hưởng gì.",
+                      "answer": false,
+                      "explanation": "Sai, nhóm thu nhập cố định chịu thiệt nặng nhất."
+                    },
+                    {
+                      "text": "Đây là biểu hiện của lạm phát phi mã.",
+                      "answer": true,
+                      "explanation": "Đúng, 25%/năm nằm trong khoảng 10% – dưới 1 000%."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b3_h_tf4",
+                  "context": "Tình huống: Bốn nhận định về ứng xử của học sinh và gia đình khi có áp lực lạm phát.",
+                  "statements": [
+                    {
+                      "text": "Lạm phát chỉ là việc của Chính phủ, công dân hoàn toàn không có trách nhiệm gì.",
+                      "answer": false,
+                      "explanation": "Sai, mỗi công dân đều góp phần bằng hành vi tiêu dùng hợp lí."
+                    },
+                    {
+                      "text": "Phản ánh với cơ quan chức năng khi phát hiện cửa hàng đầu cơ tăng giá bất hợp lí.",
+                      "answer": true,
+                      "explanation": "Đúng, góp phần giữ ổn định thị trường."
+                    },
+                    {
+                      "text": "Lan truyền tin đồn sắp thiếu gạo trên mạng xã hội để rủ mọi người đi mua gom là hành vi có trách nhiệm.",
+                      "answer": false,
+                      "explanation": "Sai, điều này gây tâm lí hoảng loạn và đẩy lạm phát cầu kéo tăng thêm."
+                    },
+                    {
+                      "text": "Lập kế hoạch chi tiêu gia đình và tiết kiệm hợp lí giúp giảm áp lực lạm phát.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "ktpl11_b3_n_mc1",
+                  "question": "Nếu thu nhập danh nghĩa của một nhân viên tăng 5% trong năm 2026 nhưng mức lạm phát chung (CPI) là 8%, nhận định nào phản ánh đúng thực tế đời sống của họ?",
+                  "options": [
+                    "Họ giàu hơn nhờ lạm phát, khi chỉ số CPI giữ ở mức ổn định.",
+                    "Thu nhập thực tế tăng thêm 3%, xét trên phạm vi toàn nền kinh tế.",
+                    "Không hề có sự thay đổi nào về mức sống, mà không ảnh hưởng đến sức mua.",
+                    "Sức mua thực tế giảm xuống khoảng 3%, họ mua được ít hàng hoá hơn dù cầm nhiều tiền hơn."
+                  ],
+                  "correct": 3,
+                  "explanation": "Khi tốc độ tăng giá cao hơn tốc độ tăng lương, thu nhập thực tế (sức mua) bị sụt giảm."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc2",
+                  "question": "Vì sao các chuyên gia kinh tế thường ví lạm phát cao là 'loại thuế vô hình đánh vào người nghèo và người tiết kiệm'?",
+                  "options": [
+                    "Vì Nhà nước thu thêm thuế trực tiếp từ ví của người nghèo, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Vì nó làm bốc hơi sức mua của tiền lương cố định và tiền tiết kiệm mà không cần ban hành đạo luật thuế mới.",
+                    "Vì người giàu không bao giờ mua hàng hoá thiết yếu, giúp đồng tiền tự động giữ nguyên giá trị thực tế qua nhiều năm liền.",
+                    "Vì ngân hàng tự động xoá số tài khoản của người nghèo, khi chỉ số CPI giữ ở mức ổn định."
+                  ],
+                  "correct": 1,
+                  "explanation": "Lạm phát cao bào mòn giá trị thực của tiền mặt, tiền gửi và thu nhập cố định."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc3",
+                  "question": "Năm 2026, khi giá cả thực phẩm và học phí có xu hướng tăng, một gia đình có khoản tiền nhàn rỗi đang phân vân giữa giữ toàn bộ bằng tiền mặt dưới gối hay gửi tiết kiệm/phân bổ hợp lí. Hiểu đúng lạm phát sẽ giúp họ nhận ra điều gì?",
+                  "options": [
+                    "Giữ tiền mặt dưới gối luôn đảm bảo sức mua tăng lên qua từng năm.",
+                    "Không bao giờ cần quan tâm đến chỉ số CPI, mà không ảnh hưởng đến sức mua.",
+                    "Nên vay thật nhiều tiền để mua hàng hoá đầu cơ bất chấp rủi ro.",
+                    "Tiền mặt để yên sẽ giảm dần sức mua theo tốc độ lạm phát."
+                  ],
+                  "correct": 3,
+                  "explanation": "Lạm phát làm giảm sức mua tiền mặt theo thời gian nếu không có lợi suất bù đắp."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc4",
+                  "question": "Một quốc gia đang gặp lạm phát cao do chi phí năng lượng tăng mạnh. Nếu Chính phủ áp dụng biện pháp 'cầm giá' (ép doanh nghiệp bán dưới chi phí sản xuất trong thời gian dài mà không hỗ trợ), rủi ro lớn nhất là gì?",
+                  "options": [
+                    "Chất lượng sản phẩm tăng vọt, xét trên phạm vi toàn nền kinh tế.",
+                    "Doanh nghiệp thua lỗ, ngừng sản xuất dẫn đến khan hiếm hàng hoá và thị trường chợ đen.",
+                    "Hàng hoá sẽ trở nên dư thừa vô hạn, bất kể tốc độ cung tiền lưu thông.",
+                    "Lạm phát tự động biến mất sau 1 ngày, khi chỉ số CPI giữ ở mức ổn định."
+                  ],
+                  "correct": 1,
+                  "explanation": "Ép giá dưới chi phí sản xuất làm triệt tiêu động lực cung ứng và dễ sinh khan hiếm, đầu cơ."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc5",
+                  "question": "Một cửa hàng bán lẻ cố ý tung tin 'giá sữa sắp tăng 40% vì lạm phát' để thúc khách hàng mua tích trữ cả thùng. Xét về góc độ KTPL 11, điều gì khiến hành vi này sai phạm?",
+                  "options": [
+                    "Chỉ sai nếu cửa hàng quên ghi hạn sử dụng, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Giúp giảm lạm phát trong ngắn hạn, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Thổi phồng nỗi lo lạm phát để gây nhiễu loạn thị trường, trục lợi bất chính và làm gia tăng áp lực cầu kéo giả tạo.",
+                    "Không sai vì ai cũng được tự do dự đoán giá, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm."
+                  ],
+                  "correct": 2,
+                  "explanation": "Khuếch đại tâm lí lạm phát gây hoảng loạn thị trường và xâm hại quyền lợi người tiêu dùng."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc6",
+                  "question": "Sự khác biệt giữa 'giá một món hàng tăng 20% vào dịp Tết' và 'lạm phát 20%/năm' là gì?",
+                  "options": [
+                    "Không có bất kì sự khác biệt nào, xét trên phạm vi toàn nền kinh tế.",
+                    "Một món hàng tăng giá theo mùa vụ là biến động cục bộ tạm thời.",
+                    "Giá Tết tăng luôn nghiêm trọng hơn lạm phát phi mã, mà không ảnh hưởng đến sức mua.",
+                    "Lạm phát chỉ tính riêng giá bánh chưng, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Luôn kiểm tra đủ hai yếu tố: 'mức giá chung' và 'liên tục'."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc7",
+                  "question": "Khi lạm phát có dấu hiệu tăng nóng, việc Ngân hàng Nhà nước nâng lãi suất điều hành nhằm mục tiêu chính nào?",
+                  "options": [
+                    "Đẩy lạm phát lên mức siêu lạm phát, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Làm giảm nguồn cung lương thực, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm.",
+                    "Khuyến khích người dân đi vay tiêu dùng thật nhiều, mà không ảnh hưởng đến sức mua.",
+                    "Hút bớt tiền về hệ thống ngân hàng, giảm bớt tổng cầu nóng và kiềm chế tốc độ tăng giá."
+                  ],
+                  "correct": 3,
+                  "explanation": "Tăng lãi suất khuyến khích tiết kiệm, giảm vay chi tiêu quá mức để hạ nhiệt lạm phát."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc8",
+                  "question": "Tình huống đạo đức: Bạn là chủ doanh nghiệp sản xuất bánh kẹo trong giai đoạn giá đường, bột tăng 10%. Bạn thấy một số đối thủ âm thầm giảm khối lượng bánh bên trong nhưng giữ nguyên kích thước vỏ hộp và giá cũ. Lựa chọn đúng đắn nhất là gì?",
+                  "options": [
+                    "Bớt nguyên liệu chất lượng để giảm chi phí mà vẫn ghi 'nguyên chất', khi chỉ số CPI giữ ở mức ổn định.",
+                    "Làm theo đối thủ vì khách hàng không để ý cân nặng, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Tắt toàn bộ kênh phản hồi của khách hàng, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm.",
+                    "Minh bạch thông báo trọng lượng mới hoặc điều chỉnh giá hợp lí kèm giải thích rõ ràng, giữ chữ tín với người tiêu dùng."
+                  ],
+                  "correct": 3,
+                  "explanation": "Minh bạch khối lượng và giá cả là yêu cầu của đạo đức kinh doanh, tôn trọng quyền được biết của người mua."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc9",
+                  "question": "Vì sao nhiều nước trên thế giới năm 2026 vẫn đặt mục tiêu duy trì lạm phát quanh mức 2–4% thay vì 0%?",
+                  "options": [
+                    "Vì không thể nào in tiền ít hơn, giúp đồng tiền tự động giữ nguyên giá trị thực tế qua nhiều năm liền.",
+                    "Vì lạm phát vừa phải là tín hiệu nền kinh tế đang vận động, khuyến khích doanh nghiệp sản xuất và tránh rủi ro giảm phát gây đình trệ.",
+                    "Vì lạm phát 2–4% là siêu lạm phát, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Vì người tiêu dùng thích giá cả tăng cao, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm."
+                  ],
+                  "correct": 1,
+                  "explanation": "Giảm phát (giá giảm liên tục) thường khiến người dân trì hoãn mua sắm và doanh nghiệp thu hẹp sản xuất."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc10",
+                  "question": "Đâu là chuỗi tác động đúng khi xảy ra 'lạm phát do cầu kéo'?",
+                  "options": [
+                    "Tổng cầu tăng vượt tổng cung → Hàng hoá khan hiếm tương đối → Mức giá chung bị kéo tăng lên.",
+                    "Nhà nước tăng thuế nhập khẩu → Người dân tiết kiệm → Giá giảm.",
+                    "Lượng cung hàng tăng gấp đôi → Người mua giảm → Giá tăng, trong thời gian dài nhiều năm liền.",
+                    "Chi phí đầu vào tăng → Doanh nghiệp đóng cửa → Giá giảm, mà không ảnh hưởng đến sức mua."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đúng bản chất cơ chế cầu kéo."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc11",
+                  "question": "Trong trường hợp lạm phát phi mã kéo dài nhiều năm, hành vi nào thường xuất hiện trong dân chúng làm đồng tiền càng mất giá nhanh hơn?",
+                  "options": [
+                    "Giá cả hàng hoá tự động đứng yên, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Người dân tự nguyện đốt bỏ tiền tiết kiệm, giúp đồng tiền tự động giữ nguyên giá trị thực tế qua nhiều năm liền.",
+                    "Tâm lí chạy trốn khỏi đồng tiền nội địa, ồ ạt chuyển sang ngoại tệ, vàng hoặc hàng hoá khiến vòng xoáy lạm phát trầm trọng thêm.",
+                    "Mọi người tin tưởng giữ thật nhiều tiền giấy trong nhà, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm."
+                  ],
+                  "correct": 2,
+                  "explanation": "Mất niềm tin vào đồng nội tệ càng đẩy mạnh cầu ngoại tệ/tài sản và khiến lạm phát leo thang."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc12",
+                  "question": "Khi học sinh đi siêu thị và thấy giá một số món đồ tăng nhẹ, nhận xét nào là bình tĩnh và hiểu biết kinh tế nhất?",
+                  "options": [
+                    "Cần phân biệt biến động giá ngắn hạn của vài mặt hàng theo mùa/chi phí với chỉ số lạm phát chung (CPI) cả năm.",
+                    "Giá tăng chứng tỏ chất lượng siêu thị đang tệ đi, giúp đồng tiền tự động giữ nguyên giá trị thực tế qua nhiều năm liền.",
+                    "Chắc chắn đất nước đã rơi vào siêu lạm phát rồi, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Phải lập tức mua gấp 10 lần nhu cầu cả tháng, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm."
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhìn đúng bức tranh vĩ mô tránh phản ứng hoảng loạn theo vài món đồ đơn lẻ."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc13",
+                  "question": "Một công ty thương mại bị phát hiện găm hàng xăng dầu, treo biển 'hết xăng' chờ qua ngày điều chỉnh giá mới để hưởng chênh lệch. Hành vi này có mối liên hệ gì với lạm phát?",
+                  "options": [
+                    "Gây khan hiếm giả tạo, đẩy kì vọng lạm phát và xáo trộn thị trường năng lượng, cần bị xử lí nghiêm.",
+                    "Không liên quan đến người tiêu dùng, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Thể hiện quyền tự do kinh doanh không giới hạn, xét trên phạm vi toàn nền kinh tế.",
+                    "Giúp kiểm soát lạm phát hiệu quả hơn, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đầu cơ găm hàng gây rối loạn cung – cầu và kích thích tâm lí lạm phát."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc14",
+                  "question": "Mức lạm phát nào sau đây gây thiệt hại nghiêm trọng nhất, làm tê liệt chức năng trao đổi của tiền tệ?",
+                  "options": [
+                    "Lạm phát vừa phải 4%/năm.",
+                    "Lạm phát vừa phải 2,5%/năm.",
+                    "Siêu lạm phát 2.000%/năm.",
+                    "Lạm phát phi mã 15%/năm."
+                  ],
+                  "correct": 2,
+                  "explanation": "Siêu lạm phát (≥ 1 000%) phá vỡ vai trò tiền tệ và đẩy kinh tế vào khủng hoảng."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc15",
+                  "question": "Khi so sánh người đi vay với lãi suất cố định và người cho vay với lãi suất cố định trong thời kì lạm phát tăng cao bất ngờ, nhóm nào thường chịu thiệt hại về giá trị thực?",
+                  "options": [
+                    "Cả hai đều có sức mua tăng gấp đôi, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Người đi vay chịu thiệt nặng nhất, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm.",
+                    "Người cho vay chịu thiệt vì số tiền được hoàn trả có sức mua thấp hơn nhiều so với lúc cho vay.",
+                    "Chỉ có ngân hàng bị phạt, giúp đồng tiền tự động giữ nguyên giá trị thực tế qua nhiều năm liền."
+                  ],
+                  "correct": 2,
+                  "explanation": "Lạm phát bất ngờ bào mòn giá trị thực của khoản nợ nhận lại."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc16",
+                  "question": "Chính phủ cắt giảm chi tiêu công kém hiệu quả trong giai đoạn lạm phát cao thuộc nhóm chính sách nào?",
+                  "options": [
+                    "Chính sách tài khoá thắt chặt nhằm giảm bớt tổng cầu nóng.",
+                    "Chính sách khuyến khích nhập khẩu hàng xa xỉ, mà không ảnh hưởng đến sức mua.",
+                    "Chính sách xoá bỏ thuế, khi chỉ số CPI giữ ở mức ổn định.",
+                    "Chính sách tiền tệ mở rộng."
+                  ],
+                  "correct": 0,
+                  "explanation": "Cắt giảm chi tiêu công là công cụ của chính sách tài khoá để kiềm chế lạm phát."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc17",
+                  "question": "Trong năm 2026, nếu giá chip nhớ và linh kiện AI tăng vọt toàn cầu kéo giá điện thoại, laptop tăng theo, đây là áp lực lạm phát thuộc nhóm nào đối với ngành thiết bị số?",
+                  "options": [
+                    "Chi phí đẩy.",
+                    "Siêu lạm phát nội địa.",
+                    "Cầu kéo do học sinh nghỉ hè.",
+                    "Giảm phát công nghệ."
+                  ],
+                  "correct": 0,
+                  "explanation": "Giá linh kiện đầu vào tăng là điển hình của chi phí đẩy."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc18",
+                  "question": "Biện pháp gốc rễ và bền vững nhất để kiềm chế lạm phát mà vẫn giữ được tăng trưởng kinh tế là gì?",
+                  "options": [
+                    "Tăng năng suất lao động, mở rộng sản xuất để đảm bảo nguồn cung hàng hoá dồi dào song song kiểm soát hợp lí lượng cung tiền.",
+                    "Cấm mọi hoạt động tăng lương, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Phát hành tiền không giới hạn, giúp đồng tiền tự động giữ nguyên giá trị thực tế qua nhiều năm liền.",
+                    "Đóng cửa giao thương với thế giới, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm."
+                  ],
+                  "correct": 0,
+                  "explanation": "Tăng năng suất và nguồn cung kết hợp kiểm soát tiền tệ là hướng bền vững nhất."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc19",
+                  "question": "Vì sao việc dự báo đúng xu hướng lạm phát giúp doanh nghiệp giảm rủi ro?",
+                  "options": [
+                    "Giúp doanh nghiệp không bao giờ phải nộp thuế, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Giúp chắc chắn bán hết 100% hàng tồn kho, xét trên phạm vi toàn nền kinh tế.",
+                    "Giúp loại bỏ mọi đối thủ cạnh tranh, khi chỉ số CPI giữ ở mức ổn định.",
+                    "Giúp chủ động lập kế hoạch giá, hợp đồng nguyên liệu đầu vào, quản trị dòng tiền và quỹ lương."
+                  ],
+                  "correct": 3,
+                  "explanation": "Hiểu lạm phát giúp doanh nghiệp chủ động kế hoạch tài chính dài hạn."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc20",
+                  "question": "Khi lạm phát tăng, người lao động nên có thái độ và giải pháp cá nhân nào thiết thực nhất?",
+                  "options": [
+                    "Tung tin thất thiệt về giá cả, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Nghỉ việc để chờ giá giảm mới đi làm lại, khi chỉ số CPI giữ ở mức ổn định.",
+                    "Nâng cao kĩ năng nghề nghiệp để gia tăng thu nhập thực tế và duy trì chi tiêu tiết kiệm, có kế hoạch.",
+                    "Vay nợ nóng tiêu dùng thoả thích, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm."
+                  ],
+                  "correct": 2,
+                  "explanation": "Tăng năng lực tạo thu nhập kết hợp quản lí chi tiêu là giải pháp bền vững."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc21",
+                  "question": "Nhóm hàng nào chiếm tỉ trọng lớn trong rổ tính chỉ số giá tiêu dùng (CPI) ở nhiều nước đang phát triển như Việt Nam?",
+                  "options": [
+                    "Hàng ăn, dịch vụ ăn uống, nhà ở và vật liệu xây dựng, giao thông.",
+                    "Đá quý hiếm, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Du thuyền và máy bay riêng, mà không ảnh hưởng đến sức mua.",
+                    "Tác phẩm hội hoạ cổ, khi chỉ số CPI giữ ở mức ổn định."
+                  ],
+                  "correct": 0,
+                  "explanation": "CPI phản ánh chi tiêu thiết yếu của đa số hộ gia đình."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc22",
+                  "question": "Câu nói: 'Lạm phát càng cao thì càng dễ tạo việc làm nên cứ để tăng thoải mái' sai ở điểm nào?",
+                  "options": [
+                    "Vì lạm phát phi mã và siêu lạm phát gây bất ổn chi phí, làm doanh nghiệp đình trệ và phá huỷ đời sống xã hội.",
+                    "Vì lạm phát không bao giờ liên quan đến giá cả, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Vì không ai muốn làm việc khi có tiền, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm.",
+                    "Vì việc làm chỉ phụ thuộc vào thời tiết, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ."
+                  ],
+                  "correct": 0,
+                  "explanation": "Lạm phát vượt ngưỡng làm méo mó chi phí và gây suy thoái chứ không thúc đẩy việc làm bền vững."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc23",
+                  "question": "Khi thấy bài viết trên mạng xã hội năm 2026 giật tít 'Việt Nam sắp siêu lạm phát' mà không dẫn số liệu chính thống từ Tổng cục Thống kê/Cơ quan nhà nước, học sinh nên làm gì?",
+                  "options": [
+                    "Chửi bới tác giả bài viết, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Chia sẻ ngay để cảnh báo cả lớp, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Rút hết tiền tiết kiệm của bố mẹ đi mua hàng tích trữ, mà không ảnh hưởng đến sức mua.",
+                    "Kiểm chứng thông tin từ nguồn chính thống, không hoảng loạn hay lan truyền tin đồn thất thiệt."
+                  ],
+                  "correct": 3,
+                  "explanation": "Tư duy phản biện và kiểm chứng số liệu chính thống giúp tránh bẫy tin giả."
+                },
+                {
+                  "id": "ktpl11_b3_n_mc24",
+                  "question": "Nếu tiền lương tối thiểu được Nhà nước điều chỉnh tăng hợp lí theo tốc độ lạm phát và năng suất lao động, mục tiêu nhân văn là gì?",
+                  "options": [
+                    "Làm giảm doanh số bán lẻ của siêu thị, xét trên phạm vi toàn nền kinh tế.",
+                    "Tạo ra siêu lạm phát ngay lập tức, mà không xét tới tốc độ tăng trưởng sản lượng và lượng cung tiền tệ.",
+                    "Ép mọi doanh nghiệp phải đóng cửa, khi chỉ số CPI giữ ở mức ổn định.",
+                    "Đảm bảo mức sống tối thiểu, bù đắp sự suy giảm sức mua cho người lao động yếu thế."
+                  ],
+                  "correct": 3,
+                  "explanation": "Điều chỉnh lương hợp lí giúp bảo vệ thu nhập thực tế và an sinh xã hội."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b3_n_tf1",
+                  "context": "Tình huống: Năm 2026, giỏ chi tiêu thiết yếu (thực phẩm, tiền thuê trọ, điện nước) của sinh viên tăng từ 4,5 triệu lên 4,7 triệu đồng/tháng (~4,4%), trong khi lương làm thêm tăng 2%.",
+                  "statements": [
+                    {
+                      "text": "Thu nhập thực tế từ công việc làm thêm của sinh viên vẫn tăng thêm.",
+                      "answer": false,
+                      "explanation": "Sai, lương tăng chậm hơn chi phí sinh hoạt nên sức mua thực tế giảm."
+                    },
+                    {
+                      "text": "Chắc chắn 100% giá cả tăng là do Nhà nước in tiền quá mức.",
+                      "answer": false,
+                      "explanation": "Sai, có thể do nhiều nguyên nhân như chi phí đẩy, cầu kéo cục bộ."
+                    },
+                    {
+                      "text": "Mức tăng khoảng 4,4% trong năm thuộc ngưỡng lạm phát vừa phải.",
+                      "answer": true,
+                      "explanation": "Đúng, dưới 10%/năm là lạm phát vừa phải."
+                    },
+                    {
+                      "text": "Sinh viên nên rà soát lại chi tiêu, ưu tiên khoản thiết yếu để thích ứng hợp lí.",
+                      "answer": true,
+                      "explanation": "Đúng, quản lí chi tiêu giúp giảm áp lực giá tăng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b3_n_tf2",
+                  "context": "Tình huống: Một doanh nghiệp vận tải tăng cước xe 15% vì giá nhiên liệu tăng, đồng thời giữ kín phụ phí mới cho đến khi giao hàng xong.",
+                  "statements": [
+                    {
+                      "text": "Mọi chi phí đầu vào tăng đều phải được che giấu để khách hàng không biết.",
+                      "answer": false,
+                      "explanation": "Sai, phải niêm yết giá minh bạch."
+                    },
+                    {
+                      "text": "Việc giữ kín phụ phí là hành vi thiếu trung thực, trái đạo đức kinh doanh.",
+                      "answer": true,
+                      "explanation": "Đúng, không minh bạch giá cả với khách hàng."
+                    },
+                    {
+                      "text": "Nếu doanh nghiệp tối ưu lộ trình bằng phần mềm để giảm tiêu hao nhiên liệu sẽ giúp hạn chế tăng cước.",
+                      "answer": true,
+                      "explanation": "Đúng, nâng hiệu suất giúp kìm áp lực chi phí."
+                    },
+                    {
+                      "text": "Giá nhiên liệu tăng tạo áp lực chi phí đẩy cho doanh nghiệp vận tải.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b3_n_tf3",
+                  "context": "Tình huống: Đánh giá các loại hình lạm phát theo đúng SGK KTPL 11.",
+                  "statements": [
+                    {
+                      "text": "Lạm phát vừa phải có mức tăng giá từ 0% đến dưới 10%/năm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Siêu lạm phát có mức tăng giá từ 100% đến 500%/năm.",
+                      "answer": false,
+                      "explanation": "Sai, siêu lạm phát là từ 1 000%/năm trở lên."
+                    },
+                    {
+                      "text": "Lạm phát phi mã có mức tăng giá từ 10% đến dưới 1 000%/năm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mức độ lạm phát càng cao thì rủi ro bất ổn kinh tế – xã hội càng lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b3_n_tf4",
+                  "context": "Tình huống: Trước nguy cơ lạm phát do cầu kéo tăng nóng, một quốc gia thực hiện đồng bộ việc tăng lãi suất nhẹ và hỗ trợ doanh nghiệp tăng nguồn cung lương thực.",
+                  "statements": [
+                    {
+                      "text": "Mở rộng nguồn cung lương thực giải quyết mất cân đối cung – cầu từ phía cung.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nếu chỉ trông chờ người dân tự tiết kiệm mà không có chính sách vĩ mô thì khó kiềm chế lạm phát cao.",
+                      "answer": true,
+                      "explanation": "Đúng, cần vai trò điều tiết chủ đạo của Nhà nước."
+                    },
+                    {
+                      "text": "Tăng lãi suất giúp giảm bớt lượng tiền chi tiêu nóng trên thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hai biện pháp này đi ngược lại hoàn toàn mục tiêu kiểm soát lạm phát.",
+                      "answer": false,
+                      "explanation": "Sai, đây là sự phối hợp đồng bộ để kiềm chế lạm phát."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b3_n_tf5",
+                  "context": "Tình huống: Một cửa hàng bán lẻ lớn cam kết giữ giá bình ổn cho 20 mặt hàng thiết yếu trong dịp cuối năm dù giá nhập có tăng nhẹ.",
+                  "statements": [
+                    {
+                      "text": "Chiến lược này không mang lại bất kì uy tín nào cho cửa hàng.",
+                      "answer": false,
+                      "explanation": "Sai, giúp xây dựng lòng tin và giữ chân khách hàng lâu dài."
+                    },
+                    {
+                      "text": "Động thái này giúp giảm bớt tâm lí lo ngại lạm phát trong cộng đồng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đây là hành vi vi phạm pháp luật vì bắt buộc phải tăng giá theo thị trường.",
+                      "answer": false,
+                      "explanation": "Sai, doanh nghiệp có quyền chủ động biên lợi nhuận để bình ổn và giữ khách."
+                    },
+                    {
+                      "text": "Nó thể hiện trách nhiệm xã hội và góp phần ổn định thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b3_n_tf6",
+                  "context": "Tình huống: Bốn nhận định về nguyên nhân và hậu quả của lạm phát.",
+                  "statements": [
+                    {
+                      "text": "Khi lạm phát tăng cao, người giữ nhiều tiền mặt bị mất giá trị thực nhanh chóng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Doanh nghiệp dễ dàng lập kế hoạch đầu tư 10 năm khi lạm phát phi mã.",
+                      "answer": false,
+                      "explanation": "Sai, lạm phát cao khiến chi phí biến động khó lường, cản trở kế hoạch dài hạn."
+                    },
+                    {
+                      "text": "Chi phí đẩy xảy ra khi giá nguyên liệu, vận chuyển, nhân công tăng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Lạm phát cầu kéo xảy ra khi hàng hoá sản xuất ra dư thừa không ai mua.",
+                      "answer": false,
+                      "explanation": "Sai, cầu kéo xảy ra khi tổng cầu vượt tổng cung."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b3_n_tf7",
+                  "context": "Tình huống: Phân vân đạo đức — Một nhân viên biết công ty sắp điều chỉnh tăng giá bán 10% do lạm phát chi phí vào thứ Hai tuần tới, nên nhắn tin rủ người thân mua gom hàng giá cũ vào cuối tuần.",
+                  "statements": [
+                    {
+                      "text": "Tiết lộ thông tin giá nội bộ chưa công bố cho các đại lí đầu cơ là hành vi vi phạm đạo đức nghề nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng, làm lộ thông tin nội bộ và gây bất công cho khách hàng khác."
+                    },
+                    {
+                      "text": "Cạnh tranh và kinh doanh bền vững cần dựa vào sự minh bạch với mọi khách hàng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thông tin giá cả nội bộ có thể tuỳ ý bán cho đối thủ để kiếm thêm thu nhập bù lạm phát.",
+                      "answer": false,
+                      "explanation": "Sai, xâm phạm bí mật kinh doanh."
+                    },
+                    {
+                      "text": "Nếu mua số lượng hợp lí cho gia đình dùng thì khác với mua gom đầu cơ bán lại trục lợi.",
+                      "answer": true,
+                      "explanation": "Đúng, ranh giới nằm ở mục đích và quy mô."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b3_n_tf8",
+                  "context": "Tình huống: Đánh giá câu nói 'Lạm phát là chuyện xấu hoàn toàn nên mọi quốc gia phải đưa lạm phát về 0% bằng mọi giá'.",
+                  "statements": [
+                    {
+                      "text": "Vì vậy chỉ cần kiểm soát ở mức vừa phải, không cần lo sợ nếu lạm phát ở mức 2.000%.",
+                      "answer": false,
+                      "explanation": "Sai, 2.000% là siêu lạm phát cực kì nguy hiểm."
+                    },
+                    {
+                      "text": "Nhận định này chưa chính xác vì lạm phát vừa phải giúp kích thích sản xuất và tiêu dùng hợp lí.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Theo dõi CPI thường xuyên giúp Nhà nước điều chỉnh chính sách kịp thời.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đưa lạm phát về quá thấp hoặc âm (giảm phát) có thể khiến kinh tế trì trệ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            }
+          }
+        },
+        {
+          "id": "bai4",
+          "title": "Bài 4: Thất nghiệp",
+          "summaryHtml": "<h3 class=\"font-bold text-slate-900 text-base mb-2\">1. Khái niệm thất nghiệp</h3><p class=\"mb-2\"><strong>Thất nghiệp</strong> là tình trạng người lao động mong muốn có việc làm nhưng chưa tìm được việc làm.</p><h3 class=\"font-bold text-slate-900 text-base mb-2\">2. Các loại hình thất nghiệp</h3><p class=\"mb-2\"><strong>a) Phân loại theo tính chất:</strong></p><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Thất nghiệp tự nguyện:</strong> Xảy ra do người lao động không muốn làm việc do mức lương, điều kiện làm việc chưa phù hợp với mong muốn của họ.</li><li><strong>Thất nghiệp không tự nguyện:</strong> Xảy ra khi người lao động mong muốn đi làm ở mức lương hiện hành nhưng không tìm được việc làm.</li></ul><p class=\"mb-2\"><strong>b) Phân loại theo nguyên nhân:</strong></p><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Thất nghiệp tạm thời (cọ xát):</strong> Phát sinh do sự dịch chuyển không ngừng của người lao động giữa các vùng, các loại công việc hoặc giữa các giai đoạn khác nhau trong cuộc sống (mới ra trường, chuyển việc...).</li><li><strong>Thất nghiệp cơ cấu:</strong> Gắn liền với sự biến động cơ cấu kinh tế và sự thay đổi công nghệ dẫn đến yêu cầu lao động có trình độ cao hơn; lao động không đáp ứng yêu cầu sẽ bị đào thải.</li><li><strong>Thất nghiệp chu kì:</strong> Tương ứng với từng giai đoạn trong chu kì kinh tế; tăng cao khi nền kinh tế suy thoái, thu hẹp sản xuất và giảm khi kinh tế phục hồi, mở rộng.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">3. Nguyên nhân dẫn đến thất nghiệp</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Nguyên nhân chủ quan:</strong> Bị sa thải do vi phạm kỉ luật; tự thôi việc do không hài lòng với công việc đang có; thiếu kĩ năng làm việc, trình độ chuyên môn chưa đáp ứng yêu cầu.</li><li><strong>Nguyên nhân khách quan:</strong> Cơ sở sản xuất kinh doanh đóng cửa, thu hẹp sản xuất; sự mất cân đối giữa cung và cầu trên thị trường lao động; do ứng dụng công nghệ mới (tự động hoá, AI) thay thế con người; suy thoái kinh tế, thiên tai, dịch bệnh.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">4. Hậu quả của thất nghiệp</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Đối với người bị thất nghiệp:</strong> Thu nhập giảm hoặc mất thu nhập, đời sống khó khăn, ảnh hưởng đến tâm lí, kiến thức và kĩ năng nghề nghiệp bị mai một.</li><li><strong>Đối với doanh nghiệp:</strong> Lãng phí cơ hội sản xuất, giảm sức mua thị trường, doanh thu giảm sút.</li><li><strong>Đối với nền kinh tế:</strong> Lãng phí nguồn lực lao động, làm giảm tốc độ tăng trưởng kinh tế, tăng gánh nặng trợ cấp và chi phí an sinh xã hội.</li><li><strong>Đối với chính trị – xã hội:</strong> Gây xáo trộn xã hội, trật tự xã hội thiếu ổn định, tăng nguy cơ tệ nạn xã hội, tội phạm, bạo lực.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">5. Vai trò của Nhà nước trong kiểm soát và kiềm chế thất nghiệp</h3><p class=\"mb-2\">Hoàn thiện thể chế về thị trường lao động; thực hiện chính sách khuyến khích sản xuất kinh doanh tạo việc làm mới; hỗ trợ đào tạo lại, nâng cao kĩ năng nghề nghiệp cho người lao động; phát triển hệ thống bảo hiểm thất nghiệp, trung tâm dịch vụ việc làm và kết nối cung – cầu lao động.</p><div class=\"bg-purple-50 border-2 border-purple-300 rounded-xl p-4 my-4 shadow-sm\"><div class=\"flex items-center gap-2 mb-2 pb-2 border-b border-purple-200\"><span class=\"inline-block w-2.5 h-2.5 rounded-full bg-purple-600\"></span><h4 class=\"font-bold text-purple-900 uppercase tracking-wide text-sm\">EM CẦN NHỚ (BẢNG TÍM SGK — BÀI 4)</h4></div><div class=\"text-purple-950 text-sm leading-relaxed space-y-2\"><p><strong>• Thất nghiệp</strong> là tình trạng người lao động mong muốn có việc làm nhưng chưa tìm được việc làm.</p><p><strong>• Các loại hình thất nghiệp:</strong> Theo tính chất gồm <em>tự nguyện</em> và <em>không tự nguyện</em>. Theo nguyên nhân gồm <em>tạm thời (cọ xát)</em>, <em>cơ cấu</em> và <em>chu kì</em>.</p><p><strong>• Nguyên nhân:</strong> Gồm nguyên nhân <em>chủ quan</em> (vi phạm kỉ luật, tự thôi việc, thiếu kĩ năng...) và nguyên nhân <em>khách quan</em> (thu hẹp sản xuất, mất cân đối cung – cầu lao động, đổi mới công nghệ, suy thoái kinh tế, dịch bệnh...).</p><p><strong>• Hậu quả:</strong> Gây khó khăn đời sống và tâm lí cho người lao động; làm lãng phí nguồn lực xã hội, giảm tăng trưởng kinh tế, tăng gánh nặng ngân sách và dễ phát sinh bất ổn, tệ nạn xã hội.</p><p><strong>• Trách nhiệm của công dân:</strong> Chủ động học tập, rèn luyện kĩ năng, thích ứng với chuyển dịch thị trường lao động; ủng hộ, chấp hành các chủ trương, chính sách giải quyết việc làm và bảo hiểm thất nghiệp của Nhà nước; đấu tranh với các hành vi gian lận, trục lợi quỹ bảo hiểm thất nghiệp.</p></div></div>",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "ktpl11_b4_h_mc1",
+                  "question": "Thất nghiệp là tình trạng nào sau đây?",
+                  "options": [
+                    "Học sinh THPT đang đi học toàn thời gian chưa muốn đi làm.",
+                    "Người lao động đã có việc làm ổn định nhưng muốn đổi công ty khác.",
+                    "Người trong độ tuổi nghỉ hưu chọn ở nhà chăm cháu.",
+                    "Người lao động mong muốn có việc làm nhưng chưa tìm được việc làm."
+                  ],
+                  "correct": 3,
+                  "explanation": "Đúng khái niệm SGK: thất nghiệp là tình trạng người lao động mong muốn có việc làm nhưng chưa tìm được việc làm."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc2",
+                  "question": "Một sinh viên mới tốt nghiệp đại học, đang trong 2 tháng gửi hồ sơ và phỏng vấn tìm công việc phù hợp với chuyên ngành. Trường hợp này thuộc loại hình thất nghiệp nào?",
+                  "options": [
+                    "Thất nghiệp cơ cấu.",
+                    "Thất nghiệp tạm thời (cọ xát).",
+                    "Thất nghiệp chu kì.",
+                    "Thất nghiệp vĩnh viễn."
+                  ],
+                  "correct": 1,
+                  "explanation": "Thời gian chuyển tiếp giữa đi học và đi làm hoặc chuyển việc là thất nghiệp tạm thời."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc3",
+                  "question": "Do doanh nghiệp chuyển đổi sang dây chuyền robot tự động hoá và AI năm 2026, một số công nhân chỉ biết thao tác thủ công bị cho nghỉ việc vì không đáp ứng yêu cầu mới. Đây là loại hình thất nghiệp nào?",
+                  "options": [
+                    "Thất nghiệp cơ cấu.",
+                    "Thất nghiệp tự nguyện.",
+                    "Thất nghiệp tạm thời.",
+                    "Thất nghiệp mùa vụ."
+                  ],
+                  "correct": 0,
+                  "explanation": "Biến động công nghệ/cơ cấu kinh tế khiến lao động không đủ trình độ bị đào thải là thất nghiệp cơ cấu."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc4",
+                  "question": "Khi nền kinh tế rơi vào suy thoái, đơn hàng sụt giảm khiến nhiều nhà máy phải đồng loạt cắt giảm nhân sự. Loại hình thất nghiệp tăng mạnh trong giai đoạn này là gì?",
+                  "options": [
+                    "Thất nghiệp do học vấn quá cao.",
+                    "Thất nghiệp tạm thời.",
+                    "Thất nghiệp tự nguyện.",
+                    "Thất nghiệp chu kì."
+                  ],
+                  "correct": 3,
+                  "explanation": "Thất nghiệp gắn với giai đoạn suy thoái trong chu kì kinh tế là thất nghiệp chu kì."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc5",
+                  "question": "Một người lao động từ chối lời mời làm việc vì cho rằng mức lương chưa đáp ứng kì vọng của bản thân và quyết định tiếp tục ở nhà chờ cơ hội cao hơn. Đây là loại hình thất nghiệp nào?",
+                  "options": [
+                    "Thất nghiệp tự nguyện.",
+                    "Thất nghiệp chu kì.",
+                    "Thất nghiệp không tự nguyện.",
+                    "Thất nghiệp cơ cấu."
+                  ],
+                  "correct": 0,
+                  "explanation": "Không muốn làm việc do lương/điều kiện chưa đúng mong muốn là thất nghiệp tự nguyện."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc6",
+                  "question": "Đâu là nguyên nhân CHỦ QUAN dẫn đến thất nghiệp?",
+                  "options": [
+                    "Nền kinh tế thế giới suy thoái, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
+                    "Thiên tai, dịch bệnh làm đóng cửa nhà máy, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Công ty giải thể do đứt gãy chuỗi cung ứng, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Người lao động vi phạm kỉ luật lao động hoặc thiếu kĩ năng chuyên môn đáp ứng yêu cầu."
+                  ],
+                  "correct": 3,
+                  "explanation": "Vi phạm kỉ luật, tự thôi việc hoặc thiếu kĩ năng thuộc về bản thân người lao động (chủ quan)."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc7",
+                  "question": "Đâu là nguyên nhân KHÁCH QUAN dẫn đến thất nghiệp?",
+                  "options": [
+                    "Thiếu tinh thần cầu tiến trong công việc, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Lười học hỏi kĩ năng mới, bất kể trình độ kĩ năng cá nhân.",
+                    "Người lao động tự ý bỏ việc không lí do, khi không có nhu cầu tìm việc làm.",
+                    "Cơ sở sản xuất thu hẹp quy mô do suy thoái kinh tế và đổi mới công nghệ."
+                  ],
+                  "correct": 3,
+                  "explanation": "Suy thoái, đổi mới công nghệ, thu hẹp sản xuất nằm ngoài ý muốn cá nhân người lao động."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc8",
+                  "question": "Hậu quả trực tiếp nhất của thất nghiệp đối với cá nhân người lao động là gì?",
+                  "options": [
+                    "Kĩ năng nghề nghiệp tự động tăng nhanh, bất kể trình độ kĩ năng cá nhân.",
+                    "Giảm gánh nặng an sinh xã hội, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Thu nhập giảm hoặc mất thu nhập, đời sống khó khăn và dễ ảnh hưởng tiêu cực đến tâm lí.",
+                    "Tăng năng suất lao động xã hội, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội."
+                  ],
+                  "correct": 2,
+                  "explanation": "Mất việc dẫn tới mất thu nhập, khó khăn đời sống, áp lực tâm lí và mai một kĩ năng."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc9",
+                  "question": "Đối với nền kinh tế quốc dân, tỉ lệ thất nghiệp cao kéo dài gây ra hậu quả nào?",
+                  "options": [
+                    "Giúp giảm chi tiêu ngân sách về bảo hiểm, mà không liên quan tới công nghệ mới.",
+                    "Lãng phí nguồn lực lao động và làm giảm tốc độ tăng trưởng kinh tế.",
+                    "Đẩy nhanh quá trình xoá đói giảm nghèo, bất kể trình độ kĩ năng cá nhân.",
+                    "Làm tăng tổng cầu tiêu dùng mạnh mẽ, khi không có nhu cầu tìm việc làm."
+                  ],
+                  "correct": 1,
+                  "explanation": "Nguồn lực lao động không được sử dụng gây lãng phí và giảm GDP."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc10",
+                  "question": "Hành vi nào sau đây thể hiện sự ủng hộ và chấp hành tốt chính sách giải quyết thất nghiệp của Nhà nước?",
+                  "options": [
+                    "Nhờ bạn bè làm giả giấy tờ để tiếp tục nhận trợ cấp thất nghiệp dù đã đi làm có lương.",
+                    "Trốn đóng bảo hiểm thất nghiệp để giữ tiền tiêu xài trước mắt, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
+                    "Phủ nhận vai trò của chính sách an sinh xã hội, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Tham gia các lớp đào tạo lại nghề nghiệp miễn phí do Trung tâm Dịch vụ việc làm hỗ trợ để sớm quay lại thị trường lao động."
+                  ],
+                  "correct": 3,
+                  "explanation": "Tích cực đào tạo lại để tái hoà nhập thị trường là hành vi đúng đắn."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc11",
+                  "question": "Đối với chính trị – xã hội, thất nghiệp tăng cao và kéo dài dễ dẫn tới nguy cơ gì?",
+                  "options": [
+                    "Trật tự xã hội ổn định hơn, khi không có nhu cầu tìm việc làm.",
+                    "Tăng niềm tin tuyệt đối vào thị trường lao động, bất kể trình độ kĩ năng cá nhân.",
+                    "Gia tăng các tệ nạn xã hội, trộm cắp, bất ổn trật tự an toàn xã hội.",
+                    "Giảm hoàn toàn khoảng cách giàu nghèo, trong giai đoạn kinh tế ổn định."
+                  ],
+                  "correct": 2,
+                  "explanation": "Thất nghiệp kéo dài kéo theo nguy cơ tệ nạn và bất ổn xã hội."
+                },
+                {
+                  "id": "ktpl11_b4_h_mc12",
+                  "question": "Cơ quan nào thường đóng vai trò kết nối cung – cầu lao động và hỗ trợ tư vấn, đào tạo nghề cho người bị thất nghiệp?",
+                  "options": [
+                    "Hội cổ động viên bóng đá, trong giai đoạn kinh tế ổn định.",
+                    "Trung tâm dịch vụ việc làm.",
+                    "Cửa hàng tạp hoá tư nhân.",
+                    "Các hội nhóm tin đồn trên mạng."
+                  ],
+                  "correct": 1,
+                  "explanation": "Trung tâm dịch vụ việc làm kết nối người tìm việc với doanh nghiệp và hỗ trợ học nghề."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b4_h_tf1",
+                  "context": "Tình huống: Năm 2026, anh M bị cắt giảm nhân sự do công ty dệt may nơi anh làm gặp khó khăn về đơn hàng xuất khẩu trong bối cảnh kinh tế thế giới chậm lại.",
+                  "statements": [
+                    {
+                      "text": "Nếu anh M tự ý che giấu việc mình đã nhận công việc mới để tiếp tục lãnh tiền trợ cấp thất nghiệp thì vẫn hợp pháp.",
+                      "answer": false,
+                      "explanation": "Sai, đây là hành vi trục lợi quỹ bảo hiểm thất nghiệp trái pháp luật."
+                    },
+                    {
+                      "text": "Trong lúc tìm việc mới, anh M nên đăng kí hưởng trợ cấp thất nghiệp hợp pháp và học thêm kĩ năng mới.",
+                      "answer": true,
+                      "explanation": "Đúng, chấp hành và tận dụng đúng chính sách của Nhà nước."
+                    },
+                    {
+                      "text": "Tình huống của anh M là biểu hiện của thất nghiệp không tự nguyện.",
+                      "answer": true,
+                      "explanation": "Đúng, anh mong muốn làm việc nhưng bị cắt giảm ngoài ý muốn."
+                    },
+                    {
+                      "text": "Nguyên nhân trực tiếp mang tính khách quan do doanh nghiệp thu hẹp sản xuất và suy giảm thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng, đây là yếu tố khách quan gắn với thất nghiệp chu kì."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b4_h_tf2",
+                  "context": "Tình huống: Chị H làm nhân viên nhập liệu cơ bản. Năm 2026, công ty ứng dụng AI tự động đọc và xử lí hoá đơn nên không cần vị trí của chị nữa.",
+                  "statements": [
+                    {
+                      "text": "Tất cả lao động ở mọi ngành nghề đều chắc chắn mất việc hoàn toàn do AI.",
+                      "answer": false,
+                      "explanation": "Sai, AI thay thế tác vụ lặp lại nhưng cũng tạo ra nhu cầu việc làm mới."
+                    },
+                    {
+                      "text": "Điều này không liên quan gì đến sự mất cân đối cung – cầu lao động.",
+                      "answer": false,
+                      "explanation": "Sai, thiếu lao động kĩ năng cao song song thừa lao động giản đơn là mất cân đối cơ cấu."
+                    },
+                    {
+                      "text": "Chị H nên nâng cao kĩ năng số, học cách sử dụng và kiểm soát công cụ AI để tăng cơ hội việc làm.",
+                      "answer": true,
+                      "explanation": "Đúng, chủ động nâng trình độ thích ứng công nghệ."
+                    },
+                    {
+                      "text": "Đây là ví dụ điển hình của thất nghiệp cơ cấu do sự thay đổi công nghệ.",
+                      "answer": true,
+                      "explanation": "Đúng, công nghệ mới thay thế kĩ năng cũ."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b4_h_tf3",
+                  "context": "Tình huống: Bốn nhận định về hậu quả của thất nghiệp đối với xã hội.",
+                  "statements": [
+                    {
+                      "text": "Khi nhiều người mất việc, sức mua thị trường có xu hướng giảm theo.",
+                      "answer": true,
+                      "explanation": "Đúng, thu nhập giảm làm cầu tiêu dùng giảm."
+                    },
+                    {
+                      "text": "Thất nghiệp gây lãng phí nguồn nhân lực vốn đã được đào tạo của xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nó làm tăng gánh nặng ngân sách cho các khoản trợ cấp và an sinh xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thất nghiệp kéo dài giúp cải thiện tinh thần và sự tự tin của người lao động.",
+                      "answer": false,
+                      "explanation": "Sai, gây áp lực tâm lí, lo âu và mai một kĩ năng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b4_h_tf4",
+                  "context": "Tình huống: Bốn phát biểu về phân loại thất nghiệp.",
+                  "statements": [
+                    {
+                      "text": "Mọi trường hợp thất nghiệp đều do người lao động lười biếng mà ra.",
+                      "answer": false,
+                      "explanation": "Sai, có nhiều nguyên nhân khách quan như công nghệ, suy thoái, thiên tai."
+                    },
+                    {
+                      "text": "Thất nghiệp tự nguyện xuất phát từ việc người lao động chưa hài lòng với mức lương hoặc điều kiện làm việc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người vừa nghỉ việc cũ để chuyển sang công ty mới ở thành phố khác trong 1 tháng thuộc thất nghiệp tạm thời.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thất nghiệp chu kì tăng cao khi nền kinh tế mở rộng và tăng trưởng mạnh.",
+                      "answer": false,
+                      "explanation": "Sai, thất nghiệp chu kì tăng khi kinh tế suy thoái."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "ktpl11_b4_n_mc1",
+                  "question": "Năm 2026, nhiều doanh nghiệp công nghệ và ngân hàng tại Việt Nam tuyển dụng ít nhân sự sơ cấp hơn do các công cụ AI đã làm tốt các tác vụ cơ bản như viết nháp, tổng hợp dữ liệu, nhưng lại khát nhân lực biết quản trị AI và phân tích chiến lược. Hiện tượng này phản ánh loại thất nghiệp nào?",
+                  "options": [
+                    "Thất nghiệp hoàn toàn.",
+                    "Thất nghiệp chu kì.",
+                    "Thất nghiệp tự nguyện.",
+                    "Thất nghiệp cơ cấu do thay đổi công nghệ."
+                  ],
+                  "correct": 3,
+                  "explanation": "Sự lệch pha giữa kĩ năng người lao động có và kĩ năng công nghệ mới cần chính là thất nghiệp cơ cấu."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc2",
+                  "question": "Tình huống đạo đức: Một người lao động vừa tìm được công việc mới có lương tốt nhưng đề nghị công ty mới 'chưa kí hợp đồng chính thức vội' để mình tiếp tục lãnh thêm 3 tháng tiền trợ cấp thất nghiệp. Quan điểm nào đúng?",
+                  "options": [
+                    "Thông cảm được vì đó là tiền bảo hiểm của chính họ, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Hợp pháp nếu công ty mới đồng ý, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
+                    "Không đúng, vì đây là hành vi gian lận, trục lợi quỹ bảo hiểm thất nghiệp, làm ảnh hưởng nguồn lực hỗ trợ những người thực sự khó khăn.",
+                    "Đáng học hỏi vì tối ưu hoá thu nhập cá nhân, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập."
+                  ],
+                  "correct": 2,
+                  "explanation": "Chấp hành đúng chính sách bảo hiểm thất nghiệp đòi hỏi trung thực, không trục lợi quỹ an sinh chung."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc3",
+                  "question": "Tại sao một số cử nhân mới ra trường năm 2026 vẫn thất nghiệp dù nhiều khu công nghiệp đang thiếu lao động kĩ thuật?",
+                  "options": [
+                    "Vì học đại học luôn làm tăng thất nghiệp tự nguyện, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
+                    "Vì không có nhu cầu làm việc trong toàn nền kinh tế, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Do sự mất cân đối giữa cung và cầu lao động về trình độ, ngành nghề đào tạo và kì vọng công việc.",
+                    "Vì doanh nghiệp không bao giờ tuyển người trẻ, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật."
+                  ],
+                  "correct": 2,
+                  "explanation": "Cung lao động lệch với cầu thực tế về chuyên môn và kĩ năng gây thất nghiệp cơ cấu."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc4",
+                  "question": "Khi một bạn trẻ nghỉ việc cũ và từ chối 3 lời mời làm việc mức lương 12 triệu/tháng để chờ công việc mơ ước lương 25 triệu/tháng suốt 1 năm dù không có nhiều kinh nghiệm, xét dưới góc độ KTPL 11 đây là gì?",
+                  "options": [
+                    "Thất nghiệp chu kì do suy thoái, bất kể trình độ kĩ năng cá nhân.",
+                    "Thất nghiệp tự nguyện gắn với kì vọng chưa thực tế.",
+                    "Thất nghiệp bắt buộc do phân biệt đối xử, chỉ mang tính nhất thời ngắn hạn.",
+                    "Thất nghiệp do AI thay thế, trong giai đoạn kinh tế ổn định."
+                  ],
+                  "correct": 1,
+                  "explanation": "Từ chối việc làm mức lương hiện hành vì chưa hài lòng là thất nghiệp tự nguyện."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc5",
+                  "question": "Một doanh nghiệp dùng lí do 'tái cơ cấu do AI' để sa thải hàng loạt nhân viên lớn tuổi nhằm thuê người trẻ lương thấp hơn dù vẫn giữ nguyên mô tả công việc cũ. Vấn đề đạo đức nào cần xem xét?",
+                  "options": [
+                    "Đó là giải pháp hoàn hảo giúp tăng an sinh xã hội, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Cần xem xét tính minh bạch, công bằng, tránh lợi dụng danh nghĩa công nghệ để trốn tránh trách nhiệm pháp lí và đạo đức với người lao động gắn bó.",
+                    "Không có vấn đề gì vì doanh nghiệp luôn được tuỳ ý thay người, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Nhân viên lớn tuổi luôn làm việc kém hơn người trẻ, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội."
+                  ],
+                  "correct": 1,
+                  "explanation": "Chuyển đổi công nghệ phải đi kèm quy trình minh bạch, tôn trọng pháp luật lao động và trách nhiệm xã hội."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc6",
+                  "question": "Biện pháp nào của Nhà nước giải quyết hiệu quả nhất tình trạng 'thất nghiệp cơ cấu'?",
+                  "options": [
+                    "Chỉ tăng trợ cấp thất nghiệp bằng tiền mặt suốt đời, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Cấm doanh nghiệp ứng dụng máy móc hiện đại, bất kể trình độ kĩ năng cá nhân.",
+                    "Đóng cửa các trung tâm dịch vụ việc làm, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Đổi mới giáo dục nghề nghiệp, hỗ trợ đào tạo lại gắn chặt với nhu cầu thực tế của doanh nghiệp."
+                  ],
+                  "correct": 3,
+                  "explanation": "Đào tạo lại kĩ năng giúp người lao động thu hẹp khoảng cách với công nghệ mới."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc7",
+                  "question": "Khi kinh tế suy thoái làm tăng thất nghiệp chu kì, nhóm doanh nghiệp nào thường bị tác động dây chuyền tiếp theo?",
+                  "options": [
+                    "Các cơ quan bảo hiểm không chịu áp lực gì, bất kể trình độ kĩ năng cá nhân.",
+                    "Các ngành bán lẻ, dịch vụ ăn uống, giải trí vì người thất nghiệp buộc phải thắt chặt chi tiêu.",
+                    "Không doanh nghiệp nào khác bị ảnh hưởng, khi không có nhu cầu tìm việc làm.",
+                    "Chỉ riêng ngành sản xuất máy tính."
+                  ],
+                  "correct": 1,
+                  "explanation": "Thu nhập giảm kéo tổng cầu tiêu dùng giảm, tác động dây chuyền sang các ngành dịch vụ và sản xuất khác."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc8",
+                  "question": "Tỉ lệ thất nghiệp ở mức nào thường được các nhà kinh tế coi là 'thất nghiệp tự nhiên' khó có thể triệt tiêu về 0% tuyệt đối?",
+                  "options": [
+                    "Mức 0% tuyệt đối trong mọi nền kinh tế thị trường, bất kể trình độ kĩ năng cá nhân.",
+                    "Mức chỉ xảy ra khi có siêu lạm phát, trong giai đoạn kinh tế ổn định.",
+                    "Mức rất thấp chủ yếu gồm thất nghiệp tạm thời (chuyển việc) và một phần cơ cấu nhỏ.",
+                    "Mức 50% lực lượng lao động, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập."
+                  ],
+                  "correct": 2,
+                  "explanation": "Trong nền kinh tế năng động, luôn có một tỉ lệ nhỏ người đang chuyển việc hoặc học lại nghề."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc9",
+                  "question": "Học sinh THPT cần chuẩn bị gì ngay từ năm 2026 để giảm nguy cơ rơi vào thất nghiệp cơ cấu trong tương lai?",
+                  "options": [
+                    "Chỉ chọn ngành nghề đang hot trên mạng xã hội bất chấp sở trường, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Xây dựng tư duy tự học suốt đời, thành thạo công nghệ số/AI, ngoại ngữ và kĩ năng giải quyết vấn đề thực tế.",
+                    "Chỉ học thuộc lòng kiến thức sách giáo khoa và bỏ qua kĩ năng mềm, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Chờ đến khi tốt nghiệp đại học mới tìm hiểu thị trường lao động cần gì, bất kể trình độ kĩ năng cá nhân."
+                  ],
+                  "correct": 1,
+                  "explanation": "Kĩ năng thích ứng và học suốt đời là 'bảo hiểm' tốt nhất trước biến động cơ cấu."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc10",
+                  "question": "Đâu là sự khác biệt cơ bản giữa thất nghiệp 'tạm thời' và thất nghiệp 'cơ cấu'?",
+                  "options": [
+                    "Thất nghiệp tạm thời là do chuyển việc ngắn hạn khi kĩ năng vẫn phù hợp.",
+                    "Thất nghiệp cơ cấu chỉ xảy ra với người tự bỏ việc, bất kể trình độ kĩ năng cá nhân.",
+                    "Thất nghiệp tạm thời luôn kéo dài hơn thất nghiệp cơ cấu, trong giai đoạn kinh tế ổn định.",
+                    "Hai khái niệm hoàn toàn giống nhau, chỉ mang tính nhất thời ngắn hạn."
+                  ],
+                  "correct": 0,
+                  "explanation": "Phân biệt rõ: 'thời gian chuyển tiếp' vs 'lệch pha kĩ năng/công nghệ'."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc11",
+                  "question": "Một gia đình có người lao động chính bị mất việc. Về mặt xã hội và gia đình, điều gì giúp giảm tác động tiêu cực nhất?",
+                  "options": [
+                    "Chia sẻ, động viên tinh thần, cắt giảm chi tiêu không thiết yếu và tích cực tìm kiếm cơ hội học nghề/việc làm mới.",
+                    "Bỏ cuộc và không đi tìm việc nữa.",
+                    "Giấu kín tình trạng thất nghiệp và vay nợ nặng lãi để giữ sĩ diện, trong giai đoạn kinh tế ổn định.",
+                    "Đổ lỗi hoàn toàn cho nhau khiến căng thẳng kéo dài."
+                  ],
+                  "correct": 0,
+                  "explanation": "Ổn định tâm lí, tài chính và chủ động tìm hướng chuyển đổi là cách ứng xử lành mạnh."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc12",
+                  "question": "Vì sao nền kinh tế càng hiện đại và biến động nhanh thì chính sách 'bảo hiểm thất nghiệp' càng quan trọng?",
+                  "options": [
+                    "Vì nó xoá bỏ mọi nguyên nhân lạm phát, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Vì nó khuyến khích mọi người ở nhà không đi làm, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
+                    "Vì nó giúp doanh nghiệp không cần trả lương, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Vì nó tạo tấm lưới an sinh ngắn hạn giúp người lao động yên tâm học lại nghề và chuyển tiếp việc làm an toàn."
+                  ],
+                  "correct": 3,
+                  "explanation": "Bảo hiểm thất nghiệp giảm sốc thu nhập và hỗ trợ đào tạo lại khi thị trường chuyển dịch."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc13",
+                  "question": "Một công ty khởi nghiệp bị sập vì mô hình kinh doanh sai lầm dẫn đến 30 nhân viên mất việc. Xét theo nguyên nhân, 30 nhân viên này chịu tác động của yếu tố nào?",
+                  "options": [
+                    "Tất cả đều không thuộc lực lượng lao động, bất kể trình độ kĩ năng cá nhân.",
+                    "Chủ quan do bản thân 30 nhân viên đều vi phạm kỉ luật.",
+                    "Khách quan đối với bản thân người lao động do cơ sở sản xuất kinh doanh đóng cửa.",
+                    "Thất nghiệp tự nguyện."
+                  ],
+                  "correct": 2,
+                  "explanation": "Cơ sở kinh doanh đóng cửa là nguyên nhân khách quan khiến người lao động mất việc."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc14",
+                  "question": "Những lời quảng cáo 'việc nhẹ lương cao không cần kĩ năng, xuất cảnh ngay' trên mạng xã hội năm 2026 thường đánh vào tâm lí của nhóm nào?",
+                  "options": [
+                    "Người đã nghỉ hưu ổn định, bất kể trình độ kĩ năng cá nhân.",
+                    "Chuyên gia an ninh mạng cấp cao, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Chủ doanh nghiệp lớn, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Người đang thất nghiệp, nóng vội tìm thu nhập nhanh, dễ dẫn tới rủi ro lừa đảo lao động."
+                  ],
+                  "correct": 3,
+                  "explanation": "Người thất nghiệp cần cảnh giác cao độ trước bẫy lừa đảo tuyển dụng."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc15",
+                  "question": "Khi bàn về việc ứng dụng AI trong năm 2026, nhận định nào cân bằng và khách quan nhất?",
+                  "options": [
+                    "AI có thể gây thất nghiệp cơ cấu ở các việc lặp lại nhưng đồng thời tăng năng suất và mở ra các vị trí việc làm mới đòi hỏi tư duy sáng tạo, quản trị và đạo đức.",
+                    "Nhà nước nên cấm hoàn toàn việc dùng AI trong công ty, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "AI chỉ tạo ra thất nghiệp hàng loạt và không mang lại lợi ích nào, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
+                    "AI không bao giờ thay đổi thị trường lao động, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập."
+                  ],
+                  "correct": 0,
+                  "explanation": "Cân bằng giữa cơ hội năng suất và thách thức đào tạo lại lực lượng lao động."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc16",
+                  "question": "Chính sách nào của Nhà nước góp phần giảm trực tiếp thất nghiệp chu kì khi kinh tế suy thoái?",
+                  "options": [
+                    "Kích thích đầu tư công, hỗ trợ tín dụng ưu đãi giúp doanh nghiệp phục hồi sản xuất và giữ việc làm cho người lao động.",
+                    "Cắt giảm toàn bộ trợ cấp thất nghiệp, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Cấm mở doanh nghiệp mới, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Tăng mạnh thuế thu nhập doanh nghiệp, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội."
+                  ],
+                  "correct": 0,
+                  "explanation": "Kích cầu và hỗ trợ doanh nghiệp giúp nền kinh tế sớm phục hồi, tạo thêm việc làm."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc17",
+                  "question": "Một nhân viên thường xuyên đi làm muộn, tiết lộ dữ liệu khách hàng nên bị công ty sa thải đúng quy trình. Đây là nguyên nhân thất nghiệp nào?",
+                  "options": [
+                    "Thất nghiệp chu kì, khi không có nhu cầu tìm việc làm.",
+                    "Nguyên nhân chủ quan do vi phạm kỉ luật lao động.",
+                    "Nguyên nhân khách quan do suy thoái kinh tế, trong giai đoạn kinh tế ổn định.",
+                    "Thất nghiệp cơ cấu do AI, bất kể trình độ kĩ năng cá nhân."
+                  ],
+                  "correct": 1,
+                  "explanation": "Sa thải do vi phạm kỉ luật là nguyên nhân chủ quan."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc18",
+                  "question": "Tình trạng 'thất nghiệp trá hình' (người lao động có việc làm nhưng làm rất ít giờ, thu nhập không đủ sống tối thiểu) phản ánh điều gì?",
+                  "options": [
+                    "Không liên quan gì đến tăng trưởng kinh tế.",
+                    "Thị trường lao động đã đạt mức sử dụng hoàn hảo 100%, trong giai đoạn kinh tế ổn định.",
+                    "Mọi người đều đang rất giàu có, bất kể trình độ kĩ năng cá nhân.",
+                    "Nguồn lực lao động vẫn đang bị lãng phí và chất lượng việc làm chưa cao."
+                  ],
+                  "correct": 3,
+                  "explanation": "Việc làm bấp bênh, thiếu giờ làm cũng là dạng chưa khai thác hết nguồn nhân lực."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc19",
+                  "question": "Tại sao việc người lao động mất việc lâu ngày làm 'mai một kĩ năng nghề nghiệp' lại nguy hiểm?",
+                  "options": [
+                    "Không có ảnh hưởng gì vì kĩ năng không bao giờ quên, trong giai đoạn kinh tế ổn định.",
+                    "Vì giúp tăng lương khởi điểm, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Vì càng nghỉ lâu càng dễ quên thao tác chuyên môn, mất tự tin và khó cạnh tranh khi xin việc lại.",
+                    "Vì làm giảm số lượng doanh nghiệp trên thị trường, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội."
+                  ],
+                  "correct": 2,
+                  "explanation": "Mất việc kéo dài làm suy giảm vốn con người và năng lực tái hoà nhập."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc20",
+                  "question": "Khi một địa phương xây dựng thêm nhiều cụm công nghiệp xanh nhưng người dân quanh đó chưa có nghề, giải pháp đồng bộ nhất là gì?",
+                  "options": [
+                    "Chỉ tuyển người chưa từng học gì, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Trả tiền để người dân ở nhà, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Bỏ hoang cụm công nghiệp, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
+                    "Phối hợp giữa chính quyền, trường nghề và doanh nghiệp mở lớp đào tạo tay nghề tại chỗ cho người dân."
+                  ],
+                  "correct": 3,
+                  "explanation": "Đào tạo nghề gắn với nhu cầu địa phương giúp giải quyết thất nghiệp bền vững."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc21",
+                  "question": "Yếu tố nào dưới đây KHÔNG phải là biện pháp đúng đắn để công dân góp phần giảm thiểu thất nghiệp?",
+                  "options": [
+                    "Tìm kiếm thông tin tuyển dụng qua các sàn giao dịch việc làm uy tín.",
+                    "Chủ động rèn luyện kĩ năng nghề và kĩ năng số, trong giai đoạn kinh tế ổn định.",
+                    "Sẵn sàng chấp nhận công việc hợp pháp phù hợp giai đoạn chuyển tiếp thay vì kén chọn quá mức.",
+                    "Tiếp tay môi giới lao động bất hợp pháp thu phí cao."
+                  ],
+                  "correct": 3,
+                  "explanation": "Môi giới bất hợp pháp làm tổn hại người lao động và trật tự thị trường."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc22",
+                  "question": "Trong một xã hội, nếu tỉ lệ thất nghiệp ở thanh niên tăng cao kéo dài, rủi ro lớn nhất về mặt dài hạn là gì?",
+                  "options": [
+                    "Giúp giá nhà đất tự động giảm về 0, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Giảm hoàn toàn chi phí giáo dục, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
+                    "Làm tăng xuất khẩu lao động chất lượng cao tự động, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Lãng phí 'thời kì dân số vàng', gia tăng áp lực xã hội và bất ổn tâm lí thế hệ trẻ."
+                  ],
+                  "correct": 3,
+                  "explanation": "Thanh niên là lực lượng xung kích; thất nghiệp cao gây lãng phí lớn nhất đối với tiềm năng tăng trưởng."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc23",
+                  "question": "Một người nghỉ việc ở thành phố lớn về quê lập trang trại trồng rau sạch đạt chuẩn và thuê thêm 5 lao động địa phương. Đóng góp của họ đối với vấn đề thất nghiệp là gì?",
+                  "options": [
+                    "Làm tăng tỉ lệ thất nghiệp ở thành phố, bất kể trình độ kĩ năng cá nhân.",
+                    "Không chỉ tự giải quyết việc làm cho bản thân mà còn tạo thêm việc làm mới cho cộng đồng.",
+                    "Gây lãng phí tài nguyên đất nông nghiệp, khi không có nhu cầu tìm việc làm.",
+                    "Thuộc loại hình thất nghiệp cơ cấu, mà không liên quan tới công nghệ mới."
+                  ],
+                  "correct": 1,
+                  "explanation": "Khởi nghiệp tạo giá trị thực góp phần giải quyết việc làm cho xã hội."
+                },
+                {
+                  "id": "ktpl11_b4_n_mc24",
+                  "question": "Người lao động nên làm gì khi phát hiện doanh nghiệp nơi mình làm việc cố tình trốn đóng bảo hiểm thất nghiệp dù vẫn trừ tiền lương hằng tháng?",
+                  "options": [
+                    "Im lặng chịu đựng vì sợ rắc rối, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
+                    "Chấp nhận mất tiền vì bảo hiểm thất nghiệp không cần thiết, bất kể trình độ kĩ năng cá nhân.",
+                    "Thu thập bằng chứng và phản ánh tới cơ quan bảo hiểm xã hội hoặc thanh tra lao động để bảo vệ quyền lợi hợp pháp.",
+                    "Trả đũa bằng cách phá hỏng máy móc công ty."
+                  ],
+                  "correct": 2,
+                  "explanation": "Đấu tranh hợp pháp để bảo vệ quyền lợi bảo hiểm thất nghiệp chính đáng."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b4_n_tf1",
+                  "context": "Tình huống: Một công ty thương mại điện tử năm 2026 thay thế 40% nhân viên trực tổng đài bằng chatbot AI. Một số nhân viên được giữ lại để đào tạo thành chuyên viên xử lí tình huống phức tạp và kiểm duyệt đạo đức AI.",
+                  "statements": [
+                    {
+                      "text": "Trong mọi trường hợp, công nghệ mới chỉ tiêu diệt việc làm chứ không bao giờ tạo ra vai trò công việc mới.",
+                      "answer": false,
+                      "explanation": "Sai, vai trò quản trị, kiểm duyệt, xử lí phức tạp mới đang xuất hiện."
+                    },
+                    {
+                      "text": "Số nhân viên bị cho nghỉ do thiếu kĩ năng công nghệ mới rơi vào thất nghiệp cơ cấu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người lao động chủ động học kĩ năng làm việc cùng AI sẽ giảm rủi ro thất nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việc doanh nghiệp đào tạo lại một phần nhân sự thể hiện trách nhiệm xã hội và thích ứng nhân sự.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b4_n_tf2",
+                  "context": "Tình huống: Bốn nhận định phân biệt thất nghiệp tự nguyện và không tự nguyện.",
+                  "statements": [
+                    {
+                      "text": "Người tự nghỉ việc để tìm môi trường lương cao hơn dù vẫn còn việc làm là thất nghiệp tự nguyện.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chỉ có thất nghiệp tự nguyện mới cần các chính sách hỗ trợ của Nhà nước.",
+                      "answer": false,
+                      "explanation": "Sai, Nhà nước đặc biệt hỗ trợ người thất nghiệp không tự nguyện."
+                    },
+                    {
+                      "text": "Người muốn đi làm ngay với mức lương hiện hành nhưng không nơi nào tuyển là thất nghiệp không tự nguyện.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người bị sa thải vì công ty phá sản được xếp vào nhóm thất nghiệp tự nguyện.",
+                      "answer": false,
+                      "explanation": "Sai, đây là không tự nguyện."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b4_n_tf3",
+                  "context": "Tình huống: Anh T biết mình sắp đi làm ở công ty mới vào đầu tháng sau nhưng vẫn nộp hồ sơ giả vờ chưa có việc để lãnh thêm tiền trợ cấp thất nghiệp.",
+                  "statements": [
+                    {
+                      "text": "Nếu nhiều người làm giống anh T, quỹ bảo hiểm thất nghiệp sẽ bị thất thoát.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đây là biểu hiện thiếu trung thực và thiếu ý thức trách nhiệm công dân.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hành vi của anh T là chấp hành tốt chính sách bảo hiểm thất nghiệp.",
+                      "answer": false,
+                      "explanation": "Sai, đây là gian lận trục lợi."
+                    },
+                    {
+                      "text": "Pháp luật nên bỏ qua vì số tiền của một cá nhân không quá lớn.",
+                      "answer": false,
+                      "explanation": "Sai, phải xử lí nghiêm để giữ tính nghiêm minh của pháp luật."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b4_n_tf4",
+                  "context": "Tình huống: Trong giai đoạn kinh tế thế giới chậm lại năm 2026, đơn hàng gỗ xuất khẩu giảm 30%, nhiều xưởng gỗ giảm giờ làm và cắt giảm lao động thời vụ.",
+                  "statements": [
+                    {
+                      "text": "Nguyên nhân trực tiếp là do bản thân công nhân lười biếng.",
+                      "answer": false,
+                      "explanation": "Sai, đây là nguyên nhân khách quan từ thị trường."
+                    },
+                    {
+                      "text": "Đây là biểu hiện của thất nghiệp chu kì.",
+                      "answer": true,
+                      "explanation": "Đúng, chịu tác động từ chu kì kinh tế chậm lại."
+                    },
+                    {
+                      "text": "Tình trạng này có thể giảm bớt khi kinh tế phục hồi và đơn hàng tăng trở lại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đối với địa phương, giảm thu nhập của công nhân có thể ảnh hưởng sức mua của các khu chợ gần đó.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b4_n_tf5",
+                  "context": "Tình huống: Bốn nhận định về nguyên nhân chủ quan và khách quan của thất nghiệp.",
+                  "statements": [
+                    {
+                      "text": "Bị đuổi việc do đi làm trễ triền miên là nguyên nhân chủ quan.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thiếu kĩ năng nghề nghiệp đáp ứng yêu cầu là nguyên nhân khách quan.",
+                      "answer": false,
+                      "explanation": "Sai, đây là nguyên nhân chủ quan về năng lực cá nhân."
+                    },
+                    {
+                      "text": "Mất việc do đại dịch làm đóng cửa ngành du lịch là nguyên nhân khách quan.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phá sản doanh nghiệp do biến động chuỗi cung ứng toàn cầu là nguyên nhân khách quan.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b4_n_tf6",
+                  "context": "Tình huống: Một trang mạng đăng tin 'tuyển cộng tác viên nhập mã online lương 15 triệu/tháng, đóng cọc 2 triệu để nhận việc' nhắm vào người đang thất nghiệp.",
+                  "statements": [
+                    {
+                      "text": "Nên tìm việc qua các kênh chính thống, trung tâm dịch vụ việc làm uy tín.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nộp cọc ngay là cách chắc chắn thoát khỏi thất nghiệp nhanh nhất.",
+                      "answer": false,
+                      "explanation": "Sai, rất dễ mất tiền oan."
+                    },
+                    {
+                      "text": "Đây là dấu hiệu lừa đảo lợi dụng hoàn cảnh khó khăn của người tìm việc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người đang thất nghiệp cần kiểm chứng thông tin và tuyệt đối không nộp tiền cọc đáng ngờ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b4_n_tf7",
+                  "context": "Tình huống: Chị Q đã tốt nghiệp ngành kế toán nhưng ngại học phần mềm kế toán đám mây mới, dẫn đến không xin được việc ở các công ty hiện đại.",
+                  "statements": [
+                    {
+                      "text": "Các công ty bắt buộc phải giữ lại quy trình ghi sổ tay cũ để chiều chị Q.",
+                      "answer": false,
+                      "explanation": "Sai, doanh nghiệp cần nâng năng suất để cạnh tranh."
+                    },
+                    {
+                      "text": "Rào cản chính khiến chị Q khó tìm việc là thiếu kĩ năng công nghệ cập nhật.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tình trạng này mang đặc điểm của thất nghiệp cơ cấu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chị Q nên tham gia khoá cập nhật phần mềm để đáp ứng yêu cầu tuyển dụng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b4_n_tf8",
+                  "context": "Tình huống: Đánh giá câu nói 'Vì thất nghiệp có nhiều tác hại nên Nhà nước chỉ cần phát tiền trợ cấp suốt đời cho mọi người không có việc là giải quyết xong'.",
+                  "statements": [
+                    {
+                      "text": "Chính sách trợ cấp thất nghiệp chỉ nên mang tính hỗ trợ tạm thời để người lao động chuyển tiếp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phát tiền suốt đời dễ làm mất động lực học tập và tìm kiếm việc làm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cách làm này bền vững và không gây lãng phí ngân sách.",
+                      "answer": false,
+                      "explanation": "Sai, cực kì tốn kém ngân sách và lãng phí sức lao động."
+                    },
+                    {
+                      "text": "Giải pháp căn cơ phải là tạo việc làm, khuyến khích sản xuất và hỗ trợ đào tạo lại nghề.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            }
+          }
+        },
+        {
+          "id": "bai5",
+          "title": "Bài 5: Thị trường lao động và việc làm",
+          "summaryHtml": "<h3 class=\"font-bold text-slate-900 text-base mb-2\">1. Các khái niệm cơ bản</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Lao động</strong> là hoạt động có mục đích, có ý thức của con người nhằm tạo ra các sản phẩm phục vụ cho các nhu cầu của đời sống xã hội.</li><li><strong>Việc làm</strong> là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm.</li><li><strong>Thị trường lao động</strong> là nơi diễn ra sự thoả thuận, xác lập hợp đồng làm việc giữa người lao động và người sử dụng lao động về việc làm, tiền lương và các điều kiện làm việc khác.</li><li><strong>Thị trường việc làm</strong> là nơi gặp gỡ, trao đổi, mua bán hàng hoá việc làm giữa người lao động và người sử dụng lao động, cũng như xác định mức tiền công của người lao động trong từng thời kì nhất định.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">2. Mối quan hệ giữa thị trường lao động và thị trường việc làm</h3><p class=\"mb-2\">Thị trường lao động và thị trường việc làm có mối quan hệ tác động qua lại chặt chẽ với nhau. Thông qua các dịch vụ kết nối nhà tuyển dụng và người lao động, thị trường việc làm giúp người lao động tìm được chỗ làm phù hợp, người sử dụng lao động tìm được người phù hợp, giúp cho thị trường lao động nhanh chóng đạt đến trạng thái cân bằng cung – cầu lao động.</p><h3 class=\"font-bold text-slate-900 text-base mb-2\">3. Xu hướng tuyển dụng lao động của thị trường</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Tăng cầu lao động trong các ngành, nghề:</strong> Lĩnh vực công nghệ thông tin, trí tuệ nhân tạo (AI), chuyển đổi số, năng lượng tái tạo, kinh tế xanh, y tế, chăm sóc sức khoẻ, dịch vụ logistics, thương mại điện tử và các ngành đòi hỏi trình độ chuyên môn, kĩ năng cao.</li><li><strong>Giảm cầu lao động ở các công việc giản đơn, lặp đi lặp lại:</strong> Do sự phát triển của tự động hoá, robot và công nghệ số thay thế dần các khâu sản xuất thủ công.</li><li><strong>Chuyển dịch từ lao động nông nghiệp sang công nghiệp và dịch vụ:</strong> Cơ cấu việc làm hiện đại đòi hỏi lao động qua đào tạo có chứng chỉ, bằng cấp và kĩ năng mềm (giao tiếp, ngoại ngữ, tư duy phản biện, làm việc nhóm, khả năng thích ứng).</li><li><strong>Gắn liền với phát triển thị trường lao động linh hoạt:</strong> Lao động tự do (freelance), làm việc từ xa (remote), kinh tế nền tảng số (gig economy) ngày càng phổ biến nhưng cũng đòi hỏi tính tự chủ và ý thức pháp luật cao.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">4. Trách nhiệm của công dân trong việc tham gia thị trường lao động</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li>Nâng cao nhận thức về nghề nghiệp và việc làm, tôn trọng mọi công việc lao động tạo ra thu nhập hợp pháp.</li><li>Chủ động học tập, trau dồi kiến thức, kĩ năng nghề nghiệp, kĩ năng số, ngoại ngữ và kĩ năng mềm để đáp ứng yêu cầu của thị trường lao động hiện đại.</li><li>Xác định mục tiêu nghề nghiệp rõ ràng phù hợp với năng lực, sở thích, điều kiện bản thân và xu hướng tuyển dụng của xã hội.</li><li>Chấp hành pháp luật về lao động, thực hiện đầy đủ quyền và nghĩa vụ theo hợp đồng lao động.</li></ul><div class=\"bg-purple-50 border-2 border-purple-300 rounded-xl p-4 my-4 shadow-sm\"><div class=\"flex items-center gap-2 mb-2 pb-2 border-b border-purple-200\"><span class=\"inline-block w-2.5 h-2.5 rounded-full bg-purple-600\"></span><h4 class=\"font-bold text-purple-900 uppercase tracking-wide text-sm\">EM CẦN NHỚ (BẢNG TÍM SGK — BÀI 5)</h4></div><div class=\"text-purple-950 text-sm leading-relaxed space-y-2\"><p><strong>• Lao động</strong> là hoạt động có mục đích, có ý thức của con người nhằm tạo ra các sản phẩm phục vụ cho các nhu cầu của đời sống xã hội.</p><p><strong>• Việc làm</strong> là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm.</p><p><strong>• Thị trường lao động</strong> là nơi diễn ra sự thoả thuận, xác lập hợp đồng làm việc giữa người lao động và người sử dụng lao động về việc làm, tiền lương và các điều kiện làm việc khác.</p><p><strong>• Thị trường việc làm</strong> là nơi gặp gỡ, trao đổi, mua bán hàng hoá việc làm giữa người lao động và người sử dụng lao động, cũng như xác định mức tiền công trong từng thời kì nhất định.</p><p><strong>• Mối quan hệ:</strong> Thị trường lao động và thị trường việc làm có mối quan hệ tác động qua lại chặt chẽ; thị trường việc làm kết nối cung – cầu, giúp thị trường lao động nhanh chóng cân bằng.</p><p><strong>• Xu hướng tuyển dụng hiện nay:</strong> Tăng nhu cầu lao động qua đào tạo có trình độ chuyên môn cao, kĩ năng số/AI, ngoại ngữ và kĩ năng mềm; giảm nhu cầu lao động giản đơn, lặp lại; dịch chuyển từ nông nghiệp sang công nghiệp, dịch vụ; phát triển các hình thức làm việc linh hoạt.</p><p><strong>• Trách nhiệm của công dân:</strong> Chủ động trau dồi tri thức, kĩ năng nghề nghiệp, định hướng nghề phù hợp năng lực và xu hướng thị trường; tuân thủ pháp luật lao động và tôn trọng mọi việc làm hợp pháp.</p></div></div>",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "ktpl11_b5_h_mc1",
+                  "question": "Theo SGK KTPL 11, 'việc làm' được định nghĩa là gì?",
+                  "options": [
+                    "Chỉ những công việc làm trong cơ quan nhà nước, mà không cần hợp đồng lao động.",
+                    "Hoạt động lao động tạo ra thu nhập mà pháp luật không cấm.",
+                    "Bất kì hoạt động nào tạo ra thật nhiều tiền bất kể hợp pháp hay không.",
+                    "Hoạt động giải trí không tạo ra thu nhập, chỉ dựa vào bằng cấp hình thức."
+                  ],
+                  "correct": 1,
+                  "explanation": "Đủ 3 yếu tố: hoạt động lao động + tạo ra thu nhập + pháp luật không cấm."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc2",
+                  "question": "Thị trường lao động là nơi diễn ra hoạt động gì?",
+                  "options": [
+                    "Mua bán cổ phiếu của các công ty công nghệ, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Sự thoả thuận, xác lập hợp đồng làm việc giữa người lao động và người sử dụng lao động về việc làm, tiền lương và các điều kiện làm việc khác.",
+                    "Phát hành tiền tệ của ngân hàng trung ương, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Đấu giá bất động sản và tài sản công, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá."
+                  ],
+                  "correct": 1,
+                  "explanation": "Đúng khái niệm SGK về thị trường lao động."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc3",
+                  "question": "Thị trường việc làm đóng vai trò gì đối với thị trường lao động?",
+                  "options": [
+                    "Kết nối người lao động và người sử dụng lao động, giúp thị trường lao động nhanh chóng đạt trạng thái cân bằng.",
+                    "Ngăn cản người lao động tự do tìm việc, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Làm tăng tỉ lệ thất nghiệp một cách tự động.",
+                    "Thay thế hoàn toàn vai trò của trường học, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật."
+                  ],
+                  "correct": 0,
+                  "explanation": "Thị trường việc làm là cầu nối cung – cầu lao động."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc4",
+                  "question": "Hoạt động nào sau đây KHÔNG được coi là việc làm hợp pháp?",
+                  "options": [
+                    "Môi giới cá độ bóng đá trực tuyến có thu nhập cao.",
+                    "Người bán hàng rong có đăng kí vị trí kinh doanh hợp pháp.",
+                    "Lập trình viên làm việc từ xa cho công ty nước ngoài và nộp thuế đầy đủ.",
+                    "Thợ sửa chữa xe máy tại địa phương, bất kể nhu cầu tuyển dụng thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Cá độ bóng đá bị pháp luật nghiêm cấm nên không phải là việc làm hợp pháp."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc5",
+                  "question": "Xu hướng tuyển dụng nổi bật của thị trường lao động Việt Nam giai đoạn 2026 là gì?",
+                  "options": [
+                    "Tăng nhu cầu lao động qua đào tạo có chuyên môn cao, kĩ năng công nghệ/AI, ngoại ngữ và kĩ năng mềm.",
+                    "Giảm hoàn toàn nhu cầu tuyển nhân lực có kĩ năng số và ngoại ngữ, không đòi hỏi cập nhật kĩ năng số.",
+                    "Tất cả lao động đều quay trở về làm nông nghiệp thủ công, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Chỉ tuyển lao động không cần bất kì chứng chỉ hay kĩ năng nào."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đúng xu hướng chuyển đổi số, kinh tế xanh và tự động hoá hiện nay."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc6",
+                  "question": "Lĩnh vực nào sau đây có xu hướng TĂNG nhu cầu tuyển dụng mạnh trong thời kì chuyển đổi số và kinh tế xanh?",
+                  "options": [
+                    "Công việc ghi chép sổ sách hoàn toàn thủ công, không đòi hỏi cập nhật kĩ năng số.",
+                    "Thu phí đường bộ hoàn toàn bằng vé giấy thủ công, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Công nghệ thông tin, trí tuệ nhân tạo, năng lượng tái tạo, logistics và y tế.",
+                    "Đánh máy văn bản giấy không sử dụng máy tính, mà không cần hợp đồng lao động."
+                  ],
+                  "correct": 2,
+                  "explanation": "Các ngành mũi nhọn công nghệ, xanh, dịch vụ hiện đại đang khát nhân lực."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc7",
+                  "question": "Một học sinh lớp 11 muốn chuẩn bị tốt để tham gia thị trường lao động tương lai cần làm gì?",
+                  "options": [
+                    "Chỉ chọn nghề đang được trả lương cao trên mạng xã hội dù không có năng khiếu.",
+                    "Chỉ cần học tốt duy nhất một môn và bỏ qua các kĩ năng giao tiếp, tin học.",
+                    "Xác định mục tiêu nghề nghiệp phù hợp năng lực, sở thích, xu hướng xã hội.",
+                    "Chờ bố mẹ sắp xếp sẵn công việc mà không cần tự tìm hiểu, mà không cần hợp đồng lao động."
+                  ],
+                  "correct": 2,
+                  "explanation": "Định hướng sớm và rèn luyện năng lực toàn diện giúp thích ứng tốt."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc8",
+                  "question": "Khi tham gia thị trường lao động, 'người lao động' là bên thực hiện vai trò nào?",
+                  "options": [
+                    "Độc quyền quyết định mức thuế thu nhập cá nhân.",
+                    "Không có quyền thoả thuận về điều kiện làm việc, mà không cần hợp đồng lao động.",
+                    "Chỉ quản lí các nhà máy lớn, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Cung ứng sức lao động để nhận tiền lương, tiền công theo thoả thuận hợp pháp."
+                  ],
+                  "correct": 3,
+                  "explanation": "Người lao động cung ứng sức lao động; người sử dụng lao động trả công và tạo điều kiện làm việc."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc9",
+                  "question": "Hoạt động nào sau đây thể hiện đúng khái niệm 'lao động'?",
+                  "options": [
+                    "Ngủ nghỉ để phục hồi sức khoẻ sau giờ học, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Hoạt động có mục đích, có ý thức của người thợ mộc đóng bàn ghế phục vụ đời sống xã hội.",
+                    "Xem phim tại rạp vào cuối tuần, mà không đòi hỏi người lao động cập nhật kĩ năng số và ngoại ngữ.",
+                    "Chơi trò chơi điện tử giải trí thông thường không vì mục đích sản xuất hay nghề nghiệp."
+                  ],
+                  "correct": 1,
+                  "explanation": "Lao động là hoạt động có mục đích, có ý thức tạo ra sản phẩm phục vụ xã hội."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc10",
+                  "question": "Xu hướng chuyển dịch cơ cấu lao động giữa các khu vực kinh tế hiện nay diễn ra như thế nào?",
+                  "options": [
+                    "Giảm tỉ trọng lao động nông nghiệp giản đơn, tăng tỉ trọng lao động công nghiệp chế biến – chế tạo và dịch vụ.",
+                    "Chuyển toàn bộ sang khai thác khoáng sản thô, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Giữ nguyên tuyệt đối như cách đây 50 năm, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Tăng tỉ trọng nông nghiệp, giảm tỉ trọng dịch vụ, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật."
+                  ],
+                  "correct": 0,
+                  "explanation": "Phù hợp tiến trình công nghiệp hoá, hiện đại hoá."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc11",
+                  "question": "Yếu tố nào sau đây KHÔNG phải là kĩ năng mềm quan trọng mà nhà tuyển dụng hiện đại tìm kiếm?",
+                  "options": [
+                    "Khả năng thích ứng linh hoạt với công nghệ mới.",
+                    "Thói quen làm việc tuỳ tiện, không tuân thủ thời hạn (deadline).",
+                    "Tư duy phản biện và giải quyết vấn đề, mà không cần hợp đồng lao động.",
+                    "Giao tiếp hiệu quả và làm việc nhóm, chỉ dựa vào bằng cấp hình thức."
+                  ],
+                  "correct": 1,
+                  "explanation": "Làm việc tuỳ tiện vi phạm kỉ luật và giảm uy tín cá nhân."
+                },
+                {
+                  "id": "ktpl11_b5_h_mc12",
+                  "question": "Khi kí hợp đồng lao động, công dân cần chú ý điều gì để bảo vệ quyền lợi hợp pháp của mình?",
+                  "options": [
+                    "Chỉ thoả thuận miệng dù làm việc dài hạn để khỏi rắc rối, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Kí ngay mà không cần đọc các điều khoản về lương và bảo hiểm, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Chấp nhận bỏ qua mọi quy định an toàn lao động, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Đọc kĩ các điều khoản về công việc, tiền lương, thời giờ làm việc, bảo hiểm xã hội và tuân thủ đúng pháp luật lao động."
+                  ],
+                  "correct": 3,
+                  "explanation": "Hợp đồng lao động rõ ràng bảo vệ cả người lao động và người sử dụng lao động."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b5_h_tf1",
+                  "context": "Tình huống: Năm 2026, anh K làm freelancer thiết kế đồ hoạ 3D từ xa cho nhiều doanh nghiệp nước ngoài, tự kê khai thuế thu nhập đầy đủ và chủ động học thêm công cụ AI tạo hình.",
+                  "statements": [
+                    {
+                      "text": "Công việc của anh K là việc làm hợp pháp vì tạo ra thu nhập và pháp luật không cấm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vì không ngồi văn phòng cố định nên công việc của anh K không được coi là lao động.",
+                      "answer": false,
+                      "explanation": "Sai, vẫn là hoạt động có mục đích, có ý thức tạo ra sản phẩm."
+                    },
+                    {
+                      "text": "Đây là biểu hiện của xu hướng làm việc linh hoạt (freelance/remote) trên thị trường lao động hiện đại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chủ động cập nhật công cụ AI giúp anh K nâng cao năng lực cạnh tranh cá nhân.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b5_h_tf2",
+                  "context": "Tình huống: Sàn giao dịch việc làm trực tuyến giúp sinh viên năm cuối tại Đồng Nai kết nối với các doanh nghiệp logistics và điện tử cần tuyển nhân sự.",
+                  "statements": [
+                    {
+                      "text": "Sinh viên không cần có kĩ năng chuyên môn vẫn chắc chắn trúng tuyển nhờ sàn giao dịch.",
+                      "answer": false,
+                      "explanation": "Sai, sàn chỉ kết nối, trúng tuyển vẫn phụ thuộc năng lực."
+                    },
+                    {
+                      "text": "Sàn giao dịch việc làm là một kênh hoạt động của thị trường việc làm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nó góp phần giảm chi phí, thời gian tìm việc và giúp thị trường lao động nhanh cân bằng hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thị trường lao động và thị trường việc làm hoàn toàn tách rời, không tác động gì lẫn nhau.",
+                      "answer": false,
+                      "explanation": "Sai, hai thị trường có mối quan hệ tác động qua lại chặt chẽ."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b5_h_tf3",
+                  "context": "Tình huống: Bốn nhận định về xu hướng tuyển dụng năm 2026.",
+                  "statements": [
+                    {
+                      "text": "Các công việc lắp ráp thủ công giản đơn, lặp lại có xu hướng chịu sức ép thay thế bởi tự động hoá.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chứng chỉ, bằng cấp và năng lực thực tế ngày càng không còn quan trọng đối với nhà tuyển dụng.",
+                      "answer": false,
+                      "explanation": "Sai, năng lực thực chất và đào tạo bài bản ngày càng được coi trọng."
+                    },
+                    {
+                      "text": "Nhu cầu đối với lao động có tay nghề cao và kĩ năng số ngày càng tăng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các ngành liên quan đến năng lượng sạch và kinh tế xanh mở ra nhiều cơ hội việc làm mới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b5_h_tf4",
+                  "context": "Tình huống: Một nhóm học sinh lớp 11 bàn về trách nhiệm công dân khi chuẩn bị bước vào thị trường lao động.",
+                  "statements": [
+                    {
+                      "text": "Tôn trọng mọi công việc lao động tạo ra thu nhập hợp pháp là thái độ văn minh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Rèn luyện ngoại ngữ và kĩ năng mềm giúp mở rộng cơ hội việc làm trong bối cảnh hội nhập.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chọn nghề nên dựa duy nhất vào phong trào trên mạng xã hội thay vì năng lực và nhu cầu thị trường.",
+                      "answer": false,
+                      "explanation": "Sai, phải gắn với năng lực, sở thích, điều kiện và xu hướng thực tế."
+                    },
+                    {
+                      "text": "Chỉ cần học xong cấp 3 rồi tính tiếp, không cần định hướng nghề nghiệp sớm.",
+                      "answer": false,
+                      "explanation": "Sai, định hướng sớm giúp lựa chọn con đường học tập hiệu quả."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "ktpl11_b5_n_mc1",
+                  "question": "Một bạn trẻ thu nhập 30 triệu/tháng từ việc nhận 'viết thuê luận văn và chạy tài khoản lừa đảo trực tuyến'. Xét theo khái niệm SGK KTPL 11, hoạt động này có phải là 'việc làm' không?",
+                  "options": [
+                    "Có, nếu làm việc tại nhà, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Có, vì không gây sát thương vật lí, không đòi hỏi cập nhật kĩ năng số.",
+                    "Có, vì tạo ra thu nhập rất cao, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Không, vì vi phạm quy định của pháp luật và trái đạo đức xã hội."
+                  ],
+                  "correct": 3,
+                  "explanation": "Việc làm phải là hoạt động tạo thu nhập mà PHÁP LUẬT KHÔNG CẤM."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc2",
+                  "question": "Năm 2026, khi trí tuệ nhân tạo phát triển mạnh, tại sao nhiều doanh nghiệp vẫn sẵn sàng trả lương cao cho những vị trí đòi hỏi 'tư duy phản biện, trí tuệ cảm xúc (EQ) và khả năng giải quyết vấn đề phức tạp'?",
+                  "options": [
+                    "Vì các công ty không có máy tính, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Vì doanh nghiệp thích trả lương cao cho vui, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Vì AI chỉ dùng trong nông nghiệp, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Vì máy móc giỏi xử lí lặp lại nhưng khó thay thế trọn vẹn sự thấu cảm, sáng tạo, đạo đức và quyết định bối cảnh của con người."
+                  ],
+                  "correct": 3,
+                  "explanation": "Năng lực đặc thù của con người tạo lợi thế bền vững trong kỉ nguyên AI."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc3",
+                  "question": "Phân biệt rõ 'thị trường lao động' và 'thị trường việc làm' trong tình huống một nhà máy tuyển 200 công nhân kĩ thuật tại Đồng Nai:",
+                  "options": [
+                    "Hai khái niệm là một và không thể phân tách góc độ.",
+                    "Thị trường việc làm là nơi kết nối/trao đổi cơ hội việc làm và xác định tiền công.",
+                    "Thị trường việc làm chỉ dành cho lao động nước ngoài.",
+                    "Thị trường lao động chỉ tồn tại ở nông thôn, mà không cần hợp đồng lao động."
+                  ],
+                  "correct": 1,
+                  "explanation": "Nắm đúng sắc thái từng khái niệm theo SGK KTPL 11 để trả lời chắc câu tự luận/Đ-S."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc4",
+                  "question": "Một người chạy xe công nghệ (gig worker) năm 2026 có thu nhập linh hoạt nhưng không kí hợp đồng lao động dài hạn, không được đóng bảo hiểm xã hội bắt buộc. Vấn đề cần lưu ý về thị trường lao động linh hoạt là gì?",
+                  "options": [
+                    "Pháp luật cấm hoàn toàn công việc tự do, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Thu nhập nghề tự do luôn ổn định suốt 30 năm, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Tự do và linh hoạt đi kèm rủi ro thiếu an sinh dài hạn, đòi hỏi người lao động chủ động tham gia bảo hiểm tự nguyện và học thêm kĩ năng dự phòng.",
+                    "Không có bất kì rủi ro nào vì làm tự do luôn tốt hơn tuyệt đối, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá."
+                  ],
+                  "correct": 2,
+                  "explanation": "Kinh tế nền tảng số mang lại linh hoạt nhưng đòi hỏi ý thức bảo vệ an sinh và nâng cấp bản thân."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc5",
+                  "question": "Một học sinh lớp 11 muốn làm ngành sáng tạo nội dung số. Hướng đi nào thể hiện trách nhiệm công dân và tư duy thị trường lao động bền vững nhất?",
+                  "options": [
+                    "Xây dựng nội dung hữu ích, trung thực, tôn trọng bản quyền, học bài bản về truyền thông số và công cụ AI.",
+                    "Đăng nội dung giật gân, bôi nhọ người khác để câu view kiếm tiền nhanh, mà không cần hợp đồng lao động.",
+                    "Sao chép nguyên xi video của người khác để kiếm tiền quảng cáo, không đòi hỏi cập nhật kĩ năng số.",
+                    "Bỏ học giữa chừng vì nghĩ sáng tạo nội dung không cần kiến thức, bất kể nhu cầu tuyển dụng thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Nghề nghiệp bền vững phải tạo giá trị thật, tôn trọng pháp luật và bản quyền."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc6",
+                  "question": "Tại sao việc 'định hướng nghề nghiệp sớm' ở tuổi THPT giúp giảm rủi ro thất nghiệp sau khi tốt nghiệp?",
+                  "options": [
+                    "Vì chắc chắn đảm bảo được nhận vào tập đoàn lớn không cần phỏng vấn, mà không cần hợp đồng lao động.",
+                    "Vì giúp chọn đúng ngành học, trường đào tạo phù hợp năng lực – sở thích – nhu cầu thực tế của thị trường lao động.",
+                    "Vì giúp học sinh không phải thi tốt nghiệp, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Vì làm tăng số năm đi học không cần thiết, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá."
+                  ],
+                  "correct": 1,
+                  "explanation": "Giảm tình trạng học sai ngành, ra trường phải làm trái nghề hoặc thất nghiệp cơ cấu."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc7",
+                  "question": "Khi doanh nghiệp gặp khó khăn, công ty yêu cầu công nhân tăng ca vượt mức quy định của pháp luật mà không trả đủ lương làm thêm giờ. Theo trách nhiệm và quyền lợi trên thị trường lao động, điều này vi phạm gì?",
+                  "options": [
+                    "Chỉ vi phạm khi công nhân làm việc tại nước ngoài, mà không đòi hỏi người lao động cập nhật kĩ năng số và ngoại ngữ.",
+                    "Hoàn toàn hợp pháp vì doanh nghiệp là bên trả lương, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Là xu hướng tuyển dụng tiến bộ, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Vi phạm thoả thuận hợp đồng và quy định pháp luật lao động về thời giờ làm việc và tiền lương."
+                  ],
+                  "correct": 3,
+                  "explanation": "Quan hệ lao động phải tuân thủ nghiêm ngặt Bộ luật Lao động."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc8",
+                  "question": "Tình huống đạo đức: Một nhân viên tuyển dụng nhận thấy ứng viên A có năng lực xuất sắc nhất nhưng lại là nữ sắp lập gia đình, nên định loại để đỡ tốn chi phí nghỉ thai sản. Quan điểm nào đúng?",
+                  "options": [
+                    "Đúng vì mọi công ty đều phải làm thế, mà không đòi hỏi người lao động cập nhật kĩ năng số và ngoại ngữ.",
+                    "Nên loại nhưng không ghi lí do, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Thiếu công bằng, phân biệt đối xử về giới, vi phạm pháp luật lao động và chuẩn mực đạo đức xã hội.",
+                    "Hợp lí để tối ưu lợi nhuận ngắn hạn, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá."
+                  ],
+                  "correct": 2,
+                  "explanation": "Thị trường lao động lành mạnh phải bình đẳng, không phân biệt đối xử."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc9",
+                  "question": "Câu nói: 'Thị trường lao động chỉ cần bằng đại học, học nghề là thua kém' sai ở điểm nào trong bối cảnh năm 2026?",
+                  "options": [
+                    "Chỉ có học nghề mới được đi làm, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Thị trường đang rất khát lao động kĩ thuật lành nghề; thu nhập và cơ hội phụ thuộc vào tay nghề thực chất.",
+                    "Lao động phổ thông không cần bất kì đào tạo nào, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Bằng đại học hoàn toàn không còn giá trị gì, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật."
+                  ],
+                  "correct": 1,
+                  "explanation": "Xã hội cần cả lao động nghiên cứu/quản trị lẫn lao động kĩ thuật tay nghề cao."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc10",
+                  "question": "Điểm nào phản ánh rõ nét nhất xu hướng 'kinh tế xanh' trong tuyển dụng năm 2026?",
+                  "options": [
+                    "Ngừng sản xuất hoàn toàn các thiết bị điện, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Tăng mạnh tuyển dụng công nhân khai thác than thủ công, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Gia tăng các vị trí chuyên viên môi trường, kiểm kê phát thải carbon (ESG), kĩ sư năng lượng mặt trời và thiết kế bao bì tái chế.",
+                    "Loại bỏ toàn bộ các quy định về bảo vệ môi trường, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá."
+                  ],
+                  "correct": 2,
+                  "explanation": "Chuyển dịch xanh tạo ra loạt việc làm mới gắn với ESG và năng lượng sạch."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc11",
+                  "question": "Tại sao việc một công ty ghi 'lương thoả thuận, không ghi rõ công việc' trên tin tuyển dụng lại làm giảm hiệu quả kết nối của thị trường việc làm?",
+                  "options": [
+                    "Vì pháp luật cấm ghi mức lương, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Vì giúp tiết kiệm mực in, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Vì người lao động không quan tâm đến tiền lương, mà không đòi hỏi người lao động cập nhật kĩ năng số và ngoại ngữ.",
+                    "Vì thiếu minh bạch thông tin cung – cầu, khiến người lao động mất thời gian và dễ gặp bẫy lừa đảo."
+                  ],
+                  "correct": 3,
+                  "explanation": "Minh bạch thông tin giúp thị trường việc làm vận hành hiệu quả và cân bằng nhanh hơn."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc12",
+                  "question": "Khi nói 'học tập suốt đời' là yêu cầu của thị trường lao động hiện đại, điều đó có nghĩa gì?",
+                  "options": [
+                    "Chỉ học một lần hồi 18 tuổi là đủ dùng đến 60 tuổi, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Không bao giờ đi làm để tập trung học, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Liên tục cập nhật kiến thức, kĩ năng công nghệ mới và thích ứng với sự thay đổi của công việc ngay cả khi đã đi làm.",
+                    "Phải ở trong trường phổ thông suốt cả đời, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có."
+                  ],
+                  "correct": 2,
+                  "explanation": "Công nghệ biến đổi nhanh khiến kĩ năng cần liên tục nâng cấp."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc13",
+                  "question": "Trong hợp đồng lao động, việc người sử dụng lao động trả lương thấp hơn mức lương tối thiểu vùng do Nhà nước quy định là:",
+                  "options": [
+                    "Tuỳ thuộc vào ý thích của giám đốc.",
+                    "Cách cạnh tranh lành mạnh cần khuyến khích, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Hợp pháp nếu người lao động đang cần việc gấp, mà không cần hợp đồng lao động.",
+                    "Vi phạm pháp luật lao động, xâm hại quyền lợi cơ bản của người lao động."
+                  ],
+                  "correct": 3,
+                  "explanation": "Lương tối thiểu vùng là mức sàn pháp luật bảo vệ người lao động."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc14",
+                  "question": "Mối quan hệ giữa cung – cầu trên thị trường lao động quyết định trực tiếp điều gì?",
+                  "options": [
+                    "Thời tiết trong năm, mà không đòi hỏi người lao động cập nhật kĩ năng số và ngoại ngữ.",
+                    "Giá vàng thế giới, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Số môn thi tốt nghiệp THPT, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Mức tiền lương/tiền công và cơ hội việc làm trong từng ngành nghề, từng thời kì."
+                  ],
+                  "correct": 3,
+                  "explanation": "Ngành khát nhân lực chất lượng cao thường có mức lương hấp dẫn hơn."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc15",
+                  "question": "Một sinh viên tốt nghiệp loại giỏi nhưng khi đi làm lại thường xuyên đến muộn, thiếu kĩ năng làm việc nhóm và ngại giao tiếp. Hạn chế của bạn ấy nằm ở nhóm yếu tố nào?",
+                  "options": [
+                    "Quy định của pháp luật lao động.",
+                    "Kiến thức chuyên môn nền tảng, mà không cần hợp đồng lao động.",
+                    "Điều kiện tự nhiên của địa phương.",
+                    "Kĩ năng mềm và tác phong kỉ luật lao động."
+                  ],
+                  "correct": 3,
+                  "explanation": "Nhà tuyển dụng đánh giá cả kiến thức chuyên môn lẫn kĩ năng mềm và thái độ làm việc."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc16",
+                  "question": "Việc sử dụng nền tảng mạng xã hội nghề nghiệp (như LinkedIn) hoặc cổng thông tin việc làm quốc gia giúp ích gì cho người lao động?",
+                  "options": [
+                    "Thay thế hoàn toàn việc học tập và rèn luyện kĩ năng, mà không cần hợp đồng lao động.",
+                    "Mở rộng khả năng tiếp cận thông tin tuyển dụng chính thống, minh bạch và xây dựng hồ sơ năng lực chuyên nghiệp.",
+                    "Giúp không cần kí hợp đồng lao động, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Tự động tăng lương gấp đôi mỗi tháng, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá."
+                  ],
+                  "correct": 1,
+                  "explanation": "Tận dụng công nghệ để kết nối hiệu quả trên thị trường việc làm."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc17",
+                  "question": "Tại sao đối với các ngành dịch vụ khách hàng năm 2026, ngoại ngữ vẫn là lợi thế lớn ngay cả khi đã có công cụ dịch tự động AI?",
+                  "options": [
+                    "Vì người nước ngoài cấm dùng điện thoại, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Vì công cụ dịch không bao giờ chạy trên điện thoại, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Vì giao tiếp trực tiếp, nắm bắt sắc thái văn hoá, đàm phán và tạo sự tin cậy giữa con người vẫn vượt trội hơn dịch máy thuần tuý.",
+                    "Vì ngoại ngữ chỉ dùng để làm bài kiểm tra, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có."
+                  ],
+                  "correct": 2,
+                  "explanation": "Kết hợp ngoại ngữ thật với công cụ AI tạo hiệu suất giao tiếp cao nhất."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc18",
+                  "question": "Đâu là thái độ ĐÚNG ĐẮN của học sinh trước câu chuyện 'lương cao nhưng áp lực lớn'?",
+                  "options": [
+                    "Chỉ nhìn con số lương mà bỏ qua sức khoẻ, đạo đức và sự phù hợp dài hạn, mà không cần hợp đồng lao động.",
+                    "Cân nhắc hài hoà giữa thu nhập, cơ hội phát triển nghề nghiệp, sức khoẻ và giá trị đạo đức công việc.",
+                    "Đi vay nợ để không phải làm việc, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Tránh xa mọi công việc có trách nhiệm, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cân bằng toàn diện giúp phát triển sự nghiệp bền vững."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc19",
+                  "question": "Hoạt động nào dưới đây của địa phương giúp gắn kết thị trường lao động và giáo dục?",
+                  "options": [
+                    "Cấm doanh nghiệp vào trường giới thiệu ngành nghề, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Chỉ cho học sinh xem phim giải trí giờ hướng nghiệp, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Tổ chức ngày hội hướng nghiệp, kết nối doanh nghiệp với trường THPT và trường nghề để học sinh hiểu nhu cầu tuyển dụng thật.",
+                    "Không cung cấp thông tin về các ngành nghề thiếu nhân lực, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có."
+                  ],
+                  "correct": 2,
+                  "explanation": "Kết nối nhà trường – doanh nghiệp giúp học sinh chọn đúng hướng."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc20",
+                  "question": "Khi một công ty khởi nghiệp đề nghị trả toàn bộ lương bằng 'lời hứa cổ phiếu trong tương lai' mà không có hợp đồng hay lương cơ bản rõ ràng, ứng viên cần phản ứng thế nào?",
+                  "options": [
+                    "Nhận lời nhưng không làm việc, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Chửi bới nhà tuyển dụng trên mạng, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Nhận ngay vì chắc chắn sẽ thành tỉ phú, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Thận trọng, tìm hiểu tính pháp lí và chỉ cân nhắc nếu có thoả thuận rõ ràng, đảm bảo nhu cầu sống tối thiểu và tuân thủ luật lao động."
+                  ],
+                  "correct": 3,
+                  "explanation": "Tư duy tỉnh táo, hiểu luật lao động giúp tránh rủi ro tài chính và bóc lột."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc21",
+                  "question": "Câu thành ngữ 'Nhất nghệ tinh, nhất thân vinh' nếu hiểu trong thị trường lao động năm 2026 nên bổ sung điều gì?",
+                  "options": [
+                    "Giỏi sâu một chuyên môn lõi kết hợp khả năng linh hoạt thích ứng công nghệ và học hỏi liên tục.",
+                    "Chỉ cần giỏi một thao tác thủ công và từ chối mọi công nghệ mới, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Thay đổi nghề mỗi tuần một lần, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Không cần làm việc mà vẫn có thu nhập, không đòi hỏi cập nhật kĩ năng số."
+                  ],
+                  "correct": 0,
+                  "explanation": "Chuyên môn sâu (T-shaped skills) cộng năng lực thích ứng là chìa khoá thời đại số."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc22",
+                  "question": "Khi lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng hợp pháp, điều này mang lại lợi ích nào?",
+                  "options": [
+                    "Tạo việc làm, tăng thu nhập, tiếp thu kĩ năng công nghệ và tác phong công nghiệp hiện đại.",
+                    "Gây hại cho nền kinh tế trong nước, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Vi phạm pháp luật lao động, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Làm giảm tay nghề của người lao động, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có."
+                  ],
+                  "correct": 0,
+                  "explanation": "Xuất khẩu lao động hợp pháp là kênh giải quyết việc làm và nâng cao trình độ nhân lực."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc23",
+                  "question": "Trong quá trình tuyển dụng, doanh nghiệp dùng công cụ AI tự động lọc hồ sơ (CV). Vấn đề đạo đức nào cần được kiểm soát?",
+                  "options": [
+                    "Cấm mọi ứng viên gửi CV, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Kiểm tra để tránh thiên vị (bias) theo giới tính, tuổi tác, quê quán vô lí trong dữ liệu huấn luyện của AI.",
+                    "AI không bao giờ có sai sót nên cứ tin tuyệt đối, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Chỉ tuyển ứng viên trùng tên với giám đốc."
+                  ],
+                  "correct": 1,
+                  "explanation": "Đảm bảo công bằng, minh bạch ngay cả khi ứng dụng công nghệ tuyển dụng."
+                },
+                {
+                  "id": "ktpl11_b5_n_mc24",
+                  "question": "Người lao động thực hiện tốt 'trách nhiệm công dân' ngay tại nơi làm việc được thể hiện qua hành vi nào?",
+                  "options": [
+                    "Chỉ làm việc tốt khi có giám đốc đứng cạnh, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Trốn tránh trách nhiệm khi sản phẩm gặp lỗi, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
+                    "Tiết lộ dữ liệu khách hàng để kiếm tiền thêm, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Đi làm đúng giờ, làm việc trung thực, tuân thủ an toàn lao động, tôn trọng đồng nghiệp và thực hiện nghĩa vụ thuế, bảo hiểm theo quy định."
+                  ],
+                  "correct": 3,
+                  "explanation": "Chuẩn mực tác phong, trung thực và thượng tôn pháp luật là nền tảng công dân tốt."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b5_n_tf1",
+                  "context": "Tình huống: Năm 2026, tỉnh Đồng Nai mở rộng các khu công nghiệp công nghệ cao và dịch vụ logistics quanh sân bay Long Thành, kéo theo nhu cầu lớn về kĩ thuật viên tự động hoá, logistics và ngoại ngữ.",
+                  "statements": [
+                    {
+                      "text": "Điều này mở ra cơ hội việc làm lớn nhưng đòi hỏi lao động qua đào tạo có kĩ năng chuyên môn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Học sinh địa phương không cần trau dồi ngoại ngữ hay tin học vì chắc chắn sẽ được nhận hết.",
+                      "answer": false,
+                      "explanation": "Sai, yêu cầu tuyển dụng ngày càng cao về kĩ năng."
+                    },
+                    {
+                      "text": "Hiểu xu hướng này giúp học sinh THPT định hướng ngành học sát thực tế hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Xu hướng tuyển dụng tại đây cho thấy sự dịch chuyển sang công nghiệp công nghệ cao và dịch vụ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b5_n_tf2",
+                  "context": "Tình huống: Phân vân về việc làm hợp pháp và đạo đức — Bạn H được rủ làm 'nhân viên trực page' chuyên nhắn tin dẫn dụ người chơi nạp tiền vào web cá độ trực tuyến với lương 20 triệu/tháng.",
+                  "statements": [
+                    {
+                      "text": "Hoạt động này không phải là việc làm hợp pháp vì cá độ trực tuyến là hành vi pháp luật cấm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tôn trọng mọi việc làm hợp pháp không có nghĩa là chấp nhận công việc vi phạm pháp luật.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bạn H cần từ chối dứt khoát và cảnh giác trước những lời mời lương cao bất thường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mức lương cao làm cho hành vi này trở nên hợp pháp và đáng tôn trọng.",
+                      "answer": false,
+                      "explanation": "Sai, thu nhập cao không hợp thức hoá hành vi phạm pháp."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b5_n_tf3",
+                  "context": "Tình huống: Bốn nhận định về mối quan hệ giữa thị trường lao động và thị trường việc làm.",
+                  "statements": [
+                    {
+                      "text": "Thị trường việc làm kết nối cung – cầu lao động thông qua các dịch vụ tuyển dụng và tìm việc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thị trường lao động là nơi xác lập hợp đồng lao động, tiền lương và điều kiện làm việc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tiền lương được xác định hoàn toàn tuỳ ý bởi một bên, không phụ thuộc vào cung – cầu lao động.",
+                      "answer": false,
+                      "explanation": "Sai, chịu tác động mạnh của cung – cầu và quy định pháp luật."
+                    },
+                    {
+                      "text": "Thị trường lao động tự cân bằng ngay lập tức mà không cần thông tin từ thị trường việc làm.",
+                      "answer": false,
+                      "explanation": "Sai, thiếu kênh kết nối sẽ gây mất cân đối kéo dài."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b5_n_tf4",
+                  "context": "Tình huống: Chị L làm kế toán tại một doanh nghiệp nhỏ. Chị quyết định dành buổi tối học thêm phân tích dữ liệu (Data Analytics) và công cụ AI tài chính.",
+                  "statements": [
+                    {
+                      "text": "Nó giúp tăng giá trị sức lao động của chị trên thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Học thêm kĩ năng mới là lãng phí thời gian vì đã có bằng đại học rồi.",
+                      "answer": false,
+                      "explanation": "Sai, bằng cấp ban đầu không đủ trước sự thay đổi công nghệ."
+                    },
+                    {
+                      "text": "Đây là biểu hiện cụ thể của ý thức học tập suốt đời và chủ động nâng cao kĩ năng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việc này giúp chị giảm nguy cơ bị đào thải bởi tự động hoá công việc lặp lại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b5_n_tf5",
+                  "context": "Tình huống: Một doanh nghiệp đặt ra điều kiện tuyển dụng rằng ứng viên phải nộp 5 triệu đồng 'phí giữ chỗ' khi đến phỏng vấn.",
+                  "statements": [
+                    {
+                      "text": "Tìm việc qua các trung tâm uy tín giúp giảm rủi ro bị lừa đảo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thu phí giữ chỗ phỏng vấn là quyền hợp pháp bắt buộc của mọi nhà tuyển dụng.",
+                      "answer": false,
+                      "explanation": "Sai, nhà tuyển dụng không được thu phí tuyển dụng trái quy định."
+                    },
+                    {
+                      "text": "Đây là dấu hiệu bất thường cần cảnh giác khi tham gia thị trường việc làm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người tìm việc nên đọc kĩ quy định pháp luật và tránh giao tiền khi chưa có căn cứ hợp pháp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b5_n_tf6",
+                  "context": "Tình huống: So sánh làm việc toàn thời gian truyền thống và làm việc tự do (freelance/remote) năm 2026.",
+                  "statements": [
+                    {
+                      "text": "Thị trường lao động hiện đại chỉ chấp nhận hình thức ngồi văn phòng 8 tiếng/ngày.",
+                      "answer": false,
+                      "explanation": "Sai, các hình thức linh hoạt ngày càng phát triển mạnh."
+                    },
+                    {
+                      "text": "Người làm tự do không cần phải tuân thủ bất kì quy định thuế hay hợp đồng nào.",
+                      "answer": false,
+                      "explanation": "Sai, vẫn phải thực hiện nghĩa vụ thuế và hợp đồng dân sự/lao động."
+                    },
+                    {
+                      "text": "Làm việc tự do đòi hỏi tính tự chủ, kỉ luật cá nhân và ý thức tự bảo vệ an sinh cao hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cả hai hình thức đều có thể là việc làm hợp pháp nếu tạo thu nhập và pháp luật không cấm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b5_n_tf7",
+                  "context": "Tình huống: Một phụ huynh khuyên con 'cứ chọn đại ngành nào bạn bè hay chọn, sau này ra trường tính tiếp'.",
+                  "statements": [
+                    {
+                      "text": "Học sinh cần chủ động tìm hiểu thông tin thị trường lao động để tự định hướng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mọi ngành học đều có cơ hội việc làm và thu nhập giống hệt nhau bất kể nhu cầu xã hội.",
+                      "answer": false,
+                      "explanation": "Sai, mỗi ngành có cung – cầu và mức cạnh tranh khác nhau."
+                    },
+                    {
+                      "text": "Lời khuyên này chưa gắn với việc đánh giá năng lực, sở thích cá nhân và xu hướng thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chọn ngành theo phong trào dễ dẫn tới lãng phí thời gian học tập và khó tìm việc đúng ý.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b5_n_tf8",
+                  "context": "Tình huống: Bốn phát biểu về khái niệm lao động và việc làm.",
+                  "statements": [
+                    {
+                      "text": "Thất nghiệp xảy ra khi người lao động mong muốn có việc làm hợp pháp nhưng chưa tìm được.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Lao động làm việc nhà không hưởng lương trực tiếp vẫn có giá trị đối với gia đình và xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mọi hoạt động lao động đều là hoạt động có mục đích, có ý thức của con người.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hoạt động buôn bán hàng giả mang lại thu nhập cao nên được công nhận là việc làm hợp pháp.",
+                      "answer": false,
+                      "explanation": "Sai, hàng giả bị pháp luật cấm."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            }
+          }
+        },
+        {
+          "id": "bai6",
+          "title": "Bài 6: Ý tưởng, cơ hội kinh doanh và các năng lực cần thiết của người kinh doanh",
+          "summaryHtml": "<h3 class=\"font-bold text-slate-900 text-base mb-2\">1. Ý tưởng kinh doanh và các nguồn giúp tạo ý tưởng kinh doanh</h3><p class=\"mb-2\"><strong>Ý tưởng kinh doanh</strong> là những suy nghĩ, hình dung về cách thức thực hiện hoạt động kinh doanh mới hoặc cải tiến hoạt động kinh doanh hiện có nhằm mang lại lợi nhuận và đáp ứng nhu cầu của thị trường.</p><p class=\"mb-2\"><strong>Các nguồn giúp tạo ý tưởng kinh doanh:</strong></p><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Lợi thế nội tại:</strong> Đam mê, sở thích, năng lực, kiến thức, kinh nghiệm sống, kĩ năng chuyên môn và nguồn lực sẵn có của bản thân.</li><li><strong>Cơ hội bên ngoài:</strong> Nhu cầu mới của thị trường, sự thay đổi xu hướng tiêu dùng, những vấn đề/bất tiện chưa được giải quyết của khách hàng, sự phát triển của khoa học – công nghệ, chính sách khuyến khích của Nhà nước.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">2. Cơ hội kinh doanh và tầm quan trọng của việc xác định, đánh giá cơ hội kinh doanh</h3><p class=\"mb-2\"><strong>Cơ hội kinh doanh</strong> là sự xuất hiện những điều kiện, hoàn cảnh thuận lợi để thực hiện được mục tiêu kinh doanh. Một ý tưởng kinh doanh tốt khi gặp điều kiện thuận lợi và được thị trường đón nhận mới trở thành cơ hội kinh doanh thực sự.</p><p class=\"mb-2\"><strong>Tầm quan trọng của việc xác định, đánh giá cơ hội kinh doanh:</strong></p><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li>Giúp chủ thể kinh doanh nhận biết chính xác khả năng thành công hay rủi ro thất bại của ý tưởng.</li><li>Tránh được việc đầu tư cảm tính, lãng phí nguồn lực (vốn, thời gian, công sức).</li><li>Là cơ sở để xây dựng kế hoạch kinh doanh khả thi, tận dụng tốt thời cơ thị trường và tạo lợi thế cạnh tranh bền vững.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">3. Các năng lực cần thiết của người kinh doanh</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Năng lực lãnh đạo:</strong> Khả năng định hướng chiến lược, truyền cảm hứng, kết nối và dẫn dắt đội ngũ hoàn thành mục tiêu.</li><li><strong>Năng lực quản lí:</strong> Khả năng tổ chức, điều phối, phân công công việc, quản lí tài chính, nhân sự, thời gian và kiểm soát rủi ro hiệu quả.</li><li><strong>Năng lực chuyên môn:</strong> Kiến thức, kĩ năng sâu về lĩnh vực kinh doanh, sản phẩm, thị trường và pháp luật liên quan.</li><li><strong>Năng lực học tập, tích luỹ kiến thức:</strong> Chủ động cập nhật xu hướng mới, công nghệ mới và rút kinh nghiệm từ thực tế (thành công lẫn thất bại).</li><li><strong>Các phẩm chất bổ trợ quan trọng:</strong> Nhạy bén, sáng tạo, dám chịu trách nhiệm, kiên trì, trung thực và giữ chữ tín.</li></ul><div class=\"bg-purple-50 border-2 border-purple-300 rounded-xl p-4 my-4 shadow-sm\"><div class=\"flex items-center gap-2 mb-2 pb-2 border-b border-purple-200\"><span class=\"inline-block w-2.5 h-2.5 rounded-full bg-purple-600\"></span><h4 class=\"font-bold text-purple-900 uppercase tracking-wide text-sm\">EM CẦN NHỚ (BẢNG TÍM SGK — BÀI 6)</h4></div><div class=\"text-purple-950 text-sm leading-relaxed space-y-2\"><p><strong>• Ý tưởng kinh doanh</strong> là những suy nghĩ, hình dung về cách thức thực hiện hoạt động kinh doanh mới hoặc cải tiến hoạt động kinh doanh hiện có nhằm mang lại lợi nhuận và đáp ứng nhu cầu thị trường.</p><p><strong>• Nguồn tạo ý tưởng kinh doanh:</strong> Xuất phát từ <em>lợi thế nội tại</em> (đam mê, sở thích, năng lực, kiến thức, kinh nghiệm, nguồn lực bản thân) và <em>cơ hội bên ngoài</em> (nhu cầu thị trường, bất tiện của khách hàng, xu hướng tiêu dùng, khoa học – công nghệ, chính sách Nhà nước).</p><p><strong>• Cơ hội kinh doanh</strong> là sự xuất hiện những điều kiện, hoàn cảnh thuận lợi để thực hiện được mục tiêu kinh doanh.</p><p><strong>• Tầm quan trọng của việc xác định, đánh giá cơ hội kinh doanh:</strong> Giúp nhận diện chính xác tính khả thi và rủi ro, tránh đầu tư cảm tính gây lãng phí nguồn lực, tận dụng đúng thời cơ thị trường để xây dựng kế hoạch kinh doanh thành công.</p><p><strong>• Các năng lực cần thiết của người kinh doanh:</strong> Năng lực lãnh đạo, năng lực quản lí, năng lực chuyên môn, năng lực học tập – tích luỹ kiến thức (cùng sự nhạy bén, sáng tạo, kiên trì, trung thực).</p></div></div>",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "ktpl11_b6_h_mc1",
+                  "question": "Ý tưởng kinh doanh là gì?",
+                  "options": [
+                    "Hành vi bắt chước y hệt hàng giả của thương hiệu nổi tiếng, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Những suy nghĩ, hình dung về cách thức thực hiện hoạt động kinh doanh mới hoặc cải tiến hoạt động kinh doanh hiện có nhằm mang lại lợi nhuận và đáp ứng nhu cầu thị trường.",
+                    "Bảng kê khai thuế thu nhập doanh nghiệp cuối năm, dựa hoàn toàn vào cảm tính cá nhân và bỏ qua bước đánh giá rủi ro.",
+                    "Số tiền vốn ban đầu mà doanh nghiệp vay từ ngân hàng, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ."
+                  ],
+                  "correct": 1,
+                  "explanation": "Đúng khái niệm SGK KTPL 11."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc2",
+                  "question": "Đâu là nguồn tạo ý tưởng kinh doanh xuất phát từ 'lợi thế nội tại' của bản thân?",
+                  "options": [
+                    "Chính sách ưu đãi thuế mới của Nhà nước.",
+                    "Sự sụp đổ của một đối thủ ở nước ngoài, mà không cần khảo sát thị trường.",
+                    "Đam mê, sở thích, năng lực chuyên môn và kinh nghiệm sẵn có.",
+                    "Thay đổi thời tiết đột ngột."
+                  ],
+                  "correct": 2,
+                  "explanation": "Đam mê, năng lực, kiến thức, kinh nghiệm là lợi thế nội tại."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc3",
+                  "question": "Một bạn trẻ nhận thấy sinh viên và nhân viên văn phòng quanh khu trọ rất bận, thiếu bữa ăn lành mạnh (eat-clean) giao nhanh nên nảy ra ý tưởng mở bếp ăn dinh dưỡng giao theo tuần. Nguồn tạo ý tưởng này đến từ đâu?",
+                  "options": [
+                    "Từ quy định bắt buộc của trường học, bất kể chi phí và rủi ro tài chính.",
+                    "Từ việc quan sát nhu cầu mới và vấn đề chưa được giải quyết của thị trường.",
+                    "Từ việc ép buộc khách hàng phải ăn kiêng, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Chỉ từ việc bắt chước bạn bè không suy nghĩ."
+                  ],
+                  "correct": 1,
+                  "explanation": "Nhận diện nỗi đau/nhu cầu chưa được đáp ứng là nguồn cơ hội bên ngoài kinh điển."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc4",
+                  "question": "Cơ hội kinh doanh được hiểu là gì?",
+                  "options": [
+                    "Sự xuất hiện những điều kiện, hoàn cảnh thuận lợi để thực hiện được mục tiêu kinh doanh.",
+                    "Mọi ý tưởng nảy ra trong đầu đều là cơ hội chắc chắn thắng lợi.",
+                    "Sự cạnh tranh không lành mạnh trên thị trường, mà không cần khảo sát thị trường.",
+                    "Việc sở hữu thật nhiều tiền mặt dù không có khách hàng."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đúng định nghĩa SGK về cơ hội kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc5",
+                  "question": "Vì sao việc xác định và đánh giá cơ hội kinh doanh lại có tầm quan trọng đặc biệt?",
+                  "options": [
+                    "Vì giúp doanh nghiệp được miễn 100% thuế trong suốt 10 năm, bất kể chi phí và rủi ro tài chính.",
+                    "Vì giúp chắc chắn không bao giờ có đối thủ cạnh tranh.",
+                    "Vì giúp nhận diện đúng tính khả thi, rủi ro, tránh đầu tư cảm tính lãng phí nguồn lực và lập kế hoạch kinh doanh hiệu quả.",
+                    "Vì giúp giảm chất lượng sản phẩm mà khách vẫn mua, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt."
+                  ],
+                  "correct": 2,
+                  "explanation": "Đánh giá cơ hội giúp giảm rủi ro thất bại và tối ưu vốn, công sức."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc6",
+                  "question": "Nhóm năng lực nào sau đây thuộc 'năng lực cần thiết của người kinh doanh' theo SGK KTPL 11?",
+                  "options": [
+                    "Chỉ cần năng lực nói chuyện hài hước, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ.",
+                    "Năng lực sao chép hàng nhái và tung tin đồn, bất kể chi phí và rủi ro tài chính.",
+                    "Năng lực trốn thuế, né luật và che giấu thông tin, mà không cần khảo sát thị trường.",
+                    "Năng lực lãnh đạo, năng lực quản lí, năng lực chuyên môn, năng lực học tập và tích luỹ kiến thức."
+                  ],
+                  "correct": 3,
+                  "explanation": "Đúng 4 nhóm năng lực chính trong SGK KTPL 11."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc7",
+                  "question": "Khả năng phân công công việc hợp lí, quản lí dòng tiền, kiểm soát chi phí và điều phối hoạt động hằng ngày thuộc năng lực nào của người kinh doanh?",
+                  "options": [
+                    "Năng lực nghệ thuật hội hoạ.",
+                    "Năng lực thể chất thuần tuý.",
+                    "Năng lực đầu cơ.",
+                    "Năng lực quản lí."
+                  ],
+                  "correct": 3,
+                  "explanation": "Tổ chức, điều phối, tài chính, nhân sự là nội dung cốt lõi của năng lực quản lí."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc8",
+                  "question": "Khả năng truyền cảm hứng, định hướng tầm nhìn và dẫn dắt đội ngũ cùng hướng tới mục tiêu chung là biểu hiện của năng lực nào?",
+                  "options": [
+                    "Năng lực tiêu dùng.",
+                    "Năng lực sao chép.",
+                    "Năng lực thụ động.",
+                    "Năng lực lãnh đạo."
+                  ],
+                  "correct": 3,
+                  "explanation": "Định hướng chiến lược và dẫn dắt đội ngũ là năng lực lãnh đạo."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc9",
+                  "question": "Khi một ý tưởng kinh doanh mới xuất hiện nhưng chi phí thực hiện quá cao, thị trường chưa có nhu cầu thanh toán rõ ràng, điều đó cho thấy:",
+                  "options": [
+                    "Thị trường bị lỗi vì không chịu mua hàng, bất kể chi phí và rủi ro tài chính.",
+                    "Cứ vay nợ thật nhiều để làm ngay, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Ý tưởng đó chưa chín muồi thành cơ hội kinh doanh khả thi tại thời điểm hiện tại.",
+                    "Ý tưởng đó đã trở thành cơ hội kinh doanh hoàn hảo."
+                  ],
+                  "correct": 2,
+                  "explanation": "Không phải mọi ý tưởng đều là cơ hội kinh doanh; phải kiểm chứng tính khả thi."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc10",
+                  "question": "Năng lực 'học tập, tích luỹ kiến thức' giúp người kinh doanh đạt được điều gì trong năm 2026?",
+                  "options": [
+                    "Chủ động nắm bắt công nghệ mới, xu hướng thị trường và rút kinh nghiệm từ thực tiễn.",
+                    "Giữ nguyên mô hình cũ dù thị trường đã đổi khác, bất kể chi phí và rủi ro tài chính.",
+                    "Không cần lắng nghe phản hồi của khách hàng, bất kể sự thay đổi của công nghệ, thị hiếu và chính sách Nhà nước.",
+                    "Tránh phải trả lương cho nhân viên, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt."
+                  ],
+                  "correct": 0,
+                  "explanation": "Liên tục cập nhật giúp doanh nghiệp thích nghi và phát triển."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc11",
+                  "question": "Yếu tố 'sự phát triển của khoa học – công nghệ' thuộc nguồn tạo ý tưởng kinh doanh nào?",
+                  "options": [
+                    "Yếu tố vi phạm pháp luật.",
+                    "Lợi thế nội tại cá nhân.",
+                    "Yếu tố ngẫu nhiên không thể đánh giá.",
+                    "Cơ hội bên ngoài."
+                  ],
+                  "correct": 3,
+                  "explanation": "Khoa học – công nghệ là môi trường bên ngoài tạo ra nhiều ý tưởng và mô hình kinh doanh mới."
+                },
+                {
+                  "id": "ktpl11_b6_h_mc12",
+                  "question": "Để rèn luyện năng lực kinh doanh ngay từ khi còn là học sinh, việc làm nào phù hợp nhất?",
+                  "options": [
+                    "Bán hàng không rõ nguồn gốc cho bạn bè cùng lớp, dựa hoàn toàn vào cảm tính cá nhân và bỏ qua bước đánh giá rủi ro.",
+                    "Tham gia các câu lạc bộ khởi nghiệp, dự án gây quỹ hợp pháp, học kĩ năng quản lí tài chính cá nhân và lập kế hoạch nhóm.",
+                    "Chỉ mơ tưởng về việc làm giàu nhanh, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Bỏ học đi vay nóng mở cửa hàng ngay, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ."
+                  ],
+                  "correct": 1,
+                  "explanation": "Trải nghiệm qua dự án nhỏ an toàn giúp rèn luyện tư duy và kĩ năng thực tế."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b6_h_tf1",
+                  "context": "Tình huống: Bạn N yêu thích làm đồ thủ công (lợi thế nội tại) và nhận thấy năm 2026 giới trẻ thích dùng túi vải tái chế vẽ tay thân thiện môi trường (xu hướng thị trường).",
+                  "statements": [
+                    {
+                      "text": "Ý tưởng làm túi vải vẽ tay kết hợp cả lợi thế nội tại và cơ hội bên ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chính sách khuyến khích giảm rác thải nhựa không liên quan gì đến nguồn tạo ý tưởng kinh doanh.",
+                      "answer": false,
+                      "explanation": "Sai, chính sách Nhà nước là một nguồn tạo cơ hội bên ngoài."
+                    },
+                    {
+                      "text": "Mọi ý tưởng hay đều tự động đảm bảo thành công mà không cần đánh giá chi phí hay khách hàng.",
+                      "answer": false,
+                      "explanation": "Sai, vẫn phải đánh giá tính khả thi, giá thành, kênh bán và rủi ro."
+                    },
+                    {
+                      "text": "Việc thử nghiệm bán lô nhỏ 20 chiếc để đo phản hồi là bước đánh giá cơ hội kinh doanh thông minh.",
+                      "answer": true,
+                      "explanation": "Đúng, giúp giảm rủi ro lãng phí vốn."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b6_h_tf2",
+                  "context": "Tình huống: Hai anh em mở quán trà sữa theo trào lưu mà không khảo sát lượng khách, không biết cách quản lí nguyên liệu và dòng tiền nên thua lỗ sau 3 tháng.",
+                  "statements": [
+                    {
+                      "text": "Kinh doanh thành công chỉ cần có tiền mở mặt bằng đẹp là đủ.",
+                      "answer": false,
+                      "explanation": "Sai, cần đánh giá cơ hội và hội tụ các năng lực kinh doanh."
+                    },
+                    {
+                      "text": "Không kiểm soát được nguyên liệu và dòng tiền cho thấy hạn chế về năng lực quản lí.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việc mở quán theo phong trào là biểu hiện của thiếu bước đánh giá cơ hội kinh doanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thất bại này không mang lại bất kì bài học kinh nghiệm nào.",
+                      "answer": false,
+                      "explanation": "Sai, phân tích nguyên nhân thất bại là cách học tập, tích luỹ kiến thức quý giá."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b6_h_tf3",
+                  "context": "Tình huống: Bốn nhận định về các năng lực của người kinh doanh.",
+                  "statements": [
+                    {
+                      "text": "Năng lực chuyên môn giúp người kinh doanh am hiểu sâu về sản phẩm, quy trình và thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người kinh doanh giỏi không cần năng lực học tập vì kinh nghiệm cũ luôn dùng được mãi mãi.",
+                      "answer": false,
+                      "explanation": "Sai, thị trường biến đổi không ngừng đòi hỏi học hỏi liên tục."
+                    },
+                    {
+                      "text": "Năng lực lãnh đạo là khả năng định hướng tầm nhìn và gắn kết đội ngũ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Trung thực và giữ chữ tín là phẩm chất bổ trợ quan trọng cho năng lực kinh doanh bền vững.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b6_h_tf4",
+                  "context": "Tình huống: Phân biệt 'ý tưởng kinh doanh' và 'cơ hội kinh doanh'.",
+                  "statements": [
+                    {
+                      "text": "Cơ hội kinh doanh là điều kiện, hoàn cảnh thuận lợi để thực hiện mục tiêu kinh doanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ý tưởng và cơ hội kinh doanh hoàn toàn đồng nhất, không có sự khác biệt nào.",
+                      "answer": false,
+                      "explanation": "Sai, ý tưởng chỉ thành cơ hội khi gặp điều kiện thị trường thuận lợi."
+                    },
+                    {
+                      "text": "Ý tưởng kinh doanh là những suy nghĩ, hình dung về cách thức kinh doanh mới hoặc cải tiến.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đánh giá cơ hội kinh doanh giúp tránh đầu tư cảm tính, giảm thiểu rủi ro.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "ktpl11_b6_n_mc1",
+                  "question": "Năm 2026, một bạn sinh viên nảy ra ý tưởng 'app dùng AI ghép xe đi làm chung cho nhân viên văn phòng'. Khi đánh giá cơ hội kinh doanh, câu hỏi nào KHÔNG phải là tiêu chí trọng yếu?",
+                  "options": [
+                    "Quy định pháp luật hiện hành về vận tải và an toàn bảo mật dữ liệu cá nhân ra sao?",
+                    "Logo của app dùng màu tím hay màu xanh thì đẹp mắt hơn vào ngày đầu tiên?",
+                    "Khách hàng có sẵn sàng trả tiền và sử dụng thường xuyên không?",
+                    "Chi phí vận hành, thu hút người dùng và các đối thủ hiện có là gì?"
+                  ],
+                  "correct": 1,
+                  "explanation": "Đánh giá cơ hội phải ưu tiên tính khả thi thị trường, pháp lí, chi phí và cạnh tranh thay vì tiểu tiết thẩm mĩ ban đầu."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc2",
+                  "question": "Tình huống phân vân đạo đức: Một startup phát triển thực phẩm bảo vệ sức khoẻ thấy cơ hội doanh thu lớn nếu quảng cáo phóng đại 'chữa khỏi dứt điểm bệnh mất ngủ'. Dưới góc độ người kinh doanh có năng lực và đạo đức, nhận định nào đúng?",
+                  "options": [
+                    "Đó là cơ hội kinh doanh tốt cần tận dụng ngay trước khi đối thủ làm, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Không phải cơ hội kinh doanh bền vững; thổi phồng công dụng là gian dối, vi phạm pháp luật và huỷ hoại uy tín thương hiệu.",
+                    "Chỉ cần viết chữ nhỏ 'không phải thuốc' ở cuối góc màn hình là được quyền nói quá thoải mái, bất kể chi phí và rủi ro tài chính.",
+                    "Lợi nhuận quý đầu tiên quan trọng hơn sức khoẻ người tiêu dùng, bất kể sự thay đổi của công nghệ, thị hiếu và chính sách Nhà nước."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cơ hội kinh doanh chân chính phải hợp pháp và dựa trên giá trị thật cho khách hàng."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc3",
+                  "question": "Một chủ xưởng rất giỏi kĩ thuật chế tác gỗ (chuyên môn xuất sắc) nhưng lại không biết giao việc, không kiểm soát được công nợ và hay mất bình tĩnh với nhân viên. Xưởng gặp khó khăn chủ yếu do thiếu năng lực nào?",
+                  "options": [
+                    "Năng lực quản lí và lãnh đạo.",
+                    "Năng lực chuyên môn.",
+                    "Sức khoẻ thể chất.",
+                    "Sự yêu thích nghề mộc."
+                  ],
+                  "correct": 0,
+                  "explanation": "Giỏi nghề thôi chưa đủ để làm chủ; cần năng lực quản lí và lãnh đạo đội ngũ."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc4",
+                  "question": "Vì sao việc lắng nghe lời phàn nàn của khách hàng lại là một trong những 'nguồn tạo ý tưởng kinh doanh' quý giá nhất?",
+                  "options": [
+                    "Vì không tốn tiền quảng cáo, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ.",
+                    "Vì lời phàn nàn chỉ ra đúng những bất tiện, nhu cầu chưa được giải quyết tốt trên thị trường.",
+                    "Vì giúp cãi nhau thắng khách hàng, dựa hoàn toàn vào cảm tính cá nhân và bỏ qua bước đánh giá rủi ro.",
+                    "Vì khách hàng luôn sai, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt."
+                  ],
+                  "correct": 1,
+                  "explanation": "Giải quyết tốt nỗi đau thực tế của khách hàng chính là tạo ra giá trị mới."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc5",
+                  "question": "Một nhóm học sinh khởi nghiệp bán bánh tráng trộn sạch ở cổng trường. Để biến ý tưởng thành cơ hội bền vững, bước nào thể hiện tư duy 'đánh giá cơ hội' chuẩn nhất?",
+                  "options": [
+                    "Quảng cáo rằng bánh chữa được bách bệnh, dựa hoàn toàn vào cảm tính cá nhân và bỏ qua bước đánh giá rủi ro.",
+                    "Khảo sát khẩu vị, mức giá học sinh sẵn sàng chi trả, đảm bảo vệ sinh an toàn thực phẩm và tính toán chi phí nguyên liệu.",
+                    "Chờ đến khi mở bán mới xem giá nhập là bao nhiêu, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ.",
+                    "Vay tiền mua hẳn một căn nhà gần trường trước khi bán thử, bất kể chi phí và rủi ro tài chính."
+                  ],
+                  "correct": 1,
+                  "explanation": "Khảo sát nhu cầu, giá cả, chi phí và tuân thủ vệ sinh an toàn là đánh giá thực chất."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc6",
+                  "question": "Sự khác biệt giữa 'bắt chước mù quáng mô hình đang hot' và 'cải tiến ý tưởng kinh doanh' là gì?",
+                  "options": [
+                    "Cải tiến luôn đắt gấp 10 lần và không bao giờ hiệu quả, mà không cần khảo sát thị trường.",
+                    "Bắt chước mù quáng bỏ qua đánh giá thị trường và năng lực riêng.",
+                    "Bắt chước mù quáng luôn có lợi nhuận cao hơn, dựa hoàn toàn vào cảm tính cá nhân.",
+                    "Không có bất kì sự khác biệt nào, bất kể chi phí và rủi ro tài chính."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cải tiến dựa trên giá trị khác biệt và năng lực riêng mới tạo lợi thế lâu dài."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc7",
+                  "question": "Khi đánh giá rủi ro của một cơ hội kinh doanh năm 2026 liên quan đến xu hướng ngắn hạn (ví dụ: món đồ chơi sốt trên TikTok trong 2 tháng), người kinh doanh sáng suốt sẽ làm gì?",
+                  "options": [
+                    "Dồn 100% tài sản gia đình nhập kho số lượng khổng lồ, bất kể chi phí và rủi ro tài chính.",
+                    "Vay nặng lãi để ôm hết nguồn hàng, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Nhận diện tính mùa vụ/ngắn hạn của trào lưu, nhập lô vừa phải, xoay vòng vốn nhanh để tránh tồn kho khi trend hạ nhiệt.",
+                    "Tin rằng trào lưu sẽ kéo dài suốt 20 năm, dựa hoàn toàn vào cảm tính cá nhân."
+                  ],
+                  "correct": 2,
+                  "explanation": "Nhận diện rủi ro vòng đời sản phẩm là cốt lõi của đánh giá cơ hội."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc8",
+                  "question": "Yếu tố 'tính khả thi về pháp lí' trong đánh giá cơ hội kinh doanh có ý nghĩa gì?",
+                  "options": [
+                    "Pháp luật chỉ áp dụng cho doanh nghiệp nước ngoài, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ.",
+                    "Chỉ cần xem xét sau khi bị kiểm tra phạt tiền, dựa hoàn toàn vào cảm tính cá nhân và bỏ qua bước đánh giá rủi ro.",
+                    "Đảm bảo hoạt động kinh doanh không thuộc ngành nghề cấm, đáp ứng giấy phép, tiêu chuẩn an toàn và thuế theo quy định.",
+                    "Chỉ cần lợi nhuận cao thì không cần quan tâm pháp luật, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt."
+                  ],
+                  "correct": 2,
+                  "explanation": "Tuân thủ pháp luật là điều kiện tiên quyết của mọi cơ hội kinh doanh hợp pháp."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc9",
+                  "question": "Một người kinh doanh có 'năng lực học tập, tích luỹ kiến thức' tốt sẽ phản ứng thế nào khi sản phẩm mới bị khách hàng chê?",
+                  "options": [
+                    "Đóng cửa nghỉ bán vĩnh viễn, bất kể chi phí và rủi ro tài chính.",
+                    "Lắng nghe khách quan, phân tích nguyên nhân, cải tiến sản phẩm và coi đó là bài học thực tiễn.",
+                    "Đổ lỗi cho đối thủ phá hoại mà không kiểm tra lại sản phẩm, mà không cần khảo sát thị trường.",
+                    "Xoá bình luận và khoá tài khoản người chê, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt."
+                  ],
+                  "correct": 1,
+                  "explanation": "Học hỏi từ phản hồi thật giúp nâng cấp năng lực và chất lượng sản phẩm."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc10",
+                  "question": "Đâu là ví dụ đúng về 'cơ hội kinh doanh xuất phát từ chính sách của Nhà nước'?",
+                  "options": [
+                    "Khách hàng thích mua đồ rẻ, dựa hoàn toàn vào cảm tính cá nhân và bỏ qua bước đánh giá rủi ro.",
+                    "Nhà nước khuyến khích phát triển năng lượng tái tạo và chuyển đổi số tạo thuận lợi cho doanh nghiệp điện mặt trời và phần mềm.",
+                    "Người bán tự tăng giá gấp đôi không lí do, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Nhà nước cấm buôn bán hàng giả, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ."
+                  ],
+                  "correct": 1,
+                  "explanation": "Chính sách ưu đãi/khuyến khích định hướng mở ra cơ hội lớn cho các ngành phù hợp."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc11",
+                  "question": "Tại sao sự kết hợp giữa 'ý tưởng tốt' và 'thời điểm thị trường' lại quan trọng?",
+                  "options": [
+                    "Vì ý tưởng quá sớm khi thị trường chưa sẵn sàng hoặc quá muộn khi đã bão hoà đều khó thành công.",
+                    "Vì chỉ cần ý tưởng hay thì bán lúc nào cũng cháy hàng, dựa hoàn toàn vào cảm tính cá nhân.",
+                    "Vì thị trường không bao giờ thay đổi, bất kể chi phí và rủi ro tài chính.",
+                    "Vì thời điểm không bao giờ ảnh hưởng đến doanh thu, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đúng thời điểm là yếu tố cốt lõi biến ý tưởng thành cơ hội thực sự."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc12",
+                  "question": "Khi đánh giá năng lực lãnh đạo của một người sáng lập startup trẻ, biểu hiện nào thuyết phục nhất?",
+                  "options": [
+                    "Chỉ nhận việc dễ, đẩy rủi ro cho nhân viên, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ.",
+                    "Giữ tầm nhìn rõ ràng, dám chịu trách nhiệm khi sai sót, tạo môi trường làm việc minh bạch và gắn kết được người giỏi cùng đồng hành.",
+                    "Không bao giờ chia sẻ mục tiêu chung với đội ngũ, dựa hoàn toàn vào cảm tính cá nhân và bỏ qua bước đánh giá rủi ro.",
+                    "Luôn la mắng nhân viên để chứng tỏ quyền uy, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt."
+                  ],
+                  "correct": 1,
+                  "explanation": "Lãnh đạo tạo niềm tin bằng tầm nhìn, trách nhiệm và sự truyền cảm hứng."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc13",
+                  "question": "Một học sinh giỏi tiếng Anh và thích thiết kế bài thuyết trình nảy ra ý tưởng nhận làm slide song ngữ chuyên nghiệp cho sinh viên/doanh nghiệp nhỏ. Đây là sự tận dụng nguồn nào?",
+                  "options": [
+                    "Bắt chước hàng giả, không cần tạo giá trị khác biệt.",
+                    "Ép buộc khách hàng, bất kể chi phí và rủi ro tài chính.",
+                    "Lợi thế nội tại kết hợp nhu cầu thực tế bên ngoài.",
+                    "Trục lợi thiên tai, mà không cần khảo sát thị trường."
+                  ],
+                  "correct": 2,
+                  "explanation": "Phối hợp tốt điểm mạnh bản thân với nhu cầu thị trường."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc14",
+                  "question": "Đâu là hậu quả phổ biến nhất khi bỏ qua bước lập kế hoạch và đánh giá nguồn lực tài chính trước khi kinh doanh?",
+                  "options": [
+                    "Lợi nhuận tăng gấp 3 lần.",
+                    "Không cần quản lí chi phí nữa, mà không cần khảo sát thị trường.",
+                    "Tự động có nhà đầu tư rót vốn, dựa hoàn toàn vào cảm tính cá nhân.",
+                    "Cạn kiệt dòng tiền dù có khách hàng, dẫn tới phải ngừng hoạt động."
+                  ],
+                  "correct": 3,
+                  "explanation": "Quản trị tài chính và dòng tiền yếu là nguyên nhân hàng đầu khiến startup đổ vỡ."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc15",
+                  "question": "Phẩm chất 'dám chịu trách nhiệm' ở người kinh doanh thể hiện rõ nhất trong tình huống nào?",
+                  "options": [
+                    "Khi lô hàng giao bị lỗi kĩ thuật, chủ động xin lỗi, thu hồi đổi trả miễn phí và sửa quy trình sản xuất.",
+                    "Chờ cơ quan chức năng phạt mới chịu giải quyết, bất kể chi phí và rủi ro tài chính.",
+                    "Tắt điện thoại chặn số khách hàng, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Đổ hết lỗi cho bên vận chuyển dù lỗi từ khâu đóng gói, dựa hoàn toàn vào cảm tính cá nhân."
+                  ],
+                  "correct": 0,
+                  "explanation": "Chịu trách nhiệm trực tiếp giúp giữ uy tín và lòng tin dài hạn."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc16",
+                  "question": "Trong bối cảnh năm 2026, việc doanh nghiệp nhỏ biết ứng dụng công cụ AI và phân tích dữ liệu bán hàng cơ bản giúp ích gì cho năng lực quản lí?",
+                  "options": [
+                    "Giúp khỏi cần nộp thuế, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Hỗ trợ dự báo tồn kho, hiểu hành vi khách hàng và tối ưu chi phí vận hành chính xác hơn.",
+                    "Thay thế hoàn toàn đạo đức người chủ, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ.",
+                    "Đảm bảo chắc chắn không bao giờ lỗ, bất kể chi phí và rủi ro tài chính."
+                  ],
+                  "correct": 1,
+                  "explanation": "Công nghệ số tăng sức mạnh cho năng lực quản lí hiện đại."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc17",
+                  "question": "Một người kinh doanh chỉ dựa vào 'cảm giác cá nhân' để chọn nhập 10 mẫu quần áo mà không xem dữ liệu mua hàng của khách. Rủi ro lớn nhất là gì?",
+                  "options": [
+                    "Tăng sự trung thành của khách hàng.",
+                    "Giảm chi phí thuê mặt bằng, dựa hoàn toàn vào cảm tính cá nhân.",
+                    "Hàng hoá bán chạy gấp 10 lần dự kiến, mà không cần khảo sát thị trường.",
+                    "Lệch thị hiếu thị trường dẫn tới tồn kho đọng vốn nặng."
+                  ],
+                  "correct": 3,
+                  "explanation": "Kinh doanh cảm tính thiếu đánh giá dữ liệu dễ gây sai lệch cung – cầu."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc18",
+                  "question": "Tại sao người kinh doanh thành công thường nói: 'Khách hàng đầu tiên của bạn chính là thước đo trung thực nhất của ý tưởng'?",
+                  "options": [
+                    "Vì lời khen trên mạng xã hội của người quen đáng tin hơn doanh số thật.",
+                    "Vì không cần nghiên cứu thị trường nữa, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ.",
+                    "Vì khách hàng luôn mua đồ miễn phí, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Vì chỉ khi khách hàng chịu bỏ tiền mua thực sự và quay lại thì ý tưởng mới chứng minh được giá trị."
+                  ],
+                  "correct": 3,
+                  "explanation": "Khả năng chi trả và mức độ hài lòng thật là kiểm chứng tốt nhất cho cơ hội kinh doanh."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc19",
+                  "question": "Yếu tố nào dưới đây KHÔNG thuộc về 'đánh giá cơ hội kinh doanh'?",
+                  "options": [
+                    "Đánh giá dung lượng thị trường và khách hàng mục tiêu.",
+                    "Đánh giá đối thủ cạnh tranh và điểm khác biệt.",
+                    "Sao chép trái phép công thức của đối thủ.",
+                    "Đánh giá chi phí, nguồn vốn và tính pháp lí."
+                  ],
+                  "correct": 2,
+                  "explanation": "Sao chép trái phép là hành vi vi phạm pháp luật, không phải đánh giá cơ hội."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc20",
+                  "question": "Khi một bạn trẻ đam mê nhiếp ảnh muốn khởi nghiệp, bước đầu an toàn và thực tế nhất để rèn luyện năng lực là gì?",
+                  "options": [
+                    "Chép ảnh trên mạng rồi nhận là mình chụp, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ.",
+                    "Bắt đầu từ thiết bị sẵn có, nhận các dự án nhỏ để tích luỹ kinh nghiệm, lắng nghe phản hồi, học quản lí tài chính và xây dựng danh mục khách hàng.",
+                    "Bỏ ngang việc học khi chưa có kế hoạch, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Vay 500 triệu mua đầy đủ máy ảnh đắt nhất ngay khi chưa có khách, dựa hoàn toàn vào cảm tính cá nhân và bỏ qua bước đánh giá rủi ro."
+                  ],
+                  "correct": 1,
+                  "explanation": "Khởi sự tinh gọn giúp rèn luyện đủ năng lực mà kiểm soát tốt rủi ro."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc21",
+                  "question": "Sự thay đổi cơ cấu dân số (như dân số già hoá dần ở nhiều đô thị) tạo ra ý tưởng kinh doanh thuộc nhóm nguồn nào?",
+                  "options": [
+                    "Hành vi cạnh tranh không lành mạnh.",
+                    "Sai sót kĩ thuật.",
+                    "Lợi thế nội tại cá nhân.",
+                    "Cơ hội bên ngoài (xu hướng xã hội, nhu cầu mới)."
+                  ],
+                  "correct": 3,
+                  "explanation": "Biến động nhân khẩu học mở ra nhiều nhu cầu dịch vụ chăm sóc sức khoẻ, tiện ích người cao tuổi."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc22",
+                  "question": "Khi đánh giá một cơ hội kinh doanh có lợi nhuận cao nhưng gây ô nhiễm môi trường nghiêm trọng nếu không xử lí chất thải, người kinh doanh có trách nhiệm sẽ quyết định thế nào?",
+                  "options": [
+                    "Phủ nhận tác hại của chất thải, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ.",
+                    "Cứ làm trước, xả thải lén để giữ lợi nhuận, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Chuyển xưởng về vùng xa để ít người nhìn thấy, dựa hoàn toàn vào cảm tính cá nhân và bỏ qua bước đánh giá rủi ro.",
+                    "Tính đủ chi phí xử lí môi trường chuẩn xác; nếu không đảm bảo an toàn môi trường thì không triển khai mô hình gây hại đó."
+                  ],
+                  "correct": 3,
+                  "explanation": "Lợi ích kinh doanh phải đi đôi với tuân thủ pháp luật và trách nhiệm xã hội."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc23",
+                  "question": "Điểm yếu phổ biến nhất của các nhà sáng lập trẻ khi mới bắt đầu kinh doanh là gì?",
+                  "options": [
+                    "Luôn nghiên cứu thị trường quá kĩ, bỏ qua yêu cầu tuân thủ pháp luật.",
+                    "Tuân thủ pháp luật quá nghiêm túc, dựa hoàn toàn vào cảm tính cá nhân.",
+                    "Quá đam mê nên bỏ qua tính toán chi phí, định giá và đánh giá rủi ro thực tế.",
+                    "Biết quản trị tài chính quá giỏi, bất kể chi phí và rủi ro tài chính."
+                  ],
+                  "correct": 2,
+                  "explanation": "Cân bằng giữa nhiệt huyết và tư duy quản trị, đánh giá rủi ro thực tế là chìa khoá."
+                },
+                {
+                  "id": "ktpl11_b6_n_mc24",
+                  "question": "Người kinh doanh có 'năng lực chuyên môn' vững sẽ tạo ra lợi thế nào khi làm việc với đối tác?",
+                  "options": [
+                    "Tạo sự tin cậy, kiểm soát được chất lượng sản phẩm/dịch vụ và đưa ra giải pháp thuyết phục.",
+                    "Dễ lừa dối đối tác hơn, bất kể chi phí và rủi ro tài chính.",
+                    "Không cần quan tâm đến thời gian giao hàng, bỏ qua yêu cầu tuân thủ pháp luật.",
+                    "Không cần kí hợp đồng bằng văn bản, dựa hoàn toàn vào cảm tính cá nhân."
+                  ],
+                  "correct": 0,
+                  "explanation": "Chuyên môn vững là nền tảng của chữ tín và chất lượng."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b6_n_tf1",
+                  "context": "Tình huống: Năm 2026, một nhóm học sinh lên ý tưởng mở dịch vụ 'cho thuê sách giáo khoa cũ và dụng cụ thí nghiệm' trong trường với giá rẻ.",
+                  "statements": [
+                    {
+                      "text": "Ý tưởng hay có nghĩa là chắc chắn thu hồi vốn sau đúng 1 ngày.",
+                      "answer": false,
+                      "explanation": "Sai, vẫn cần thời gian vận hành và đánh giá thực tế."
+                    },
+                    {
+                      "text": "Để biết đây có phải cơ hội khả thi không, nhóm cần khảo sát số bạn có nhu cầu và tính chi phí bảo quản sách.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việc quản lí sổ sách thu chi, người mượn – trả rèn luyện năng lực quản lí cho nhóm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ý tưởng này xuất phát từ việc quan sát nhu cầu thực tế và mong muốn tiết kiệm, bảo vệ môi trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b6_n_tf2",
+                  "context": "Tình huống: Anh P thấy quán lẩu nướng ở phố bên rất đông nên vội vay nóng mở quán giống hệt ngay sát cạnh mà không có điểm khác biệt hay kinh nghiệm nấu nướng.",
+                  "statements": [
+                    {
+                      "text": "Việc mở quán theo phong trào tiềm ẩn rủi ro cung vượt cầu và thua lỗ cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chỉ cần bắt chước giống 100% đối thủ là chắc chắn thành công hơn đối thủ.",
+                      "answer": false,
+                      "explanation": "Sai, không có lợi thế cạnh tranh rất dễ bị đánh bại."
+                    },
+                    {
+                      "text": "Sự chuẩn bị kĩ năng chuyên môn và quản lí là không cần thiết đối với ngành ăn uống.",
+                      "answer": false,
+                      "explanation": "Sai, ngành F&B đòi hỏi chuyên môn, vệ sinh và quản lí chi phí rất khắt khe."
+                    },
+                    {
+                      "text": "Anh P đã bỏ qua bước đánh giá năng lực nội tại và cơ hội cạnh tranh thực tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b6_n_tf3",
+                  "context": "Tình huống: Đánh giá các năng lực cần thiết của người kinh doanh theo SGK KTPL 11.",
+                  "statements": [
+                    {
+                      "text": "Người kinh doanh thiếu trung thực sẽ khó xây dựng uy tín lâu dài.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Năng lực quản lí giúp sử dụng hiệu quả vốn, nhân sự và kiểm soát rủi ro.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Năng lực học tập chỉ cần có trước khi mở công ty, sau đó không cần nữa.",
+                      "answer": false,
+                      "explanation": "Sai, phải học tập, tích luỹ kiến thức suốt quá trình kinh doanh."
+                    },
+                    {
+                      "text": "Năng lực lãnh đạo giúp định hướng và truyền cảm hứng cho đội ngũ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b6_n_tf4",
+                  "context": "Tình huống: Một doanh nghiệp phần mềm nhận ra các tiệm tạp hoá nhỏ gặp khó khăn khi quản lí tồn kho, nên phát triển ứng dụng quản lí đơn giản dùng bằng giọng nói tiếng Việt.",
+                  "statements": [
+                    {
+                      "text": "Ý tưởng này tận dụng cơ hội bên ngoài từ sự phát triển công nghệ và nhu cầu thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nếu người dùng thấy khó dùng, doanh nghiệp nên bỏ mặc thay vì lắng nghe cải tiến.",
+                      "answer": false,
+                      "explanation": "Sai, phải tiếp thu để cải tiến sản phẩm."
+                    },
+                    {
+                      "text": "Giải quyết đúng nỗi đau thực tế của khách hàng giúp tăng khả năng thành công của ý tưởng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thử nghiệm ứng dụng miễn phí với 10 tiệm tạp hoá trước khi bán rộng là cách đánh giá cơ hội tốt.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b6_n_tf5",
+                  "context": "Tình huống: Bốn nhận định về phân biệt 'lợi thế nội tại' và 'cơ hội bên ngoài'.",
+                  "statements": [
+                    {
+                      "text": "Đam mê và kinh nghiệm cá nhân là lợi thế nội tại.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chính sách khuyến khích khởi nghiệp của Nhà nước là lợi thế nội tại của riêng một cá nhân.",
+                      "answer": false,
+                      "explanation": "Sai, đó là yếu tố môi trường bên ngoài."
+                    },
+                    {
+                      "text": "Kết hợp cả lợi thế nội tại lẫn cơ hội bên ngoài giúp tăng tính khả thi cho ý tưởng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nhu cầu mới của người tiêu dùng là cơ hội bên ngoài.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b6_n_tf6",
+                  "context": "Tình huống: Phân vân đạo đức — Một shop bán đồ thể thao nhập được lô giày nhái rất giống hàng hãng, biên lợi nhuận tới 70%.",
+                  "statements": [
+                    {
+                      "text": "Kinh doanh hàng giả có nguy cơ bị tịch thu, phạt tiền và mất uy tín vĩnh viễn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vì biên lợi nhuận cao nên đây là cơ hội kinh doanh hợp pháp đáng nắm bắt.",
+                      "answer": false,
+                      "explanation": "Sai, bán hàng giả/nhái là vi phạm pháp luật và đạo đức."
+                    },
+                    {
+                      "text": "Khách hàng không bao giờ bị thiệt hại khi mua nhầm giày nhái.",
+                      "answer": false,
+                      "explanation": "Sai, thiệt hại cả tài chính lẫn sức khoẻ/trải nghiệm sử dụng."
+                    },
+                    {
+                      "text": "Đánh giá cơ hội kinh doanh phải xét cả tính hợp pháp và chuẩn mực đạo đức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b6_n_tf7",
+                  "context": "Tình huống: Bà chủ một cửa hàng nông sản sạch luôn ghi chép rõ doanh thu – chi phí mỗi ngày, liên tục học hỏi cách bảo quản lạnh mới và luôn đúng hẹn giao hàng cho khách.",
+                  "statements": [
+                    {
+                      "text": "Những thói quen này không hề giúp ích gì cho sự phát triển bền vững của cửa hàng.",
+                      "answer": false,
+                      "explanation": "Sai, đây chính là nền tảng thành công bền vững."
+                    },
+                    {
+                      "text": "Bà chủ đang thể hiện năng lực quản lí tài chính hiệu quả.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Học hỏi kĩ thuật bảo quản mới thể hiện năng lực học tập, tích luỹ kiến thức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giao hàng đúng hẹn thể hiện giữ chữ tín trong kinh doanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b6_n_tf8",
+                  "context": "Tình huống: Đánh giá câu nói 'Để kinh doanh thành công trong năm 2026, chỉ cần có một ý tưởng độc lạ chưa ai từng nghĩ tới là đủ'.",
+                  "statements": [
+                    {
+                      "text": "Vẫn cần đánh giá tính khả thi, chi phí, pháp lí và năng lực thực thi.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Ý tưởng độc lạ luôn đảm bảo miễn nhiễm với mọi rủi ro thị trường.",
+                      "answer": false,
+                      "explanation": "Sai, ý tưởng quá xa rời thực tế thậm chí có rủi ro thất bại rất cao."
+                    },
+                    {
+                      "text": "Độc lạ là điểm cộng nhưng chưa đủ nếu thị trường không có nhu cầu thật.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các năng lực quản lí, lãnh đạo, chuyên môn vẫn đóng vai trò quyết định.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            }
+          }
+        },
+        {
+          "id": "bai7",
+          "title": "Bài 7: Đạo đức kinh doanh",
+          "summaryHtml": "<h3 class=\"font-bold text-slate-900 text-base mb-2\">1. Khái niệm đạo đức kinh doanh</h3><p class=\"mb-2\"><strong>Đạo đức kinh doanh</strong> là tập hợp các nguyên tắc, chuẩn mực đạo đức cơ bản được biểu hiện cụ thể trong các lĩnh vực kinh doanh, có tác dụng điều chỉnh, đánh giá, hướng dẫn và kiểm soát hành vi của các chủ thể kinh doanh.</p><h3 class=\"font-bold text-slate-900 text-base mb-2\">2. Các biểu hiện của đạo đức kinh doanh</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Trách nhiệm:</strong> Hoàn thành tốt nhiệm vụ, tạo giá trị cho doanh nghiệp và xã hội; tuân thủ pháp luật, tôn trọng thiên nhiên và bảo vệ môi trường.</li><li><strong>Trung thực:</strong> Giữ chữ tín trong kinh doanh, công bằng, liêm chính; không làm hàng giả, không quảng cáo gian dối, không gian lận tài chính, minh bạch thông tin sản phẩm.</li><li><strong>Nguyên tắc:</strong> Thực hiện đúng nguyên tắc, chuẩn mực của đạo đức kinh doanh, tôn trọng quy định của pháp luật và hợp đồng đã kí kết.</li><li><strong>Tôn trọng con người:</strong> Bảo đảm quyền lợi chính đáng của người lao động (tiền lương, an toàn, bình đẳng, không bóc lột), tôn trọng khách hàng và đối tác.</li><li><strong>Gắn kết các lợi ích:</strong> Hài hoà lợi ích của doanh nghiệp với lợi ích của người lao động, khách hàng, cộng đồng và xã hội; không vì lợi nhuận riêng mà gây hại cho lợi ích chung.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">3. Vai trò của đạo đức kinh doanh</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li>Góp phần điều chỉnh hành vi của các chủ thể kinh doanh theo hướng tích cực, tuân thủ pháp luật.</li><li>Nâng cao chất lượng và uy tín doanh nghiệp, thu hút nhân lực giỏi, gắn kết khách hàng trung thành và tạo sự phát triển bền vững.</li><li>Góp phần làm lành mạnh môi trường kinh doanh, củng cố niềm tin xã hội và thúc đẩy sự phát triển bền vững của nền kinh tế đất nước.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">4. Hành vi vi phạm đạo đức kinh doanh và trách nhiệm công dân</h3><p class=\"mb-2\"><strong>Biểu hiện vi phạm:</strong> Sản xuất, buôn bán hàng giả, hàng kém chất lượng; quảng cáo sai sự thật; trốn thuế, gian lận tài chính; xả thải gây ô nhiễm môi trường; bóc lột, nợ lương, nợ bảo hiểm của người lao động; cạnh tranh không lành mạnh, găm hàng trục lợi...</p><p class=\"mb-2\"><strong>Trách nhiệm công dân:</strong> Nghiêm chỉnh chấp hành pháp luật và chuẩn mực đạo đức khi tham gia kinh doanh; đồng tình, ủng hộ hành vi kinh doanh có đạo đức; lên án, phê phán và không tiếp tay cho các hành vi vi phạm đạo đức kinh doanh.</p><div class=\"bg-purple-50 border-2 border-purple-300 rounded-xl p-4 my-4 shadow-sm\"><div class=\"flex items-center gap-2 mb-2 pb-2 border-b border-purple-200\"><span class=\"inline-block w-2.5 h-2.5 rounded-full bg-purple-600\"></span><h4 class=\"font-bold text-purple-900 uppercase tracking-wide text-sm\">EM CẦN NHỚ (BẢNG TÍM SGK — BÀI 7)</h4></div><div class=\"text-purple-950 text-sm leading-relaxed space-y-2\"><p><strong>• Đạo đức kinh doanh</strong> là tập hợp các nguyên tắc, chuẩn mực đạo đức cơ bản được biểu hiện cụ thể trong các lĩnh vực kinh doanh, có tác dụng điều chỉnh, đánh giá, hướng dẫn và kiểm soát hành vi của các chủ thể kinh doanh.</p><p><strong>• Các biểu hiện của đạo đức kinh doanh:</strong> <em>Trách nhiệm</em> (hoàn thành tốt nhiệm vụ, tạo giá trị, tuân thủ pháp luật, bảo vệ môi trường); <em>Trung thực</em> (giữ chữ tín, liêm chính, minh bạch thông tin); <em>Nguyên tắc</em> (tuân thủ chuẩn mực kinh doanh và cam kết); <em>Tôn trọng con người</em> (bảo đảm quyền lợi người lao động, khách hàng, đối tác); <em>Gắn kết các lợi ích</em> (hài hoà lợi ích doanh nghiệp với xã hội).</p><p><strong>• Vai trò:</strong> Điều chỉnh hành vi của chủ thể kinh doanh; nâng cao uy tín, chất lượng, sự gắn bó của nhân sự và lòng trung thành của khách hàng; làm lành mạnh môi trường kinh doanh và thúc đẩy phát triển bền vững.</p><p><strong>• Trách nhiệm của công dân:</strong> Ủng hộ, thực hành các chuẩn mực đạo đức kinh doanh; phê phán, đấu tranh và không tiếp tay cho các hành vi gian lận, hàng giả, quảng cáo sai sự thật, xâm hại môi trường và quyền lợi người lao động.</p></div></div>",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "ktpl11_b7_h_mc1",
+                  "question": "Theo SGK KTPL 11, đạo đức kinh doanh là gì?",
+                  "options": [
+                    "Bí quyết marketing giúp bán hàng nhanh nhất bằng mọi giá, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
+                    "Các quy định riêng chỉ dành cho nhân viên bán hàng, khi doanh nghiệp chỉ lo lợi nhuận riêng và tách rời lợi ích xã hội.",
+                    "Tập hợp các nguyên tắc, chuẩn mực đạo đức cơ bản được biểu hiện cụ thể trong các lĩnh vực kinh doanh, có tác dụng điều chỉnh, đánh giá, hướng dẫn và kiểm soát hành vi của các chủ thể kinh doanh.",
+                    "Hoạt động quyên góp từ thiện bắt buộc mỗi tháng, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng."
+                  ],
+                  "correct": 2,
+                  "explanation": "Đúng nguyên văn định nghĩa SGK KTPL 11."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc2",
+                  "question": "Biểu hiện nào sau đây thuộc chuẩn mực 'trung thực' trong đạo đức kinh doanh?",
+                  "options": [
+                    "Che giấu lỗi sản phẩm cho đến khi khách hàng khiếu nại, bất chấp hậu quả đối với xã hội.",
+                    "Giữ chữ tín trong kinh doanh, liêm chính, công khai minh bạch thông tin sản phẩm và không quảng cáo gian dối.",
+                    "Thổi phồng công dụng sản phẩm vượt quá thực tế, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Dán nhãn mác giả để nâng giá bán, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống."
+                  ],
+                  "correct": 1,
+                  "explanation": "Giữ chữ tín, liêm chính, minh bạch là cốt lõi của trung thực."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc3",
+                  "question": "Doanh nghiệp lắp đặt hệ thống xử lí nước thải đạt chuẩn trước khi xả ra môi trường và tích cực dùng bao bì tái chế. Hành vi này thể hiện biểu hiện nào của đạo đức kinh doanh?",
+                  "options": [
+                    "Lãng phí chi phí không cần thiết.",
+                    "Trách nhiệm đối với pháp luật, thiên nhiên và cộng đồng xã hội.",
+                    "Cạnh tranh không lành mạnh, bỏ qua quyền lợi người lao động.",
+                    "Gây rối thị trường, chỉ mang tính hình thức bên ngoài."
+                  ],
+                  "correct": 1,
+                  "explanation": "Tuân thủ pháp luật, tôn trọng thiên nhiên và bảo vệ môi trường là biểu hiện của trách nhiệm."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc4",
+                  "question": "Một công ty trả lương đúng hạn, đóng đầy đủ bảo hiểm xã hội và xây dựng môi trường làm việc an toàn, công bằng cho nhân viên. Điều này thể hiện biểu hiện nào của đạo đức kinh doanh?",
+                  "options": [
+                    "Tôn trọng con người.",
+                    "Trung thực với thuế.",
+                    "Cắt giảm chi phí bằng mọi giá.",
+                    "Độc quyền thị trường."
+                  ],
+                  "correct": 0,
+                  "explanation": "Bảo đảm quyền lợi chính đáng và đối xử công bằng với người lao động là tôn trọng con người."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc5",
+                  "question": "Biểu hiện 'gắn kết các lợi ích' trong đạo đức kinh doanh đòi hỏi doanh nghiệp phải làm gì?",
+                  "options": [
+                    "Chấp nhận phá sản để chiều theo mọi yêu cầu vô lí, bỏ qua quyền lợi người lao động.",
+                    "Bỏ qua lợi nhuận doanh nghiệp hoàn toàn để làm từ thiện, bất chấp hậu quả đối với xã hội.",
+                    "Chỉ đặt lợi ích cổ đông lên trên hết, mặc kệ người lao động và khách hàng, chỉ mang tính hình thức bên ngoài.",
+                    "Hài hoà lợi ích của doanh nghiệp với lợi ích của người lao động, khách hàng, cộng đồng và xã hội."
+                  ],
+                  "correct": 3,
+                  "explanation": "Phát triển bền vững cần sự hài hoà giữa lợi ích doanh nghiệp và xã hội."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc6",
+                  "question": "Hành vi nào sau đây là VI PHẠM đạo đức kinh doanh?",
+                  "options": [
+                    "Thu hồi sản phẩm bị lỗi và hoàn tiền đầy đủ cho khách hàng.",
+                    "Công khai rõ thành phần và hạn sử dụng trên bao bì, bất chấp hậu quả đối với xã hội.",
+                    "Đào tạo nâng cao tay nghề cho công nhân.",
+                    "Kê khai sai doanh thu để trốn thuế và làm giả chứng nhận an toàn thực phẩm."
+                  ],
+                  "correct": 3,
+                  "explanation": "Trốn thuế và làm giả giấy chứng nhận là hành vi vi phạm cả pháp luật lẫn đạo đức."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc7",
+                  "question": "Đạo đức kinh doanh có vai trò như thế nào đối với sự phát triển lâu dài của doanh nghiệp?",
+                  "options": [
+                    "Không có tác động gì đến hoạt động kinh doanh, chỉ nhằm tối đa hoá lợi nhuận nhanh.",
+                    "Làm doanh nghiệp mất khách hàng vì quá thật thà, bất chấp hậu quả đối với xã hội.",
+                    "Nâng cao uy tín, tạo lòng tin nơi khách hàng, gắn kết nhân lực và giúp doanh nghiệp phát triển bền vững.",
+                    "Chỉ cần thiết khi doanh nghiệp sắp phá sản, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm."
+                  ],
+                  "correct": 2,
+                  "explanation": "Uy tín và niềm tin là tài sản vô giá giúp doanh nghiệp đứng vững lâu dài."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc8",
+                  "question": "Khi phát hiện lô thực phẩm chức năng hết hạn sử dụng vẫn còn trong kho, cách hành xử có đạo đức nhất là gì?",
+                  "options": [
+                    "Niêm phong, tiêu huỷ theo đúng quy định và tuyệt đối không đưa ra thị trường.",
+                    "Khuyến mại 'mua 1 tặng 1' thật nhanh, bất chấp hậu quả đối với xã hội.",
+                    "Dập lại ngày sản xuất mới để bán cho người vùng sâu vùng xa.",
+                    "Trộn lẫn vào lô hàng mới, chỉ nhằm tối đa hoá lợi nhuận nhanh."
+                  ],
+                  "correct": 0,
+                  "explanation": "Bảo vệ sức khoẻ người tiêu dùng phải đặt trên lợi nhuận ngắn hạn."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc9",
+                  "question": "Nhận định nào sau đây là ĐÚNG về mối quan hệ giữa đạo đức kinh doanh và pháp luật?",
+                  "options": [
+                    "Đạo đức kinh doanh và pháp luật bổ trợ cho nhau; tuân thủ pháp luật là mức sàn tối thiểu, đạo đức nâng cao chuẩn mực hành xử tự giác hơn nữa.",
+                    "Hai lĩnh vực này hoàn toàn mâu thuẫn nhau, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Làm đúng đạo đức kinh doanh tức là được phép vi phạm pháp luật, khi doanh nghiệp chỉ lo lợi nhuận riêng và tách rời lợi ích xã hội.",
+                    "Pháp luật thay thế hoàn toàn vai trò của đạo đức, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống."
+                  ],
+                  "correct": 0,
+                  "explanation": "Pháp luật quy định bắt buộc, còn đạo đức thúc đẩy hành xử tự giác ở chuẩn cao hơn."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc10",
+                  "question": "Đâu là trách nhiệm của công dân trong việc thúc đẩy đạo đức kinh doanh?",
+                  "options": [
+                    "Quảng cáo sai sự thật giúp người quen để lấy hoa hồng, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Ủng hộ mua hàng giả vì giá rẻ, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
+                    "Im lặng trước mọi hành vi xả thải gây ô nhiễm, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm.",
+                    "Đồng tình, ủng hộ hành vi kinh doanh có đạo đức; lên án, phê phán và không tiếp tay cho các hành vi gian lận."
+                  ],
+                  "correct": 3,
+                  "explanation": "Mỗi công dân góp phần làm sạch môi trường kinh doanh bằng lựa chọn tiêu dùng và thái độ phản biện."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc11",
+                  "question": "Việc doanh nghiệp thực hiện đúng hợp đồng đã kí kết với nhà cung cấp nhỏ lẻ, thanh toán đúng hạn thể hiện biểu hiện nào?",
+                  "options": [
+                    "Lạm phát chi phí.",
+                    "Gây rối hoạt động kinh doanh.",
+                    "Nguyên tắc và giữ chữ tín.",
+                    "Phân biệt đối xử."
+                  ],
+                  "correct": 2,
+                  "explanation": "Tôn trọng hợp đồng và chuẩn mực là biểu hiện của nguyên tắc và trung thực."
+                },
+                {
+                  "id": "ktpl11_b7_h_mc12",
+                  "question": "Vì sao một doanh nghiệp luôn chạy theo lợi nhuận bằng mọi thủ đoạn thường khó tồn tại bền vững?",
+                  "options": [
+                    "Vì lợi nhuận cao luôn bị cấm, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
+                    "Vì thị trường không cần doanh nghiệp có lợi nhuận, khi doanh nghiệp chỉ lo lợi nhuận riêng và tách rời lợi ích xã hội.",
+                    "Vì nhà nước thu toàn bộ lợi nhuận, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Vì khách hàng sẽ dần mất niềm tin, nhân sự giỏi rời đi và doanh nghiệp dễ đối mặt chế tài pháp luật."
+                  ],
+                  "correct": 3,
+                  "explanation": "Mất uy tín và vi phạm pháp luật sẽ nhanh chóng đánh sập doanh nghiệp."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b7_h_tf1",
+                  "context": "Tình huống: Năm 2026, một công ty thực phẩm chủ động công bố và thu hồi 5.000 hộp sữa phát hiện lỗi bao bì nhẹ có nguy cơ giảm chất lượng dù chưa có khách hàng nào bị ảnh hưởng.",
+                  "statements": [
+                    {
+                      "text": "Công ty này làm sai vì lẽ ra nên im lặng bán hết để không mất tiền.",
+                      "answer": false,
+                      "explanation": "Sai, giấu lỗi sẽ huỷ hoại uy tín và gây hại cho khách hàng."
+                    },
+                    {
+                      "text": "Đây là biểu hiện rõ nét của trách nhiệm và sự trung thực trong đạo đức kinh doanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hành động này cho thấy doanh nghiệp đặt sức khoẻ người tiêu dùng và uy tín dài hạn lên trên thiệt hại ngắn hạn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cách hành xử minh bạch góp phần củng cố niềm tin của xã hội đối với doanh nghiệp.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b7_h_tf2",
+                  "context": "Tình huống: Một thương hiệu mỹ phẩm thuê KOL livestream quảng cáo sản phẩm 'trắng bật tông sau 3 ngày, an toàn tuyệt đối cho cả trẻ nhỏ' dù chưa có kiểm nghiệm da liễu tương ứng.",
+                  "statements": [
+                    {
+                      "text": "Mọi nội dung bán hàng trên livestream đều miễn trừ khỏi chuẩn mực đạo đức kinh doanh.",
+                      "answer": false,
+                      "explanation": "Sai, chuẩn mực áp dụng ở mọi kênh bán hàng."
+                    },
+                    {
+                      "text": "Đây là biểu hiện của hành vi quảng cáo gian dối, vi phạm đạo đức kinh doanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "KOL chỉ đọc kịch bản thuê nên hoàn toàn không có trách nhiệm đạo đức nào.",
+                      "answer": false,
+                      "explanation": "Sai, người quảng cáo cũng phải kiểm chứng và có trách nhiệm với cộng đồng."
+                    },
+                    {
+                      "text": "Hành vi này xâm phạm quyền được thông tin trung thực và có thể gây hại sức khoẻ người tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b7_h_tf3",
+                  "context": "Tình huống: Bốn nhận định về biểu hiện của đạo đức kinh doanh.",
+                  "statements": [
+                    {
+                      "text": "Trốn đóng bảo hiểm xã hội để tăng cổ tức là cách 'gắn kết các lợi ích' thông minh.",
+                      "answer": false,
+                      "explanation": "Sai, đây là xâm hại quyền lợi người lao động."
+                    },
+                    {
+                      "text": "Chấp hành nghiêm nghĩa vụ nộp thuế thể hiện trách nhiệm với Nhà nước và xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Bảo đảm điều kiện làm việc an toàn, trả lương đầy đủ cho nhân viên thể hiện tôn trọng con người.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giữ chữ tín với đối tác giúp xây dựng quan hệ hợp tác bền vững.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b7_h_tf4",
+                  "context": "Tình huống: Một cửa hàng tiện lợi dùng chính sách 'tẩy xanh' (greenwashing): in biểu tượng chiếc lá xanh và ghi 'thân thiện môi trường' dù 95% bao bì vẫn là nhựa khó phân huỷ.",
+                  "statements": [
+                    {
+                      "text": "Đây là hành vi thiếu trung thực, gây hiểu nhầm cho người tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người tiêu dùng nên tỉnh táo kiểm chứng thông tin chứng nhận thực tế thay vì chỉ tin hình ảnh quảng cáo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chỉ cần in hình chiếc lá đẹp là đã thực hiện xong trách nhiệm bảo vệ môi trường.",
+                      "answer": false,
+                      "explanation": "Sai, phải có giải pháp xanh thực chất và minh bạch."
+                    },
+                    {
+                      "text": "Nó lợi dụng tâm lí tiêu dùng xanh năm 2026 để trục lợi thiếu công bằng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "ktpl11_b7_n_mc1",
+                  "question": "Tình huống phân vân đạo đức năm 2026: Một công ty công nghệ thu thập dữ liệu vị trí và thói quen học tập của học sinh qua app miễn phí, rồi âm thầm bán lại cho các công ty quảng cáo mà không hỏi ý kiến rõ ràng của phụ huynh và người dùng. Sai phạm cốt lõi là gì?",
+                  "options": [
+                    "Cho dùng app miễn phí thì doanh nghiệp có quyền bán mọi dữ liệu.",
+                    "Là cách gắn kết các lợi ích rất tiến bộ, bỏ qua quyền lợi người lao động.",
+                    "Chỉ sai nếu bán với giá thấp, bất chấp hậu quả đối với xã hội.",
+                    "Thiếu trung thực, thiếu tôn trọng con người và xâm phạm quyền riêng tư để trục lợi bất chính."
+                  ],
+                  "correct": 3,
+                  "explanation": "Minh bạch và tôn trọng dữ liệu người dùng là chuẩn mực đạo đức cốt lõi thời đại số."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc2",
+                  "question": "Một chuỗi nhà hàng bị phát hiện thường xuyên làm từ thiện rầm rộ trên báo chí, nhưng phía sau bếp lại dùng dầu ăn tái chế quá hạn và nợ lương nhân viên 2 tháng. Đánh giá nào chuẩn xác nhất?",
+                  "options": [
+                    "Hoạt động từ thiện đã xoá bỏ hoàn toàn mọi sai phạm phía sau.",
+                    "Dầu ăn tái chế không liên quan gì đến đạo đức.",
+                    "Người lao động nên hi sinh tiền lương để nhà hàng làm từ thiện.",
+                    "Đạo đức kinh doanh phải là chuẩn mực từ bên trong cốt lõi."
+                  ],
+                  "correct": 3,
+                  "explanation": "Đạo đức kinh doanh phải nhất quán từ hoạt động lõi chứ không phải chiêu trò đánh bóng tên tuổi."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc3",
+                  "question": "Khi thấy đồng nghiệp/bạn bè làm giả đánh giá 5 sao (seeding ảo) trên sàn thương mại điện tử để đẩy một sản phẩm kém chất lượng lên top bán chạy, nhận định nào đúng?",
+                  "options": [
+                    "Đó là hành vi gian dối, làm sai lệch niềm tin của người tiêu dùng và bất công với nhà bán hàng chân chính.",
+                    "Chỉ cần sản phẩm không gây chết người thì nói dối một chút cũng được, chỉ nhằm tối đa hoá lợi nhuận nhanh.",
+                    "Khách hàng có lỗi vì tin vào đánh giá 5 sao, bất chấp hậu quả đối với xã hội.",
+                    "Đó là kĩ năng marketing bắt buộc ai cũng làm, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng."
+                  ],
+                  "correct": 0,
+                  "explanation": "Gian lận đánh giá làm méo mó thông tin thị trường và vi phạm chuẩn mực trung thực."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc4",
+                  "question": "Một doanh nghiệp sản xuất gỗ áp dụng tiêu chuẩn ESG (Môi trường – Xã hội – Quản trị) năm 2026 dù chi phí ban đầu tăng thêm 8%. Lợi ích dài hạn lớn nhất của quyết định này là gì?",
+                  "options": [
+                    "Được phép tăng giá gấp 10 lần, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm.",
+                    "Xây dựng uy tín quốc tế, dễ dàng đáp ứng tiêu chuẩn xuất khẩu xanh, gắn kết nhân sự và phát triển bền vững.",
+                    "Không cần tuân thủ pháp luật nữa, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
+                    "Chắc chắn phá sản vì tốn kém, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng."
+                  ],
+                  "correct": 1,
+                  "explanation": "Kinh doanh có trách nhiệm tạo lợi thế cạnh tranh dài hạn trên thị trường toàn cầu."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc5",
+                  "question": "Một quán ăn gặp đợt bão giá nguyên liệu đầu vào. Chủ quán đứng trước 2 lựa chọn: (1) dùng nguyên liệu kém chất lượng giá rẻ giữ giá cũ; (2) thông báo rõ lí do và tăng giá nhẹ để giữ nguyên chất lượng an toàn. Lựa chọn nào đúng đạo đức kinh doanh?",
+                  "options": [
+                    "Lựa chọn (1) vì khách chỉ quan tâm giá rẻ, chỉ nhằm tối đa hoá lợi nhuận nhanh.",
+                    "Cả hai đều trái pháp luật, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Không bán nữa dù vẫn còn khách, bất chấp hậu quả đối với xã hội.",
+                    "Lựa chọn (2) vì đảm bảo trung thực, trách nhiệm với sức khoẻ khách hàng và giữ chữ tín."
+                  ],
+                  "correct": 3,
+                  "explanation": "Minh bạch và bảo vệ chất lượng thật luôn bền vững hơn đánh tráo nguyên liệu."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc6",
+                  "question": "Đâu là ranh giới rõ ràng giữa 'khai thác hợp pháp lợi ích kinh doanh' và 'lòng tham vô đạo đức'?",
+                  "options": [
+                    "Kinh doanh là không được phép có lợi nhuận, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Chỉ doanh nghiệp lớn mới có lòng tham, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
+                    "Cách thức kiếm tiền có tuân thủ pháp luật, trung thực, tôn trọng con người và hài hoà lợi ích xã hội hay không.",
+                    "Kiếm nhiều tiền hơn 1 tỉ đồng là vô đạo đức, khi doanh nghiệp chỉ lo lợi nhuận riêng và tách rời lợi ích xã hội."
+                  ],
+                  "correct": 2,
+                  "explanation": "Lợi nhuận hợp pháp đi kèm đạo đức là động lực chính đáng của kinh tế thị trường."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc7",
+                  "question": "Khi một công ty sử dụng lao động trẻ em dưới độ tuổi cho phép với mức lương rẻ mạt để hạ giá thành xuất khẩu, hành vi này vi phạm trực tiếp biểu hiện nào?",
+                  "options": [
+                    "Năng lực học tập.",
+                    "Năng lực sáng tạo.",
+                    "Chính sách khuyến mại.",
+                    "Tôn trọng con người và tuân thủ pháp luật."
+                  ],
+                  "correct": 3,
+                  "explanation": "Vi phạm nghiêm trọng quyền trẻ em, pháp luật lao động và chuẩn mực nhân đạo."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc8",
+                  "question": "Tình huống khó xử: Bạn phát hiện công ty của chú mình xả nước thải chưa xử lí ra con mương chung của xóm. Ứng xử nào thể hiện tinh thần thượng tôn pháp luật và đạo đức công dân?",
+                  "options": [
+                    "Khuyên ngăn, phân tích rõ hậu quả pháp lí và tác hại môi trường để chú dừng ngay và khắc phục.",
+                    "Giữ im lặng tuyệt đối vì là người nhà, chỉ nhằm tối đa hoá lợi nhuận nhanh.",
+                    "Rủ thêm người nhà khác xả chung, bất chấp hậu quả đối với xã hội.",
+                    "Đăng ảnh bịa đặt làm to chuyện hơn sự thật, không cần minh bạch thông tin bán hàng."
+                  ],
+                  "correct": 0,
+                  "explanation": "Thẳng thắn khuyên bảo đúng mực kết hợp bảo vệ lợi ích cộng đồng và pháp luật."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc9",
+                  "question": "Vì sao 'giữ chữ tín' được coi là linh hồn của đạo đức kinh doanh?",
+                  "options": [
+                    "Vì chỉ cần giữ chữ tín thì sản phẩm dở vẫn bán chạy, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Vì một lần thất tín gây mất lòng tin, có thể đánh mất khách hàng, đối tác và uy tín tích luỹ suốt nhiều năm.",
+                    "Vì luật quy định ai thất tín đều phải đóng cửa ngay trong 1 giờ, bỏ qua quyền lợi người lao động.",
+                    "Vì làm doanh nghiệp không bao giờ có đối thủ, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống."
+                  ],
+                  "correct": 1,
+                  "explanation": "Chữ tín tạo nên niềm tin — nền tảng của mọi giao dịch thị trường."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc10",
+                  "question": "Một nền tảng thương mại điện tử xây dựng quy trình kiểm duyệt nguồn gốc hàng hoá chặt chẽ và hoàn tiền 100% nếu khách phát hiện hàng giả. Ý nghĩa lớn nhất là gì?",
+                  "options": [
+                    "Làm tăng giá vận chuyển, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
+                    "Tạo dựng môi trường kinh doanh lành mạnh, bảo vệ người tiêu dùng và thúc đẩy đạo đức kinh doanh toàn hệ sinh thái.",
+                    "Làm giảm số lượng người bán mãi mãi, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm.",
+                    "Giúp hàng giả bán chạy hơn, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng."
+                  ],
+                  "correct": 1,
+                  "explanation": "Chủ thể trung gian có trách nhiệm giúp thanh lọc thị trường."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc11",
+                  "question": "Câu nói 'Khách hàng là thượng đế' sẽ bị hiểu sai lệch nếu doanh nghiệp:",
+                  "options": [
+                    "Lắng nghe, phục vụ tận tâm và tôn trọng quyền lợi hợp pháp của khách.",
+                    "Minh bạch thông tin sản phẩm, bất chấp hậu quả đối với xã hội.",
+                    "Nịnh nọt, nói dối để moi tiền hoặc chiều theo những yêu cầu trái pháp luật của khách hàng.",
+                    "Chăm sóc sau bán hàng chu đáo, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống."
+                  ],
+                  "correct": 2,
+                  "explanation": "Tôn trọng khách hàng không đồng nghĩa với dung túng sai trái hay lừa dối."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc12",
+                  "question": "Trong trường hợp doanh nghiệp gặp khủng hoảng truyền thông do chính lỗi thật của mình, hành xử nào thể hiện bản lĩnh đạo đức kinh doanh?",
+                  "options": [
+                    "Đổ lỗi cho thực tập sinh và thuê tài khoản ảo công kích người tố cáo.",
+                    "Mua chuộc báo chí để bưng bít sự thật, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm.",
+                    "Thẳng thắn nhận lỗi, minh bạch thông tin, đưa phương án khắc phục cụ thể và rút kinh nghiệm sâu sắc.",
+                    "Xoá sạch toàn bộ fanpage để trốn tránh, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống."
+                  ],
+                  "correct": 2,
+                  "explanation": "Dám chịu trách nhiệm và sửa sai là thước đo cao nhất của đạo đức doanh nghiệp."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc13",
+                  "question": "Khi một công ty cung cấp dịch vụ y tế công khai minh bạch bảng giá khám chữa bệnh và không kê thêm xét nghiệm không cần thiết, họ đang thực hiện biểu hiện nào?",
+                  "options": [
+                    "Trung thực, trách nhiệm và tôn trọng con người.",
+                    "Thiếu năng lực chuyên môn, bất chấp hậu quả đối với xã hội.",
+                    "Cạnh tranh không lành mạnh, chỉ mang tính hình thức bên ngoài.",
+                    "Lạm phát chi phí đẩy, bỏ qua quyền lợi người lao động."
+                  ],
+                  "correct": 0,
+                  "explanation": "Ngành y tế càng đòi hỏi chuẩn mực trung thực và tôn trọng con người ở mức cao."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc14",
+                  "question": "Tình trạng 'bùng đơn, bom hàng' không lí do chính đáng của một số người mua hàng online ảnh hưởng thế nào?",
+                  "options": [
+                    "Gây thiệt hại công sức, chi phí cho người bán và tài xế giao hàng.",
+                    "Giúp shipper có thêm thu nhập, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm.",
+                    "Chỉ là quyền tự do mua sắm vô hại, bỏ qua quyền lợi người lao động.",
+                    "Giúp giảm rác thải bao bì, bất chấp hậu quả đối với xã hội."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đạo đức trên thị trường không chỉ của người bán mà còn cần ý thức trách nhiệm của người mua."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc15",
+                  "question": "Một doanh nghiệp sản xuất phần mềm tự động hoá công bố kế hoạch đào tạo chuyển đổi nghề và hỗ trợ tài chính 6 tháng cho những nhân viên bị cắt giảm do AI năm 2026. Đánh giá nào đúng?",
+                  "options": [
+                    "Thể hiện rõ tinh thần trách nhiệm xã hội, tôn trọng con người và hài hoà lợi ích trong quá trình chuyển đổi công nghệ.",
+                    "Vi phạm luật cạnh tranh, khi doanh nghiệp chỉ lo lợi nhuận riêng và tách rời lợi ích xã hội.",
+                    "Ngăn cản tiến bộ khoa học, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Lãng phí tiền của cổ đông, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đổi mới công nghệ gắn liền tính nhân văn là chuẩn mực doanh nghiệp hiện đại."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc16",
+                  "question": "Biểu hiện nào thể hiện sự 'gắn kết các lợi ích' giữa doanh nghiệp và cộng đồng địa phương?",
+                  "options": [
+                    "Chỉ tuyển người nhà từ nơi khác tới làm, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm.",
+                    "Ưu tiên tạo việc làm cho lao động địa phương, bảo vệ môi trường chung và đóng góp tích cực cho an sinh địa phương.",
+                    "Lách thuế bằng cách báo lỗ ảo, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Khai thác cạn kiệt nguồn nước ngầm của xã, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống."
+                  ],
+                  "correct": 1,
+                  "explanation": "Phát triển cộng hưởng cùng địa phương tạo nền tảng bền vững."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc17",
+                  "question": "Tại sao việc một công ty ghi rõ 'tỉ lệ sử dụng AI để tạo hình ảnh quảng cáo' hoặc ghi chú 'nội dung tài trợ' lại được đánh giá cao về đạo đức kinh doanh năm 2026?",
+                  "options": [
+                    "Vì giúp tiết kiệm điện, bất chấp hậu quả đối với xã hội.",
+                    "Vì người tiêu dùng ghét công nghệ, bỏ qua quyền lợi người lao động.",
+                    "Vì bắt buộc phải làm xấu hình ảnh sản phẩm.",
+                    "Vì đảm bảo tính minh bạch, tôn trọng quyền được biết đúng sự thật của người tiêu dùng."
+                  ],
+                  "correct": 3,
+                  "explanation": "Minh bạch về AI và quảng cáo tài trợ tránh gây hiểu lầm cho khách hàng."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc18",
+                  "question": "Nhận định nào sau đây là SAI về vai trò của đạo đức kinh doanh?",
+                  "options": [
+                    "Khuyến khích nhân viên làm việc tự giác và gắn bó hơn.",
+                    "Giúp doanh nghiệp luôn miễn nhiễm hoàn toàn với mọi biến động thị trường.",
+                    "Góp phần làm lành mạnh môi trường kinh doanh.",
+                    "Tạo dựng niềm tin với khách hàng và đối tác."
+                  ],
+                  "correct": 1,
+                  "explanation": "Đạo đức tạo sức đề kháng bền vững nhưng doanh nghiệp vẫn chịu tác động của cung – cầu, chu kì kinh tế."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc19",
+                  "question": "Một bạn học sinh nhận lời giới thiệu đường link bán mỹ phẩm không rõ nguồn gốc trên trang cá nhân để nhận hoa hồng 15%. Việc cần làm đúng nhất là gì?",
+                  "options": [
+                    "Đăng ẩn danh để không ai biết, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
+                    "Tìm hiểu kĩ nguồn gốc, giấy phép và chất lượng; không tiếp tay quảng bá hàng trôi nổi kém chất lượng gây hại cho người quen.",
+                    "Cứ đăng vì bạn bè tự mua tự chịu, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm.",
+                    "Nói dối rằng mình đã dùng 5 năm rất tốt, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng."
+                  ],
+                  "correct": 1,
+                  "explanation": "Trách nhiệm công dân đòi hỏi không tiếp tay cho hàng giả, hàng kém chất lượng."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc20",
+                  "question": "Khi nói 'nộp thuế đầy đủ là một biểu hiện của đạo đức kinh doanh', vì sao đúng?",
+                  "options": [
+                    "Vì trốn thuế là cách duy nhất để làm giàu, khi doanh nghiệp chỉ lo lợi nhuận riêng và tách rời lợi ích xã hội.",
+                    "Vì nộp thuế giúp tăng lạm phát, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Vì thuế là nguồn lực phục vụ hạ tầng, giáo dục, y tế, an sinh cho cả xã hội — thể hiện trách nhiệm và hài hoà lợi ích chung.",
+                    "Vì doanh nghiệp lớn không bao giờ phải nộp thuế, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống."
+                  ],
+                  "correct": 2,
+                  "explanation": "Thượng tôn pháp luật thuế là nghĩa vụ pháp lí và trách nhiệm đạo đức."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc21",
+                  "question": "Hành vi nào thể hiện 'nguyên tắc' trong môi trường làm việc?",
+                  "options": [
+                    "Tuân thủ quy trình kiểm tra chất lượng ngay cả khi không có sếp giám sát.",
+                    "Làm ẩu cho kịp tiến độ rồi hi vọng khách không phát hiện, bỏ qua quyền lợi người lao động.",
+                    "Tự ý bỏ qua quy định bảo hộ lao động, bất chấp hậu quả đối với xã hội.",
+                    "Ưu ái riêng cho người thân quen, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm."
+                  ],
+                  "correct": 0,
+                  "explanation": "Tự giác giữ chuẩn mực kể cả khi không bị giám sát là biểu hiện đạo đức cao."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc22",
+                  "question": "Một nhà thuốc từ chối bán thuốc kháng sinh không có đơn bác sĩ dù khách nài nỉ trả thêm tiền. Hành động này thể hiện điều gì?",
+                  "options": [
+                    "Độc quyền bán thuốc, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm.",
+                    "Thiếu linh hoạt trong kinh doanh, bất chấp hậu quả đối với xã hội.",
+                    "Tuân thủ nghiêm nguyên tắc nghề nghiệp, pháp luật và đặt an toàn sức khoẻ con người trên lợi nhuận.",
+                    "Cạnh tranh không lành mạnh, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống."
+                  ],
+                  "correct": 2,
+                  "explanation": "Kinh doanh lĩnh vực nhạy cảm càng đòi hỏi giữ vững nguyên tắc đạo đức."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc23",
+                  "question": "Nếu xã hội dung túng cho hành vi sản xuất hàng giả, hậu quả chung lớn nhất là gì?",
+                  "options": [
+                    "Mọi doanh nghiệp làm ăn chân chính bị triệt tiêu động lực, môi trường kinh doanh suy thoái và sức khoẻ người dân bị đe doạ.",
+                    "Tạo động lực phát triển công nghệ xanh, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng.",
+                    "Khách hàng luôn hài lòng, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
+                    "Giá cả hàng hoá thật tăng lên gấp 100 lần tự động, khi doanh nghiệp chỉ lo lợi nhuận riêng và tách rời lợi ích xã hội."
+                  ],
+                  "correct": 0,
+                  "explanation": "Hàng giả bóp méo cạnh tranh và phá huỷ niềm tin thị trường."
+                },
+                {
+                  "id": "ktpl11_b7_n_mc24",
+                  "question": "Điều gì là thước đo cuối cùng chứng minh đạo đức kinh doanh của một tổ chức?",
+                  "options": [
+                    "Hành động thực tế, nhất quán đối với chất lượng sản phẩm, người lao động, khách hàng, môi trường và xã hội.",
+                    "Số lượng giải thưởng tự phong, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
+                    "Số tiền chi cho quảng cáo trên tivi, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm.",
+                    "Bản tuyên ngôn đạo đức treo thật đẹp ở sảnh công ty, bất chấp hậu quả đối với xã hội."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đạo đức được kiểm chứng bằng hành động thật chứ không chỉ lời tuyên bố."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b7_n_tf1",
+                  "context": "Tình huống: Năm 2026, một sàn thương mại điện tử phát hiện 100 gian hàng dùng phần mềm tự động tạo bình luận giả 5 sao và bán hàng nhái. Sàn quyết định khoá vĩnh viễn các gian hàng này và hoàn tiền cho khách bị ảnh hưởng.",
+                  "statements": [
+                    {
+                      "text": "Sàn nên giữ lại các gian hàng bán hàng nhái vì vẫn thu được phí giao dịch cao.",
+                      "answer": false,
+                      "explanation": "Sai, tiếp tay hàng giả làm mất uy tín lâu dài và vi phạm pháp luật."
+                    },
+                    {
+                      "text": "Việc hoàn tiền cho khách thể hiện trách nhiệm và sự tôn trọng người tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hành động khoá gian hàng gian lận góp phần bảo vệ môi trường kinh doanh lành mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Các gian hàng làm ăn trung thực sẽ được hưởng lợi từ môi trường cạnh tranh công bằng hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b7_n_tf2",
+                  "context": "Tình huống: Một công ty xây dựng cam kết giao nhà đúng tiến độ cho khách, nhưng do giá thép tăng nên đã âm thầm giảm số lượng sắt thép so với bản vẽ thiết kế.",
+                  "statements": [
+                    {
+                      "text": "Đây là hành vi vi phạm nghiêm trọng chuẩn mực trung thực và trách nhiệm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nó đe doạ trực tiếp đến sự an toàn tính mạng của người tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giá nguyên liệu tăng là lí do hợp pháp để cắt bớt kết cấu an toàn.",
+                      "answer": false,
+                      "explanation": "Sai, tuyệt đối không được đánh đổi an toàn con người lấy lợi nhuận."
+                    },
+                    {
+                      "text": "Hành vi này cũng vi phạm nguyên tắc tuân thủ hợp đồng đã kí kết.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b7_n_tf3",
+                  "context": "Tình huống: Bốn nhận định về biểu hiện của đạo đức kinh doanh.",
+                  "statements": [
+                    {
+                      "text": "Trung thực đòi hỏi không quảng cáo sai sự thật về công dụng sản phẩm.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tuân thủ pháp luật là nền tảng tối thiểu của đạo đức kinh doanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tôn trọng con người đòi hỏi doanh nghiệp bảo đảm an toàn lao động và bình đẳng giới.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Gắn kết các lợi ích nghĩa là chấp nhận gây ô nhiễm môi trường miễn là đóng góp đủ tiền từ thiện.",
+                      "answer": false,
+                      "explanation": "Sai, không thể lấy từ thiện bù đắp cho hành vi phá hoại môi trường."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b7_n_tf4",
+                  "context": "Tình huống: Một bạn học sinh rất thích chiếc tai nghe giả thương hiệu nổi tiếng vì rẻ bằng 1/5 giá thật, nên định mua thêm vài chiếc về bán lại cho bạn cùng lớp.",
+                  "statements": [
+                    {
+                      "text": "Việc mua bán này vô tình tiếp tay cho hành vi xâm phạm sở hữu trí tuệ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nên chọn mua sản phẩm chính hãng phù hợp túi tiền để tiêu dùng văn minh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Kinh doanh hàng giả, hàng nhái là vi phạm pháp luật và đạo đức kinh doanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nếu nói rõ với bạn 'đây là hàng nhái' thì hành vi buôn bán hàng giả sẽ trở nên hoàn toàn hợp pháp.",
+                      "answer": false,
+                      "explanation": "Sai, dù người mua biết thì hành vi sản xuất, buôn bán hàng giả vẫn bị pháp luật cấm."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b7_n_tf5",
+                  "context": "Tình huống: Một xưởng may ở địa phương áp dụng giờ làm việc hợp lí, có phòng nghỉ trưa mát mẻ cho công nhân và minh bạch bảng lương từng tháng.",
+                  "statements": [
+                    {
+                      "text": "Chi phí chăm sóc môi trường làm việc là sự lãng phí hoàn toàn vô ích.",
+                      "answer": false,
+                      "explanation": "Sai, đây là đầu tư bền vững vào nguồn nhân lực."
+                    },
+                    {
+                      "text": "Điều này giúp tăng sự gắn bó và năng suất làm việc của người lao động.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Xưởng may đang thực hiện tốt biểu hiện tôn trọng con người.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nó tạo hình ảnh uy tín tốt cho doanh nghiệp trong mắt đối tác.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b7_n_tf6",
+                  "context": "Tình huống: Đánh giá trách nhiệm của người nổi tiếng (KOL/KOC) khi nhận quảng cáo sản phẩm sức khoẻ năm 2026.",
+                  "statements": [
+                    {
+                      "text": "Miễn là không tự mình sản xuất thì người quảng cáo không cần bận tâm đến hậu quả.",
+                      "answer": false,
+                      "explanation": "Sai, có trách nhiệm liên đới về mặt đạo đức và pháp luật quảng cáo."
+                    },
+                    {
+                      "text": "KOL có trách nhiệm kiểm chứng giấy phép và thông tin thật của sản phẩm trước khi giới thiệu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Công khai minh bạch nội dung quảng cáo tài trợ giúp bảo vệ quyền được biết của người tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nhận tiền quảng cáo phóng đại công dụng gây hại cho người xem là thiếu đạo đức.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b7_n_tf7",
+                  "context": "Tình huống: Một công ty dược phẩm giấu nhẹm thông tin tác dụng phụ của một loại thuốc để kịp tung ra thị trường trước đối thủ.",
+                  "statements": [
+                    {
+                      "text": "Niềm tin của khách hàng sẽ sụp đổ nếu sự thật bị phát hiện.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Trách nhiệm đòi hỏi phải công bố đầy đủ rủi ro, hướng dẫn sử dụng an toàn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cạnh tranh nhanh để thắng đối thủ cho phép doanh nghiệp giấu tác dụng phụ.",
+                      "answer": false,
+                      "explanation": "Sai, đặt lợi nhuận lên trên sức khoẻ con người là sai phạm nghiêm trọng."
+                    },
+                    {
+                      "text": "Đây là vi phạm cả đạo đức kinh doanh lẫn quy định pháp luật về bảo vệ người tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b7_n_tf8",
+                  "context": "Tình huống: Phân tích mối quan hệ giữa đạo đức kinh doanh và lợi nhuận.",
+                  "statements": [
+                    {
+                      "text": "Uy tín và niềm tin là tài sản giúp giảm chi phí tìm kiếm khách hàng mới về lâu dài.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Kinh doanh có đạo đức hoàn toàn đối lập và ngăn cản doanh nghiệp thu lợi nhuận.",
+                      "answer": false,
+                      "explanation": "Sai, nhiều doanh nghiệp có đạo đức phát triển rất vững mạnh và sinh lời bền vững."
+                    },
+                    {
+                      "text": "Lợi nhuận thu được nhờ gian dối thường ngắn hạn và mang rủi ro pháp lí lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hài hoà lợi nhuận với lợi ích xã hội là con đường phát triển bền vững nhất.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            }
+          }
+        },
+        {
+          "id": "bai8",
+          "title": "Bài 8: Văn hóa tiêu dùng",
+          "summaryHtml": "<h3 class=\"font-bold text-slate-900 text-base mb-2\">1. Khái niệm văn hoá tiêu dùng</h3><p class=\"mb-2\"><strong>Văn hoá tiêu dùng</strong> là những nét đẹp trong tập quán, thói quen tiêu dùng của cộng đồng và cả dân tộc được hình thành và phát triển theo thời gian, thể hiện các giá trị văn hoá của con người trong tiêu dùng.</p><h3 class=\"font-bold text-slate-900 text-base mb-2\">2. Vai trò của văn hoá tiêu dùng</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Đối với cá nhân và xã hội:</strong> Tạo nên phong cách tiêu dùng văn minh, lành mạnh, tiết kiệm và có trách nhiệm; góp phần nâng cao chất lượng cuộc sống, giữ gìn và phát huy bản sắc văn hoá dân tộc.</li><li><strong>Đối với sản xuất và kinh tế:</strong> Định hướng và thúc đẩy sản xuất phát triển theo hướng bền vững (sản xuất sạch, chất lượng cao, thân thiện môi trường); góp phần hình thành môi trường kinh doanh minh bạch, lành mạnh.</li><li><strong>Đối với môi trường:</strong> Giảm thiểu rác thải, tiết kiệm tài nguyên thiên nhiên, thúc đẩy xu hướng tiêu dùng xanh và bảo vệ môi trường sống cho các thế hệ tương lai.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">3. Đặc điểm của văn hoá tiêu dùng Việt Nam</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li><strong>Tính kế thừa:</strong> Tiếp nối các truyền thống tốt đẹp trong tiêu dùng của dân tộc (tiết kiệm, ăn chắc mặc bền, tương thân tương ái, trân trọng giá trị lao động...).</li><li><strong>Tính giá trị:</strong> Hướng tới những giá trị văn hoá chân – thiện – mĩ, gắn liền với bản sắc dân tộc, ưu tiên sử dụng hàng Việt Nam chất lượng cao.</li><li><strong>Tính thời đại:</strong> Tiếp thu có chọn lọc tinh hoa văn hoá tiêu dùng hiện đại (mua sắm số, thanh toán không tiền mặt, tiêu dùng thông minh, tiêu dùng xanh, chú trọng sức khoẻ và trải nghiệm tinh thần).</li><li><strong>Tính hợp lí:</strong> Phù hợp với nhu cầu thực tế, khả năng thu nhập và điều kiện kinh tế – xã hội, tránh chạy theo tâm lí đám đông, phô trương, lãng phí.</li></ul><h3 class=\"font-bold text-slate-900 text-base mb-2\">4. Biện pháp xây dựng văn hoá tiêu dùng và trách nhiệm công dân</h3><ul class=\"list-disc pl-5 mb-2 space-y-1\"><li>Tiêu dùng có kế hoạch, tiết kiệm, hợp lí với thu nhập và nhu cầu thực tế.</li><li>Lựa chọn sản phẩm an toàn, nguồn gốc rõ ràng; ưu tiên hàng Việt Nam chất lượng và sản phẩm xanh thân thiện môi trường.</li><li>Chủ động tìm hiểu quyền và nghĩa vụ của người tiêu dùng; đấu tranh với hành vi gian lận thương mại, hàng giả, quảng cáo sai sự thật.</li><li>Thực hiện ứng xử văn minh trong mua bán (lịch sự, tôn trọng người bán và người giao hàng, không \"bom hàng\", không lan truyền đánh giá sai sự thật).</li></ul><div class=\"bg-purple-50 border-2 border-purple-300 rounded-xl p-4 my-4 shadow-sm\"><div class=\"flex items-center gap-2 mb-2 pb-2 border-b border-purple-200\"><span class=\"inline-block w-2.5 h-2.5 rounded-full bg-purple-600\"></span><h4 class=\"font-bold text-purple-900 uppercase tracking-wide text-sm\">EM CẦN NHỚ (BẢNG TÍM SGK — BÀI 8)</h4></div><div class=\"text-purple-950 text-sm leading-relaxed space-y-2\"><p><strong>• Văn hoá tiêu dùng</strong> là những nét đẹp trong tập quán, thói quen tiêu dùng của cộng đồng và cả dân tộc được hình thành và phát triển theo thời gian, thể hiện các giá trị văn hoá của con người trong tiêu dùng.</p><p><strong>• Vai trò:</strong> Định hướng sản xuất phát triển bền vững; nâng cao chất lượng cuộc sống và giữ gìn bản sắc văn hoá dân tộc; tạo phong cách tiêu dùng văn minh, tiết kiệm, có trách nhiệm với môi trường và xã hội.</p><p><strong>• Đặc điểm văn hoá tiêu dùng Việt Nam:</strong> <em>Tính kế thừa</em> (giữ gìn truyền thống tiết kiệm, bản sắc); <em>Tính giá trị</em> (hướng tới chân – thiện – mĩ, ưu tiên hàng Việt chất lượng); <em>Tính thời đại</em> (tiếp thu tiêu dùng xanh, số hoá, thông minh); <em>Tính hợp lí</em> (phù hợp nhu cầu và thu nhập, chống lãng phí).</p><p><strong>• Trách nhiệm của công dân:</strong> Lập kế hoạch tiêu dùng thông minh, tiết kiệm; ưu tiên sản phẩm an toàn, thân thiện môi trường và hàng Việt Nam chất lượng; ứng xử văn minh trong mua bán và nói không với hàng giả, hàng nhái, lãng phí và phô trương.</p></div></div>",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "ktpl11_b8_h_mc1",
+                  "question": "Văn hoá tiêu dùng là gì?",
+                  "options": [
+                    "Những nét đẹp trong tập quán, thói quen tiêu dùng của cộng đồng và cả dân tộc được hình thành và phát triển theo thời gian, thể hiện các giá trị văn hoá của con người trong tiêu dùng.",
+                    "Việc mua sắm càng nhiều hàng xa xỉ càng thể hiện đẳng cấp, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Việc chỉ mua hàng ngoại nhập và từ chối mọi sản phẩm nội địa, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Thói quen chạy theo mọi trào lưu mua sắm trên mạng xã hội bất chấp thu nhập, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đúng nguyên văn khái niệm SGK KTPL 11."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc2",
+                  "question": "Hành vi nào sau đây thể hiện đặc điểm 'tính kế thừa' trong văn hoá tiêu dùng Việt Nam?",
+                  "options": [
+                    "Bỏ phí thức ăn hằng ngày, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Giữ gìn thói quen tiết kiệm, trân trọng giá trị sức lao động và sử dụng đồ dùng bền vững.",
+                    "Vay nợ để mua điện thoại mới mỗi năm, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Mua sắm theo cảm xúc không có kế hoạch, không xét khả năng tài chính thật."
+                  ],
+                  "correct": 1,
+                  "explanation": "Tiết kiệm, trân trọng lao động là nét đẹp truyền thống được kế thừa."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc3",
+                  "question": "Xu hướng mang túi vải cá nhân, ưu tiên dùng bình nước giữ nhiệt và thanh toán không tiền mặt năm 2026 thể hiện đặc điểm nào của văn hoá tiêu dùng Việt Nam?",
+                  "options": [
+                    "Tính thời đại.",
+                    "Tính phô trương.",
+                    "Tính lãng phí.",
+                    "Tính lạc hậu."
+                  ],
+                  "correct": 0,
+                  "explanation": "Tiếp thu tiêu dùng xanh và công nghệ số thể hiện tính thời đại."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc4",
+                  "question": "Việc hưởng ứng cuộc vận động 'Người Việt Nam ưu tiên dùng hàng Việt Nam' khi sản phẩm đảm bảo chất lượng thể hiện vai trò gì?",
+                  "options": [
+                    "Ngăn cản cạnh tranh lành mạnh, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Làm giảm chất lượng hàng hoá, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Gây hại cho nền kinh tế thế giới, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Thúc đẩy sản xuất trong nước phát triển và thể hiện tính giá trị, bản sắc văn hoá tiêu dùng Việt Nam."
+                  ],
+                  "correct": 3,
+                  "explanation": "Ủng hộ hàng Việt chất lượng giúp nâng sức cạnh tranh nội địa và giữ gìn giá trị dân tộc."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc5",
+                  "question": "Hành vi nào sau đây KHÔNG phù hợp với văn hoá tiêu dùng văn minh?",
+                  "options": [
+                    "Kiểm tra kĩ nhãn mác, hạn sử dụng và nguồn gốc xuất xứ, chỉ chạy theo tâm lí đám đông.",
+                    "Phân loại rác thải bao bì sau khi sử dụng, bất kể tác động tới môi trường sống.",
+                    "Đặt mua nhiều món ăn trực tuyến cho vui rồi từ chối nhận hàng không lí do.",
+                    "Lập danh sách những thứ thật sự cần mua trước khi đi siêu thị, không xét khả năng tài chính thật."
+                  ],
+                  "correct": 2,
+                  "explanation": "'Bom hàng' gây thiệt hại cho người bán, tài xế và đi ngược văn hoá tiêu dùng."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc6",
+                  "question": "Đặc điểm 'tính hợp lí' trong văn hoá tiêu dùng yêu cầu mỗi người cần làm gì?",
+                  "options": [
+                    "Chi tiêu phù hợp với nhu cầu thực tế và khả năng thu nhập, tránh lãng phí, phô trương.",
+                    "Càng mua đắt tiền càng tốt, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "So bì mức chi tiêu với người có thu nhập cao gấp 10 lần mình.",
+                    "Mua tất cả những gì đang giảm giá dù không cần dùng, bất kể tác động tới môi trường sống."
+                  ],
+                  "correct": 0,
+                  "explanation": "Cân đối giữa nhu cầu thật và túi tiền là cốt lõi của tính hợp lí."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc7",
+                  "question": "Văn hoá tiêu dùng xanh có tác động tích cực nào đối với môi trường?",
+                  "options": [
+                    "Giảm thiểu rác thải, tiết kiệm tài nguyên thiên nhiên và định hướng doanh nghiệp sản xuất sạch hơn.",
+                    "Tăng lượng rác thải nhựa dùng một lần, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Không có tác động gì tới sản xuất, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Làm ô nhiễm nguồn nước nhanh hơn, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Tiêu dùng xanh tạo lực kéo buộc doanh nghiệp chuyển đổi sản xuất bền vững."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc8",
+                  "question": "Khi gặp sản phẩm có dấu hiệu hàng giả hoặc quảng cáo gian dối, người tiêu dùng có văn hoá nên làm gì?",
+                  "options": [
+                    "Từ chối mua, không chia sẻ quảng cáo sai sự thật và phản ánh tới cơ quan bảo vệ người tiêu dùng nếu cần.",
+                    "Giới thiệu cho bạn bè mua cùng, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Tự in nhãn giống hệt để bán lại, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Tiếp tục mua vì giá rẻ, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Chủ động bảo vệ mình và cộng đồng trước hàng giả."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc9",
+                  "question": "Thói quen chi tiêu nào sau đây thể hiện sự tiếp thu văn hoá tiêu dùng hiện đại có chọn lọc?",
+                  "options": [
+                    "Cân nhắc giá trị sử dụng thật sự, dùng công cụ quản lí chi tiêu số để kiểm soát ngân sách.",
+                    "Vay tiêu dùng lãi suất cao để chạy theo hàng hiệu, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Không bao giờ đọc điều khoản hoàn trả hàng, bất kể tác động tới môi trường sống.",
+                    "Mắc bẫy 'chốt đơn theo cảm xúc' trong mọi phiên livestream đêm khuya, mà không lập kế hoạch chi tiêu trước."
+                  ],
+                  "correct": 0,
+                  "explanation": "Dùng công nghệ để kiểm soát chi tiêu thông minh thay vì mua sắm bốc đồng."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc10",
+                  "question": "Văn hoá tiêu dùng có vai trò như thế nào đối với hoạt động sản xuất?",
+                  "options": [
+                    "Không ảnh hưởng gì đến doanh nghiệp, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Định hướng sản xuất phát triển theo hướng chú trọng chất lượng, an toàn, thẩm mĩ và thân thiện môi trường.",
+                    "Làm giảm chất lượng sản phẩm, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Khuyến khích làm hàng giả, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Người tiêu dùng thông thái buộc nhà sản xuất phải nâng chuẩn."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc11",
+                  "question": "Hành vi nào sau đây thể hiện ứng xử văn minh với người bán và người giao hàng?",
+                  "options": [
+                    "Quát mắng nhân viên bán hàng khi hết size, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Đánh giá 1 sao vô cớ chỉ vì mình đang bực bội chuyện riêng, bất kể tác động tới môi trường sống.",
+                    "Nhận hàng rồi cố tình vu khống để đòi hoàn tiền miễn phí, không xét khả năng tài chính thật.",
+                    "Lịch sự giao tiếp, tôn trọng thời gian của người giao hàng và góp ý chân thành nếu sản phẩm có lỗi."
+                  ],
+                  "correct": 3,
+                  "explanation": "Tôn trọng và trung thực khi giao dịch là nét đẹp văn hoá tiêu dùng."
+                },
+                {
+                  "id": "ktpl11_b8_h_mc12",
+                  "question": "Học sinh THPT có thể thực hành văn hoá tiêu dùng bền vững ngay trong trường học bằng cách nào?",
+                  "options": [
+                    "Mỗi ngày mua 3 ly nước nhựa dùng một lần rồi vứt bừa bãi, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Xé vở trắng làm máy bay giấy liên tục, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Chạy theo mua đồng phục không đúng quy định chỉ để khoe, bất kể tác động tới môi trường sống.",
+                    "Tái sử dụng chai nước cá nhân, giữ gìn sách giáo khoa để tặng khoá sau, hạn chế lãng phí thức ăn ở căng tin."
+                  ],
+                  "correct": 3,
+                  "explanation": "Thói quen nhỏ mỗi ngày xây dựng văn hoá tiêu dùng xanh thực chất."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b8_h_tf1",
+                  "context": "Tình huống: Năm 2026, phong trào 'sống tối giản' và 'mua sắm có ý thức' (mua ít lại nhưng chất lượng cao, bền lâu, ưu tiên đồ tái chế) lan rộng trong giới trẻ Việt Nam.",
+                  "statements": [
+                    {
+                      "text": "Sống tối giản đồng nghĩa với việc hoàn toàn không bao giờ được mua bất kì món đồ mới nào.",
+                      "answer": false,
+                      "explanation": "Sai, là mua đúng nhu cầu thiết thực, tránh lãng phí."
+                    },
+                    {
+                      "text": "Nó thể hiện tính thời đại kết hợp với truyền thống tiết kiệm của dân tộc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Phong trào này thể hiện rõ vai trò tích cực của văn hoá tiêu dùng đối với môi trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Điều này chắc chắn làm mọi doanh nghiệp sản xuất hàng chất lượng cao phải phá sản.",
+                      "answer": false,
+                      "explanation": "Sai, trái lại nó khuyến khích sản xuất hàng bền, chất lượng tốt."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b8_h_tf2",
+                  "context": "Tình huống: Bạn T thường xuyên mua quần áo trên livestream vào lúc 1h sáng chỉ vì 'mã giảm giá sắp hết' dù tủ đồ chật kín và nhiều cái chưa mặc lần nào.",
+                  "statements": [
+                    {
+                      "text": "Thói quen của bạn T chưa đảm bảo tính hợp lí trong văn hoá tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cứ có mã giảm giá thì mọi món đồ mua về đều là tiết kiệm thông minh.",
+                      "answer": false,
+                      "explanation": "Sai, mua thứ không cần dùng thì dù giảm 50% vẫn là lãng phí 100%."
+                    },
+                    {
+                      "text": "Lập danh sách nhu cầu trước khi mua sẽ giúp bạn T chi tiêu văn minh hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nó dễ gây lãng phí tiền bạc và rác thải thời trang (fast fashion).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b8_h_tf3",
+                  "context": "Tình huống: Bốn nhận định về đặc điểm văn hoá tiêu dùng Việt Nam.",
+                  "statements": [
+                    {
+                      "text": "Tính giá trị hướng tới những nét đẹp chân – thiện – mĩ và ủng hộ hàng Việt chất lượng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tính kế thừa giữ gìn những giá trị truyền thống tốt đẹp như tiết kiệm, ăn chắc mặc bền.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tính hợp lí yêu cầu phải chi tiêu phô trương để giữ thể diện với hàng xóm.",
+                      "answer": false,
+                      "explanation": "Sai, ngược lại với tính hợp lí."
+                    },
+                    {
+                      "text": "Tính thời đại đòi hỏi phải biết tiếp thu có chọn lọc công nghệ và xu hướng tiêu dùng xanh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b8_h_tf4",
+                  "context": "Tình huống: Gia đình anh D ưu tiên mua nông sản địa phương đạt chuẩn VietGAP thay vì hàng trôi nổi giá rẻ không rõ nguồn gốc.",
+                  "statements": [
+                    {
+                      "text": "Nó góp phần ủng hộ doanh nghiệp và nông dân làm ăn chân chính.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Lựa chọn này bảo vệ sức khoẻ gia đình và định hướng sản xuất nông nghiệp sạch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Lựa chọn này thể hiện sự thiếu quan tâm đến vấn đề kinh tế gia đình.",
+                      "answer": false,
+                      "explanation": "Sai, bảo vệ sức khoẻ là tiết kiệm bền vững nhất."
+                    },
+                    {
+                      "text": "Chỉ mua hàng đắt tiền nhất ở nước ngoài mới là văn hoá tiêu dùng văn minh.",
+                      "answer": false,
+                      "explanation": "Sai, văn hoá tiêu dùng nằm ở sự an toàn, hợp lí và trách nhiệm."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "ktpl11_b8_n_mc1",
+                  "question": "Năm 2026, thuật ngữ 'nghiện chốt đơn' và 'mua trước trả sau (BNPL) mất kiểm soát' khiến nhiều bạn trẻ rơi vào nợ tiêu dùng. Xét dưới góc độ văn hoá tiêu dùng, giải pháp căn cơ là gì?",
+                  "options": [
+                    "Rèn luyện tính hợp lí: phân biệt rõ 'cần' và 'muốn', chỉ mua trong khả năng tài chính thật và lập ngân sách chi tiêu định kì.",
+                    "Khoá toàn bộ mạng internet, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Xếp hàng săn sale đêm khuya thường xuyên hơn, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Vay thêm khoản mới để trả khoản cũ, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Kỉ luật tài chính và phân biệt nhu cầu thật giúp làm chủ công nghệ mua sắm."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc2",
+                  "question": "Tình huống đạo đức tiêu dùng: Một bạn trẻ cố tình bóc tem, mặc áo đi tiệc chụp ảnh rồi yêu cầu 'trả hàng hoàn tiền miễn phí' trên sàn thương mại điện tử vì lí do giả mạo 'không vừa'. Hành vi này vi phạm điều gì?",
+                  "options": [
+                    "Hoàn toàn hợp pháp vì sàn cho đổi trả, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Thiếu trung thực, lợi dụng chính sách bảo vệ khách hàng để gây thiệt hại cho người bán và làm xói mòn niềm tin trên thị trường.",
+                    "Không ảnh hưởng tới môi trường kinh doanh, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Đó là mẹo tiết kiệm thông minh đáng chia sẻ rộng rãi, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường."
+                  ],
+                  "correct": 1,
+                  "explanation": "Văn hoá tiêu dùng đòi hỏi sự trung thực và công bằng từ chính người mua."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc3",
+                  "question": "Trong cuộc tranh luận về thời trang nhanh (fast fashion) năm 2026 — quần áo rất rẻ nhưng chỉ mặc 2–3 lần đã hỏng và thải ra môi trường — quan điểm nào thể hiện văn hoá tiêu dùng bền vững?",
+                  "options": [
+                    "Đốt hết quần áo cũ sau mỗi mùa, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Chỉ mua quần áo làm từ nilon không phân huỷ, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Nên mua thật nhiều vì giá rẻ giúp thay đổi mỗi ngày, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Ưu tiên trang phục bền, dễ phối, tái sử dụng hoặc trao đổi đồ cũ sạch đẹp để giảm áp lực rác thải lên môi trường."
+                  ],
+                  "correct": 3,
+                  "explanation": "Cân nhắc vòng đời sản phẩm và tác động môi trường là tiêu dùng hiện đại."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc4",
+                  "question": "Vì sao câu nói 'Sính ngoại mù quáng' bị xem là đi ngược lại đặc điểm 'tính giá trị' của văn hoá tiêu dùng Việt Nam?",
+                  "options": [
+                    "Vì pháp luật cấm người dân mua hàng ngoại, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Vì coi thường hàng Việt dù nhiều sản phẩm nội địa đã đạt chuẩn cao, làm giảm động lực phát triển sản xuất trong nước.",
+                    "Vì mọi hàng ngoại đều kém chất lượng, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Vì người Việt không có khả năng mua hàng ngoại, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn."
+                  ],
+                  "correct": 1,
+                  "explanation": "Tiêu dùng văn minh là đánh giá theo chất lượng thực tế và ưu tiên ủng hộ hàng Việt chất lượng."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc5",
+                  "question": "Một quán ăn để biển khuyến khích khách 'ăn hết phần cơm không bỏ thừa' và chỉ phát ống hút giấy/tre khi khách yêu cầu. Ý nghĩa lớn nhất là gì?",
+                  "options": [
+                    "Giảm chất lượng vệ sinh, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Làm tăng lợi nhuận bất chính, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Gây khó dễ cho khách hàng, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Góp phần lan toả thói quen tiêu dùng tiết kiệm, chống lãng phí thực phẩm và giảm rác thải nhựa trong cộng đồng."
+                  ],
+                  "correct": 3,
+                  "explanation": "Cả doanh nghiệp và người tiêu dùng cùng hợp tác tạo chuẩn mực văn hoá mới."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc6",
+                  "question": "Sự khác biệt giữa 'tiết kiệm hợp lí' và 'hà tiện cực đoan' trong văn hoá tiêu dùng là gì?",
+                  "options": [
+                    "Tiết kiệm hợp lí là tiêu hết tiền mỗi tháng, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Tiết kiệm hợp lí là chi tiêu đúng chỗ, đầu tư cho sức khoẻ, giáo dục và tránh lãng phí.",
+                    "Hai khái niệm hoàn toàn giống nhau, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Hà tiện cực đoan luôn giúp nâng cao chất lượng sống, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Chi tiêu thông minh là tối ưu giá trị chứ không phải tự hành hạ bản thân."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc7",
+                  "question": "Khi đánh giá một xu hướng 'bóc hộp (unboxing) xa xỉ' khoe lối sống tiêu xài hoang phí trên mạng xã hội năm 2026, học sinh nên có thái độ thế nào?",
+                  "options": [
+                    "Bình luận xúc phạm người đăng video, bất kể tác động tới môi trường sống.",
+                    "Tự ti và ép bố mẹ vay tiền mua theo để bằng bạn bè.",
+                    "Bình tĩnh nhận thức đó thường chỉ là hình ảnh truyền thông.",
+                    "Nghỉ học để kiếm tiền mua hàng hiệu, không xét khả năng tài chính thật."
+                  ],
+                  "correct": 2,
+                  "explanation": "Tự chủ và tỉnh táo trước áp lực đồng trang lứa (peer pressure) và quảng cáo."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc8",
+                  "question": "Khi mua thực phẩm trong siêu thị, hành vi 'lựa chọn sản phẩm cận hạn sử dụng nếu dùng ngay trong ngày với giá giảm hợp lí' mang lại lợi ích gì?",
+                  "options": [
+                    "Gây lãng phí thực phẩm nhiều hơn, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Vi phạm quy định an toàn thực phẩm, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Vừa tiết kiệm chi phí gia đình vừa góp phần giảm thiểu rác thải thực phẩm cho xã hội.",
+                    "Không có bất kì ý nghĩa nào, bất kể tác động tới môi trường sống."
+                  ],
+                  "correct": 2,
+                  "explanation": "Lưu ý vẫn còn hạn an toàn và dùng đúng lúc — đây là văn hoá tiêu dùng thông minh."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc9",
+                  "question": "Tình huống khó xử: Cả nhóm bạn rủ nhau đi ăn buffet thật nhiều, cố tình lấy đầy bàn chụp ảnh đẹp rồi bỏ thừa một nửa. Phản ứng đúng đắn nhất là gì?",
+                  "options": [
+                    "Chụp ảnh bỏ thừa đăng lên mạng khoe, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Nhắc nhẹ bạn bè lấy vừa đủ ăn, ăn hết rồi mới lấy thêm để tránh lãng phí thức ăn và tôn trọng công sức người làm ra.",
+                    "Cãi nhau gay gắt và nghỉ chơi ngay, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Làm theo cho vui vì đã trả tiền buffet rồi, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn."
+                  ],
+                  "correct": 1,
+                  "explanation": "Góp ý nhẹ nhàng, văn minh giúp xây dựng thói quen tiêu dùng có trách nhiệm trong nhóm bạn."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc10",
+                  "question": "Đâu là ví dụ thể hiện sự 'lan toả giá trị nhân văn' trong văn hoá tiêu dùng?",
+                  "options": [
+                    "Trả tiền thiếu khi người bán già yếu tính nhầm, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Mua sản phẩm của các hợp tác xã vùng cao hoặc doanh nghiệp tạo việc làm cho người khuyết tật khi chất lượng tốt và giá hợp lí.",
+                    "Tích trữ hết khẩu trang khi có dịch, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Ép giá người bán hàng rong xuống tận đáy để chụp ảnh khoe tiết kiệm, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Tiêu dùng có ý thức có thể tạo giá trị xã hội tích cực."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc11",
+                  "question": "Vì sao việc kiểm chứng thông tin 'chứng nhận hữu cơ/xanh' trên bao bì lại quan trọng trong năm 2026?",
+                  "options": [
+                    "Để tránh bị đánh lừa bởi chiêu trò 'tẩy xanh' và đảm bảo số tiền bỏ ra ủng hộ đúng sản phẩm xanh thật.",
+                    "Vì không bao giờ có ai làm giả nhãn xanh, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Vì hàng xanh luôn rẻ nhất, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Vì để làm chậm quá trình thanh toán ở siêu thị."
+                  ],
+                  "correct": 0,
+                  "explanation": "Người tiêu dùng thông thái giúp trừng phạt sự gian dối và tưởng thưởng doanh nghiệp xanh thật."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc12",
+                  "question": "Khi phát hiện người bán hàng trả thừa tiền cho mình, hành động nào thể hiện văn hoá tiêu dùng đẹp?",
+                  "options": [
+                    "Rủ bạn lấy tiền đó mua đồ uống ngay, không xét khả năng tài chính thật.",
+                    "Chủ động trả lại phần tiền thừa một cách lịch sự.",
+                    "Giữ luôn vì do họ bất cẩn.",
+                    "Chỉ trả lại nếu số tiền trên 10 triệu đồng."
+                  ],
+                  "correct": 1,
+                  "explanation": "Trung thực trong mọi giao dịch nhỏ xây dựng văn hoá văn minh."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc13",
+                  "question": "Mối quan hệ giữa 'văn hoá tiêu dùng' và 'đạo đức kinh doanh' là gì?",
+                  "options": [
+                    "Văn hoá tiêu dùng làm suy yếu đạo đức kinh doanh, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Chỉ cần một trong hai tồn tại là đủ, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Hoàn toàn độc lập, không tác động tới nhau, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Tác động hai chiều: người tiêu dùng có văn hoá đòi hỏi sản phẩm sạch, trung thực sẽ thúc đẩy doanh nghiệp giữ đạo đức kinh doanh, và ngược lại."
+                  ],
+                  "correct": 3,
+                  "explanation": "Cả phía cung (doanh nghiệp) và phía cầu (người tiêu dùng) cùng kiến tạo thị trường lành mạnh."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc14",
+                  "question": "Một gia đình hạn chế sử dụng túi nilon khi đi chợ, thay bằng hộp đựng thực phẩm có thể rửa sạch dùng lại. Tác động tích cực lớn nhất là gì?",
+                  "options": [
+                    "Giảm rác thải nhựa khó phân huỷ và tiết kiệm tài nguyên môi trường.",
+                    "Phá vỡ truyền thống dân tộc, không xét khả năng tài chính thật.",
+                    "Tăng lượng khí thải nhà kính, chỉ chạy theo tâm lí đám đông.",
+                    "Làm hỏng hết thực phẩm, bất kể tác động tới môi trường sống."
+                  ],
+                  "correct": 0,
+                  "explanation": "Tiêu dùng xanh bắt đầu từ sinh hoạt hằng ngày."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc15",
+                  "question": "Tại sao thói quen 'đọc kĩ đánh giá nhiều chiều và kiểm tra shop uy tín' trước khi mua sắm trực tuyến thể hiện tính thông thái?",
+                  "options": [
+                    "Giảm thiểu rủi ro mua nhầm hàng giả, hàng kém chất lượng và lãng phí nguồn lực.",
+                    "Vì đánh giá trên mạng luôn chính xác 100%.",
+                    "Giúp giá sản phẩm giảm về 0, chỉ chạy theo tâm lí đám đông.",
+                    "Vì giúp không bao giờ cần đi làm, không xét khả năng tài chính thật."
+                  ],
+                  "correct": 0,
+                  "explanation": "Phân tích thông tin đa chiều là kĩ năng tiêu dùng thời đại số."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc16",
+                  "question": "Trong nền kinh tế hiện đại, 'chi tiêu cho trải nghiệm tinh thần lành mạnh' (đọc sách, học kĩ năng, du lịch khám phá văn hoá) được nhìn nhận thế nào?",
+                  "options": [
+                    "Đi ngược lại truyền thống dân tộc, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Là một phần tích cực của văn hoá tiêu dùng thời đại, giúp phát triển toàn diện con người khi nằm trong khả năng tài chính.",
+                    "Là hành vi lãng phí không cần thiết, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Chỉ dành cho người trên 60 tuổi, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Văn hoá tiêu dùng không chỉ là vật chất mà còn hướng tới giá trị tinh thần và tri thức."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc17",
+                  "question": "Đâu là dấu hiệu của việc 'chưa có văn hoá tiêu dùng' khi tham gia lễ hội truyền thống?",
+                  "options": [
+                    "Ưu tiên mua đặc sản có nguồn gốc rõ ràng, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Vứt rác bừa bãi, chen lấn xô đẩy và tiếp tay mua hàng chèo kéo giá cắt cổ không minh bạch.",
+                    "Ứng xử lịch sự, tôn trọng phong tục địa phương, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Giữ gìn vệ sinh chung, bỏ rác đúng nơi quy định, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Văn hoá tiêu dùng gắn liền với ý thức cộng đồng nơi công cộng."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc18",
+                  "question": "Việc người trẻ học cách 'sửa chữa, bảo quản đồ điện tử thay vì hỏng nhẹ đã vứt mua mới' đóng góp gì?",
+                  "options": [
+                    "Làm giảm hiệu quả học tập, mà không lập kế hoạch chi tiêu trước.",
+                    "Gây hại cho nền kinh tế xanh, bất kể tác động tới môi trường sống.",
+                    "Kéo dài vòng đời sản phẩm, giảm rác thải điện tử và tiết kiệm chi phí gia đình.",
+                    "Vi phạm pháp luật bảo vệ người tiêu dùng, không xét khả năng tài chính thật."
+                  ],
+                  "correct": 2,
+                  "explanation": "Rác thải điện tử là thách thức lớn; sửa chữa/tái sử dụng là tiêu dùng bền vững."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc19",
+                  "question": "Tại sao việc ưu tiên dùng hàng Việt chất lượng không có nghĩa là 'bài trừ cực đoan mọi hàng ngoại'?",
+                  "options": [
+                    "Vì người tiêu dùng không được chọn sản phẩm, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Vì hội nhập quốc tế vẫn cho phép người tiêu dùng lựa chọn sản phẩm tốt, phù hợp nhu cầu và thúc đẩy hàng Việt tự nâng cấp chất lượng để cạnh tranh.",
+                    "Vì pháp luật bắt buộc phải mua 50% hàng ngoại, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Vì hàng Việt không cần nâng cao chất lượng, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn."
+                  ],
+                  "correct": 1,
+                  "explanation": "Tư duy mở và công bằng giúp cả hàng Việt lẫn thị trường phát triển mạnh hơn."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc20",
+                  "question": "Một bạn học sinh thấy trên mạng có bài bóc phốt quán ăn địa phương nhưng chỉ dựa vào 1 bình luận chưa rõ đúng sai. Thái độ tiêu dùng có văn hoá là gì?",
+                  "options": [
+                    "Vào trang quán đánh giá 1 sao cho vui, bất kể tác động tới môi trường sống.",
+                    "Chia sẻ ngay và rủ cả lớp tẩy chay quán, không xét khả năng tài chính thật.",
+                    "Giữ thái độ khách quan, không vội vàng kết luận hay lan truyền thông tin chưa được kiểm chứng.",
+                    "Tới quán cãi nhau với chủ."
+                  ],
+                  "correct": 2,
+                  "explanation": "Tôn trọng sự thật và tránh gây thiệt hại oan cho chủ thể kinh doanh chân chính."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc21",
+                  "question": "Câu tục ngữ 'Đói cho sạch, rách cho thơm' gợi liên tưởng gần nhất tới khía cạnh nào của văn hoá tiêu dùng?",
+                  "options": [
+                    "Tính giá trị và giữ gìn phẩm giá, vệ sinh, an toàn trong tiêu dùng.",
+                    "Chạy theo hàng xa xỉ đắt tiền, bất kể tác động tới môi trường sống.",
+                    "Vay nợ để phô trương, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Tích trữ đầu cơ hàng hoá, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường."
+                  ],
+                  "correct": 0,
+                  "explanation": "Nhấn mạnh giá trị phẩm chất, sạch sẽ, ngay thẳng trong sinh hoạt tiêu dùng."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc22",
+                  "question": "Khi nói 'văn hoá tiêu dùng là sức mạnh mềm của dân tộc', ý nghĩa là gì?",
+                  "options": [
+                    "Nó có thể thay thế hoàn toàn quân đội, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Nó làm giảm khả năng xuất khẩu, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Những nét đẹp trong ẩm thực, trang phục, lối sống tiết kiệm, thân thiện môi trường tạo nên bản sắc và sức hút văn hoá Việt Nam với bạn bè quốc tế.",
+                    "Nó chỉ có ý nghĩa trong 1 năm, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn."
+                  ],
+                  "correct": 2,
+                  "explanation": "Lối sống và tiêu dùng phản ánh tầm vóc văn hoá của một quốc gia."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc23",
+                  "question": "Biện pháp cá nhân nào giúp học sinh giảm mua sắm cảm tính trên các app thương mại điện tử?",
+                  "options": [
+                    "Áp dụng quy tắc 'chờ 24–48 giờ' trước khi thanh toán món đồ không thiết yếu và tắt thông báo khuyến mại gây xao nhãng.",
+                    "Mua trước rồi xem có cần không, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Thức tới 2 giờ sáng săn mã giảm giá, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
+                    "Lưu sẵn thẻ tín dụng để bấm mua thật nhanh, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế."
+                  ],
+                  "correct": 0,
+                  "explanation": "Tạo khoảng dừng tâm lí giúp quyết định mua sắm hợp lí hơn."
+                },
+                {
+                  "id": "ktpl11_b8_n_mc24",
+                  "question": "Mục tiêu cao nhất của việc xây dựng văn hoá tiêu dùng ở Việt Nam là gì?",
+                  "options": [
+                    "Mọi người tiêu dùng giống hệt nhau như một khuôn mẫu, bất kể tác động tới môi trường sống.",
+                    "Không ai được phép chi tiêu bất cứ thứ gì, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
+                    "Tăng tối đa lượng rác thải tiêu dùng, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
+                    "Xây dựng lối sống tiêu dùng văn minh, thông minh, tiết kiệm, an toàn, thân thiện môi trường và mang đậm bản sắc dân tộc."
+                  ],
+                  "correct": 3,
+                  "explanation": "Hài hoà giữa chất lượng sống, bản sắc dân tộc, kinh tế bền vững và môi trường."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_b8_n_tf1",
+                  "context": "Tình huống: Một siêu thị năm 2026 bỏ hẳn túi nilon dùng một lần ở quầy thu ngân, thay bằng thùng giấy miễn phí và bán túi vải giá gốc để khuyến khích khách hàng tự mang túi.",
+                  "statements": [
+                    {
+                      "text": "Hành động này vi phạm nghiêm trọng quyền tự do của người tiêu dùng.",
+                      "answer": false,
+                      "explanation": "Sai, vẫn có giải pháp thay thế và nhằm bảo vệ lợi ích môi trường chung."
+                    },
+                    {
+                      "text": "Chủ trương này góp phần hình thành thói quen tiêu dùng xanh trong cộng đồng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nếu khách hàng phối hợp tự mang túi cá nhân sẽ giảm được lượng rác thải nhựa lớn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đây là biểu hiện của tính thời đại gắn với phát triển bền vững.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b8_n_tf2",
+                  "context": "Tình huống: Phân vân về chi tiêu — Chị M có lương 12 triệu/tháng nhưng thường xuyên quẹt thẻ 'mua trước trả sau' để mua túi xách hiệu 15 triệu chỉ vì muốn bằng bạn bằng bè trên mạng xã hội.",
+                  "statements": [
+                    {
+                      "text": "Lối chi tiêu này vi phạm đặc điểm 'tính hợp lí' của văn hoá tiêu dùng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nó tạo áp lực nợ nần tài chính cá nhân và chạy theo giá trị phô trương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Mua hàng đắt vượt thu nhập luôn là cách chứng minh văn hoá tiêu dùng đẳng cấp.",
+                      "answer": false,
+                      "explanation": "Sai, văn hoá tiêu dùng đề cao sự phù hợp thu nhập và nhu cầu thật."
+                    },
+                    {
+                      "text": "Lập kế hoạch chi tiêu theo khả năng tài chính là giải pháp đúng đắn hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b8_n_tf3",
+                  "context": "Tình huống: Một thương hiệu cà phê Việt Nam nâng chuẩn hạt cà phê sạch, kể câu chuyện văn hoá vùng trồng Tây Nguyên và thiết kế bao bì đẹp mắt, được nhiều người tiêu dùng trong nước ưu tiên chọn mua.",
+                  "statements": [
+                    {
+                      "text": "Khách hàng chỉ nên chọn hàng ngoại nhập dù sản phẩm nội địa có chất lượng tốt hơn.",
+                      "answer": false,
+                      "explanation": "Sai, đó là sính ngoại thiếu hợp lí."
+                    },
+                    {
+                      "text": "Sự kết hợp giữa chất lượng và bản sắc giúp hàng Việt nâng sức cạnh tranh bền vững.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Văn hoá tiêu dùng đã định hướng doanh nghiệp đầu tư vào chất lượng và bản sắc.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Sự ủng hộ của người tiêu dùng thể hiện tính giá trị trong văn hoá tiêu dùng Việt Nam.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b8_n_tf4",
+                  "context": "Tình huống: Bốn nhận định về ứng xử của người tiêu dùng trong mua sắm trực tuyến năm 2026.",
+                  "statements": [
+                    {
+                      "text": "Kiểm chứng nguồn gốc sản phẩm trước khi mua giúp hạn chế tiếp tay cho hàng giả.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tôn trọng người giao hàng và nhận hàng đúng hẹn là biểu hiện của văn hoá tiêu dùng văn minh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cố ý mặc đồ xong rồi trả hàng bằng lí do giả là hành vi thiếu trung thực.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đánh giá 1 sao cho quán vì lí do bịa đặt là quyền tự do hợp pháp của khách hàng.",
+                      "answer": false,
+                      "explanation": "Sai, gây tổn hại uy tín bất công và trái đạo đức."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b8_n_tf5",
+                  "context": "Tình huống: Trong dịp Tết, một gia đình chọn mua giỏ quà nông sản sạch địa phương thay vì giỏ quà đồ ngoại không rõ hạn sử dụng.",
+                  "statements": [
+                    {
+                      "text": "Việc chọn nông sản địa phương làm mất đi hoàn toàn ý nghĩa ngày Tết.",
+                      "answer": false,
+                      "explanation": "Sai, vừa ý nghĩa vừa thiết thực và an toàn."
+                    },
+                    {
+                      "text": "Phù hợp với cuộc vận động người Việt Nam ưu tiên dùng hàng Việt Nam.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Góp phần giảm chi phí vận chuyển đường dài và giữ gìn bản sắc quê hương.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Thể hiện sự quan tâm đến an toàn sức khoẻ và ủng hộ sản xuất trong nước.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b8_n_tf6",
+                  "context": "Tình huống: Đánh giá câu nói 'Tiết kiệm nghĩa là không bao giờ chi tiền cho sách vở, học tập hay khám sức khoẻ định kì'.",
+                  "statements": [
+                    {
+                      "text": "Nhận định này hiểu sai bản chất của tiết kiệm hợp lí.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tiết kiệm hợp lí phải đi đôi với cắt giảm hoàn toàn nhu cầu sống tối thiểu.",
+                      "answer": false,
+                      "explanation": "Sai, đó là hà tiện cực đoan."
+                    },
+                    {
+                      "text": "Văn hoá tiêu dùng hướng tới nâng cao chất lượng cuộc sống toàn diện.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đầu tư hợp lí cho sức khoẻ và tri thức là khoản chi tiêu có giá trị dài hạn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b8_n_tf7",
+                  "context": "Tình huống: Một nhóm sinh viên tổ chức phiên chợ 'đổi đồ cũ lấy đồ cũ' (quần áo, sách vở còn tốt) trong kí túc xá.",
+                  "statements": [
+                    {
+                      "text": "Nó thể hiện lối sống tiết kiệm, sáng tạo và thân thiện môi trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Góp phần lan toả tinh thần sẻ chia trong cộng đồng sinh viên.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hoạt động trao đổi đồ cũ sạch đẹp là hành vi thiếu văn minh.",
+                      "answer": false,
+                      "explanation": "Sai, đây là xu hướng tiêu dùng bền vững rất đáng khuyến khích."
+                    },
+                    {
+                      "text": "Hoạt động này giúp kéo dài vòng đời sản phẩm và giảm rác thải.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_b8_n_tf8",
+                  "context": "Tình huống: Bốn nhận định tổng hợp về văn hoá tiêu dùng.",
+                  "statements": [
+                    {
+                      "text": "Văn hoá tiêu dùng được hình thành và phát triển theo thời gian, mang bản sắc cộng đồng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Xây dựng văn hoá tiêu dùng giúp thúc đẩy cả sản xuất lẫn môi trường kinh doanh lành mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Văn hoá tiêu dùng hoàn toàn không có tác động nào tới môi trường thiên nhiên.",
+                      "answer": false,
+                      "explanation": "Sai, tác động trực tiếp qua lượng rác thải và cách sử dụng tài nguyên."
+                    },
+                    {
+                      "text": "Mỗi học sinh đều có thể thực hành văn hoá tiêu dùng ngay từ việc chi tiêu tiền tiêu vặt hằng ngày.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            }
+          }
+        }
+      ],
+      "matrices": [
+        {
+          "id": "ck1",
+          "period": "Cuối kì 1",
+          "title": "Ma trận Cuối kì 1 • THPT Thống Nhất (2026–2027)",
+          "summaryHtml": "<h3 class=\"font-bold text-slate-900 text-base mb-2\">I. Cấu trúc đề kiểm tra Cuối kì I (45 phút • Năm học 2026–2027)</h3><p class=\"mb-2 text-sm text-slate-700\">Trường THPT Thống Nhất – Sở GD&ĐT Đồng Nai • Tỉ lệ nhận thức: <strong>40% Nhận biết (NB) – 30% Thông hiểu (TH) – 30% Vận dụng (VD)</strong> • Tổng: <strong>31 câu/lệnh hỏi = 10,0 điểm</strong>.</p><div class=\"overflow-x-auto my-3\"><table class=\"w-full text-xs border-collapse border border-slate-300\"><thead><tr class=\"bg-purple-100 text-purple-950\"><th class=\"border border-slate-300 p-2 text-left\">Chủ đề / Nội dung</th><th class=\"border border-slate-300 p-2\">Dạng 1 (TN)</th><th class=\"border border-slate-300 p-2\">Dạng 2 (Đ/S)</th><th class=\"border border-slate-300 p-2\">Tự luận</th></tr></thead><tbody><tr><td class=\"border border-slate-300 p-2\"><strong>CĐ 1:</strong> Cạnh tranh (Bài 1)</td><td class=\"border border-slate-300 p-2 text-center\">1 NB</td><td class=\"border border-slate-300 p-2 text-center\">—</td><td class=\"border border-slate-300 p-2 text-center\">—</td></tr><tr><td class=\"border border-slate-300 p-2\"><strong>CĐ 1:</strong> Cung – cầu (Bài 2)</td><td class=\"border border-slate-300 p-2 text-center\">1 NB, 1 TH, 1 VD</td><td class=\"border border-slate-300 p-2 text-center\">1 NB, 2 TH, 1 VD</td><td class=\"border border-slate-300 p-2 text-center\">—</td></tr><tr><td class=\"border border-slate-300 p-2\"><strong>CĐ 2:</strong> Lạm phát (Bài 3)</td><td class=\"border border-slate-300 p-2 text-center\">1 NB</td><td class=\"border border-slate-300 p-2 text-center\">—</td><td class=\"border border-slate-300 p-2 text-center\">—</td></tr><tr><td class=\"border border-slate-300 p-2\"><strong>CĐ 2:</strong> Thất nghiệp (Bài 4)</td><td class=\"border border-slate-300 p-2 text-center\">1 NB</td><td class=\"border border-slate-300 p-2 text-center\">1 NB, 2 TH, 1 VD</td><td class=\"border border-slate-300 p-2 text-center\">—</td></tr><tr><td class=\"border border-slate-300 p-2\"><strong>CĐ 3:</strong> Thị trường lao động &amp; việc làm (Bài 5)</td><td class=\"border border-slate-300 p-2 text-center\">1 NB</td><td class=\"border border-slate-300 p-2 text-center\">1 NB, 1 TH, 2 VD</td><td class=\"border border-slate-300 p-2 text-center\"><strong>1 NB, 1 TH, 1 VD (3,0đ)</strong></td></tr><tr><td class=\"border border-slate-300 p-2\"><strong>CĐ 4:</strong> Ý tưởng, cơ hội kinh doanh (Bài 6)</td><td class=\"border border-slate-300 p-2 text-center\">2 NB, 1 TH</td><td class=\"border border-slate-300 p-2 text-center\">—</td><td class=\"border border-slate-300 p-2 text-center\">—</td></tr><tr><td class=\"border border-slate-300 p-2\"><strong>CĐ 5:</strong> Đạo đức kinh doanh (Bài 7)</td><td class=\"border border-slate-300 p-2 text-center\">1 NB, 1 VD</td><td class=\"border border-slate-300 p-2 text-center\">1 NB, 1 TH, 2 VD</td><td class=\"border border-slate-300 p-2 text-center\">—</td></tr><tr class=\"bg-slate-100 font-bold\"><td class=\"border border-slate-300 p-2\">Tổng điểm</td><td class=\"border border-slate-300 p-2 text-center\">12 câu = 3,0đ (30%)</td><td class=\"border border-slate-300 p-2 text-center\">4 câu / 16 ý = 4,0đ (40%)</td><td class=\"border border-slate-300 p-2 text-center\">3 ý = 3,0đ (30%)</td></tr></tbody></table></div><h3 class=\"font-bold text-slate-900 text-base mb-2 mt-4\">II. Lưu ý trọng tâm Tự luận (3,0 điểm — Chủ đề 3: Bài 5)</h3><div class=\"bg-purple-50 border-2 border-purple-300 rounded-xl p-4 my-4 shadow-sm\"><div class=\"flex items-center gap-2 mb-2 pb-2 border-b border-purple-200\"><span class=\"inline-block w-2.5 h-2.5 rounded-full bg-purple-600\"></span><h4 class=\"font-bold text-purple-900 uppercase tracking-wide text-sm\">DÀN Ý TỦ TỰ LUẬN BÀI 5 (CHUẨN MA TRẬN CKI 2026–2027)</h4></div><div class=\"text-purple-950 text-sm leading-relaxed space-y-2\"><p><strong>1. Ý Nhận biết (1,0 điểm):</strong> Nêu chính xác 4 khái niệm SGK: <em>Lao động</em> (hoạt động có mục đích, có ý thức nhằm tạo sản phẩm phục vụ nhu cầu xã hội); <em>Việc làm</em> (hoạt động lao động tạo ra thu nhập mà pháp luật không cấm); <em>Thị trường lao động</em> (nơi thoả thuận, xác lập hợp đồng làm việc, tiền lương, điều kiện làm việc); <em>Thị trường việc làm</em> (nơi gặp gỡ, trao đổi, mua bán hàng hoá việc làm và xác định tiền công).</p><p><strong>2. Ý Thông hiểu (1,0 điểm):</strong> Chỉ ra xu hướng tuyển dụng lao động hiện nay: Tăng cầu nhân lực qua đào tạo có trình độ chuyên môn cao, kĩ năng số/AI, ngoại ngữ, kĩ năng mềm (ngành CNTT, năng lượng tái tạo, kinh tế xanh, logistics, y tế...); giảm dần cầu lao động giản đơn, lặp đi lặp lại do tự động hoá; dịch chuyển cơ cấu từ nông nghiệp sang công nghiệp, dịch vụ; phát triển các hình thức làm việc linh hoạt (remote, freelance, gig economy).</p><p><strong>3. Ý Vận dụng (1,0 điểm):</strong> Liên hệ trách nhiệm của bản thân/công dân khi tham gia thị trường lao động: Tôn trọng mọi việc làm hợp pháp; chủ động học tập, rèn luyện kĩ năng nghề, kĩ năng số, AI, ngoại ngữ và kĩ năng mềm; định hướng nghề phù hợp năng lực, sở thích, điều kiện gia đình và xu hướng thị trường; chấp hành pháp luật lao động và thực hiện nghiêm hợp đồng lao động.</p></div></div><p class=\"text-xs text-slate-600 mt-2\"><em>* Lưu ý: Phạm vi đề thi CKI không kiểm tra Bài 8 (Văn hoá tiêu dùng), nhưng Bài 8 vẫn có đầy đủ trong kho bài học ở trên để bạn ôn tổng quát.</em></p>",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "ktpl11_ck1_h_mc1",
+                  "question": "[CĐ1 • NB] Trong nền kinh tế thị trường, cạnh tranh được hiểu là gì?",
+                  "options": [
+                    "Sự ganh đua, đấu tranh giữa các chủ thể kinh tế trong sản xuất, kinh doanh hàng hoá nhằm giành những điều kiện thuận lợi để thu được nhiều lợi nhuận.",
+                    "Sự thoả thuận ngầm giữa các doanh nghiệp nhằm cùng ấn định mức giá cao nhất trên thị trường, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Sự hỗ trợ hoàn toàn miễn phí của Nhà nước cho doanh nghiệp thua lỗ, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng.",
+                    "Việc người tiêu dùng chỉ sử dụng duy nhất một thương hiệu cố định, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 1 (Bài 1): Nêu đúng khái niệm cạnh tranh trong SGK KTPL 11."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc2",
+                  "question": "[CĐ1 • NB] Số lượng hàng hoá, dịch vụ mà người bán có khả năng và sẵn sàng bán ở các mức giá khác nhau trong một thời kì nhất định gọi là gì?",
+                  "options": [
+                    "Cung.",
+                    "Cầu.",
+                    "Lạm phát.",
+                    "Thị trường lao động."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 3 (Bài 2): Nêu khái niệm cung và các yếu tố của cung – cầu."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc3",
+                  "question": "[CĐ1 • TH] Vào dịp lễ hội năm 2026, nhu cầu đặt phòng khách sạn tăng vọt trong khi số lượng phòng có hạn khiến giá phòng tăng 40%. Tình huống này thể hiện mối quan hệ nào?",
+                  "options": [
+                    "Cung nhỏ hơn cầu làm giá cả thị trường tăng lên.",
+                    "Cung lớn hơn cầu làm giá cả thị trường giảm xuống.",
+                    "Cung bằng cầu làm giá cả thị trường tăng mạnh.",
+                    "Giá cả không phụ thuộc vào cung – cầu, khi các yếu tố khác không đổi."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 2 (Bài 2): Chỉ ra mối quan hệ cung – cầu (cung < cầu → giá tăng)."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc4",
+                  "question": "[CĐ1 • VD] Nhận thấy giá cà phê xuất khẩu tăng cao nhưng tồn tại rủi ro dư cung trong 3–4 năm tới nếu trồng ồ ạt, một hợp tác xã quyết định giữ diện tích ổn định, đầu tư chế biến sâu và kí hợp đồng bao tiêu. Điều này thể hiện điều gì?",
+                  "options": [
+                    "Biết vận dụng vai trò của quan hệ cung – cầu để ra quyết định sản xuất tỉnh táo, tránh chạy theo phong trào.",
+                    "Đi ngược lại quy luật thị trường vì không mở rộng ồ ạt ngay lập tức.",
+                    "Chấp nhận thua lỗ để giảm sản lượng, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Không quan tâm đến lợi nhuận dài hạn, bất kể chi phí đầu vào, trình độ công nghệ hay thời tiết có biến động."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 4 (Bài 2): Đánh giá vai trò của quan hệ cung – cầu đối với người sản xuất."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc5",
+                  "question": "[CĐ2 • NB] Khi mức giá chung của các hàng hoá, dịch vụ trong nền kinh tế tăng liên tục ở mức từ 10% đến dưới 1 000% hằng năm thì gọi là loại hình lạm phát nào?",
+                  "options": [
+                    "Lạm phát phi mã.",
+                    "Lạm phát vừa phải.",
+                    "Siêu lạm phát.",
+                    "Giảm phát."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 1 (Bài 3): Lạm phát vừa phải (<10%), phi mã (10% – <1 000%), siêu lạm phát (≥1 000%)."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc6",
+                  "question": "[CĐ2 • NB] Tình trạng người lao động mong muốn có việc làm nhưng chưa tìm được việc làm được gọi là gì?",
+                  "options": [
+                    "Thất nghiệp.",
+                    "Lạm phát.",
+                    "Cạnh tranh.",
+                    "Đạo đức kinh doanh."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 2 (Bài 4): Nêu khái niệm thất nghiệp."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc7",
+                  "question": "[CĐ3 • NB] Hoạt động lao động tạo ra thu nhập mà pháp luật không cấm được gọi là gì?",
+                  "options": [
+                    "Việc làm.",
+                    "Lạm phát chi phí đẩy.",
+                    "Ý tưởng kinh doanh.",
+                    "Cạnh tranh không lành mạnh."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 1 (Bài 5): Nêu khái niệm việc làm."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc8",
+                  "question": "[CĐ4 • NB] Những suy nghĩ, hình dung về cách thức thực hiện hoạt động kinh doanh mới hoặc cải tiến hoạt động kinh doanh hiện có nhằm mang lại lợi nhuận và đáp ứng nhu cầu thị trường là gì?",
+                  "options": [
+                    "Ý tưởng kinh doanh.",
+                    "Đạo đức kinh doanh.",
+                    "Thị trường việc làm.",
+                    "Văn hoá tiêu dùng, khi các yếu tố khác không đổi."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 1 (Bài 6): Khái niệm ý tưởng kinh doanh."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc9",
+                  "question": "[CĐ4 • NB] Đâu là nguồn tạo ý tưởng kinh doanh xuất phát từ 'lợi thế nội tại' của người khởi nghiệp?",
+                  "options": [
+                    "Đam mê, sở thích, năng lực, kiến thức và kinh nghiệm cá nhân.",
+                    "Chính sách ưu đãi thuế mới của Nhà nước, mà không cần khảo sát thị trường.",
+                    "Biến động giá dầu thô thế giới, bất kể chi phí và rủi ro tài chính.",
+                    "Sự đóng cửa của một công ty ở nước ngoài, dựa hoàn toàn vào cảm tính cá nhân."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 1 (Bài 6): Phân biệt lợi thế nội tại và cơ hội bên ngoài."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc10",
+                  "question": "[CĐ4 • TH] Vì sao việc xác định và đánh giá cơ hội kinh doanh lại có ý nghĩa quyết định trước khi bỏ vốn mở cửa hàng?",
+                  "options": [
+                    "Giúp nhận diện tính khả thi và rủi ro, tránh đầu tư cảm tính gây lãng phí vốn và công sức.",
+                    "Giúp đảm bảo chắc chắn 100% không bao giờ có đối thủ cạnh tranh, bất kể chi phí và rủi ro tài chính.",
+                    "Giúp được miễn hoàn toàn mọi nghĩa vụ thuế, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Vì pháp luật bắt buộc phải nộp bản đánh giá cho ngân hàng, dựa hoàn toàn vào cảm tính cá nhân."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 2 (Bài 6): Giải thích tầm quan trọng của việc xác định, đánh giá cơ hội kinh doanh."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc11",
+                  "question": "[CĐ5 • NB] Tập hợp các nguyên tắc, chuẩn mực đạo đức cơ bản được biểu hiện cụ thể trong các lĩnh vực kinh doanh, có tác dụng điều chỉnh, đánh giá, hướng dẫn và kiểm soát hành vi của các chủ thể kinh doanh gọi là gì?",
+                  "options": [
+                    "Đạo đức kinh doanh.",
+                    "Quy luật cung – cầu.",
+                    "Cơ hội kinh doanh.",
+                    "Siêu lạm phát."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 1 (Bài 7): Nêu khái niệm đạo đức kinh doanh."
+                },
+                {
+                  "id": "ktpl11_ck1_h_mc12",
+                  "question": "[CĐ5 • VD] Năm 2026, một công ty mỹ phẩm chủ động thu hồi lô sản phẩm có lỗi bao bì nhẹ và hoàn tiền 100% cho khách, dù biết có thể bị giảm lợi nhuận quý đó. Cách đánh giá nào đúng nhất?",
+                  "options": [
+                    "Biểu hiện cao của sự trung thực, trách nhiệm và tôn trọng người tiêu dùng, giúp củng cố uy tín bền vững lâu dài.",
+                    "Quyết định thiếu khôn ngoan vì lẽ ra nên im lặng bán hết để không lỗ, mà không đòi hỏi sự trung thực hay minh bạch thông tin sản phẩm.",
+                    "Vi phạm nguyên tắc tối đa hoá lợi nhuận bằng mọi giá, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
+                    "Là hành vi cạnh tranh không lành mạnh, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng."
+                  ],
+                  "correct": 0,
+                  "explanation": "YCCĐ 5 (Bài 7): Đánh giá biểu hiện đạo đức kinh doanh qua tình huống thực tế."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_ck1_h_tf1",
+                  "context": "[CĐ1 • Cung – cầu] Tình huống: Năm 2026, do chi phí vận chuyển tăng và thời tiết bất lợi, nguồn cung xoài xuất khẩu giảm mạnh trong khi nhu cầu tiêu thụ vẫn cao.",
+                  "statements": [
+                    {
+                      "text": "Điều kiện tự nhiên và chi phí đầu vào là những yếu tố ảnh hưởng trực tiếp đến cung.",
+                      "answer": true,
+                      "explanation": "[NB] Đúng, đây là các yếu tố tác động tới cung."
+                    },
+                    {
+                      "text": "Khi cung giảm mạnh hơn cầu, giá xoài trên thị trường sẽ có xu hướng giảm sâu.",
+                      "answer": false,
+                      "explanation": "[TH] Sai, cung < cầu sẽ kéo giá xoài tăng lên."
+                    },
+                    {
+                      "text": "Cung và cầu có mối quan hệ tác động qua lại chặt chẽ với giá cả thị trường.",
+                      "answer": true,
+                      "explanation": "[TH] Đúng, biến động cung – cầu làm giá biến động và ngược lại."
+                    },
+                    {
+                      "text": "Dựa vào tín hiệu này, Nhà nước có thể điều tiết lưu thông và hỗ trợ nông dân ứng phó để ổn định thị trường.",
+                      "answer": true,
+                      "explanation": "[VD] Đúng, thể hiện vai trò của quan hệ cung – cầu đối với Nhà nước."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_ck1_h_tf2",
+                  "context": "[CĐ2 • Thất nghiệp] Tình huống: Một công ty điện tử ứng dụng dây chuyền tự động hoá AI năm 2026 khiến 30 công nhân thao tác thủ công mất việc.",
+                  "statements": [
+                    {
+                      "text": "30 công nhân mong muốn có việc làm nhưng chưa tìm được việc là đang rơi vào tình trạng thất nghiệp.",
+                      "answer": true,
+                      "explanation": "[NB] Đúng theo khái niệm thất nghiệp."
+                    },
+                    {
+                      "text": "Đây là biểu hiện của thất nghiệp cơ cấu do sự thay đổi công nghệ.",
+                      "answer": true,
+                      "explanation": "[TH] Đúng, công nghệ mới làm lệch pha kĩ năng cũ."
+                    },
+                    {
+                      "text": "Nguyên nhân mất việc của 30 công nhân này hoàn toàn do lỗi chủ quan là vi phạm kỉ luật lao động.",
+                      "answer": false,
+                      "explanation": "[TH] Sai, nguyên nhân trực tiếp ở đây là khách quan (đổi mới công nghệ)."
+                    },
+                    {
+                      "text": "Người lao động nên chấp hành đúng quy định hưởng trợ cấp thất nghiệp và tích cực học lại nghề tại trung tâm dịch vụ việc làm.",
+                      "answer": true,
+                      "explanation": "[VD] Đúng, thể hiện ủng hộ và chấp hành chính sách thất nghiệp của Nhà nước."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_ck1_h_tf3",
+                  "context": "[CĐ3 • Thị trường lao động & việc làm] Tình huống: An học lớp 11 ở Đồng Nai, đang tìm hiểu xu hướng tuyển dụng ngành logistics và kĩ thuật tự động hoá quanh sân bay Long Thành.",
+                  "statements": [
+                    {
+                      "text": "Thị trường lao động là nơi thoả thuận, xác lập hợp đồng làm việc, tiền lương và điều kiện làm việc giữa người lao động và người sử dụng lao động.",
+                      "answer": true,
+                      "explanation": "[NB] Đúng khái niệm SGK."
+                    },
+                    {
+                      "text": "Xu hướng tuyển dụng hiện nay tăng nhu cầu nhân lực qua đào tạo có kĩ năng số, ngoại ngữ và chuyên môn cao.",
+                      "answer": true,
+                      "explanation": "[TH] Đúng xu hướng thị trường lao động hiện đại."
+                    },
+                    {
+                      "text": "Học sinh chỉ cần chọn ngành theo phong trào bạn bè, không cần xem xét năng lực cá nhân hay nhu cầu xã hội.",
+                      "answer": false,
+                      "explanation": "[VD] Sai, cần định hướng nghề nghiệp phù hợp năng lực, sở thích và xu hướng thị trường."
+                    },
+                    {
+                      "text": "Một công việc bất kì dù bị pháp luật cấm nhưng có lương cao vẫn là việc làm hợp pháp mà công dân nên lựa chọn.",
+                      "answer": false,
+                      "explanation": "[VD] Sai, việc làm hợp pháp phải là hoạt động tạo thu nhập mà pháp luật không cấm."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_ck1_h_tf4",
+                  "context": "[CĐ5 • Đạo đức kinh doanh] Tình huống: Một doanh nghiệp thực phẩm năm 2026 công bố minh bạch nguồn gốc nguyên liệu, trả lương và bảo hiểm đầy đủ, đồng thời từ chối bán hàng cận hạn đã tẩy xoá ngày sản xuất.",
+                  "statements": [
+                    {
+                      "text": "Chính sách tẩy xoá ngày sản xuất để bán hàng hết hạn chỉ vi phạm thẩm mĩ bao bì chứ không vi phạm đạo đức kinh doanh.",
+                      "answer": false,
+                      "explanation": "[VD] Sai, đây là hành vi gian dối, xâm hại sức khoẻ người tiêu dùng."
+                    },
+                    {
+                      "text": "Minh bạch thông tin sản phẩm là biểu hiện của tính trung thực trong đạo đức kinh doanh.",
+                      "answer": true,
+                      "explanation": "[NB] Đúng."
+                    },
+                    {
+                      "text": "Trả lương và đóng bảo hiểm đầy đủ thể hiện sự tôn trọng con người đối với người lao động.",
+                      "answer": true,
+                      "explanation": "[TH] Đúng."
+                    },
+                    {
+                      "text": "Cách hành xử của doanh nghiệp giúp nâng cao uy tín, tạo lòng tin và hướng tới phát triển bền vững.",
+                      "answer": true,
+                      "explanation": "[VD] Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "ktpl11_ck1_n_mc1",
+                  "question": "Năm 2026, một nền tảng thương mại điện tử nhỏ tung tính năng dùng AI tự động sao chép thiết kế gian hàng, mô tả sản phẩm và gắn logo na ná một thương hiệu thời trang Việt uy tín để kéo lưu lượng truy cập. Xét dưới góc độ KTPL 11, điều gì khiến hành vi này vừa vi phạm pháp luật vừa gây hại cho chính hệ sinh thái thị trường?",
+                  "options": [
+                    "Đây là ứng dụng công nghệ hợp pháp vì AI không bị điều chỉnh bởi quy tắc cạnh tranh, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Chỉ vi phạm khi thương hiệu gốc giảm trên 50% doanh thu trong quý, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Đây là chỉ dẫn gây nhầm lẫn và lợi dụng uy tín của chủ thể khác, làm suy giảm động lực sáng tạo và niềm tin của người tiêu dùng.",
+                    "Hành vi này giúp người tiêu dùng mua được hàng giống hàng hiệu với giá rẻ hơn nên hoàn toàn tích cực, trên cùng phân khúc thị trường."
+                  ],
+                  "correct": 2,
+                  "explanation": "Dù sử dụng công cụ AI hiện đại, việc bắt chước logo, giao diện để gây nhầm lẫn vẫn là cạnh tranh không lành mạnh, bóp méo môi trường kinh doanh."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc2",
+                  "question": "Một chuỗi cửa hàng tiện lợi lớn quyết định bán một mặt hàng thiết yếu dưới giá thành toàn bộ tại khu vực có 3 tiệm tạp hoá nhỏ trong vòng 6 tháng với ghi chú nội bộ 'dọn sạch mặt bằng cạnh tranh', sau đó tăng giá lên cao hơn mặt bằng chung. Điểm mấu chốt để phân biệt chiến lược này với chương trình khuyến mại hợp pháp là gì?",
+                  "options": [
+                    "Việc tăng giá sau đó là quyền tuyệt đối của doanh nghiệp nên không cần xét giai đoạn bán lỗ, theo cơ chế tự do tuyệt đối.",
+                    "Khuyến mại hợp pháp thường bị giới hạn cho nhóm khách hàng dưới 25 tuổi, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Mục đích loại bỏ đối thủ cạnh tranh bằng cách bán dưới giá thành toàn bộ thay vì kích cầu tiêu dùng hay xả hàng tồn kho chính đáng.",
+                    "Chỉ có doanh nghiệp nước ngoài mới có thể phạm lỗi bán phá giá, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng."
+                  ],
+                  "correct": 2,
+                  "explanation": "Theo SGK và Luật Cạnh tranh, bán dưới giá thành toàn bộ dẫn đến hoặc có khả năng dẫn đến loại bỏ đối thủ là hành vi cạnh tranh không lành mạnh."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc3",
+                  "question": "Một sinh viên năm nhất rất muốn mua một chiếc laptop AI đời mới giá 35 triệu đồng để học lập trình nhưng hiện chỉ có 8 triệu đồng tiết kiệm và chưa đủ điều kiện trả góp. Theo khái niệm KTPL 11, mong muốn này có được tính là 'cầu' trên thị trường laptop cao cấp không?",
+                  "options": [
+                    "Không, vì cầu đòi hỏi vừa sẵn sàng mua vừa phải có khả năng thanh toán ở mức giá đó.",
+                    "Chỉ được tính là cung chứ không phải cầu, bất kể khả năng thanh toán thực tế.",
+                    "Có, vì bạn ấy có nhu cầu thực sự cấp thiết, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi.",
+                    "Có, vì sản phẩm đang được bày bán rộng rãi, trong một chu kì sản xuất nhất định."
+                  ],
+                  "correct": 0,
+                  "explanation": "Phân biệt rõ 'nhu cầu/mong muốn' và 'cầu' (phải có khả năng thanh toán)."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc4",
+                  "question": "Năm 2026, khi giá điện sinh hoạt và giá xăng có đợt điều chỉnh, nhiều hộ gia đình lắp đặt điện mặt trời áp mái và mua xe điện. Mối quan hệ giữa xăng và xe điện, giữa xe điện và bộ sạc pin lần lượt là gì?",
+                  "options": [
+                    "Cùng là hàng hoá bổ sung.",
+                    "Độc lập – Độc lập.",
+                    "Bổ sung – Thay thế.",
+                    "Thay thế – Bổ sung."
+                  ],
+                  "correct": 3,
+                  "explanation": "Xe điện thay thế xe xăng; bộ sạc pin là hàng hoá bổ sung đi kèm với xe điện."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc5",
+                  "question": "Một cửa hàng găm hàng tích trữ khẩu trang hoặc thuốc men khi có tin đồn dịch bệnh để chờ giá tăng gấp 5 lần mới bán. Dưới góc độ quan hệ cung – cầu và đạo đức kinh doanh, hành vi này gây tác động gì?",
+                  "options": [
+                    "Giúp thị trường cân bằng cung – cầu nhanh hơn, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
+                    "Tạo ra sự khan hiếm giả tạo làm cầu vượt cung ảo, đẩy giá tăng vọt và gây thiệt hại cho người dân.",
+                    "Thể hiện sự năng động đáng khuyến khích của doanh nghiệp, bất kể khả năng thanh toán thực tế.",
+                    "Không ảnh hưởng gì đến giá cả thị trường, trong điều kiện các yếu tố khác và thu nhập người dân không thay đổi."
+                  ],
+                  "correct": 1,
+                  "explanation": "Đầu cơ tích trữ bóp méo nguồn cung thực tế, đẩy giá bất hợp lí và trái chuẩn mực đạo đức, pháp luật."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc6",
+                  "question": "Khi công nghệ AI và tự động hoá giúp giảm 30% chi phí sản xuất linh kiện điện tử trong khi thu nhập và thị hiếu người dùng không đổi, điều gì có xu hướng xảy ra trên thị trường?",
+                  "options": [
+                    "Cung giảm mạnh, đẩy giá tăng vọt.",
+                    "Cung tăng, kéo giá cả có xu hướng giảm xuống.",
+                    "Cầu giảm về 0, khi thiếu sự quản lí của pháp luật.",
+                    "Giá cả đứng yên tuyệt đối vì công nghệ không liên quan tới cung."
+                  ],
+                  "correct": 1,
+                  "explanation": "Chi phí giảm giúp doanh nghiệp tăng cung ở mọi mức giá, từ đó tạo áp lực giảm giá thị trường."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc7",
+                  "question": "Vào mùa vụ vải thiều năm 2026, sản lượng thu hoạch tăng kỷ lục nhưng chi phí vận chuyển xuất khẩu bị tắc nghẽn cục bộ khiến giá tại vườn giảm mạnh. Yếu tố nào gây ra tình trạng 'được mùa mất giá'?",
+                  "options": [
+                    "Giá cả thị trường hoàn toàn tách rời khỏi cung – cầu.",
+                    "Nông dân không muốn bán hàng, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Cầu tăng vượt xa cung, khi thiếu sự quản lí của pháp luật.",
+                    "Cung nội địa tạm thời lớn hơn rất nhiều so với cầu nội địa."
+                  ],
+                  "correct": 3,
+                  "explanation": "Nguồn cung tập trung quá lớn trong thời gian ngắn khi kênh tiêu thụ tắc nghẽn tạo dư thừa → giá giảm."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc8",
+                  "question": "Nếu thu nhập danh nghĩa của một nhân viên tăng 5% trong năm 2026 nhưng mức lạm phát chung (CPI) là 8%, nhận định nào phản ánh đúng thực tế đời sống của họ?",
+                  "options": [
+                    "Họ giàu hơn nhờ lạm phát, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
+                    "Thu nhập thực tế tăng thêm 3%.",
+                    "Không hề có sự thay đổi nào về mức sống, khi chỉ số CPI giữ ở mức ổn định.",
+                    "Sức mua thực tế giảm xuống khoảng 3%, họ mua được ít hàng hoá hơn dù cầm nhiều tiền hơn."
+                  ],
+                  "correct": 3,
+                  "explanation": "Khi tốc độ tăng giá cao hơn tốc độ tăng lương, thu nhập thực tế (sức mua) bị sụt giảm."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc9",
+                  "question": "Vì sao các chuyên gia kinh tế thường ví lạm phát cao là 'loại thuế vô hình đánh vào người nghèo và người tiết kiệm'?",
+                  "options": [
+                    "Vì Nhà nước thu thêm thuế trực tiếp từ ví của người nghèo, trong phạm vi toàn bộ nền kinh tế quốc dân theo chu kì thống kê năm.",
+                    "Vì nó làm bốc hơi sức mua của tiền lương cố định và tiền tiết kiệm mà không cần ban hành đạo luật thuế mới.",
+                    "Vì người giàu không bao giờ mua hàng hoá thiết yếu, khi chỉ số CPI giữ ở mức ổn định.",
+                    "Vì ngân hàng tự động xoá số tài khoản của người nghèo, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Lạm phát cao bào mòn giá trị thực của tiền mặt, tiền gửi và thu nhập cố định."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc10",
+                  "question": "Năm 2026, nhiều doanh nghiệp công nghệ và ngân hàng tại Việt Nam tuyển dụng ít nhân sự sơ cấp hơn do các công cụ AI đã làm tốt các tác vụ cơ bản như viết nháp, tổng hợp dữ liệu, nhưng lại khát nhân lực biết quản trị AI và phân tích chiến lược. Hiện tượng này phản ánh loại thất nghiệp nào?",
+                  "options": [
+                    "Thất nghiệp hoàn toàn.",
+                    "Thất nghiệp chu kì.",
+                    "Thất nghiệp tự nguyện.",
+                    "Thất nghiệp cơ cấu do thay đổi công nghệ."
+                  ],
+                  "correct": 3,
+                  "explanation": "Sự lệch pha giữa kĩ năng người lao động có và kĩ năng công nghệ mới cần chính là thất nghiệp cơ cấu."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc11",
+                  "question": "Tình huống đạo đức: Một người lao động vừa tìm được công việc mới có lương tốt nhưng đề nghị công ty mới 'chưa kí hợp đồng chính thức vội' để mình tiếp tục lãnh thêm 3 tháng tiền trợ cấp thất nghiệp. Quan điểm nào đúng?",
+                  "options": [
+                    "Thông cảm được vì đó là tiền bảo hiểm của chính họ, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
+                    "Hợp pháp nếu công ty mới đồng ý, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
+                    "Không đúng, vì đây là hành vi gian lận, trục lợi quỹ bảo hiểm thất nghiệp, làm ảnh hưởng nguồn lực hỗ trợ những người thực sự khó khăn.",
+                    "Đáng học hỏi vì tối ưu hoá thu nhập cá nhân, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập."
+                  ],
+                  "correct": 2,
+                  "explanation": "Chấp hành đúng chính sách bảo hiểm thất nghiệp đòi hỏi trung thực, không trục lợi quỹ an sinh chung."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc12",
+                  "question": "Tại sao một số cử nhân mới ra trường năm 2026 vẫn thất nghiệp dù nhiều khu công nghiệp đang thiếu lao động kĩ thuật?",
+                  "options": [
+                    "Vì học đại học luôn làm tăng thất nghiệp tự nguyện, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
+                    "Vì không có nhu cầu làm việc trong toàn nền kinh tế, bất kể trình độ kĩ năng cá nhân.",
+                    "Do sự mất cân đối giữa cung và cầu lao động về trình độ, ngành nghề đào tạo và kì vọng công việc.",
+                    "Vì doanh nghiệp không bao giờ tuyển người trẻ, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập."
+                  ],
+                  "correct": 2,
+                  "explanation": "Cung lao động lệch với cầu thực tế về chuyên môn và kĩ năng gây thất nghiệp cơ cấu."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc13",
+                  "question": "Khi một bạn trẻ nghỉ việc cũ và từ chối 3 lời mời làm việc mức lương 12 triệu/tháng để chờ công việc mơ ước lương 25 triệu/tháng suốt 1 năm dù không có nhiều kinh nghiệm, xét dưới góc độ KTPL 11 đây là gì?",
+                  "options": [
+                    "Thất nghiệp chu kì do suy thoái, trên cùng phân khúc thị trường.",
+                    "Thất nghiệp tự nguyện gắn với kì vọng chưa thực tế.",
+                    "Thất nghiệp bắt buộc do phân biệt đối xử, theo cơ chế tự do tuyệt đối.",
+                    "Thất nghiệp do AI thay thế, khi thiếu sự quản lí của pháp luật."
+                  ],
+                  "correct": 1,
+                  "explanation": "Từ chối việc làm mức lương hiện hành vì chưa hài lòng là thất nghiệp tự nguyện."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc14",
+                  "question": "Một bạn trẻ thu nhập 30 triệu/tháng từ việc nhận 'viết thuê luận văn và chạy tài khoản lừa đảo trực tuyến'. Xét theo khái niệm SGK KTPL 11, hoạt động này có phải là 'việc làm' không?",
+                  "options": [
+                    "Có, nếu làm việc tại nhà, mà không cần hợp đồng lao động.",
+                    "Có, vì không gây sát thương vật lí, không đòi hỏi cập nhật kĩ năng số.",
+                    "Có, vì tạo ra thu nhập rất cao, bất kể nhu cầu tuyển dụng thực tế.",
+                    "Không, vì vi phạm quy định của pháp luật và trái đạo đức xã hội."
+                  ],
+                  "correct": 3,
+                  "explanation": "Việc làm phải là hoạt động tạo thu nhập mà PHÁP LUẬT KHÔNG CẤM."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc15",
+                  "question": "Năm 2026, khi trí tuệ nhân tạo phát triển mạnh, tại sao nhiều doanh nghiệp vẫn sẵn sàng trả lương cao cho những vị trí đòi hỏi 'tư duy phản biện, trí tuệ cảm xúc (EQ) và khả năng giải quyết vấn đề phức tạp'?",
+                  "options": [
+                    "Vì các công ty không có máy tính, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
+                    "Vì doanh nghiệp thích trả lương cao cho vui, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả.",
+                    "Vì AI chỉ dùng trong nông nghiệp, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng.",
+                    "Vì máy móc giỏi xử lí lặp lại nhưng khó thay thế trọn vẹn sự thấu cảm, sáng tạo, đạo đức và quyết định bối cảnh của con người."
+                  ],
+                  "correct": 3,
+                  "explanation": "Năng lực đặc thù của con người tạo lợi thế bền vững trong kỉ nguyên AI."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc16",
+                  "question": "Phân biệt rõ 'thị trường lao động' và 'thị trường việc làm' trong tình huống một nhà máy tuyển 200 công nhân kĩ thuật tại Đồng Nai:",
+                  "options": [
+                    "Hai khái niệm là một và không thể phân tách góc độ, mà không cần hợp đồng lao động.",
+                    "Thị trường việc làm là nơi kết nối/trao đổi cơ hội việc làm và xác định tiền công.",
+                    "Thị trường việc làm chỉ dành cho lao động nước ngoài, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Thị trường lao động chỉ tồn tại ở nông thôn, bất kể nhu cầu tuyển dụng thực tế."
+                  ],
+                  "correct": 1,
+                  "explanation": "Nắm đúng sắc thái từng khái niệm theo SGK KTPL 11 để trả lời chắc câu tự luận/Đ-S."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc17",
+                  "question": "Một người chạy xe công nghệ (gig worker) năm 2026 có thu nhập linh hoạt nhưng không kí hợp đồng lao động dài hạn, không được đóng bảo hiểm xã hội bắt buộc. Vấn đề cần lưu ý về thị trường lao động linh hoạt là gì?",
+                  "options": [
+                    "Pháp luật cấm hoàn toàn công việc tự do, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
+                    "Thu nhập nghề tự do luôn ổn định suốt 30 năm, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
+                    "Tự do và linh hoạt đi kèm rủi ro thiếu an sinh dài hạn, đòi hỏi người lao động chủ động tham gia bảo hiểm tự nguyện và học thêm kĩ năng dự phòng.",
+                    "Không có bất kì rủi ro nào vì làm tự do luôn tốt hơn tuyệt đối, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá."
+                  ],
+                  "correct": 2,
+                  "explanation": "Kinh tế nền tảng số mang lại linh hoạt nhưng đòi hỏi ý thức bảo vệ an sinh và nâng cấp bản thân."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc18",
+                  "question": "Năm 2026, một bạn sinh viên nảy ra ý tưởng 'app dùng AI ghép xe đi làm chung cho nhân viên văn phòng'. Khi đánh giá cơ hội kinh doanh, câu hỏi nào KHÔNG phải là tiêu chí trọng yếu?",
+                  "options": [
+                    "Quy định pháp luật hiện hành về vận tải và an toàn bảo mật dữ liệu cá nhân ra sao?",
+                    "Logo của app dùng màu tím hay màu xanh thì đẹp mắt hơn vào ngày đầu tiên?",
+                    "Khách hàng có sẵn sàng trả tiền và sử dụng thường xuyên không, mà không cần khảo sát thị trường.",
+                    "Chi phí vận hành, thu hút người dùng và các đối thủ hiện có là gì?"
+                  ],
+                  "correct": 1,
+                  "explanation": "Đánh giá cơ hội phải ưu tiên tính khả thi thị trường, pháp lí, chi phí và cạnh tranh thay vì tiểu tiết thẩm mĩ ban đầu."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc19",
+                  "question": "Tình huống phân vân đạo đức: Một startup phát triển thực phẩm bảo vệ sức khoẻ thấy cơ hội doanh thu lớn nếu quảng cáo phóng đại 'chữa khỏi dứt điểm bệnh mất ngủ'. Dưới góc độ người kinh doanh có năng lực và đạo đức, nhận định nào đúng?",
+                  "options": [
+                    "Đó là cơ hội kinh doanh tốt cần tận dụng ngay trước khi đối thủ làm, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
+                    "Không phải cơ hội kinh doanh bền vững; thổi phồng công dụng là gian dối, vi phạm pháp luật và huỷ hoại uy tín thương hiệu.",
+                    "Chỉ cần viết chữ nhỏ 'không phải thuốc' ở cuối góc màn hình là được quyền nói quá thoải mái, dựa hoàn toàn vào cảm tính cá nhân.",
+                    "Lợi nhuận quý đầu tiên quan trọng hơn sức khoẻ người tiêu dùng, bất kể chi phí và rủi ro tài chính."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cơ hội kinh doanh chân chính phải hợp pháp và dựa trên giá trị thật cho khách hàng."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc20",
+                  "question": "Một chủ xưởng rất giỏi kĩ thuật chế tác gỗ (chuyên môn xuất sắc) nhưng lại không biết giao việc, không kiểm soát được công nợ và hay mất bình tĩnh với nhân viên. Xưởng gặp khó khăn chủ yếu do thiếu năng lực nào?",
+                  "options": [
+                    "Năng lực quản lí và lãnh đạo.",
+                    "Năng lực chuyên môn, không cần tạo giá trị khác biệt.",
+                    "Sức khoẻ thể chất, mà không cần khảo sát thị trường.",
+                    "Sự yêu thích nghề mộc, dựa hoàn toàn vào cảm tính cá nhân."
+                  ],
+                  "correct": 0,
+                  "explanation": "Giỏi nghề thôi chưa đủ để làm chủ; cần năng lực quản lí và lãnh đạo đội ngũ."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc21",
+                  "question": "Tình huống phân vân đạo đức năm 2026: Một công ty công nghệ thu thập dữ liệu vị trí và thói quen học tập của học sinh qua app miễn phí, rồi âm thầm bán lại cho các công ty quảng cáo mà không hỏi ý kiến rõ ràng của phụ huynh và người dùng. Sai phạm cốt lõi là gì?",
+                  "options": [
+                    "Cho dùng app miễn phí thì doanh nghiệp có quyền bán mọi dữ liệu.",
+                    "Là cách gắn kết các lợi ích rất tiến bộ, bỏ qua quyền lợi người lao động.",
+                    "Chỉ sai nếu bán với giá thấp, bất chấp hậu quả đối với xã hội.",
+                    "Thiếu trung thực, thiếu tôn trọng con người và xâm phạm quyền riêng tư để trục lợi bất chính."
+                  ],
+                  "correct": 3,
+                  "explanation": "Minh bạch và tôn trọng dữ liệu người dùng là chuẩn mực đạo đức cốt lõi thời đại số."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc22",
+                  "question": "Một chuỗi nhà hàng bị phát hiện thường xuyên làm từ thiện rầm rộ trên báo chí, nhưng phía sau bếp lại dùng dầu ăn tái chế quá hạn và nợ lương nhân viên 2 tháng. Đánh giá nào chuẩn xác nhất?",
+                  "options": [
+                    "Hoạt động từ thiện đã xoá bỏ hoàn toàn mọi sai phạm phía sau.",
+                    "Dầu ăn tái chế không liên quan gì đến đạo đức.",
+                    "Người lao động nên hi sinh tiền lương để nhà hàng làm từ thiện.",
+                    "Đạo đức kinh doanh phải là chuẩn mực từ bên trong cốt lõi."
+                  ],
+                  "correct": 3,
+                  "explanation": "Đạo đức kinh doanh phải nhất quán từ hoạt động lõi chứ không phải chiêu trò đánh bóng tên tuổi."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc23",
+                  "question": "Khi thấy đồng nghiệp/bạn bè làm giả đánh giá 5 sao (seeding ảo) trên sàn thương mại điện tử để đẩy một sản phẩm kém chất lượng lên top bán chạy, nhận định nào đúng?",
+                  "options": [
+                    "Đó là hành vi gian dối, làm sai lệch niềm tin của người tiêu dùng và bất công với nhà bán hàng chân chính.",
+                    "Chỉ cần sản phẩm không gây chết người thì nói dối một chút cũng được, theo cơ chế tự do tuyệt đối.",
+                    "Khách hàng có lỗi vì tin vào đánh giá 5 sao, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Đó là kĩ năng marketing bắt buộc ai cũng làm, khi thiếu sự quản lí của pháp luật."
+                  ],
+                  "correct": 0,
+                  "explanation": "Gian lận đánh giá làm méo mó thông tin thị trường và vi phạm chuẩn mực trung thực."
+                },
+                {
+                  "id": "ktpl11_ck1_n_mc24",
+                  "question": "Một doanh nghiệp sản xuất gỗ áp dụng tiêu chuẩn ESG (Môi trường – Xã hội – Quản trị) năm 2026 dù chi phí ban đầu tăng thêm 8%. Lợi ích dài hạn lớn nhất của quyết định này là gì?",
+                  "options": [
+                    "Được phép tăng giá gấp 10 lần, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng.",
+                    "Xây dựng uy tín quốc tế, dễ dàng đáp ứng tiêu chuẩn xuất khẩu xanh, gắn kết nhân sự và phát triển bền vững.",
+                    "Không cần tuân thủ pháp luật nữa, bất chấp những chuẩn mực thiện chí, trung thực và tập quán thương mại.",
+                    "Chắc chắn phá sản vì tốn kém, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả."
+                  ],
+                  "correct": 1,
+                  "explanation": "Kinh doanh có trách nhiệm tạo lợi thế cạnh tranh dài hạn trên thị trường toàn cầu."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "ktpl11_ck1_n_tf1",
+                  "context": "[CĐ1 • Cạnh tranh & Cung – cầu] Năm 2026, một hãng xe điện tối ưu công nghệ pin giúp giảm chi phí sản xuất và minh bạch kết quả kiểm định an toàn độc lập.",
+                  "statements": [
+                    {
+                      "text": "Hạ giá bán nhờ cải tiến công nghệ là biểu hiện của cạnh tranh lành mạnh.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chi phí sản xuất giảm là yếu tố thuận lợi giúp doanh nghiệp tăng khả năng cung ứng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người tiêu dùng được hưởng lợi nhờ có thêm lựa chọn chất lượng tốt, giá hợp lí.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Động thái này tạo áp lực tích cực buộc các đối thủ khác phải đổi mới công nghệ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_ck1_n_tf2",
+                  "context": "[CĐ2 • Lạm phát & Thất nghiệp] Bốn phát biểu GÂY NHIỄU cần kiểm tra thật kĩ:",
+                  "statements": [
+                    {
+                      "text": "Siêu lạm phát xảy ra khi mức giá chung tăng từ 5% đến 8% mỗi năm.",
+                      "answer": false,
+                      "explanation": "Sai, 5–8% là lạm phát vừa phải; siêu lạm phát là từ 1 000%/năm trở lên."
+                    },
+                    {
+                      "text": "Lạm phát chỉ xảy ra khi một mặt hàng duy nhất tăng giá trong 1 buổi sáng.",
+                      "answer": false,
+                      "explanation": "Sai, phải là mức giá CHUNG tăng LIÊN TỤC trong một thời gian nhất định."
+                    },
+                    {
+                      "text": "Người bị mất việc vì nhà máy đóng cửa do suy thoái kinh tế được gọi là thất nghiệp tự nguyện.",
+                      "answer": false,
+                      "explanation": "Sai, đó là thất nghiệp không tự nguyện (chu kì)."
+                    },
+                    {
+                      "text": "Khai gian thông tin để tiếp tục lãnh trợ cấp thất nghiệp khi đã đi làm có lương là hành vi hợp pháp.",
+                      "answer": false,
+                      "explanation": "Sai, đây là hành vi gian lận, trục lợi quỹ bảo hiểm thất nghiệp."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_ck1_n_tf3",
+                  "context": "[CĐ3 • Thị trường lao động & việc làm] Một nền tảng công nghệ năm 2026 tuyển nhân sự làm việc từ xa (remote) biết kiểm duyệt nội dung AI và quản trị dữ liệu.",
+                  "statements": [
+                    {
+                      "text": "Vì làm việc tại nhà nên hoạt động này không thuộc phạm vi của thị trường lao động.",
+                      "answer": false,
+                      "explanation": "Sai, miễn có thoả thuận làm việc, tiền lương và hợp pháp thì vẫn là thị trường lao động."
+                    },
+                    {
+                      "text": "Điều này phản ánh xu hướng chuyển dịch sang công việc linh hoạt và đòi hỏi kĩ năng số cao.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Học sinh cần chủ động trau dồi ngoại ngữ, AI và tư duy phản biện để thích ứng xu hướng này.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Làm việc từ xa đồng nghĩa không cần tuân thủ kỉ luật, thời hạn hay pháp luật lao động.",
+                      "answer": false,
+                      "explanation": "Sai, làm việc linh hoạt càng cần tự chủ, kỉ luật và tuân thủ pháp luật."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_ck1_n_tf4",
+                  "context": "[CĐ5 • Đạo đức kinh doanh] Một chuỗi cửa hàng tiện lợi dùng logo chiếc lá xanh in chữ '100% Eco' nhưng thực tế vẫn dùng 95% túi nilon khó phân huỷ và chậm lương nhân viên bán thời gian.",
+                  "statements": [
+                    {
+                      "text": "Hành vi 'tẩy xanh' (greenwashing) này là thiếu trung thực, gây hiểu nhầm cho khách hàng.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chỉ cần làm từ thiện một năm một lần là đủ xoá sạch sai phạm về nợ lương nhân viên.",
+                      "answer": false,
+                      "explanation": "Sai, từ thiện không thể che đậy hành vi xâm hại quyền lợi người lao động."
+                    },
+                    {
+                      "text": "Nhân viên bán thời gian không thuộc đối tượng cần được tôn trọng con người trong kinh doanh.",
+                      "answer": false,
+                      "explanation": "Sai, mọi người lao động đều phải được bảo đảm quyền lợi chính đáng."
+                    },
+                    {
+                      "text": "Người tiêu dùng nên tỉnh táo kiểm chứng thông tin chứng nhận thật trước khi ủng hộ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_ck1_n_tf5",
+                  "context": "[CĐ4 • Ý tưởng & cơ hội kinh doanh] Bạn H thấy quán trà sữa bên cạnh đông khách nên định vay nóng mở quán giống hệt ngay sát cạnh mà không khảo sát chi phí hay điểm khác biệt.",
+                  "statements": [
+                    {
+                      "text": "Ý tưởng mở quán giống hệt theo phong trào đảm bảo chắc chắn thành công 100%.",
+                      "answer": false,
+                      "explanation": "Sai, thiếu lợi thế cạnh tranh và đánh giá rủi ro rất dễ thua lỗ."
+                    },
+                    {
+                      "text": "Đánh giá cơ hội kinh doanh là bước rườm rà không cần thiết đối với cửa hàng nhỏ.",
+                      "answer": false,
+                      "explanation": "Sai, quy mô nào cũng cần đánh giá để tránh lãng phí vốn."
+                    },
+                    {
+                      "text": "Quản lí dòng tiền và chi phí nguyên liệu yếu phản ánh hạn chế về năng lực quản lí.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Nếu muốn khởi nghiệp bền vững, bạn H nên tìm điểm khác biệt thực chất và khảo sát sức mua thực tế.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_ck1_n_tf6",
+                  "context": "[CĐ1 • Cạnh tranh & Cung – cầu] Một shop bán online dùng bot tự động đặt đơn ảo để huỷ vào phút chót nhằm làm nghẽn kho đối thủ, đồng thời tung tin đối thủ bán hàng hết hạn.",
+                  "statements": [
+                    {
+                      "text": "Đây là hai biểu hiện của cạnh tranh không lành mạnh (gây rối hoạt động kinh doanh và gièm pha đối thủ).",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hành vi này gây thiệt hại cho đối thủ, lãng phí nguồn lực xã hội và làm xói mòn niềm tin thị trường.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Vì chỉ diễn ra trên internet nên hành vi này không bị pháp luật điều chỉnh.",
+                      "answer": false,
+                      "explanation": "Sai, môi trường mạng vẫn chịu điều chỉnh đầy đủ của pháp luật cạnh tranh."
+                    },
+                    {
+                      "text": "Nếu là khách hàng, việc chia sẻ tin đồn chưa kiểm chứng của shop đó là hành vi đúng đắn.",
+                      "answer": false,
+                      "explanation": "Sai, không nên tiếp tay lan truyền thông tin sai sự thật."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_ck1_n_tf7",
+                  "context": "[CĐ2 • Lạm phát] Khi giá xăng dầu và cước vận tải quốc tế tăng mạnh năm 2026 kéo giá hàng loạt hàng hoá sinh hoạt tăng theo:",
+                  "statements": [
+                    {
+                      "text": "Đây là áp lực lạm phát do chi phí đẩy.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Người hưởng thu nhập cố định sẽ có sức mua thực tế tăng lên mạnh mẽ.",
+                      "answer": false,
+                      "explanation": "Sai, thu nhập thực tế giảm đi khi giá cả tăng."
+                    },
+                    {
+                      "text": "Chính phủ có thể kết hợp điều hành lãi suất hợp lí và hỗ trợ ổn định nguồn cung để kiềm chế lạm phát.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Giải pháp tốt nhất để chống lạm phát là in thêm thật nhiều tiền mặt phát cho dân.",
+                      "answer": false,
+                      "explanation": "Sai, in thêm tiền làm lạm phát bùng phát mạnh hơn."
+                    }
+                  ]
+                },
+                {
+                  "id": "ktpl11_ck1_n_tf8",
+                  "context": "[CĐ5 • Đạo đức kinh doanh] Bốn nhận định phân tích ranh giới lợi nhuận và đạo đức trong kinh doanh:",
+                  "statements": [
+                    {
+                      "text": "Doanh nghiệp có đạo đức thì tuyệt đối không được phép tìm kiếm lợi nhuận.",
+                      "answer": false,
+                      "explanation": "Sai, lợi nhuận hợp pháp là động lực chính đáng của doanh nghiệp."
+                    },
+                    {
+                      "text": "Tuân thủ pháp luật là mức sàn tối thiểu; đạo đức kinh doanh còn hướng tới chuẩn mực tự giác cao hơn.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Hài hoà lợi ích giữa doanh nghiệp, người lao động, khách hàng và cộng đồng giúp phát triển bền vững.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Chữ tín và sự minh bạch giúp doanh nghiệp giảm rủi ro khủng hoảng và giữ chân khách hàng trung thành.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                }
+              ],
+              "short": []
+            }
+          }
+        }
+      ]
     }
   ]
 };
