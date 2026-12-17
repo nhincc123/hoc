@@ -19591,7 +19591,1028 @@ window.STUDY_DATA[11] = {
           }
         }
       ],
-      "matrices": []
+      "matrices": [
+        {
+          "id": "ck1",
+          "period": "Cuối kì 1",
+          "title": "Đề cương Cuối kì 1 (2026–2027) • Bài 9–15",
+          "summaryHtml": "\n<div class=\"space-y-4\">\n  <div class=\"p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-sm\">\n    <div class=\"font-bold text-amber-900 mb-1\">Cấu trúc Đề cương Cuối kì I • Địa lí 11 (2026–2027)</div>\n    <ul class=\"list-disc pl-5 space-y-1 text-slate-700\">\n      <li><b>Phạm vi ôn tập:</b> Từ <b>Bài 9 đến Bài 15</b> (EU, Đức, Đông Nam Á, ASEAN, Tây Nam Á).</li>\n      <li><b>Phần I (3,0 điểm):</b> Trắc nghiệm nhiều phương án lựa chọn (50 câu ôn tập chuẩn đề cương).</li>\n      <li><b>Phần II (2,0 điểm):</b> Trắc nghiệm Đúng/Sai (6 câu trong đề cương + 6 câu bẫy nâng cao).</li>\n      <li><b>Phần III (2,0 điểm):</b> Trả lời ngắn tính toán (11 dạng công thức trọng tâm).</li>\n      <li><b>Phần IV (3,0 điểm):</b> Tự luận — Vẽ biểu đồ cột ghép &amp; nhận xét; Trình bày ảnh hưởng của khí hậu khô hạn đến sản xuất nông nghiệp ở Tây Nam Á.</li>\n    </ul>\n  </div>\n\n  <div>\n    <h3 class=\"font-bold text-slate-900\">1. Tổng hợp 11 công thức Trả lời ngắn bắt buộc nhớ</h3>\n    <ul class=\"list-disc pl-5 space-y-1\">\n      <li><b>Bài 14 – Cán cân XNK:</b> Xuất khẩu − Nhập khẩu (dương: xuất siêu, âm: nhập siêu).</li>\n      <li><b>Bài 14 – Tổng kim ngạch XNK:</b> Xuất khẩu + Nhập khẩu.</li>\n      <li><b>Bài 14 – Tốc độ tăng trưởng (%):</b> (Giá trị năm cần tính ÷ Giá trị năm gốc) × 100 (năm gốc = 100%).</li>\n      <li><b>Bài 12 – Sản lượng lương thực BQĐN:</b> Sản lượng lương thực ÷ Dân số. <i>(Triệu tấn ÷ Triệu người, nhân 1 000 ra kg/người).</i></li>\n      <li><b>Bài 15 – Mật độ dân số:</b> Dân số (người) ÷ Diện tích (km²).</li>\n      <li><b>Bài 9 – Tỉ trọng GDP (%):</b> (Giá trị thành phần ÷ Giá trị tổng thể) × 100.</li>\n      <li><b>Bài 9 – GDP bình quân đầu người:</b> GDP ÷ Dân số. <i>(Tỉ USD ÷ Triệu người, nhân 1 000 ra USD/người).</i></li>\n      <li><b>Bài 10 – Mức tăng tương đối (%):</b> [(Giá trị năm sau − Giá trị năm đầu) ÷ Giá trị năm đầu] × 100.</li>\n      <li><b>Bài 11 &amp; 15 – Tỉ lệ dân thành thị (%):</b> (Dân số thành thị ÷ Tổng dân số) × 100.</li>\n      <li><b>Bài 11 – Tỉ suất gia tăng dân số tự nhiên:</b> Tỉ suất sinh thô (‰) − Tỉ suất tử thô (‰). <i>(Chia 10 để đổi sang %).</i></li>\n      <li><b>Bài 12 – Năng suất cây trồng:</b> Sản lượng ÷ Diện tích thu hoạch. <i>(Triệu tấn ÷ Triệu ha = tấn/ha; nhân 10 ra tạ/ha).</i></li>\n    </ul>\n  </div>\n\n  <div>\n    <h3 class=\"font-bold text-slate-900\">2. Gợi ý khung ý Tự luận (3,0 điểm)</h3>\n    <ul class=\"list-disc pl-5 space-y-1\">\n      <li><b>Vẽ biểu đồ cột ghép &amp; nhận xét:</b> Đảm bảo đúng tỉ lệ khoảng cách năm trên trục hoành, có tên biểu đồ, đơn vị, chú giải, ghi số liệu trên đầu cột. Nhận xét nêu xu hướng tăng/giảm của XK, NK, tổng kim ngạch và xác định cán cân thương mại (xuất siêu / nhập siêu) qua từng năm.</li>\n      <li><b>Ảnh hưởng của khí hậu khô hạn đến nông nghiệp Tây Nam Á:</b> (1) <i>Khó khăn:</i> Thiếu nước ngọt nghiêm trọng, lượng mưa ít, bay hơi mạnh → diện tích đất canh tác hẹp, hạn chế trồng trọt, nguy cơ hoang mạc hóa và sâu bệnh khô nóng. (2) <i>Thích ứng:</i> Tập trung ở đồng bằng Lưỡng Hà, ven biển, ốc đảo; áp dụng công nghệ tưới tiết kiệm (tưới nhỏ giọt ở I-xra-en), khử mặn nước biển, chọn giống cây chịu hạn (chà là, ô-liu, lúa mì...).</li>\n    </ul>\n  </div>\n</div>\n",
+          "levels": {
+            "hieu": {
+              "mc": [
+                {
+                  "id": "d11_ck1_h_mc1",
+                  "question": "[Đề cương Câu 1] EU chính thức ra đời vào năm nào?",
+                  "options": [
+                    "1957.",
+                    "1967.",
+                    "1993.",
+                    "2002."
+                  ],
+                  "correct": 2,
+                  "explanation": "Hiệp ước Maastricht có hiệu lực từ 1/11/1993 chính thức thành lập EU."
+                },
+                {
+                  "id": "d11_ck1_h_mc2",
+                  "question": "[Đề cương Câu 2] Hiệp ước gắn với sự ra đời của EU là",
+                  "options": [
+                    "Pa-ri.",
+                    "Rô-ma.",
+                    "Maastricht.",
+                    "Băng Cốc."
+                  ],
+                  "correct": 2,
+                  "explanation": "Hiệp ước Maastricht (1993) đánh dấu sự ra đời của Liên minh châu Âu (EU)."
+                },
+                {
+                  "id": "d11_ck1_h_mc3",
+                  "question": "[Đề cương Câu 3] Một mục tiêu của EU là",
+                  "options": [
+                    "thúc đẩy hòa bình và tăng cường liên kết.",
+                    "giảm hợp tác về kinh tế và xã hội.",
+                    "tách biệt thị trường quốc gia.",
+                    "hạn chế giao lưu giữa các thành viên."
+                  ],
+                  "correct": 0,
+                  "explanation": "EU hướng tới hòa bình, ổn định và tăng cường liên kết toàn diện giữa các nước thành viên."
+                },
+                {
+                  "id": "d11_ck1_h_mc4",
+                  "question": "[Đề cương Câu 4] Thị trường chung EU bảo đảm tự do lưu thông",
+                  "options": [
+                    "con người, đất đai, nước và khoáng sản.",
+                    "hàng hóa, dịch vụ, vốn và con người.",
+                    "hàng hóa, vốn, đất đai và khoáng sản.",
+                    "dịch vụ, vốn, đất đai và khoáng sản."
+                  ],
+                  "correct": 1,
+                  "explanation": "4 quyền tự do lưu thông của EU gồm: hàng hóa, dịch vụ, vốn và con người."
+                },
+                {
+                  "id": "d11_ck1_h_mc5",
+                  "question": "[Đề cương Câu 5] Công dân một nước EU sang nước thành viên khác làm việc là ví dụ về tự do lưu thông",
+                  "options": [
+                    "hàng hóa.",
+                    "vốn.",
+                    "con người.",
+                    "dịch vụ."
+                  ],
+                  "correct": 2,
+                  "explanation": "Người lao động tự do di chuyển, làm việc trong khối thể hiện tự do lưu thông con người."
+                },
+                {
+                  "id": "d11_ck1_h_mc6",
+                  "question": "[Đề cương Câu 6] Một ngân hàng mở dịch vụ tư vấn trực tuyến cho khách hàng ở nước EU khác là ví dụ về tự do lưu thông",
+                  "options": [
+                    "hàng hóa.",
+                    "dịch vụ.",
+                    "con người.",
+                    "tài nguyên."
+                  ],
+                  "correct": 1,
+                  "explanation": "Hoạt động tư vấn, tài chính, ngân hàng xuyên biên giới thuộc tự do lưu thông dịch vụ."
+                },
+                {
+                  "id": "d11_ck1_h_mc7",
+                  "question": "[Đề cương Câu 7] Tác dụng trực tiếp của việc dùng đồng ơ-rô giữa các nước cùng sử dụng là",
+                  "options": [
+                    "đồng nhất cơ cấu kinh tế.",
+                    "giảm chi phí đổi tiền khi giao dịch.",
+                    "loại bỏ mọi biến động giá cả.",
+                    "xóa bỏ chênh lệch thu nhập."
+                  ],
+                  "correct": 1,
+                  "explanation": "Đồng tiền chung ơ-rô giúp xóa bỏ chi phí chuyển đổi ngoại tệ và rủi ro tỉ giá."
+                },
+                {
+                  "id": "d11_ck1_h_mc8",
+                  "question": "[Đề cương Câu 8] Vị thế kinh tế của EU trên thế giới thể hiện rõ ở",
+                  "options": [
+                    "quy mô kinh tế và thương mại lớn.",
+                    "diện tích đất liền lớn nhất thế giới.",
+                    "trữ lượng dầu mỏ lớn nhất thế giới.",
+                    "dân số đông nhất thế giới."
+                  ],
+                  "correct": 0,
+                  "explanation": "EU là một trong những trung tâm kinh tế và thương mại lớn nhất toàn cầu."
+                },
+                {
+                  "id": "d11_ck1_h_mc9",
+                  "question": "[Đề cương Câu 9] Hợp tác xây cầu qua biên giới giữa hai vùng thuộc hai nước EU có lợi ích trực tiếp nào?",
+                  "options": [
+                    "Thay đổi đường biên giới quốc gia.",
+                    "Xóa bỏ chênh lệch phát triển giữa hai nước.",
+                    "Thống nhất mọi chính sách thuế.",
+                    "Tăng kết nối giao thông và giao lưu kinh tế."
+                  ],
+                  "correct": 3,
+                  "explanation": "Hợp tác xuyên biên giới trực tiếp tăng cường kết nối hạ tầng giao thông và giao lưu kinh tế."
+                },
+                {
+                  "id": "d11_ck1_h_mc10",
+                  "question": "[Đề cương Câu 10] Nhóm ngành tiêu biểu của công nghiệp Đức là",
+                  "options": [
+                    "khai thác dầu thô, luyện nhôm, chế biến cà phê.",
+                    "dệt thủ công, chế biến gỗ, khai thác thiếc.",
+                    "chế biến đường, xay xát gạo, đóng tàu gỗ.",
+                    "ô tô, chế tạo máy, hóa chất."
+                  ],
+                  "correct": 3,
+                  "explanation": "Đức nổi tiếng hàng đầu thế giới về sản xuất ô tô, chế tạo máy và hóa chất."
+                },
+                {
+                  "id": "d11_ck1_h_mc11",
+                  "question": "[Đề cương Câu 11] Yếu tố hỗ trợ trực tiếp cho công nghiệp chế tạo máy ở Đức là",
+                  "options": [
+                    "mạng lưới sông ngòi theo mùa.",
+                    "diện tích rừng nhiệt đới rộng lớn.",
+                    "nguồn dầu mỏ nội địa đặc biệt dồi dào.",
+                    "lao động lành nghề và năng lực nghiên cứu."
+                  ],
+                  "correct": 3,
+                  "explanation": "Nguồn lao động kĩ thuật lành nghề (đào tạo nghề kép) và đầu tư R&D mạnh là trụ cột của Đức."
+                },
+                {
+                  "id": "d11_ck1_h_mc12",
+                  "question": "[Đề cương Câu 12] Vùng công nghiệp truyền thống ở phía tây nước Đức là",
+                  "options": [
+                    "An-đét.",
+                    "Lưỡng Hà.",
+                    "Ruhr.",
+                    "A-ma-dôn."
+                  ],
+                  "correct": 2,
+                  "explanation": "Vùng Ruhr ở phía tây nước Đức là trung tâm công nghiệp truyền thống nổi tiếng."
+                },
+                {
+                  "id": "d11_ck1_h_mc13",
+                  "question": "[Đề cương Câu 13] Muốn xác định ngành công nghiệp Đức tập trung ở đâu, nên dùng",
+                  "options": [
+                    "bản đồ khí hậu Đông Nam Á.",
+                    "biểu đồ dân số thế giới.",
+                    "bản đồ phân bố công nghiệp Đức.",
+                    "bảng xuất nhập khẩu ASEAN."
+                  ],
+                  "correct": 2,
+                  "explanation": "Bản đồ phân bố công nghiệp thể hiện rõ sự phân bố không gian các ngành công nghiệp."
+                },
+                {
+                  "id": "d11_ck1_h_mc14",
+                  "question": "[Đề cương Câu 14] Để nhận xét sự thay đổi giá trị sản xuất công nghiệp Đức, cần ưu tiên",
+                  "options": [
+                    "một hình ảnh dây chuyền lắp ráp.",
+                    "số liệu ngành qua nhiều năm có cùng đơn vị.",
+                    "danh sách các thành phố theo bảng chữ cái.",
+                    "một số liệu dân số của năm gần nhất."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cần chuỗi số liệu qua nhiều năm cùng đơn vị mới so sánh và nhận xét đúng xu hướng."
+                },
+                {
+                  "id": "d11_ck1_h_mc15",
+                  "question": "[Đề cương Câu 15] Đông Nam Á gồm hai bộ phận là",
+                  "options": [
+                    "Đông Nam Á đông bằng và Đông Nam Á miền núi.",
+                    "Đông Nam Á ven biển và Đông Nam Á nội địa.",
+                    "Đông Nam Á nhiệt đới và Đông Nam Á ôn đới.",
+                    "Đông Nam Á lục địa và Đông Nam Á hải đảo."
+                  ],
+                  "correct": 3,
+                  "explanation": "Đông Nam Á gồm bộ phận lục địa và bộ phận hải đảo."
+                },
+                {
+                  "id": "d11_ck1_h_mc16",
+                  "question": "[Đề cương Câu 16] Eo biển có ý nghĩa quan trọng đối với giao thông hàng hải Đông Nam Á là",
+                  "options": [
+                    "Hoóc-mút.",
+                    "Ma-lắc-ca.",
+                    "Gi-bran-ta.",
+                    "Bê-rinh."
+                  ],
+                  "correct": 1,
+                  "explanation": "Eo biển Ma-lắc-ca là tuyến hàng hải huyết mạch nối Ấn Độ Dương và Thái Bình Dương."
+                },
+                {
+                  "id": "d11_ck1_h_mc17",
+                  "question": "[Đề cương Câu 17] Quốc gia Đông Nam Á không giáp biển là",
+                  "options": [
+                    "Mi-an-ma.",
+                    "Lào.",
+                    "Cam-pu-chia.",
+                    "Thái Lan."
+                  ],
+                  "correct": 1,
+                  "explanation": "Lào là quốc gia duy nhất ở Đông Nam Á nằm hoàn toàn trong nội địa, không giáp biển."
+                },
+                {
+                  "id": "d11_ck1_h_mc18",
+                  "question": "[Đề cương Câu 18] Các đồng bằng châu thổ ở Đông Nam Á lục địa thường có",
+                  "options": [
+                    "đất phù sa và nguồn nước thuận lợi cho trồng lúa.",
+                    "địa hình dốc lớn và đất mỏng trên sườn núi.",
+                    "đất đóng băng lâu năm và mùa sinh trưởng ngắn.",
+                    "đất hoang mạc và lượng mưa rất thấp quanh năm."
+                  ],
+                  "correct": 0,
+                  "explanation": "Các sông lớn (Mê Công, Hồng, Mê Nam...) bồi đắp đồng bằng phù sa màu mỡ, giàu nước."
+                },
+                {
+                  "id": "d11_ck1_h_mc19",
+                  "question": "[Đề cương Câu 19] Đông Nam Á hải đảo thường có động đất, núi lửa vì",
+                  "options": [
+                    "nhiệt độ trung bình năm cao.",
+                    "mưa gió mùa tập trung theo thời gian.",
+                    "nhiều nơi có địa hình đồng bằng ven biển.",
+                    "nhiều đảo nằm gần ranh giới các mảng kiến tạo."
+                  ],
+                  "correct": 3,
+                  "explanation": "Nằm trên vành đai lửa Thái Bình Dương — nơi tiếp xúc của các mảng kiến tạo."
+                },
+                {
+                  "id": "d11_ck1_h_mc20",
+                  "question": "[Đề cương Câu 20] Kiểu khí hậu phổ biến ở nhiều nơi thuộc Đông Nam Á lục địa là",
+                  "options": [
+                    "nhiệt đới gió mùa.",
+                    "cận nhiệt Địa Trung Hải.",
+                    "hàn đới lục địa.",
+                    "ôn đới hải dương."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đông Nam Á lục địa có khí hậu nhiệt đới gió mùa điển hình."
+                },
+                {
+                  "id": "d11_ck1_h_mc21",
+                  "question": "[Đề cương Câu 21] Dân cư Đông Nam Á thường tập trung đông ở",
+                  "options": [
+                    "đồng bằng, ven biển và các đô thị lớn.",
+                    "các đảo nhỏ thiếu nước ngọt.",
+                    "rừng sâu và vùng đầm lầy biệt lập.",
+                    "núi cao và sườn núi dốc."
+                  ],
+                  "correct": 0,
+                  "explanation": "Điều kiện tự nhiên, sản xuất và giao thông thuận lợi thu hút dân cư tập trung."
+                },
+                {
+                  "id": "d11_ck1_h_mc22",
+                  "question": "[Đề cương Câu 22] Một đặc điểm xã hội nổi bật của Đông Nam Á là",
+                  "options": [
+                    "có chung một ngôn ngữ chính thức.",
+                    "có cùng một tôn giáo ở mọi nước.",
+                    "đa dạng dân tộc, tôn giáo và văn hóa.",
+                    "có mức độ đô thị hóa như nhau."
+                  ],
+                  "correct": 2,
+                  "explanation": "Vị trí giao thoa tạo nên sự đa dạng sâu sắc về dân tộc, tôn giáo và văn hóa."
+                },
+                {
+                  "id": "d11_ck1_h_mc23",
+                  "question": "[Đề cương Câu 23] Bảo vệ rừng ngập mặn ở Đông Nam Á ven biển giúp",
+                  "options": [
+                    "ngăn mưa lớn hình thành trên đất liền.",
+                    "giảm hoạt động của các mảng kiến tạo.",
+                    "chấm dứt mọi đợt xâm nhập mặn.",
+                    "giảm xói lở bờ biển và bảo vệ sinh cảnh thủy sinh."
+                  ],
+                  "correct": 3,
+                  "explanation": "Rừng ngập mặn chắn sóng, giảm xói lở bờ biển và là nơi sinh cư của nhiều loài thủy sản."
+                },
+                {
+                  "id": "d11_ck1_h_mc24",
+                  "question": "[Đề cương Câu 24] Xu hướng chuyển dịch cơ cấu kinh tế ở nhiều nước Đông Nam Á là",
+                  "options": [
+                    "tăng tỉ trọng nông nghiệp do công nghiệp suy giảm lâu dài.",
+                    "duy trì tỉ trọng của ba khu vực kinh tế qua mọi giai đoạn.",
+                    "tăng tỉ trọng khai thác thô và thu hẹp các ngành dịch vụ.",
+                    "giảm tỉ trọng nông nghiệp, tăng vai trò công nghiệp và dịch vụ."
+                  ],
+                  "correct": 3,
+                  "explanation": "Chuyển dịch theo hướng công nghiệp hóa – hiện đại hóa."
+                },
+                {
+                  "id": "d11_ck1_h_mc25",
+                  "question": "[Đề cương Câu 25] Cây lương thực quan trọng nhất ở nhiều nước Đông Nam Á là",
+                  "options": [
+                    "kê.",
+                    "lúa mì.",
+                    "lúa mạch.",
+                    "lúa gạo."
+                  ],
+                  "correct": 3,
+                  "explanation": "Lúa gạo là cây lương thực chủ lực, phù hợp khí hậu nhiệt đới ẩm và đồng bằng châu thổ."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_ck1_h_tf1",
+                  "context": "[Đề cương Câu 1] Thị trường chung EU: Một doanh nghiệp ở nước thành viên bán máy móc sang nước thành viên khác, mở dịch vụ bảo trì qua biên giới và góp vốn vào một công ty đối tác. Kĩ sư của doanh nghiệp chuyển sang nước đối tác làm việc.",
+                  "statements": [
+                    {
+                      "text": "a) Bán máy móc qua biên giới là ví dụ về tự do lưu thông hàng hóa.",
+                      "answer": true,
+                      "explanation": "Đúng. Mua bán hàng hóa (máy móc) giữa các nước EU thuộc quyền tự do lưu thông hàng hóa."
+                    },
+                    {
+                      "text": "b) Dịch vụ bảo trì qua biên giới là ví dụ về tự do lưu thông vốn.",
+                      "answer": false,
+                      "explanation": "Sai. Dịch vụ bảo trì là tự do lưu thông dịch vụ, không phải vốn."
+                    },
+                    {
+                      "text": "c) Góp vốn vào công ty đối tác là ví dụ về tự do lưu thông vốn.",
+                      "answer": true,
+                      "explanation": "Đúng. Đầu tư, góp vốn xuyên biên giới trong EU thuộc quyền tự do lưu thông tiền vốn."
+                    },
+                    {
+                      "text": "d) Thị trường chung đồng nghĩa với việc mọi thành viên EU đều phải đang dùng đồng ơ-rô.",
+                      "answer": false,
+                      "explanation": "Sai. Một số nước thành viên EU vẫn giữ đồng nội tệ riêng, không bắt buộc toàn bộ đều dùng ơ-rô."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_ck1_h_tf2",
+                  "context": "[Đề cương Câu 2] Vị trí, tự nhiên, dân cư và xã hội Tây Nam Á: Tây Nam Á nằm ở ngã ba Á – Âu – Phi, có nhiều núi, sơn nguyên và hoang mạc. Quanh vịnh Péc-xích tập trung nhiều mỏ dầu khí. Đồng bằng Lưỡng Hà có đất phù sa và nguồn nước từ các sông lớn.",
+                  "statements": [
+                    {
+                      "text": "a) Vị trí của khu vực có ý nghĩa đối với giao thông giữa các châu lục.",
+                      "answer": true,
+                      "explanation": "Đúng. Nằm ở ngã ba Á – Âu – Phi nên giữ vị trí giao thông chiến lược toàn cầu."
+                    },
+                    {
+                      "text": "b) Đồng bằng Lưỡng Hà có điều kiện thuận lợi hơn nhiều vùng hoang mạc đối với trồng trọt và cư trú.",
+                      "answer": true,
+                      "explanation": "Đúng. Có đất phù sa màu mỡ và nguồn nước từ sông Ti-grơ và Ơ-phrát."
+                    },
+                    {
+                      "text": "c) Nguồn dầu khí tập trung quanh vịnh Péc-xích làm cho nguồn nước ngọt ở Tây Nam Á dồi dào.",
+                      "answer": false,
+                      "explanation": "Sai. Dầu khí không tạo ra nước ngọt; Tây Nam Á vẫn thiếu nước ngọt nghiêm trọng do khí hậu khô hạn."
+                    },
+                    {
+                      "text": "d) Dân cư phân bố đồng đều giữa các hoang mạc và các đồng bằng ven sông.",
+                      "answer": false,
+                      "explanation": "Sai. Dân cư phân bố rất không đều, thưa thớt ở hoang mạc và tập trung đông ở ven sông, ven biển, đô thị."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_ck1_h_tf3",
+                  "context": "[Đề cương Câu 3] Vị trí, tự nhiên, dân cư và xã hội Đông Nam Á: Đông Nam Á có phần lục địa và phần hải đảo, nằm giữa Ấn Độ Dương và Thái Bình Dương. Đồng bằng châu thổ, ven biển và đô thị là những địa bàn tập trung dân cư ở nhiều nước. Khu vực có sự đa dạng văn hóa và tôn giáo.",
+                  "statements": [
+                    {
+                      "text": "a) Đông Nam Á chỉ gồm các đảo và quần đảo.",
+                      "answer": false,
+                      "explanation": "Sai. Đông Nam Á gồm cả phần lục địa và phần hải đảo."
+                    },
+                    {
+                      "text": "b) Vị trí giữa hai đại dương thuận lợi cho giao lưu bằng đường biển.",
+                      "answer": true,
+                      "explanation": "Đúng. Nằm trên tuyến hàng hải quốc tế nối Thái Bình Dương và Ấn Độ Dương."
+                    },
+                    {
+                      "text": "c) Nguồn nước và đất phù sa giúp nhiều đồng bằng thuận lợi cho sản xuất và cư trú.",
+                      "answer": true,
+                      "explanation": "Đúng. Tạo nên các vùng nông nghiệp trù phú và mật độ dân số cao."
+                    },
+                    {
+                      "text": "d) Sự đa dạng văn hóa chứng tỏ mọi nước có cùng một tôn giáo.",
+                      "answer": false,
+                      "explanation": "Sai. Khu vực có nhiều tôn giáo khác nhau như Phật giáo, Hồi giáo, Thiên Chúa giáo..."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_ck1_h_tf4",
+                  "context": "[Đề cương Câu 4] Kinh tế Đông Nam Á: Ở nhiều nước Đông Nam Á, sản xuất lúa gạo, chế biến thực phẩm và dịch vụ cảng biển cùng phát triển. Một số địa phương đầu tư kho lạnh và kết nối đường bộ với cảng để đưa nông sản đến thị trường nước ngoài.",
+                  "statements": [
+                    {
+                      "text": "a) Kho lạnh giúp giảm tổn thất của một số nông sản dễ hỏng.",
+                      "answer": true,
+                      "explanation": "Đúng. Bảo quản lạnh kéo dài thời gian tươi và giảm hao hụt sau thu hoạch."
+                    },
+                    {
+                      "text": "b) Phát triển chế biến làm cho giá trị của nông sản xuất khẩu luôn giảm.",
+                      "answer": false,
+                      "explanation": "Sai. Chế biến sâu giúp nâng cao giá trị gia tăng của nông sản."
+                    },
+                    {
+                      "text": "c) Kết nối đường bộ với cảng giúp vận chuyển hàng xuất khẩu thuận lợi hơn.",
+                      "answer": true,
+                      "explanation": "Đúng. Giảm chi phí và thời gian logistics đưa hàng ra cảng biển."
+                    },
+                    {
+                      "text": "d) Việc công nghiệp và dịch vụ tăng vai trò bắt buộc sản lượng nông nghiệp phải giảm.",
+                      "answer": false,
+                      "explanation": "Sai. Tỉ trọng nông nghiệp trong GDP có thể giảm nhưng sản lượng thực tế vẫn có thể tăng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_ck1_h_tf5",
+                  "context": "[Đề cương Câu 5] Hiệp hội các quốc gia Đông Nam Á: ASEAN được thành lập năm 1967. Việt Nam gia nhập năm 1995. Cộng đồng ASEAN được xây dựng trên ba trụ cột là Chính trị – An ninh, Kinh tế và Văn hóa – Xã hội.",
+                  "statements": [
+                    {
+                      "text": "a) Việt Nam là một trong các nước sáng lập ASEAN.",
+                      "answer": false,
+                      "explanation": "Sai. 5 nước sáng lập là Thái Lan, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po; Việt Nam gia nhập năm 1995."
+                    },
+                    {
+                      "text": "b) Hợp tác về giáo dục và văn hóa phù hợp với trụ cột Văn hóa – Xã hội.",
+                      "answer": true,
+                      "explanation": "Đúng. Giáo dục, y tế, văn hóa, thể thao thuộc Cộng đồng Văn hóa – Xã hội ASEAN."
+                    },
+                    {
+                      "text": "c) Sự hình thành Cộng đồng ASEAN đã xóa bỏ mọi chênh lệch phát triển giữa các thành viên.",
+                      "answer": false,
+                      "explanation": "Sai. Chênh lệch trình độ phát triển vẫn là thách thức lớn của ASEAN."
+                    },
+                    {
+                      "text": "d) Trao đổi và tìm sự nhất trí giữa các thành viên thể hiện cơ chế tham vấn và đồng thuận.",
+                      "answer": true,
+                      "explanation": "Đúng. Đây là nguyên tắc hoạt động cơ bản của ASEAN."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_ck1_h_tf6",
+                  "context": "[Đề cương Câu 6] Hoạt động kinh tế đối ngoại của Đông Nam Á (tỉ USD) — Năm 2020: XK 1 200, NK 1 100 | Năm 2022: XK 1 440, NK 1 380 | Năm 2024: XK 1 620, NK 1 500.",
+                  "statements": [
+                    {
+                      "text": "a) Giá trị xuất khẩu tăng qua từng mốc năm trong bảng.",
+                      "answer": true,
+                      "explanation": "Đúng. Xuất khẩu tăng liên tục: 1 200 → 1 440 → 1 620 tỉ USD."
+                    },
+                    {
+                      "text": "b) Năm 2022 khu vực nhập siêu 60 tỉ USD.",
+                      "answer": false,
+                      "explanation": "Sai. Cán cân năm 2022 = 1 440 − 1 380 = +60 tỉ USD → là xuất siêu 60 tỉ USD."
+                    },
+                    {
+                      "text": "c) Tổng kim ngạch năm 2024 là 1 620 tỉ USD.",
+                      "answer": false,
+                      "explanation": "Sai. Tổng kim ngạch 2024 = 1 620 + 1 500 = 3 120 tỉ USD."
+                    },
+                    {
+                      "text": "d) Biểu đồ cột ghép phù hợp để so sánh xuất khẩu và nhập khẩu qua các năm.",
+                      "answer": true,
+                      "explanation": "Đúng. Biểu đồ cột ghép thể hiện tốt 2 đại lượng cùng đơn vị qua các năm."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_ck1_h_s1",
+                  "question": "[Dạng 1 – Cán cân XNK] Dựa vào bảng số liệu đề cương năm 2024 của Đông Nam Á (xuất khẩu 1 620 tỉ USD, nhập khẩu 1 500 tỉ USD) và năm 2022 (xuất khẩu 1 440 tỉ USD, nhập khẩu 1 380 tỉ USD). Hỏi cán cân thương mại năm 2024 tăng thêm bao nhiêu tỉ USD so với năm 2022 (viết số nguyên)?",
+                  "answer": "60",
+                  "explanation": "Cán cân 2024 = 1 620 − 1 500 = 120 tỉ USD. Cán cân 2022 = 1 440 − 1 380 = 60 tỉ USD. Tăng thêm = 120 − 60 = 60 tỉ USD."
+                },
+                {
+                  "id": "d11_ck1_h_s2",
+                  "question": "[Dạng 2 – Tổng kim ngạch XNK] Dựa vào bảng số liệu đề cương năm 2020 (XK 1 200, NK 1 100 tỉ USD) và năm 2024 (XK 1 620, NK 1 500 tỉ USD). Tính mức tăng tuyệt đối của tổng kim ngạch xuất nhập khẩu giai đoạn 2020–2024 (đơn vị: tỉ USD, viết số nguyên).",
+                  "answer": "820",
+                  "explanation": "Tổng 2020 = 2 300 tỉ USD; Tổng 2024 = 3 120 tỉ USD. Mức tăng = 3 120 − 2 300 = 820 tỉ USD."
+                },
+                {
+                  "id": "d11_ck1_h_s3",
+                  "question": "[Dạng 3 – Tốc độ tăng trưởng] Tổng kim ngạch XNK của Đông Nam Á tăng từ 2 300 tỉ USD (năm 2020) lên 3 120 tỉ USD (năm 2024). Lấy năm 2020 = 100%, tính tốc độ tăng trưởng (%) tổng kim ngạch năm 2024 (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "135,7",
+                  "explanation": "Tốc độ tăng trưởng = (3 120 ÷ 2 300) × 100% ≈ 135,7%."
+                },
+                {
+                  "id": "d11_ck1_h_s4",
+                  "question": "[Dạng 4 – Lương thực BQĐN] Một quốc gia Đông Nam Á có sản lượng lúa gạo đạt 43,8 triệu tấn và dân số 99,5 triệu người. Tính sản lượng lương thực bình quân đầu người của quốc gia đó (đơn vị: kg/người, làm tròn đến hàng đơn vị).",
+                  "answer": "440",
+                  "explanation": "Bình quân = (43,8 ÷ 99,5) × 1 000 ≈ 440 kg/người."
+                },
+                {
+                  "id": "d11_ck1_h_s5",
+                  "question": "[Dạng 5 – Mật độ dân số] Khu vực Tây Nam Á có diện tích khoảng 7,0 triệu km² và dân số năm 2020 là 402,5 triệu người. Tính mật độ dân số trung bình của khu vực Tây Nam Á (đơn vị: người/km², dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "57,5",
+                  "explanation": "Mật độ dân số = 402,5 triệu ÷ 7,0 triệu = 57,5 người/km²."
+                },
+                {
+                  "id": "d11_ck1_h_s6",
+                  "question": "[Dạng 6 – Tỉ trọng GDP] Năm 2021, tổng GDP toàn cầu đạt 96 500 tỉ USD; riêng Đức đạt 4 260 tỉ USD và Pháp đạt 2 958 tỉ USD. Tính tổng tỉ trọng (%) GDP của cả Đức và Pháp trong GDP toàn cầu (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "7,5",
+                  "explanation": "Tổng Đức + Pháp = 7 218 tỉ USD. Tỉ trọng = (7 218 ÷ 96 500) × 100% ≈ 7,5%."
+                }
+              ]
+            },
+            "nho": {
+              "mc": [
+                {
+                  "id": "d11_ck1_n_mc1",
+                  "question": "[Đề cương Câu 26] Điều kiện tự nhiên thuận lợi để nuôi thủy sản nước lợ ở Đông Nam Á là",
+                  "options": [
+                    "nhiều vùng đất đỏ xa van thiếu nước.",
+                    "nhiều vùng cửa sông, đầm phá và bãi triều.",
+                    "nhiều đồng cỏ nằm trên cao nguyên.",
+                    "nhiều dãy núi cao ở sâu trong lục địa."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cửa sông, đầm phá, bãi triều có độ mặn phù hợp để nuôi thủy sản nước lợ."
+                },
+                {
+                  "id": "d11_ck1_n_mc2",
+                  "question": "[Đề cương Câu 27] Phát triển công nghiệp chế biến nông sản ở Đông Nam Á giúp",
+                  "options": [
+                    "nâng giá trị sản phẩm và mở rộng thị trường.",
+                    "thay thế hoàn toàn nguồn nguyên liệu trong nước.",
+                    "xóa bỏ ảnh hưởng của biến động giá cả.",
+                    "giảm nhu cầu kiểm soát chất lượng sản phẩm."
+                  ],
+                  "correct": 0,
+                  "explanation": "Chế biến sâu làm tăng giá trị gia tăng, bảo quản lâu hơn và mở rộng thị trường xuất khẩu."
+                },
+                {
+                  "id": "d11_ck1_n_mc3",
+                  "question": "[Đề cương Câu 28] Thuận lợi của Xin-ga-po đối với dịch vụ cảng biển là",
+                  "options": [
+                    "có nhiều sông dài bắt nguồn từ núi cao.",
+                    "giàu quặng sắt ở vùng nội địa.",
+                    "nằm trên tuyến hàng hải quốc tế quan trọng.",
+                    "có nhiều đồng bằng trồng lúa rộng lớn."
+                  ],
+                  "correct": 2,
+                  "explanation": "Xin-ga-po nằm ngay cửa ngõ eo biển Ma-lắc-ca trên tuyến hàng hải quốc tế nhộn nhịp."
+                },
+                {
+                  "id": "d11_ck1_n_mc4",
+                  "question": "[Đề cương Câu 29] Biện pháp phù hợp để duy trì sức hấp dẫn của du lịch biển đảo là",
+                  "options": [
+                    "mở rộng xây dựng trên mọi bãi biển.",
+                    "tăng khai thác cát tại các bãi tắm.",
+                    "tập trung khách vào rạn san hô dễ tổn thương.",
+                    "quản lí rác thải và bảo vệ hệ sinh thái ven biển."
+                  ],
+                  "correct": 3,
+                  "explanation": "Phát triển du lịch bền vững gắn với xử lí rác thải và bảo vệ sinh thái biển."
+                },
+                {
+                  "id": "d11_ck1_n_mc5",
+                  "question": "[Đề cương Câu 30] Ngành điện tử Đông Nam Á tham gia chuỗi sản xuất toàn cầu rõ nhất khi",
+                  "options": [
+                    "nhà máy chỉ dùng thiết bị thủ công trong nước.",
+                    "sản phẩm chỉ được bán tại nơi sản xuất.",
+                    "trao đổi hàng hóa giữa các nước giảm mạnh.",
+                    "linh kiện sản xuất tại một nước được lắp ráp tại nước khác."
+                  ],
+                  "correct": 3,
+                  "explanation": "Phân công lao động theo công đoạn xuyên quốc gia là đặc trưng của chuỗi cung ứng toàn cầu."
+                },
+                {
+                  "id": "d11_ck1_n_mc6",
+                  "question": "[Đề cương Câu 31] Để giảm rủi ro khi phụ thuộc một thị trường xuất khẩu, doanh nghiệp nên",
+                  "options": [
+                    "đa dạng hóa thị trường tiêu thụ.",
+                    "giảm tiêu chuẩn chất lượng sản phẩm.",
+                    "ngừng tìm hiểu nhu cầu ở nước ngoài.",
+                    "tập trung hàng hóa vào một khách hàng."
+                  ],
+                  "correct": 0,
+                  "explanation": "Đa dạng hóa thị trường giúp phân tán rủi ro khi một thị trường biến động."
+                },
+                {
+                  "id": "d11_ck1_n_mc7",
+                  "question": "[Đề cương Câu 32] ASEAN được thành lập vào năm nào?",
+                  "options": [
+                    "1967.",
+                    "1977.",
+                    "1957.",
+                    "1995."
+                  ],
+                  "correct": 0,
+                  "explanation": "ASEAN thành lập ngày 8/8/1967 tại Băng Cốc (Thái Lan)."
+                },
+                {
+                  "id": "d11_ck1_n_mc8",
+                  "question": "[Đề cương Câu 33] Quốc gia nào sau đây là thành viên sáng lập ASEAN?",
+                  "options": [
+                    "Cam-pu-chia.",
+                    "Thái Lan.",
+                    "Việt Nam.",
+                    "Lào."
+                  ],
+                  "correct": 1,
+                  "explanation": "5 nước sáng lập: In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan."
+                },
+                {
+                  "id": "d11_ck1_n_mc9",
+                  "question": "[Đề cương Câu 34] Việt Nam gia nhập ASEAN vào năm nào?",
+                  "options": [
+                    "1995.",
+                    "1967.",
+                    "1984.",
+                    "1999."
+                  ],
+                  "correct": 0,
+                  "explanation": "Việt Nam là thành viên thứ 7 của ASEAN từ ngày 28/7/1995."
+                },
+                {
+                  "id": "d11_ck1_n_mc10",
+                  "question": "[Đề cương Câu 35] Một mục tiêu của ASEAN là",
+                  "options": [
+                    "thống nhất mọi chính sách kinh tế quốc gia.",
+                    "giải quyết bất đồng bằng sức ép quân sự.",
+                    "thúc đẩy hợp tác, phát triển và giữ gìn hòa bình khu vực.",
+                    "xây dựng một quốc gia chung cho cả khu vực."
+                  ],
+                  "correct": 2,
+                  "explanation": "Mục tiêu cốt lõi là hòa bình, ổn định, hợp tác và phát triển kinh tế – xã hội."
+                },
+                {
+                  "id": "d11_ck1_n_mc11",
+                  "question": "[Đề cương Câu 36] Cơ chế ra quyết định cơ bản của ASEAN là",
+                  "options": [
+                    "luân phiên áp đặt quyết định.",
+                    "tham vấn và đồng thuận.",
+                    "quyết định theo quy mô GDP.",
+                    "biểu quyết theo diện tích."
+                  ],
+                  "correct": 1,
+                  "explanation": "Tham vấn và đồng thuận là nguyên tắc hoạt động nền tảng của ASEAN."
+                },
+                {
+                  "id": "d11_ck1_n_mc12",
+                  "question": "[Đề cương Câu 37] Trụ cột nào của Cộng đồng ASEAN trực tiếp thúc đẩy liên kết thị trường?",
+                  "options": [
+                    "Cộng đồng Chính trị – An ninh ASEAN.",
+                    "Cộng đồng Kinh tế ASEAN.",
+                    "Cả ba trụ cột có cùng chức năng này.",
+                    "Cộng đồng Văn hóa – Xã hội ASEAN."
+                  ],
+                  "correct": 1,
+                  "explanation": "Cộng đồng Kinh tế ASEAN (AEC) hướng tới thị trường và cơ sở sản xuất thống nhất."
+                },
+                {
+                  "id": "d11_ck1_n_mc13",
+                  "question": "[Đề cương Câu 38] Thách thức đối với liên kết kinh tế ASEAN là",
+                  "options": [
+                    "thiếu hoàn toàn các đô thị và trung tâm kinh tế.",
+                    "toàn bộ quốc gia có cơ cấu ngành giống nhau.",
+                    "chênh lệch trình độ phát triển giữa các thành viên.",
+                    "vị trí của mọi thành viên cách biệt với biển."
+                  ],
+                  "correct": 2,
+                  "explanation": "Khoảng cách trình độ phát triển giữa các nước ASEAN vẫn còn lớn."
+                },
+                {
+                  "id": "d11_ck1_n_mc14",
+                  "question": "[Đề cương Câu 39] Tổng kim ngạch xuất nhập khẩu được tính bằng",
+                  "options": [
+                    "xuất khẩu trừ nhập khẩu.",
+                    "xuất khẩu cộng nhập khẩu.",
+                    "nhập khẩu chia xuất khẩu.",
+                    "xuất khẩu chia nhập khẩu."
+                  ],
+                  "correct": 1,
+                  "explanation": "Tổng kim ngạch XNK = Xuất khẩu + Nhập khẩu."
+                },
+                {
+                  "id": "d11_ck1_n_mc15",
+                  "question": "[Đề cương Câu 40] Một nền kinh tế xuất khẩu 180 và nhập khẩu 200 tỉ USD có tình trạng",
+                  "options": [
+                    "xuất siêu 20 tỉ USD.",
+                    "cân bằng thương mại.",
+                    "nhập siêu 380 tỉ USD.",
+                    "nhập siêu 20 tỉ USD."
+                  ],
+                  "correct": 3,
+                  "explanation": "Cán cân = 180 − 200 = −20 tỉ USD → nhập siêu 20 tỉ USD."
+                },
+                {
+                  "id": "d11_ck1_n_mc16",
+                  "question": "[Đề cương Câu 41] Để so sánh xuất khẩu và nhập khẩu qua ba năm với cùng đơn vị, dạng biểu đồ phù hợp là",
+                  "options": [
+                    "miền cơ cấu 100%.",
+                    "tháp dân số.",
+                    "cột ghép.",
+                    "tròn một hình."
+                  ],
+                  "correct": 2,
+                  "explanation": "Biểu đồ cột ghép giúp so sánh trực quan 2 chỉ tiêu cùng đơn vị qua nhiều năm."
+                },
+                {
+                  "id": "d11_ck1_n_mc17",
+                  "question": "[Đề cương Câu 42] Lượt khách quốc tế tăng từ 20 lên 30 triệu lượt. Mức tăng so với ban đầu là",
+                  "options": [
+                    "33,3%.",
+                    "150%.",
+                    "50%.",
+                    "10%."
+                  ],
+                  "correct": 2,
+                  "explanation": "Mức tăng tương đối = [(30 − 20) / 20] × 100% = 50%."
+                },
+                {
+                  "id": "d11_ck1_n_mc18",
+                  "question": "[Đề cương Câu 43] Tây Nam Á nằm ở vị trí tiếp giáp giữa ba châu lục nào?",
+                  "options": [
+                    "Châu Âu, châu Mỹ và châu Phi.",
+                    "Châu Á, châu Âu và châu Mỹ.",
+                    "Châu Á, châu Âu và châu Phi.",
+                    "Châu Á, châu Phi và châu Đại Dương."
+                  ],
+                  "correct": 2,
+                  "explanation": "Tây Nam Á nằm ở ngã ba chiến lược của 3 châu lục Á, Âu và Phi."
+                },
+                {
+                  "id": "d11_ck1_n_mc19",
+                  "question": "[Đề cương Câu 44] Eo biển nối vịnh Péc-xích với vịnh Ô-man là",
+                  "options": [
+                    "Gi-bran-ta.",
+                    "Ma-lắc-ca.",
+                    "Hoóc-mút.",
+                    "Bê-rinh."
+                  ],
+                  "correct": 2,
+                  "explanation": "Eo biển Hoóc-mút là cửa ngõ vận chuyển dầu mỏ chiến lược từ vịnh Péc-xích."
+                },
+                {
+                  "id": "d11_ck1_n_mc20",
+                  "question": "[Đề cương Câu 45] Đồng bằng Lưỡng Hà được bồi đắp chủ yếu bởi",
+                  "options": [
+                    "sông Ti-grơ và Ơ-phrát.",
+                    "sông Mê Công và Mê Nam.",
+                    "sông Ấn và sông Hằng.",
+                    "sông Nin và Công-gô."
+                  ],
+                  "correct": 0,
+                  "explanation": "Sông Ti-grơ và sông Ơ-phrát bồi đắp nên đồng bằng Lưỡng Hà màu mỡ."
+                },
+                {
+                  "id": "d11_ck1_n_mc21",
+                  "question": "[Đề cương Câu 46] Khó khăn tự nhiên phổ biến đối với trồng trọt ở Tây Nam Á là",
+                  "options": [
+                    "thiếu nước tưới do khí hậu khô hạn.",
+                    "đất phù sa quá rộng và thường xuyên ngập.",
+                    "mùa đông đóng băng trên toàn khu vực.",
+                    "lũ gió mùa kéo dài ở mọi nơi."
+                  ],
+                  "correct": 0,
+                  "explanation": "Khí hậu nhiệt đới khô và cận nhiệt khô gây thiếu nước ngọt trầm trọng."
+                },
+                {
+                  "id": "d11_ck1_n_mc22",
+                  "question": "[Đề cương Câu 47] Dầu mỏ và khí tự nhiên ở Tây Nam Á tập trung nhiều quanh",
+                  "options": [
+                    "vịnh Péc-xích.",
+                    "vịnh Thái Lan.",
+                    "vịnh Băng-gan.",
+                    "biển Ban-tích."
+                  ],
+                  "correct": 0,
+                  "explanation": "Khu vực quanh vịnh Péc-xích nắm giữ trữ lượng dầu khí lớn bậc nhất thế giới."
+                },
+                {
+                  "id": "d11_ck1_n_mc23",
+                  "question": "[Đề cương Câu 48] Dân cư Tây Nam Á thường đông hơn ở",
+                  "options": [
+                    "vùng trung tâm các hoang mạc lớn.",
+                    "đồng bằng ven sông, ven biển và các đô thị.",
+                    "cao nguyên khô hạn xa các nguồn nước.",
+                    "đỉnh núi cao và các sườn núi hiểm trở."
+                  ],
+                  "correct": 1,
+                  "explanation": "Dân cư tập trung nơi có nguồn nước ngọt, đất canh tác và hoạt động kinh tế phát triển."
+                },
+                {
+                  "id": "d11_ck1_n_mc24",
+                  "question": "[Đề cương Câu 49] Tây Nam Á có ý nghĩa văn hóa – lịch sử nổi bật vì",
+                  "options": [
+                    "mọi quốc gia có cùng một dân tộc và ngôn ngữ.",
+                    "các cộng đồng cư dân đều theo một tôn giáo.",
+                    "là nơi duy nhất có các đô thị cổ ở châu Á.",
+                    "là nơi hình thành nhiều nền văn minh và tôn giáo lớn."
+                  ],
+                  "correct": 3,
+                  "explanation": "Là cái nôi văn minh Lưỡng Hà cổ đại và 3 tôn giáo lớn: Do Thái, Cơ Đốc, Hồi giáo."
+                },
+                {
+                  "id": "d11_ck1_n_mc25",
+                  "question": "[Đề cương Câu 50] Biện pháp phù hợp nhằm giảm áp lực thiếu nước cho trồng trọt ở Tây Nam Á là",
+                  "options": [
+                    "mở rộng cây cần nhiều nước ở hoang mạc.",
+                    "tưới tiết kiệm và lựa chọn cây chịu hạn.",
+                    "đào kênh dẫn nước hở qua vùng hoang mạc.",
+                    "tưới tràn rộng rãi ở vùng khô hạn."
+                  ],
+                  "correct": 1,
+                  "explanation": "Công nghệ tưới nhỏ giọt tiết kiệm nước và giống cây chịu hạn giúp thích ứng khí hậu khô."
+                }
+              ],
+              "tf": [
+                {
+                  "id": "d11_ck1_n_tf1",
+                  "context": "[Nâng cao – Bài 9] Xét các nhận định về Liên minh châu Âu (EU) và đồng tiền chung ơ-rô:",
+                  "statements": [
+                    {
+                      "text": "Hiệp ước Maastricht có hiệu lực năm 1993 đã chính thức thành lập Liên minh châu Âu (EU).",
+                      "answer": true,
+                      "explanation": "Đúng. Ngày 1/11/1993."
+                    },
+                    {
+                      "text": "Tự do lưu thông vốn, hàng hóa, dịch vụ và con người là 4 trụ cột của Thị trường chung châu Âu.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đồng ơ-rô giúp doanh nghiệp trong khu vực đồng tiền chung giảm chi phí chuyển đổi ngoại tệ khi giao dịch.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Không phải tất cả các quốc gia thành viên EU hiện nay đều sử dụng đồng tiền chung ơ-rô.",
+                      "answer": true,
+                      "explanation": "Đúng (mẫu bẫy 4 ý đều Đúng)."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_ck1_n_tf2",
+                  "context": "[Nâng cao – Bài 10] Đánh giá đặc điểm công nghiệp Cộng hòa liên bang Đức:",
+                  "statements": [
+                    {
+                      "text": "Vùng công nghiệp truyền thống Ruhr nằm ở phía đông nước Đức và chuyên về khai thác dầu mỏ.",
+                      "answer": false,
+                      "explanation": "Sai. Vùng Ruhr nằm ở phía tây và gắn với công nghiệp truyền thống than – thép."
+                    },
+                    {
+                      "text": "Đức không có bất kì ngành công nghiệp chế tạo ô tô hay hóa chất nổi tiếng nào.",
+                      "answer": false,
+                      "explanation": "Sai. Ô tô, chế tạo máy và hóa chất là nhóm ngành tiêu biểu hàng đầu của Đức."
+                    },
+                    {
+                      "text": "Tài nguyên dầu mỏ nội địa dồi dào là yếu tố chính giúp công nghiệp chế tạo máy của Đức phát triển.",
+                      "answer": false,
+                      "explanation": "Sai. Lao động lành nghề và năng lực nghiên cứu (R&D) mới là yếu tố hỗ trợ trực tiếp."
+                    },
+                    {
+                      "text": "Biểu đồ tròn một hình là dạng tốt nhất để nhận xét sự thay đổi giá trị sản xuất công nghiệp Đức qua nhiều năm.",
+                      "answer": false,
+                      "explanation": "Sai (mẫu bẫy 4 ý đều Sai). Cần chuỗi số liệu nhiều năm cùng đơn vị và biểu đồ cột/đường."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_ck1_n_tf3",
+                  "context": "[Nâng cao – Bài 11 & 12] Phân tích điều kiện tự nhiên và kinh tế Đông Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Lào có đường bờ biển dài và nhiều cảng nước sâu nhất trong khối ASEAN.",
+                      "answer": false,
+                      "explanation": "Sai. Lào là quốc gia Đông Nam Á duy nhất không giáp biển."
+                    },
+                    {
+                      "text": "Đông Nam Á hải đảo thường chịu động đất, núi lửa do nằm gần ranh giới các mảng kiến tạo.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Cửa sông, đầm phá và bãi triều là điều kiện thuận lợi để nuôi thủy sản nước lợ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Việc bảo vệ rừng ngập mặn giúp chấm dứt hoàn toàn mọi đợt xâm nhập mặn và hoạt động mảng kiến tạo.",
+                      "answer": false,
+                      "explanation": "Sai. Rừng ngập mặn giúp giảm xói lở bờ biển và bảo vệ sinh cảnh thủy sinh, không ngăn được mảng kiến tạo."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_ck1_n_tf4",
+                  "context": "[Nâng cao – Bài 13] Đánh giá cơ chế và thách thức của ASEAN:",
+                  "statements": [
+                    {
+                      "text": "ASEAN thành lập năm 1967 với Thái Lan là một trong 5 nước sáng lập.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Quyết định quan trọng của ASEAN được thông qua bằng cách bỏ phiếu theo quy mô GDP của từng nước.",
+                      "answer": false,
+                      "explanation": "Sai. Cơ chế cơ bản của ASEAN là tham vấn và đồng thuận."
+                    },
+                    {
+                      "text": "Việt Nam gia nhập ASEAN cùng năm thành lập tổ chức là năm 1967.",
+                      "answer": false,
+                      "explanation": "Sai. Việt Nam gia nhập ASEAN năm 1995."
+                    },
+                    {
+                      "text": "Cộng đồng Kinh tế ASEAN trực tiếp thúc đẩy liên kết thị trường nhưng vẫn gặp thách thức chênh lệch trình độ phát triển.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_ck1_n_tf5",
+                  "context": "[Nâng cao – Bài 14] Phân tích bảng số liệu xuất nhập khẩu (tỉ USD) của một quốc gia Đông Nam Á: Năm 2020 (XK 280, NK 260) | Năm 2024 (XK 420, NK 450).",
+                  "statements": [
+                    {
+                      "text": "Năm 2020, quốc gia này bị nhập siêu 20 tỉ USD.",
+                      "answer": false,
+                      "explanation": "Sai. 280 − 260 = +20 tỉ USD → xuất siêu 20 tỉ USD."
+                    },
+                    {
+                      "text": "Tổng kim ngạch XNK năm 2024 giảm xuống còn 30 tỉ USD.",
+                      "answer": false,
+                      "explanation": "Sai. Tổng kim ngạch năm 2024 = 420 + 450 = 870 tỉ USD."
+                    },
+                    {
+                      "text": "Tốc độ tăng trưởng kim ngạch xuất khẩu năm 2024 so với 2020 (lấy 2020 = 100%) đạt 150%.",
+                      "answer": true,
+                      "explanation": "Đúng. (420 / 280) × 100% = 150%."
+                    },
+                    {
+                      "text": "Từ năm 2020 đến 2024, cán cân thương mại chuyển từ xuất siêu sang nhập siêu.",
+                      "answer": true,
+                      "explanation": "Đúng (2020 xuất siêu 20 tỉ; 2024 nhập siêu 30 tỉ)."
+                    }
+                  ]
+                },
+                {
+                  "id": "d11_ck1_n_tf6",
+                  "context": "[Nâng cao – Bài 15] Phân tích vị trí, tự nhiên và giải pháp nông nghiệp Tây Nam Á:",
+                  "statements": [
+                    {
+                      "text": "Eo biển Hoóc-mút nối liền vịnh Péc-xích với vịnh Ô-man có ý nghĩa chiến lược với vận tải dầu mỏ.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Đồng bằng Lưỡng Hà được bồi đắp bởi sông Ti-grơ và sông Ơ-phrát.",
+                      "answer": true,
+                      "explanation": "Đúng."
+                    },
+                    {
+                      "text": "Tưới tràn rộng rãi và đào kênh hở qua hoang mạc là giải pháp tối ưu giúp tiết kiệm nước.",
+                      "answer": false,
+                      "explanation": "Sai. Cần tưới tiết kiệm (nhỏ giọt) và chọn cây chịu hạn; kênh hở gây bốc hơi mất nước."
+                    },
+                    {
+                      "text": "Toàn bộ dân cư Tây Nam Á có cùng một dân tộc và cùng một tôn giáo.",
+                      "answer": false,
+                      "explanation": "Sai. Khu vực có nhiều dân tộc và là cái nôi của nhiều tôn giáo lớn."
+                    }
+                  ]
+                }
+              ],
+              "short": [
+                {
+                  "id": "d11_ck1_n_s1",
+                  "question": "[Dạng 7 – GDP BQĐN] Năm 2021, EU có GDP đạt 17 177 tỉ USD với 447 triệu dân; Đông Nam Á có GDP 3 083 tỉ USD với 668,4 triệu dân. GDP/người của EU cao hơn Đông Nam Á bao nhiêu USD/người (làm tròn đến hàng đơn vị)?",
+                  "answer": "33815",
+                  "explanation": "EU ≈ 38 427 USD/người; ĐNÁ ≈ 4 613 USD/người. Chênh lệch = 38 427 − 4 613 = 33 814 USD/người."
+                },
+                {
+                  "id": "d11_ck1_n_s2",
+                  "question": "[Dạng 8 – Mức tăng tương đối] Giá trị sản xuất công nghiệp của một vùng ở Đức tăng từ 180 tỉ ơ-rô (năm 2015) lên 234 tỉ ơ-rô (năm 2022). Tính mức tăng tương đối (%) trong giai đoạn này (viết số nguyên).",
+                  "answer": "30",
+                  "explanation": "Mức tăng (%) = [(234 − 180) ÷ 180] × 100% = 30%."
+                },
+                {
+                  "id": "d11_ck1_n_s3",
+                  "question": "[Dạng 9 – Tỉ lệ dân thành thị] Một quốc gia Tây Nam Á có tổng số dân 85 triệu người, trong đó dân số nông thôn là 13,6 triệu người. Tính tỉ lệ dân thành thị (%) của quốc gia đó (viết số nguyên).",
+                  "answer": "84",
+                  "explanation": "Dân thành thị = 85 − 13,6 = 71,4 triệu người. Tỉ lệ = (71,4 ÷ 85) × 100% = 84%."
+                },
+                {
+                  "id": "d11_ck1_n_s4",
+                  "question": "[Dạng 10 – Gia tăng tự nhiên] Một quốc gia Đông Nam Á có tỉ suất sinh thô là 18,4‰ và tỉ suất tử thô là 6,4‰. Tính tỉ suất gia tăng dân số tự nhiên theo đơn vị % (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "1,2",
+                  "explanation": "Gia tăng tự nhiên (‰) = 18,4 − 6,4 = 12‰. Đổi sang %: 12 ÷ 10 = 1,2%."
+                },
+                {
+                  "id": "d11_ck1_n_s5",
+                  "question": "[Dạng 11 – Năng suất cây trồng] Năm 2022, sản lượng lúa của một quốc gia Đông Nam Á đạt 42,7 triệu tấn trên diện tích thu hoạch 7,1 triệu ha. Tính năng suất lúa theo đơn vị tạ/ha (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "60,1",
+                  "explanation": "Năng suất = (42,7 ÷ 7,1) tấn/ha ≈ 6,014 tấn/ha. Nhân 10 đổi sang tạ/ha ≈ 60,1 tạ/ha."
+                },
+                {
+                  "id": "d11_ck1_n_s6",
+                  "question": "[Tổng hợp – XNK] Tổng kim ngạch XNK của một nước ASEAN đạt 545 tỉ USD và xuất siêu 19 tỉ USD. Tính tỉ trọng (%) kim ngạch nhập khẩu trong tổng kim ngạch XNK (dùng dấu phẩy, làm tròn 1 chữ số thập phân).",
+                  "answer": "48,3",
+                  "explanation": "NK = (545 − 19) ÷ 2 = 263 tỉ USD. Tỉ trọng NK = (263 ÷ 545) × 100% ≈ 48,3%."
+                },
+                {
+                  "id": "d11_ck1_n_s7",
+                  "question": "[Tổng hợp – Dân số] Một nước Đông Nam Á có diện tích 331,2 nghìn km² và dân số 99,5 triệu người. Nếu tỉ suất gia tăng dân số tự nhiên là 0,9%, sau 1 năm mật độ dân số tăng thêm bao nhiêu người/km² (dùng dấu phẩy, làm tròn 1 chữ số thập phân)?",
+                  "answer": "2,7",
+                  "explanation": "Dân tăng thêm = 99,5 × 0,9% = 0,8955 triệu người. Mật độ tăng = 895 500 ÷ 331 200 ≈ 2,7 người/km²."
+                },
+                {
+                  "id": "d11_ck1_n_s8",
+                  "question": "[Tổng hợp – Lương thực] Một nước có dân số 70 triệu người và sản lượng lương thực 31,5 triệu tấn. Nếu sản lượng tăng 8% còn dân số tăng 1%, thì sản lượng lương thực bình quân đầu người mới đạt bao nhiêu kg/người (làm tròn đến hàng đơn vị)?",
+                  "answer": "481",
+                  "explanation": "Sản lượng mới = 34,02 triệu tấn; dân số mới = 70,7 triệu người. Bình quân = (34,02 ÷ 70,7) × 1 000 ≈ 481 kg/người."
+                }
+              ]
+            }
+          }
+        }
+      ]
     },
     {
       "id": "ktpl",
