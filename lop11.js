@@ -1,39 +1,79 @@
 /*
- * [AI_CONTENT_GUIDE] — HƯỚNG DẪN NẠP DỮ LIỆU CHO AI
- * - Mỗi khối lớp nằm ở một file riêng: lop1.js ... lop12.js
- * - Khi người dùng yêu cầu thêm bài học/câu hỏi cho lớp nào, dùng Python đọc nhanh cấu trúc và chèn vào đúng file lop<N>.js đó (KHÔNG đọc thủ công toàn bộ file).
- * - Cấu trúc mỗi môn học có 2 mảng tách biệt:
- *   1) `lessons`: Kho bài học tổng quát đầy đủ kiến thức SGK (KHÔNG xóa hay cắt gọt khi thêm ma trận).
- *      {
- *        id: "baiX",
- *        title: "Bài X: Tên bài học",
- *        summaryHtml: "<p>Tóm tắt chắt lọc SGK cho nút Đọc nội dung</p>",
- *        levels: {
- *          hieu: {
- *            mc: [ { id, question, options: [A,B,C,D], correct: 0..3, explanation } ], // Chuẩn: 12 câu
- *            tf: [ { id, context, statements: [{ text, answer: true/false, explanation } x4] } ], // Chuẩn: 4 câu
- *            short: [ { id, question, answer: "...", explanation } ] // Chuẩn: 4 câu (CHỈ dùng khi hasCalculation: true)
- *          },
- *          nho: {
- *            mc: [ ... ],   // Chuẩn: 24 câu (gấp đôi mức Hiểu, xoáy sâu chi tiết)
- *            tf: [ ... ],   // Chuẩn: 8 câu
- *            short: [ ... ] // Chuẩn: 8 câu (nếu hasCalculation: true)
+ * [AI_CONTENT_GUIDE] — QUY TRÌNH BẮT BUỘC KHI NẠP DỮ LIỆU CHO AI (v2.0)
+ * ĐỌC KĨ TOÀN BỘ HƯỚNG DẪN NÀY TRƯỚC KHI SỬA FILE lop<N>.js!
+ *
+ * 1) KIẾN TRÚC FILE & QUY TẮC CHÈN AN TOÀN:
+ *    - Mỗi khối lớp là 1 file riêng: lop1.js ... lop12.js (dữ liệu nằm trong `window.STUDY_DATA[<N>]`).
+ *    - Dùng Python đọc JSON sau `window.STUDY_DATA[<N>] = ` (KHÔNG sửa thủ công bằng tay trên file lớn).
+ *    - TUYỆT ĐỐI KHÔNG xoá, cắt gọt hay ghi đè các môn học / bài học đã có sẵn nếu người dùng không yêu cầu.
+ *
+ * 2) PHÂN BIỆT RÕ 2 MẢNG TÁCH BIỆT TRONG MỖI MÔN (`lessons` vs `matrices`) — RẤT DỄ NHẦM!:
+ *    [A] `lessons`: CHỈ chứa CÁC BÀI HỌC TỔNG QUÁT RIÊNG LẺ theo SGK.
+ *        - BẮT BUỘC tách MỖI BÀI thành 1 phần tử riêng trong mảng (`bai1`, `bai2`, `bai3`, ...).
+ *        - CẤM gộp nhiều bài ("Đề cương Bài 1–6", "Ôn tập Chương 1–3") thành 1 phần tử duy nhất trong `lessons`
+ *          (nếu gộp sẽ làm nút "← Bài trước / Bài tiếp →" bị khoá và không ôn theo từng bài được!).
+ *        - Cấu trúc chuẩn 1 bài học:
+ *          {
+ *            "id": "baiX",
+ *            "title": "Bài X: Tên bài học đầy đủ theo SGK",
+ *            "summaryHtml": "<div>...</div>",
+ *            "levels": {
+ *              "hieu": { "mc": [12 câu], "tf": [4 câu x 4 ý], "short": [4 câu nếu hasCalculation: true, ngược lại []] },
+ *              "nho":  { "mc": [24 câu], "tf": [8 câu x 4 ý], "short": [8 câu nếu hasCalculation: true, ngược lại []] }
+ *            }
  *          }
- *          // KHÔNG tạo mức "vandung" trong file data — app tự động gộp Hiểu + Nhớ và trộn ngẫu nhiên!
- *        }
- *      }
- *   2) `matrices` (tùy chọn): Ôn trọng tâm theo Ma trận đề thi (Giữa kì 1, Cuối kì 1, Giữa kì 2, Cuối kì 2).
- *      {
- *        id: "gk1" | "ck1" | "gk2" | "ck2",
- *        period: "Cuối kì 1",
- *        title: "Ma trận Cuối kì 1 (2025–2026)",
- *        summaryHtml: "<p>Tóm tắt đúng trọng tâm & tỉ lệ kiến thức cần học theo ma trận</p>",
- *        levels: { hieu: { mc, tf, short }, nho: { mc, tf, short } } // Sinh câu hỏi bám sát ma trận
- *      }
- * - CHUẨN ĐỘ KHÓ CÂU HỎI (BẮT BUỘC):
- *   + Trắc nghiệm nhiều lựa chọn (`mc` — MỌI MÔN): CẤM viết đáp án đúng dài/giải thích chi tiết hơn hẳn 3 đáp án nhiễu (tránh đoán mò theo độ dài). Bốn phương án A/B/C/D phải có độ dài, cấu trúc ngữ pháp và mức độ chi tiết tương đương nhau — hoặc chủ động để đáp án đúng ngắn hơn các phương án nhiễu.
- *   + Đúng/Sai (`tf` — MỌI MÔN): Bắt buộc viết nhận định sắc bén, có bẫy khái niệm/nhân quả/số liệu theo chuẩn THPT 2025. Phải đảo mẫu đáp án khó đoán (troll), KHÔNG lặp lại mãi Đ-Đ-S-Đ; phải xen kẽ đa dạng cả Đ-Đ-Đ-Đ (4 Đúng), S-S-S-S (4 Sai), S-Đ-Đ-S, Đ-S-S-Đ, S-S-Đ-Đ, Đ-S-Đ-S, v.v.
- *   + Trả lời ngắn (`short` — môn hasCalculation: true): Bắt buộc ra bài toán nhiều bước (2–3 bước) sát đề thi trên lớp như tính cán cân XNK & tổng kim ngạch, mật độ dân số (người/km²), GDP/người (quy đổi tỉ USD & triệu người ra USD/người), tỉ trọng (%) hoặc chênh lệch tỉ USD so với thế giới, tỉ lệ/quy mô dân số thành thị – nông thôn, tốc độ tăng trưởng & mức tăng GDP, cơ cấu ngành. Luôn ghi rõ quy tắc làm tròn và dấu phẩy thập phân (vd 12,5).
+ *        - KHÔNG tạo mức "vandung" trong file data — app tự gộp Hiểu + Nhớ và trộn ngẫu nhiên!
+ *
+ *    [B] `matrices`: CHỈ chứa ĐỀ CƯƠNG ÔN TẬP / MA TRẬN ĐỀ THI (Giữa kì 1, Cuối kì 1, Giữa kì 2, Cuối kì 2).
+ *        - Khi người dùng gửi file **Đề cương** hoặc **Ma trận** (vd: "Đề cương ôn tập HKI", "Ma trận CKI"),
+ *          BẮT BUỘC chèn vào mảng `matrices`, KHÔNG ĐƯỢC nhét nhầm vào `lessons` (nếu nhét nhầm, mục
+ *          "Ôn Ma trận" màu vàng trong app sẽ báo trống!).
+ *        - Cấu trúc chuẩn 1 ma trận / đề cương:
+ *          {
+ *            "id": "gk1" | "ck1" | "gk2" | "ck2",
+ *            "period": "Giữa kì 1" | "Cuối kì 1" | "Giữa kì 2" | "Cuối kì 2",
+ *            "title": "Ma trận / Đề cương Cuối kì 1 (2026–2027)",
+ *            "summaryHtml": "<div>Bảng ma trận, tỉ lệ NB/TH/VD, công thức hoặc dàn ý tự luận trọng tâm</div>",
+ *            "levels": {
+ *              "hieu": { "mc": [...], "tf": [...], "short": [...] }, // Nếu có Ma trận: chia đúng số câu NB/TH/VD
+ *              "nho":  { "mc": [...], "tf": [...], "short": [...] }  // Nếu có Đề cương: chép đủ câu gốc + thêm câu nâng cao
+ *            }
+ *          }
+ *
+ * 3) CHUẨN NỘI DUNG `summaryHtml` (PHẦN "ĐỌC NỘI DUNG"):
+ *    - Môn Lịch sử, Địa lí: trình bày rõ mục `<h3>`, gạch đầu dòng `<ul>`, in đậm mốc thời gian/số liệu/từ khoá.
+ *    - Môn GDCD / Kinh tế – Pháp luật (KTPL): KHÔNG ĐƯỢC TÓM TẮT CẮT GỌT SƠ SÀI! Phải ghi đầy đủ khái niệm,
+ *      đặc điểm, biểu hiện, nguyên nhân, hậu quả, trách nhiệm công dân bám sát từng ý SGK, kèm **khung màu tím**
+ *      mô phỏng bảng "Em cần nhớ" cuối mỗi bài:
+ *      `<div class="bg-purple-50 border-2 border-purple-300 rounded-xl p-4 my-4 shadow-sm">...</div>`
+ *
+ * 4) CHUẨN ĐỘ KHÓ & CHỐNG ĐOÁN MÒ CÂU HỎI (BẮT BUỘC CHO MỌI MÔN):
+ *    - [TRẮC NGHIỆM `mc`]:
+ *      + CẤM viết đáp án đúng dài, giải thích chi tiết hơn hẳn 3 đáp án nhiễu (lỗi lộ đáp án theo độ dài!).
+ *      + Bốn phương án A/B/C/D phải có độ dài, cấu trúc ngữ pháp và mức độ chi tiết tương đương nhau
+ *        (tỉ lệ độ dài câu đúng / trung bình 3 câu nhiễu ≈ 0,85–1,15×; KHÔNG câu nào vượt quá 1,25×).
+ *      + Phân bố đều để câu đúng đôi khi là câu dài nhất (~20–25%), đôi khi nằm giữa (~50–60%),
+ *        đôi khi là câu ngắn nhất (~20–25%). CẤM để câu đúng luôn dài nhất hoặc luôn ngắn nhất!
+ *      + Nâng độ khó: dùng tình huống thực tế gây phân vân (với KTPL/GDCD có câu liên hệ đạo đức và bối cảnh 2026).
+ *    - [ĐÚNG/SAI `tf`]:
+ *      + Mỗi câu gồm `context` (tình huống/tư liệu) + đúng 4 nhận định `statements` (`text`, `answer`: true/false, `explanation`).
+ *      + BẮT BUỘC đảo mẫu đáp án khó đoán (troll) — KHÔNG lặp lại mãi Đ-Đ-S-Đ!
+ *        Xen kẽ đa dạng: Đ-Đ-Đ-Đ (4 Đúng), S-S-S-S (4 Sai), S-Đ-Đ-S, Đ-S-S-Đ, S-S-Đ-Đ, Đ-Đ-S-S, Đ-S-Đ-S, S-Đ-Đ-Đ, Đ-Đ-Đ-S.
+ *    - [TRẢ LỜI NGẮN `short` — CHỈ dùng khi môn có `"hasCalculation": true`]:
+ *      + Môn không tính toán (Sử, GDCD, KTPL, Văn, Anh...) để `"short": []`.
+ *      + Môn tính toán (Địa, Toán, Lí, Hoá...) bắt buộc ra bài toán nhiều bước (2–3 bước) sát đề thi trên lớp:
+ *        cán cân XNK & tổng kim ngạch, mật độ dân số, GDP/người (quy đổi đơn vị), tỉ trọng (%) so với thế giới,
+ *        tỉ lệ/quy mô dân số thành thị – nông thôn, tốc độ tăng trưởng & mức tăng GDP, cơ cấu ngành.
+ *        Luôn ghi rõ quy tắc làm tròn và dùng dấu phẩy thập phân (vd: 12,5).
+ *
+ * 5) CHECKLIST TỰ KIỂM TRA BẮT BUỘC TRƯỚC KHI TRẢ FILE CHO NGƯỜI DÙNG:
+ *    - [ ] Đã tách riêng từng bài học (`bai1`, `bai2`, ...) trong `lessons` chưa? (KHÔNG gộp nhiều bài thành 1!)
+ *    - [ ] Nếu là đề cương/ma trận, đã đưa vào `matrices` (KHÔNG phải `lessons`) chưa?
+ *    - [ ] Đủ số câu chuẩn mỗi bài (`hieu`: 12 mc + 4 tf; `nho`: 24 mc + 8 tf) và đúng schema chưa?
+ *    - [ ] Đã đo bằng Python đảm bảo không có câu `mc` nào bị lộ đáp án theo độ dài (ratio >= 1,25× = 0)?
+ *    - [ ] Các câu `tf` có đa dạng mẫu đáp án troll (không lặp mãi 1 mẫu) chưa?
+ *    - [ ] Đã chạy `node -c lop<N>.js` kiểm tra không lỗi cú pháp JavaScript chưa?
+ *    - [ ] Đã cập nhật đúng file `lop<N>.js` và báo người dùng chỉ cần upload đè file đó lên GitHub Pages chưa?
  */
 window.STUDY_DATA = window.STUDY_DATA || {};
 window.STUDY_DATA[11] = {
@@ -20934,10 +20974,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b1_n_mc5",
                   "question": "Một quán cà phê quảng cáo: '100% nguyên liệu hữu cơ sạch nhất khu vực, quán khác toàn pha hoá chất'. Dù quán có dùng hạt cà phê sạch thật, yếu tố nào khiến câu quảng cáo này rơi vào cạnh tranh không lành mạnh?",
                   "options": [
-                    "Khẳng định '100% hữu cơ' chưa có giấy phép nhập khẩu, bất chấp chuẩn mực đạo đức.",
-                    "Đưa thông tin so sánh không có cơ sở và gièm pha, hạ uy tín của các doanh nghiệp khác.",
-                    "Quán không ghi rõ giờ mở cửa trong nội dung quảng cáo.",
-                    "Giá cà phê của quán cao hơn mặt bằng chung, trên cùng phân khúc thị trường."
+                    "Khẳng định sản phẩm hữu cơ khi chưa có giấy phép nhập khẩu.",
+                    "So sánh vô căn cứ và gièm pha, hạ uy tín doanh nghiệp khác.",
+                    "Không ghi rõ khung giờ mở cửa trên nội dung quảng cáo quán.",
+                    "Mức giá cà phê của quán cao hơn mặt bằng chung khu vực."
                   ],
                   "correct": 1,
                   "explanation": "Gièm pha, ám chỉ sai sự thật làm xấu hình ảnh đối thủ cạnh tranh là hành vi bị cấm dù doanh nghiệp có ưu điểm thật."
@@ -20982,10 +21022,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b1_n_mc9",
                   "question": "Một bạn học sinh nói: 'Cạnh tranh chỉ có ở giữa người bán với người bán thôi, còn người mua không tham gia cạnh tranh'. Nhận xét nào sau đây phản bác chính xác nhất?",
                   "options": [
-                    "Cạnh tranh chỉ tồn tại trong ngành công nghiệp nặng, với mục tiêu duy nhất là duy trì quy mô cũ mà không nâng chất lượng.",
-                    "Người mua chỉ cạnh tranh khi đi siêu thị dịp Tết, trong bối cảnh các doanh nghiệp cùng hoạt động trên một phân khúc thị trường.",
-                    "Cạnh tranh diễn ra giữa các chủ thể kinh tế nói chung: người bán cạnh tranh nhau để bán được hàng giá tốt nhất, người mua cũng cạnh tranh nhau để mua được hàng hiếm hoặc giá rẻ nhất.",
-                    "Người mua không bao giờ muốn mua hàng giá rẻ hơn, nhằm củng cố vị thế thương mại và mở rộng khả năng kiểm soát giá cả."
+                    "Cạnh tranh chỉ tồn tại trong ngành công nghiệp nặng và sản xuất lớn, không liên quan đến mua bán hàng tiêu dùng hằng ngày.",
+                    "Người mua chỉ tham gia cạnh tranh trong các dịp khuyến mại lễ Tết, khi số lượng mặt hàng giảm giá được mở bán giới hạn.",
+                    "Cạnh tranh diễn ra giữa các chủ thể kinh tế: người bán ganh đua để bán giá tốt, người mua cũng cạnh tranh để mua hàng hợp lí.",
+                    "Người mua luôn ở thế thụ động chấp nhận mọi mức giá niêm yết nên không bao giờ tạo ra áp lực cạnh tranh trên thị trường."
                   ],
                   "correct": 2,
                   "explanation": "Theo lí thuyết kinh tế thị trường, cạnh tranh tồn tại giữa người bán với nhau, giữa người mua với nhau và giữa người bán với người mua."
@@ -21126,10 +21166,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b1_n_mc21",
                   "question": "Câu tục ngữ 'Thương trường như chiến trường' nếu hiểu theo hướng tích cực trong nền kinh tế hiện đại nên gắn liền với điều kiện nào?",
                   "options": [
-                    "Không bao giờ hợp tác với bất kì đối tác nào, khi thiếu sự quản lí của pháp luật.",
-                    "Dùng mọi thủ đoạn để triệt hạ đối thủ.",
-                    "Giấu kín toàn bộ thông tin về thành phần sản phẩm, theo cơ chế tự do tuyệt đối.",
-                    "Ganh đua quyết liệt về năng suất, chất lượng, sáng tạo nhưng luôn trong khuôn khổ pháp luật và đạo đức kinh doanh."
+                    "Hạn chế hợp tác với mọi đối tác bên ngoài để tránh bị chia sẻ lợi thế cạnh tranh.",
+                    "Dùng mọi thủ đoạn để triệt hạ đối thủ và chiếm lĩnh hoàn toàn thị phần kinh doanh.",
+                    "Giấu kín thông tin về thành phần sản phẩm để duy trì lợi thế riêng trước đối thủ.",
+                    "Ganh đua về năng suất, chất lượng, sáng tạo trong khuôn khổ pháp luật và đạo đức."
                   ],
                   "correct": 3,
                   "explanation": "Cạnh tranh quyết liệt nhưng phải lành mạnh, tuân thủ luật pháp và đạo đức."
@@ -21529,9 +21569,9 @@ window.STUDY_DATA[11] = {
                   "question": "Khi người tiêu dùng dự đoán giá vàng hoặc giá gạo sẽ tăng mạnh vào tháng tới (kì vọng tương lai), cầu hiện tại thường có xu hướng gì?",
                   "options": [
                     "Chuyển toàn bộ sang mua hàng xa xỉ.",
-                    "Giảm xuống ngay lập tức.",
-                    "Giữ nguyên tuyệt đối.",
-                    "Tăng lên do tâm lí mua trước để tích trữ."
+                    "Giảm xuống ngay lập tức để chờ giá.",
+                    "Giữ nguyên tuyệt đối không thay đổi.",
+                    "Tăng lên do tâm lí mua tích trữ."
                   ],
                   "correct": 3,
                   "explanation": "Kì vọng giá tương lai tăng thường đẩy cầu hiện tại tăng lên."
@@ -21891,10 +21931,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b2_n_mc21",
                   "question": "Tại sao người bán thường tổ chức 'đặt trước (pre-order)' cho các sản phẩm công nghệ mới năm 2026?",
                   "options": [
-                    "Để tránh nộp thuế, dựa trên dự đoán chủ quan mà không xét tới khả năng thanh toán thực tế.",
-                    "Để chứng minh rằng cung không phụ thuộc vào cầu.",
-                    "Để đo lường chính xác hơn lượng cầu thực tế và chủ động điều chỉnh quy mô cung, tránh tồn kho hoặc thiếu hụt.",
-                    "Để ép người tiêu dùng bỏ tiền mà không giao hàng, bất kể khả năng thanh toán thực tế."
+                    "Để giảm nghĩa vụ thuế phải nộp cho Nhà nước trong kì kinh doanh.",
+                    "Để chứng minh rằng quy luật cung hoàn toàn độc lập với sức mua cầu.",
+                    "Để đo lượng cầu thực tế và chủ động điều chỉnh quy mô cung hợp lí.",
+                    "Để ép người tiêu dùng thanh toán trước dù chưa chắc giao đủ hàng."
                   ],
                   "correct": 2,
                   "explanation": "Pre-order giúp doanh nghiệp dự báo cầu, lên kế hoạch cung hiệu quả và tối ưu nguồn lực."
@@ -22416,10 +22456,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b3_n_mc1",
                   "question": "Nếu thu nhập danh nghĩa của một nhân viên tăng 5% trong năm 2026 nhưng mức lạm phát chung (CPI) là 8%, nhận định nào phản ánh đúng thực tế đời sống của họ?",
                   "options": [
-                    "Họ giàu hơn nhờ lạm phát, khi chỉ số CPI giữ ở mức ổn định.",
-                    "Thu nhập thực tế tăng thêm 3%, xét trên phạm vi toàn nền kinh tế.",
-                    "Không hề có sự thay đổi nào về mức sống, mà không ảnh hưởng đến sức mua.",
-                    "Sức mua thực tế giảm xuống khoảng 3%, họ mua được ít hàng hoá hơn dù cầm nhiều tiền hơn."
+                    "Người lao động trở nên giàu hơn nhờ tác động tích cực của lạm phát.",
+                    "Thu nhập thực tế của nhân viên tăng thêm khoảng 3% so với năm cũ.",
+                    "Không hề có bất kì sự thay đổi nào về mức sống hay sức mua.",
+                    "Sức mua thực tế giảm khoảng 3%, mua được ít hàng hoá hơn trước."
                   ],
                   "correct": 3,
                   "explanation": "Khi tốc độ tăng giá cao hơn tốc độ tăng lương, thu nhập thực tế (sức mua) bị sụt giảm."
@@ -22938,10 +22978,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b4_h_mc2",
                   "question": "Một sinh viên mới tốt nghiệp đại học, đang trong 2 tháng gửi hồ sơ và phỏng vấn tìm công việc phù hợp với chuyên ngành. Trường hợp này thuộc loại hình thất nghiệp nào?",
                   "options": [
-                    "Thất nghiệp cơ cấu.",
+                    "Thất nghiệp cơ cấu công nghệ.",
                     "Thất nghiệp tạm thời (cọ xát).",
-                    "Thất nghiệp chu kì.",
-                    "Thất nghiệp vĩnh viễn."
+                    "Thất nghiệp chu kì suy thoái.",
+                    "Thất nghiệp tự nguyện lâu dài."
                   ],
                   "correct": 1,
                   "explanation": "Thời gian chuyển tiếp giữa đi học và đi làm hoặc chuyển việc là thất nghiệp tạm thời."
@@ -23181,10 +23221,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b4_n_mc1",
                   "question": "Năm 2026, nhiều doanh nghiệp công nghệ và ngân hàng tại Việt Nam tuyển dụng ít nhân sự sơ cấp hơn do các công cụ AI đã làm tốt các tác vụ cơ bản như viết nháp, tổng hợp dữ liệu, nhưng lại khát nhân lực biết quản trị AI và phân tích chiến lược. Hiện tượng này phản ánh loại thất nghiệp nào?",
                   "options": [
-                    "Thất nghiệp hoàn toàn.",
-                    "Thất nghiệp chu kì.",
-                    "Thất nghiệp tự nguyện.",
-                    "Thất nghiệp cơ cấu do thay đổi công nghệ."
+                    "Thất nghiệp hoàn toàn do suy thoái.",
+                    "Thất nghiệp chu kì theo mùa vụ.",
+                    "Thất nghiệp tự nguyện khi đổi việc.",
+                    "Thất nghiệp cơ cấu do công nghệ."
                   ],
                   "correct": 3,
                   "explanation": "Sự lệch pha giữa kĩ năng người lao động có và kĩ năng công nghệ mới cần chính là thất nghiệp cơ cấu."
@@ -23253,10 +23293,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b4_n_mc7",
                   "question": "Khi kinh tế suy thoái làm tăng thất nghiệp chu kì, nhóm doanh nghiệp nào thường bị tác động dây chuyền tiếp theo?",
                   "options": [
-                    "Các cơ quan bảo hiểm không chịu áp lực gì, bất kể trình độ kĩ năng cá nhân.",
-                    "Các ngành bán lẻ, dịch vụ ăn uống, giải trí vì người thất nghiệp buộc phải thắt chặt chi tiêu.",
-                    "Không doanh nghiệp nào khác bị ảnh hưởng, khi không có nhu cầu tìm việc làm.",
-                    "Chỉ riêng ngành sản xuất máy tính."
+                    "Các cơ quan bảo hiểm xã hội giảm hoàn toàn áp lực chi trả.",
+                    "Các ngành bán lẻ, ăn uống, giải trí vì sức mua bị thu hẹp.",
+                    "Mọi doanh nghiệp thuộc tất cả các ngành đều tăng doanh thu.",
+                    "Chỉ riêng ngành sản xuất máy tính và linh kiện điện tử."
                   ],
                   "correct": 1,
                   "explanation": "Thu nhập giảm kéo tổng cầu tiêu dùng giảm, tác động dây chuyền sang các ngành dịch vụ và sản xuất khác."
@@ -23301,10 +23341,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b4_n_mc11",
                   "question": "Một gia đình có người lao động chính bị mất việc. Về mặt xã hội và gia đình, điều gì giúp giảm tác động tiêu cực nhất?",
                   "options": [
-                    "Chia sẻ, động viên tinh thần, cắt giảm chi tiêu không thiết yếu và tích cực tìm kiếm cơ hội học nghề/việc làm mới.",
-                    "Bỏ cuộc và không đi tìm việc nữa.",
-                    "Giấu kín tình trạng thất nghiệp và vay nợ nặng lãi để giữ sĩ diện, trong giai đoạn kinh tế ổn định.",
-                    "Đổ lỗi hoàn toàn cho nhau khiến căng thẳng kéo dài."
+                    "Chia sẻ động viên, giảm chi không thiết yếu, tìm việc mới.",
+                    "Bỏ cuộc hoàn toàn và không còn muốn đi tìm việc nữa.",
+                    "Giấu kín chuyện mất việc, vay nóng để giữ thể diện.",
+                    "Đổ lỗi cho nhau khiến căng thẳng gia đình kéo dài."
                   ],
                   "correct": 0,
                   "explanation": "Ổn định tâm lí, tài chính và chủ động tìm hướng chuyển đổi là cách ứng xử lành mạnh."
@@ -23325,10 +23365,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b4_n_mc13",
                   "question": "Một công ty khởi nghiệp bị sập vì mô hình kinh doanh sai lầm dẫn đến 30 nhân viên mất việc. Xét theo nguyên nhân, 30 nhân viên này chịu tác động của yếu tố nào?",
                   "options": [
-                    "Tất cả đều không thuộc lực lượng lao động, bất kể trình độ kĩ năng cá nhân.",
-                    "Chủ quan do bản thân 30 nhân viên đều vi phạm kỉ luật.",
-                    "Khách quan đối với bản thân người lao động do cơ sở sản xuất kinh doanh đóng cửa.",
-                    "Thất nghiệp tự nguyện."
+                    "Tất cả đều không còn thuộc lực lượng lao động của xã hội.",
+                    "Chủ quan do bản thân 30 nhân viên đều vi phạm kỉ luật nặng.",
+                    "Khách quan do cơ sở sản xuất kinh doanh buộc phải đóng cửa.",
+                    "Thất nghiệp tự nguyện vì nhân viên muốn tìm chỗ lương cao hơn."
                   ],
                   "correct": 2,
                   "explanation": "Cơ sở kinh doanh đóng cửa là nguyên nhân khách quan khiến người lao động mất việc."
@@ -23349,10 +23389,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b4_n_mc15",
                   "question": "Khi bàn về việc ứng dụng AI trong năm 2026, nhận định nào cân bằng và khách quan nhất?",
                   "options": [
-                    "AI có thể gây thất nghiệp cơ cấu ở các việc lặp lại nhưng đồng thời tăng năng suất và mở ra các vị trí việc làm mới đòi hỏi tư duy sáng tạo, quản trị và đạo đức.",
-                    "Nhà nước nên cấm hoàn toàn việc dùng AI trong công ty, bất kể trình độ chuyên môn, kĩ năng công nghệ và thái độ kỉ luật.",
-                    "AI chỉ tạo ra thất nghiệp hàng loạt và không mang lại lợi ích nào, mà không gây bất kì áp lực nào lên quỹ bảo hiểm và ngân sách xã hội.",
-                    "AI không bao giờ thay đổi thị trường lao động, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập."
+                    "AI gây thất nghiệp cơ cấu ở việc lặp lại nhưng cũng tạo việc làm mới đòi hỏi sáng tạo, quản trị và đạo đức.",
+                    "Nhà nước nên cấm hoàn toàn doanh nghiệp ứng dụng AI nhằm giữ nguyên cơ cấu lao động thủ công hiện tại.",
+                    "AI chỉ tạo ra thất nghiệp hàng loạt và hoàn toàn không mang lại lợi ích năng suất nào cho xã hội.",
+                    "AI hoàn toàn không tác động tới cơ cấu việc làm nên người lao động không cần cập nhật kĩ năng mới."
                   ],
                   "correct": 0,
                   "explanation": "Cân bằng giữa cơ hội năng suất và thách thức đào tạo lại lực lượng lao động."
@@ -23445,10 +23485,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b4_n_mc23",
                   "question": "Một người nghỉ việc ở thành phố lớn về quê lập trang trại trồng rau sạch đạt chuẩn và thuê thêm 5 lao động địa phương. Đóng góp của họ đối với vấn đề thất nghiệp là gì?",
                   "options": [
-                    "Làm tăng tỉ lệ thất nghiệp ở thành phố, bất kể trình độ kĩ năng cá nhân.",
-                    "Không chỉ tự giải quyết việc làm cho bản thân mà còn tạo thêm việc làm mới cho cộng đồng.",
-                    "Gây lãng phí tài nguyên đất nông nghiệp, khi không có nhu cầu tìm việc làm.",
-                    "Thuộc loại hình thất nghiệp cơ cấu, mà không liên quan tới công nghệ mới."
+                    "Làm gia tăng tỉ lệ thất nghiệp tại khu vực thành phố lớn.",
+                    "Tự tạo việc làm cho mình và mở thêm cơ hội cho cộng đồng.",
+                    "Gây lãng phí tài nguyên đất nông nghiệp sạch ở địa phương.",
+                    "Thuộc nhóm biểu hiện điển hình của thất nghiệp cơ cấu mới."
                   ],
                   "correct": 1,
                   "explanation": "Khởi nghiệp tạo giá trị thực góp phần giải quyết việc làm cho xã hội."
@@ -23457,10 +23497,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b4_n_mc24",
                   "question": "Người lao động nên làm gì khi phát hiện doanh nghiệp nơi mình làm việc cố tình trốn đóng bảo hiểm thất nghiệp dù vẫn trừ tiền lương hằng tháng?",
                   "options": [
-                    "Im lặng chịu đựng vì sợ rắc rối, trong độ tuổi lao động nhưng không có nhu cầu tìm kiếm thêm thu nhập.",
-                    "Chấp nhận mất tiền vì bảo hiểm thất nghiệp không cần thiết, bất kể trình độ kĩ năng cá nhân.",
-                    "Thu thập bằng chứng và phản ánh tới cơ quan bảo hiểm xã hội hoặc thanh tra lao động để bảo vệ quyền lợi hợp pháp.",
-                    "Trả đũa bằng cách phá hỏng máy móc công ty."
+                    "Im lặng chịu đựng vì sợ rắc rối và mất việc làm hiện tại.",
+                    "Chấp nhận mất tiền vì cho rằng bảo hiểm thất nghiệp không cần.",
+                    "Lưu bằng chứng và phản ánh cơ quan bảo hiểm, thanh tra lao động.",
+                    "Trả đũa doanh nghiệp bằng cách cố tình phá hỏng máy móc công ty."
                   ],
                   "correct": 2,
                   "explanation": "Đấu tranh hợp pháp để bảo vệ quyền lợi bảo hiểm thất nghiệp chính đáng."
@@ -23715,10 +23755,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b5_h_mc3",
                   "question": "Thị trường việc làm đóng vai trò gì đối với thị trường lao động?",
                   "options": [
-                    "Kết nối người lao động và người sử dụng lao động, giúp thị trường lao động nhanh chóng đạt trạng thái cân bằng.",
-                    "Ngăn cản người lao động tự do tìm việc, bất kể nhu cầu tuyển dụng thực tế.",
-                    "Làm tăng tỉ lệ thất nghiệp một cách tự động.",
-                    "Thay thế hoàn toàn vai trò của trường học, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật."
+                    "Kết nối cung – cầu, giúp thị trường lao động nhanh chóng cân bằng.",
+                    "Ngăn cản người lao động tự do tìm kiếm cơ hội việc làm phù hợp.",
+                    "Làm tăng tỉ lệ thất nghiệp một cách tự động trong nền kinh tế.",
+                    "Thay thế hoàn toàn vai trò đào tạo của nhà trường và doanh nghiệp."
                   ],
                   "correct": 0,
                   "explanation": "Thị trường việc làm là cầu nối cung – cầu lao động."
@@ -23970,10 +24010,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b5_n_mc3",
                   "question": "Phân biệt rõ 'thị trường lao động' và 'thị trường việc làm' trong tình huống một nhà máy tuyển 200 công nhân kĩ thuật tại Đồng Nai:",
                   "options": [
-                    "Hai khái niệm là một và không thể phân tách góc độ.",
-                    "Thị trường việc làm là nơi kết nối/trao đổi cơ hội việc làm và xác định tiền công.",
-                    "Thị trường việc làm chỉ dành cho lao động nước ngoài.",
-                    "Thị trường lao động chỉ tồn tại ở nông thôn, mà không cần hợp đồng lao động."
+                    "Hai khái niệm là một, không thể phân tách góc độ hoạt động.",
+                    "Thị trường việc làm kết nối cơ hội việc làm và xác định tiền công.",
+                    "Thị trường việc làm chỉ phục vụ cho lao động nước ngoài nhập cư.",
+                    "Thị trường lao động chỉ tồn tại ở các khu vực nông thôn."
                   ],
                   "correct": 1,
                   "explanation": "Nắm đúng sắc thái từng khái niệm theo SGK KTPL 11 để trả lời chắc câu tự luận/Đ-S."
@@ -24174,10 +24214,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b5_n_mc20",
                   "question": "Khi một công ty khởi nghiệp đề nghị trả toàn bộ lương bằng 'lời hứa cổ phiếu trong tương lai' mà không có hợp đồng hay lương cơ bản rõ ràng, ứng viên cần phản ứng thế nào?",
                   "options": [
-                    "Nhận lời nhưng không làm việc, chỉ dựa trên bằng cấp hình thức mà không xét kĩ năng thực tế cần có.",
-                    "Chửi bới nhà tuyển dụng trên mạng, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
-                    "Nhận ngay vì chắc chắn sẽ thành tỉ phú, bất kể sự chuyển dịch cơ cấu kinh tế và tốc độ ứng dụng tự động hoá.",
-                    "Thận trọng, tìm hiểu tính pháp lí và chỉ cân nhắc nếu có thoả thuận rõ ràng, đảm bảo nhu cầu sống tối thiểu và tuân thủ luật lao động."
+                    "Nhận lời đi làm nhưng không thực hiện đúng cam kết công việc.",
+                    "Phê phán công khai nhà tuyển dụng trên mạng xã hội khi chưa rõ.",
+                    "Đồng ý ngay lập tức vì chắc chắn doanh nghiệp sẽ thành tỉ phú.",
+                    "Thận trọng xem pháp lí, thoả thuận rõ ràng và đảm bảo lương tối thiểu."
                   ],
                   "correct": 3,
                   "explanation": "Tư duy tỉnh táo, hiểu luật lao động giúp tránh rủi ro tài chính và bóc lột."
@@ -24210,10 +24250,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b5_n_mc23",
                   "question": "Trong quá trình tuyển dụng, doanh nghiệp dùng công cụ AI tự động lọc hồ sơ (CV). Vấn đề đạo đức nào cần được kiểm soát?",
                   "options": [
-                    "Cấm mọi ứng viên gửi CV, mà không cần tuân theo các điều khoản hợp đồng hay quy định pháp luật.",
-                    "Kiểm tra để tránh thiên vị (bias) theo giới tính, tuổi tác, quê quán vô lí trong dữ liệu huấn luyện của AI.",
-                    "AI không bao giờ có sai sót nên cứ tin tuyệt đối, bất kể nhu cầu tuyển dụng thực tế.",
-                    "Chỉ tuyển ứng viên trùng tên với giám đốc."
+                    "Ngừng tiếp nhận hồ sơ trực tuyến để quay lại phỏng vấn thủ công toàn bộ.",
+                    "Kiểm tra tránh thiên vị giới tính, tuổi tác, quê quán trong dữ liệu của AI.",
+                    "Tin tưởng tuyệt đối vào AI vì máy móc không bao giờ tồn tại sai lệch nào.",
+                    "Chỉ ưu tiên lựa chọn ứng viên trùng tiêu chí cá nhân của người quản lí."
                   ],
                   "correct": 1,
                   "explanation": "Đảm bảo công bằng, minh bạch ngay cả khi ứng dụng công nghệ tuyển dụng."
@@ -24456,10 +24496,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b6_h_mc1",
                   "question": "Ý tưởng kinh doanh là gì?",
                   "options": [
-                    "Hành vi bắt chước y hệt hàng giả của thương hiệu nổi tiếng, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt.",
-                    "Những suy nghĩ, hình dung về cách thức thực hiện hoạt động kinh doanh mới hoặc cải tiến hoạt động kinh doanh hiện có nhằm mang lại lợi nhuận và đáp ứng nhu cầu thị trường.",
-                    "Bảng kê khai thuế thu nhập doanh nghiệp cuối năm, dựa hoàn toàn vào cảm tính cá nhân và bỏ qua bước đánh giá rủi ro.",
-                    "Số tiền vốn ban đầu mà doanh nghiệp vay từ ngân hàng, mà không cần khảo sát sức mua thực tế hay khả năng cạnh tranh đối thủ."
+                    "Hành vi sao chép mẫu mã hàng giả của các thương hiệu nổi tiếng trên thị trường.",
+                    "Suy nghĩ, hình dung về cách kinh doanh mới hoặc cải tiến nhằm thu lợi nhuận.",
+                    "Bảng kê khai doanh thu và thuế thu nhập doanh nghiệp phải nộp cuối năm.",
+                    "Số tiền vốn ban đầu mà doanh nghiệp đi vay từ ngân hàng để mở cửa hàng."
                   ],
                   "correct": 1,
                   "explanation": "Đúng khái niệm SGK KTPL 11."
@@ -24492,10 +24532,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b6_h_mc4",
                   "question": "Cơ hội kinh doanh được hiểu là gì?",
                   "options": [
-                    "Sự xuất hiện những điều kiện, hoàn cảnh thuận lợi để thực hiện được mục tiêu kinh doanh.",
-                    "Mọi ý tưởng nảy ra trong đầu đều là cơ hội chắc chắn thắng lợi.",
-                    "Sự cạnh tranh không lành mạnh trên thị trường, mà không cần khảo sát thị trường.",
-                    "Việc sở hữu thật nhiều tiền mặt dù không có khách hàng."
+                    "Xuất hiện điều kiện, hoàn cảnh thuận lợi để thực hiện mục tiêu.",
+                    "Mọi ý tưởng nảy ra đều là cơ hội đảm bảo chắc chắn thắng lợi.",
+                    "Hành vi cạnh tranh không lành mạnh để loại bỏ đối thủ kinh doanh.",
+                    "Việc sở hữu nhiều tiền mặt dù thị trường chưa hề có khách hàng."
                   ],
                   "correct": 0,
                   "explanation": "Đúng định nghĩa SGK về cơ hội kinh doanh."
@@ -24504,10 +24544,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b6_h_mc5",
                   "question": "Vì sao việc xác định và đánh giá cơ hội kinh doanh lại có tầm quan trọng đặc biệt?",
                   "options": [
-                    "Vì giúp doanh nghiệp được miễn 100% thuế trong suốt 10 năm, bất kể chi phí và rủi ro tài chính.",
-                    "Vì giúp chắc chắn không bao giờ có đối thủ cạnh tranh.",
-                    "Vì giúp nhận diện đúng tính khả thi, rủi ro, tránh đầu tư cảm tính lãng phí nguồn lực và lập kế hoạch kinh doanh hiệu quả.",
-                    "Vì giúp giảm chất lượng sản phẩm mà khách vẫn mua, chỉ cần sao chép nguyên mẫu cũ mà không cần tạo giá trị khác biệt."
+                    "Giúp doanh nghiệp được miễn toàn bộ nghĩa vụ thuế trong những năm đầu.",
+                    "Đảm bảo chắc chắn thị trường sẽ không bao giờ xuất hiện đối thủ cạnh tranh.",
+                    "Giúp nhận diện tính khả thi, rủi ro và tránh đầu tư cảm tính lãng phí vốn.",
+                    "Giúp cắt giảm chất lượng sản phẩm mà vẫn giữ nguyên được sức mua cũ."
                   ],
                   "correct": 2,
                   "explanation": "Đánh giá cơ hội giúp giảm rủi ro thất bại và tối ưu vốn, công sức."
@@ -24736,9 +24776,9 @@ window.STUDY_DATA[11] = {
                   "question": "Một chủ xưởng rất giỏi kĩ thuật chế tác gỗ (chuyên môn xuất sắc) nhưng lại không biết giao việc, không kiểm soát được công nợ và hay mất bình tĩnh với nhân viên. Xưởng gặp khó khăn chủ yếu do thiếu năng lực nào?",
                   "options": [
                     "Năng lực quản lí và lãnh đạo.",
-                    "Năng lực chuyên môn.",
-                    "Sức khoẻ thể chất.",
-                    "Sự yêu thích nghề mộc."
+                    "Năng lực chuyên môn nghề nghiệp.",
+                    "Sức khoẻ và thể lực cá nhân.",
+                    "Sự yêu thích đối với nghề mộc."
                   ],
                   "correct": 0,
                   "explanation": "Giỏi nghề thôi chưa đủ để làm chủ; cần năng lực quản lí và lãnh đạo đội ngũ."
@@ -24951,10 +24991,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b6_n_mc21",
                   "question": "Sự thay đổi cơ cấu dân số (như dân số già hoá dần ở nhiều đô thị) tạo ra ý tưởng kinh doanh thuộc nhóm nguồn nào?",
                   "options": [
-                    "Hành vi cạnh tranh không lành mạnh.",
-                    "Sai sót kĩ thuật.",
-                    "Lợi thế nội tại cá nhân.",
-                    "Cơ hội bên ngoài (xu hướng xã hội, nhu cầu mới)."
+                    "Hành vi cạnh tranh không lành mạnh trên thị trường.",
+                    "Sai sót kĩ thuật trong quá trình lập kế hoạch.",
+                    "Lợi thế nội tại từ đam mê và năng lực cá nhân.",
+                    "Cơ hội bên ngoài từ xu hướng xã hội mới."
                   ],
                   "correct": 3,
                   "explanation": "Biến động nhân khẩu học mở ra nhiều nhu cầu dịch vụ chăm sóc sức khoẻ, tiện ích người cao tuổi."
@@ -25221,10 +25261,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b7_h_mc1",
                   "question": "Theo SGK KTPL 11, đạo đức kinh doanh là gì?",
                   "options": [
-                    "Bí quyết marketing giúp bán hàng nhanh nhất bằng mọi giá, bất kể quy định pháp luật, quyền lợi người lao động và môi trường sống.",
-                    "Các quy định riêng chỉ dành cho nhân viên bán hàng, khi doanh nghiệp chỉ lo lợi nhuận riêng và tách rời lợi ích xã hội.",
-                    "Tập hợp các nguyên tắc, chuẩn mực đạo đức cơ bản được biểu hiện cụ thể trong các lĩnh vực kinh doanh, có tác dụng điều chỉnh, đánh giá, hướng dẫn và kiểm soát hành vi của các chủ thể kinh doanh.",
-                    "Hoạt động quyên góp từ thiện bắt buộc mỗi tháng, nhằm tối đa hoá lợi ích ngắn hạn bất kể hậu quả đối với cộng đồng."
+                    "Các bí quyết quảng cáo giúp tăng doanh số nhanh chóng, mở rộng thị phần mà không cần xét tới chất lượng thật hay cam kết bảo vệ người tiêu dùng.",
+                    "Những quy định nội bộ riêng lẻ dành cho nhân viên bán hàng tại cửa hàng, tách rời khỏi trách nhiệm với khách hàng, đối tác và cộng đồng xã hội.",
+                    "Tập hợp các nguyên tắc, chuẩn mực đạo đức trong kinh doanh, nhằm điều chỉnh, đánh giá, hướng dẫn và kiểm soát hành vi các chủ thể kinh doanh.",
+                    "Các hoạt động quyên góp từ thiện định kì nhằm xây dựng hình ảnh doanh nghiệp, thay thế cho nghĩa vụ tuân thủ pháp luật và giữ chữ tín."
                   ],
                   "correct": 2,
                   "explanation": "Đúng nguyên văn định nghĩa SGK KTPL 11."
@@ -25245,10 +25285,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b7_h_mc3",
                   "question": "Doanh nghiệp lắp đặt hệ thống xử lí nước thải đạt chuẩn trước khi xả ra môi trường và tích cực dùng bao bì tái chế. Hành vi này thể hiện biểu hiện nào của đạo đức kinh doanh?",
                   "options": [
-                    "Lãng phí chi phí không cần thiết.",
-                    "Trách nhiệm đối với pháp luật, thiên nhiên và cộng đồng xã hội.",
-                    "Cạnh tranh không lành mạnh, bỏ qua quyền lợi người lao động.",
-                    "Gây rối thị trường, chỉ mang tính hình thức bên ngoài."
+                    "Lãng phí chi phí sản xuất không cần thiết.",
+                    "Trách nhiệm với pháp luật, thiên nhiên, xã hội.",
+                    "Cạnh tranh không lành mạnh trên thị trường.",
+                    "Gây rối hoạt động kinh doanh của đối thủ."
                   ],
                   "correct": 1,
                   "explanation": "Tuân thủ pháp luật, tôn trọng thiên nhiên và bảo vệ môi trường là biểu hiện của trách nhiệm."
@@ -25341,10 +25381,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b7_h_mc11",
                   "question": "Việc doanh nghiệp thực hiện đúng hợp đồng đã kí kết với nhà cung cấp nhỏ lẻ, thanh toán đúng hạn thể hiện biểu hiện nào?",
                   "options": [
-                    "Lạm phát chi phí.",
+                    "Lạm phát do chi phí đẩy.",
                     "Gây rối hoạt động kinh doanh.",
                     "Nguyên tắc và giữ chữ tín.",
-                    "Phân biệt đối xử."
+                    "Phân biệt đối xử lao động."
                   ],
                   "correct": 2,
                   "explanation": "Tôn trọng hợp đồng và chuẩn mực là biểu hiện của nguyên tắc và trung thực."
@@ -25548,9 +25588,9 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b7_n_mc7",
                   "question": "Khi một công ty sử dụng lao động trẻ em dưới độ tuổi cho phép với mức lương rẻ mạt để hạ giá thành xuất khẩu, hành vi này vi phạm trực tiếp biểu hiện nào?",
                   "options": [
-                    "Năng lực học tập.",
-                    "Năng lực sáng tạo.",
-                    "Chính sách khuyến mại.",
+                    "Năng lực học tập và tích luỹ kiến thức.",
+                    "Năng lực sáng tạo và đổi mới sản phẩm.",
+                    "Chính sách khuyến mại và thu hút khách hàng.",
                     "Tôn trọng con người và tuân thủ pháp luật."
                   ],
                   "correct": 3,
@@ -25560,10 +25600,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b7_n_mc8",
                   "question": "Tình huống khó xử: Bạn phát hiện công ty của chú mình xả nước thải chưa xử lí ra con mương chung của xóm. Ứng xử nào thể hiện tinh thần thượng tôn pháp luật và đạo đức công dân?",
                   "options": [
-                    "Khuyên ngăn, phân tích rõ hậu quả pháp lí và tác hại môi trường để chú dừng ngay và khắc phục.",
-                    "Giữ im lặng tuyệt đối vì là người nhà, chỉ nhằm tối đa hoá lợi nhuận nhanh.",
-                    "Rủ thêm người nhà khác xả chung, bất chấp hậu quả đối với xã hội.",
-                    "Đăng ảnh bịa đặt làm to chuyện hơn sự thật, không cần minh bạch thông tin bán hàng."
+                    "Khuyên chú dừng ngay, khắc phục hậu quả và giữ đúng pháp luật.",
+                    "Giữ im lặng tuyệt đối vì đó là công ty của người thân trong nhà.",
+                    "Hợp tác giúp chú che giấu hành vi xả thải để tránh bị phạt tiền.",
+                    "Đăng thông tin phóng đại hơn sự thật lên mạng xã hội cho nổi bật."
                   ],
                   "correct": 0,
                   "explanation": "Thẳng thắn khuyên bảo đúng mực kết hợp bảo vệ lợi ích cộng đồng và pháp luật."
@@ -25668,10 +25708,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b7_n_mc17",
                   "question": "Tại sao việc một công ty ghi rõ 'tỉ lệ sử dụng AI để tạo hình ảnh quảng cáo' hoặc ghi chú 'nội dung tài trợ' lại được đánh giá cao về đạo đức kinh doanh năm 2026?",
                   "options": [
-                    "Vì giúp tiết kiệm điện, bất chấp hậu quả đối với xã hội.",
-                    "Vì người tiêu dùng ghét công nghệ, bỏ qua quyền lợi người lao động.",
-                    "Vì bắt buộc phải làm xấu hình ảnh sản phẩm.",
-                    "Vì đảm bảo tính minh bạch, tôn trọng quyền được biết đúng sự thật của người tiêu dùng."
+                    "Giúp tiết kiệm chi phí điện năng và nhân sự truyền thông.",
+                    "Vì người tiêu dùng hiện nay luôn phản đối mọi công nghệ.",
+                    "Vì pháp luật bắt buộc phải làm giảm tính hấp dẫn hình ảnh.",
+                    "Đảm bảo minh bạch, tôn trọng quyền được biết của khách hàng."
                   ],
                   "correct": 3,
                   "explanation": "Minh bạch về AI và quảng cáo tài trợ tránh gây hiểu lầm cho khách hàng."
@@ -25680,9 +25720,9 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b7_n_mc18",
                   "question": "Nhận định nào sau đây là SAI về vai trò của đạo đức kinh doanh?",
                   "options": [
-                    "Khuyến khích nhân viên làm việc tự giác và gắn bó hơn.",
-                    "Giúp doanh nghiệp luôn miễn nhiễm hoàn toàn với mọi biến động thị trường.",
-                    "Góp phần làm lành mạnh môi trường kinh doanh.",
+                    "Khuyến khích nhân viên làm việc tự giác và gắn bó.",
+                    "Giúp doanh nghiệp miễn nhiễm mọi biến động thị trường.",
+                    "Góp phần làm lành mạnh hơn môi trường kinh doanh.",
                     "Tạo dựng niềm tin với khách hàng và đối tác."
                   ],
                   "correct": 1,
@@ -25986,10 +26026,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b8_h_mc1",
                   "question": "Văn hoá tiêu dùng là gì?",
                   "options": [
-                    "Những nét đẹp trong tập quán, thói quen tiêu dùng của cộng đồng và cả dân tộc được hình thành và phát triển theo thời gian, thể hiện các giá trị văn hoá của con người trong tiêu dùng.",
-                    "Việc mua sắm càng nhiều hàng xa xỉ càng thể hiện đẳng cấp, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
-                    "Việc chỉ mua hàng ngoại nhập và từ chối mọi sản phẩm nội địa, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn.",
-                    "Thói quen chạy theo mọi trào lưu mua sắm trên mạng xã hội bất chấp thu nhập, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường."
+                    "Nét đẹp trong tập quán, thói quen tiêu dùng cộng đồng hình thành theo thời gian.",
+                    "Việc mua sắm càng nhiều hàng xa xỉ càng thể hiện đẳng cấp của bản thân.",
+                    "Chỉ ưu tiên hàng ngoại nhập và từ chối hoàn toàn các sản phẩm sản xuất nội địa.",
+                    "Thói quen chạy theo mọi trào lưu mua sắm trên mạng bất chấp thu nhập thật."
                   ],
                   "correct": 0,
                   "explanation": "Đúng nguyên văn khái niệm SGK KTPL 11."
@@ -26361,10 +26401,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b8_n_mc11",
                   "question": "Vì sao việc kiểm chứng thông tin 'chứng nhận hữu cơ/xanh' trên bao bì lại quan trọng trong năm 2026?",
                   "options": [
-                    "Để tránh bị đánh lừa bởi chiêu trò 'tẩy xanh' và đảm bảo số tiền bỏ ra ủng hộ đúng sản phẩm xanh thật.",
-                    "Vì không bao giờ có ai làm giả nhãn xanh, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
-                    "Vì hàng xanh luôn rẻ nhất, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
-                    "Vì để làm chậm quá trình thanh toán ở siêu thị."
+                    "Tránh bị lừa bởi chiêu trò 'tẩy xanh' và ủng hộ sản phẩm xanh thật.",
+                    "Vì trên thị trường không bao giờ tồn tại nhãn mác xanh bị làm giả.",
+                    "Vì các sản phẩm có chứng nhận xanh luôn có giá bán rẻ nhất thị trường.",
+                    "Vì giúp kéo dài thời gian kiểm tra hàng hoá tại quầy thu ngân."
                   ],
                   "correct": 0,
                   "explanation": "Người tiêu dùng thông thái giúp trừng phạt sự gian dối và tưởng thưởng doanh nghiệp xanh thật."
@@ -26409,10 +26449,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b8_n_mc15",
                   "question": "Tại sao thói quen 'đọc kĩ đánh giá nhiều chiều và kiểm tra shop uy tín' trước khi mua sắm trực tuyến thể hiện tính thông thái?",
                   "options": [
-                    "Giảm thiểu rủi ro mua nhầm hàng giả, hàng kém chất lượng và lãng phí nguồn lực.",
-                    "Vì đánh giá trên mạng luôn chính xác 100%.",
-                    "Giúp giá sản phẩm giảm về 0, chỉ chạy theo tâm lí đám đông.",
-                    "Vì giúp không bao giờ cần đi làm, không xét khả năng tài chính thật."
+                    "Giảm rủi ro mua nhầm hàng giả, kém chất lượng và lãng phí.",
+                    "Vì mọi đánh giá trên mạng đều chính xác tuyệt đối 100%.",
+                    "Giúp ép giá bán của mọi cửa hàng trực tuyến giảm về mức 0.",
+                    "Giúp người tiêu dùng không cần kiểm tra nguồn gốc xuất xứ."
                   ],
                   "correct": 0,
                   "explanation": "Phân tích thông tin đa chiều là kĩ năng tiêu dùng thời đại số."
@@ -26457,10 +26497,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b8_n_mc19",
                   "question": "Tại sao việc ưu tiên dùng hàng Việt chất lượng không có nghĩa là 'bài trừ cực đoan mọi hàng ngoại'?",
                   "options": [
-                    "Vì người tiêu dùng không được chọn sản phẩm, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
-                    "Vì hội nhập quốc tế vẫn cho phép người tiêu dùng lựa chọn sản phẩm tốt, phù hợp nhu cầu và thúc đẩy hàng Việt tự nâng cấp chất lượng để cạnh tranh.",
-                    "Vì pháp luật bắt buộc phải mua 50% hàng ngoại, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
-                    "Vì hàng Việt không cần nâng cao chất lượng, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn."
+                    "Vì người tiêu dùng không có quyền tự lựa chọn sản phẩm phù hợp nhu cầu riêng.",
+                    "Vì hội nhập cho phép chọn hàng tốt và thúc đẩy hàng Việt nâng cấp chất lượng.",
+                    "Vì pháp luật quy định bắt buộc phải mua tỉ lệ cân bằng giữa hàng nội và ngoại.",
+                    "Vì doanh nghiệp trong nước hoàn toàn không cần cạnh tranh hay đổi mới mẫu mã."
                   ],
                   "correct": 1,
                   "explanation": "Tư duy mở và công bằng giúp cả hàng Việt lẫn thị trường phát triển mạnh hơn."
@@ -26469,10 +26509,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b8_n_mc20",
                   "question": "Một bạn học sinh thấy trên mạng có bài bóc phốt quán ăn địa phương nhưng chỉ dựa vào 1 bình luận chưa rõ đúng sai. Thái độ tiêu dùng có văn hoá là gì?",
                   "options": [
-                    "Vào trang quán đánh giá 1 sao cho vui, bất kể tác động tới môi trường sống.",
-                    "Chia sẻ ngay và rủ cả lớp tẩy chay quán, không xét khả năng tài chính thật.",
-                    "Giữ thái độ khách quan, không vội vàng kết luận hay lan truyền thông tin chưa được kiểm chứng.",
-                    "Tới quán cãi nhau với chủ."
+                    "Vào trang của quán đánh giá 1 sao để cảnh báo thật nhanh.",
+                    "Chia sẻ ngay bài viết và kêu gọi cả lớp cùng tẩy chay quán.",
+                    "Giữ thái độ khách quan, không lan truyền tin chưa kiểm chứng.",
+                    "Trực tiếp tới quán tranh cãi lớn tiếng với chủ cửa hàng."
                   ],
                   "correct": 2,
                   "explanation": "Tôn trọng sự thật và tránh gây thiệt hại oan cho chủ thể kinh doanh chân chính."
@@ -26493,10 +26533,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_b8_n_mc22",
                   "question": "Khi nói 'văn hoá tiêu dùng là sức mạnh mềm của dân tộc', ý nghĩa là gì?",
                   "options": [
-                    "Nó có thể thay thế hoàn toàn quân đội, bất kể nguồn gốc xuất xứ, an toàn sức khoẻ và rác thải môi trường.",
-                    "Nó làm giảm khả năng xuất khẩu, theo tâm lí đám đông mà không xét tới khả năng tài chính thực tế.",
-                    "Những nét đẹp trong ẩm thực, trang phục, lối sống tiết kiệm, thân thiện môi trường tạo nên bản sắc và sức hút văn hoá Việt Nam với bạn bè quốc tế.",
-                    "Nó chỉ có ý nghĩa trong 1 năm, mà không lập kế hoạch ngân sách hay phân biệt nhu cầu thật và muốn."
+                    "Nó có thể thay thế hoàn toàn vai trò của công nghệ sản xuất trong quá trình phát triển đất nước.",
+                    "Nó khiến người tiêu dùng chỉ mua hàng nội địa và từ chối mọi giao thương quốc tế với bên ngoài.",
+                    "Ẩm thực, trang phục, lối sống xanh tạo nên bản sắc và sức hút văn hoá Việt Nam với quốc tế.",
+                    "Nó chỉ có ý nghĩa nhất thời trong một năm và không tạo ra giá trị lâu dài cho cộng đồng."
                   ],
                   "correct": 2,
                   "explanation": "Lối sống và tiêu dùng phản ánh tầm vóc văn hoá của một quốc gia."
@@ -26804,8 +26844,8 @@ window.STUDY_DATA[11] = {
                   "options": [
                     "Lạm phát phi mã.",
                     "Lạm phát vừa phải.",
-                    "Siêu lạm phát.",
-                    "Giảm phát."
+                    "Siêu lạm phát cao.",
+                    "Giảm phát kéo dài."
                   ],
                   "correct": 0,
                   "explanation": "YCCĐ 1 (Bài 3): Lạm phát vừa phải (<10%), phi mã (10% – <1 000%), siêu lạm phát (≥1 000%)."
@@ -27093,10 +27133,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_ck1_n_mc8",
                   "question": "Nếu thu nhập danh nghĩa của một nhân viên tăng 5% trong năm 2026 nhưng mức lạm phát chung (CPI) là 8%, nhận định nào phản ánh đúng thực tế đời sống của họ?",
                   "options": [
-                    "Họ giàu hơn nhờ lạm phát, với tác động đồng đều mà không tạo chênh lệch mức sống thực tế.",
-                    "Thu nhập thực tế tăng thêm 3%.",
-                    "Không hề có sự thay đổi nào về mức sống, khi chỉ số CPI giữ ở mức ổn định.",
-                    "Sức mua thực tế giảm xuống khoảng 3%, họ mua được ít hàng hoá hơn dù cầm nhiều tiền hơn."
+                    "Người lao động trở nên giàu hơn nhờ tác động tích cực của lạm phát.",
+                    "Thu nhập thực tế của nhân viên tăng thêm khoảng 3% so với năm cũ.",
+                    "Không hề có bất kì sự thay đổi nào về mức sống hay sức mua.",
+                    "Sức mua thực tế giảm khoảng 3%, mua được ít hàng hoá hơn trước."
                   ],
                   "correct": 3,
                   "explanation": "Khi tốc độ tăng giá cao hơn tốc độ tăng lương, thu nhập thực tế (sức mua) bị sụt giảm."
@@ -27117,10 +27157,10 @@ window.STUDY_DATA[11] = {
                   "id": "ktpl11_ck1_n_mc10",
                   "question": "Năm 2026, nhiều doanh nghiệp công nghệ và ngân hàng tại Việt Nam tuyển dụng ít nhân sự sơ cấp hơn do các công cụ AI đã làm tốt các tác vụ cơ bản như viết nháp, tổng hợp dữ liệu, nhưng lại khát nhân lực biết quản trị AI và phân tích chiến lược. Hiện tượng này phản ánh loại thất nghiệp nào?",
                   "options": [
-                    "Thất nghiệp hoàn toàn.",
-                    "Thất nghiệp chu kì.",
-                    "Thất nghiệp tự nguyện.",
-                    "Thất nghiệp cơ cấu do thay đổi công nghệ."
+                    "Thất nghiệp hoàn toàn do suy thoái.",
+                    "Thất nghiệp chu kì theo mùa vụ.",
+                    "Thất nghiệp tự nguyện khi đổi việc.",
+                    "Thất nghiệp cơ cấu do công nghệ."
                   ],
                   "correct": 3,
                   "explanation": "Sự lệch pha giữa kĩ năng người lao động có và kĩ năng công nghệ mới cần chính là thất nghiệp cơ cấu."
