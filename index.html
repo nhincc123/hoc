@@ -672,9 +672,7 @@
             <span id="gradeBtnLabel">Lớp 11</span>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg>
           </button>
-          <button class="icon-btn" onclick="toggleTheme()" title="Sáng / Tối">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          </button>
+          <button class="icon-btn" id="themeBtn" onclick="toggleTheme()" title="Sáng / Tối"></button>
           <button class="icon-btn mobile-only" onclick="openSettings()" title="Cài đặt">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
           </button>
@@ -710,7 +708,7 @@
   <aside class="drawer" id="formulaDrawer">
     <div class="sheet-head">
       <div style="font-size:14.5px;font-weight:750" id="formulaDrawerTitle">📒 Vở công thức nhanh</div>
-      <button class="icon-btn" onclick="closeFormulaDrawer()">✕</button>
+      <button class="icon-btn" onclick="closeFormulaDrawer()"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     </div>
     <div class="sheet-body reader-body" id="formulaDrawerBody"></div>
   </aside>
@@ -718,7 +716,7 @@
   <aside class="drawer" id="dotsDrawer">
     <div class="sheet-head">
       <div style="font-size:14.5px;font-weight:750">Danh sách câu hỏi</div>
-      <button class="icon-btn" onclick="closeDotsDrawer()">✕</button>
+      <button class="icon-btn" onclick="closeDotsDrawer()"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     </div>
     <div class="sheet-body" id="dotsDrawerBody"></div>
   </aside>
@@ -726,7 +724,7 @@
   <section class="modal" id="settingsModal">
     <div class="sheet-head">
       <div style="font-size:15px;font-weight:750">Cài đặt & Dữ liệu</div>
-      <button class="icon-btn" onclick="closeAllSheets()">✕</button>
+      <button class="icon-btn" onclick="closeAllSheets()"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     </div>
     <div class="sheet-body" style="display:flex;flex-direction:column;gap:16px">
       <div>
@@ -759,7 +757,7 @@
   <section class="modal" id="gradeModal">
     <div class="sheet-head">
       <div style="font-size:15px;font-weight:750">Chọn khối lớp</div>
-      <button class="icon-btn" onclick="closeAllSheets()">✕</button>
+      <button class="icon-btn" onclick="closeAllSheets()"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     </div>
     <div class="sheet-body">
       <div id="gradeGrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px"></div>
@@ -768,7 +766,7 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="./lop11.js?v=20261219k"></script>
+  <script src="./lop11.js?v=20261220f"></script>
 
   <script>
   (() => {
@@ -1129,12 +1127,15 @@
             <p class="home-sub">${gd ? `${totalQ.toLocaleString("vi-VN")} câu hỏi · Đã làm ${totalAns}` : "Chưa có dữ liệu cho lớp này"}</p>
             ${resumeBtn}
           </div>
-          <div class="ring-mini" title="Mục tiêu hôm nay: ${todayDone}/${goal}">
-            <svg viewBox="0 0 52 52">
-              <circle class="bg" cx="26" cy="26" r="22"></circle>
-              <circle class="fg" cx="26" cy="26" r="22" stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${(circ - circ * goalPct / 100).toFixed(1)}"></circle>
-            </svg>
-            <span>${todayDone}/${goal}</span>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:4px;flex-shrink:0">
+            <div class="ring-mini" title="Mục tiêu hôm nay: ${todayDone}/${goal} câu">
+              <svg viewBox="0 0 52 52">
+                <circle class="bg" cx="26" cy="26" r="22"></circle>
+                <circle class="fg" cx="26" cy="26" r="22" stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${(circ - circ * goalPct / 100).toFixed(1)}"></circle>
+              </svg>
+              <span>${todayDone}/${goal}</span>
+            </div>
+            <span style="font-size:9.5px;font-weight:600;color:var(--text-3);white-space:nowrap">Mục tiêu ngày</span>
           </div>
         </div>
         <div class="section-label"><span>Môn học</span></div>
@@ -1157,8 +1158,9 @@
                 <span class="subj-name">${esc(s.name)}</span>
                 <span class="subj-pct">${st.pct}%</span>
               </div>
-              <div class="subj-meta">
+              <div class="subj-meta" style="flex-wrap:wrap">
                 <span>${(s.lessons || []).length} bài</span>
+                ${(s.matrices || []).length ? `<span>·</span><span>${s.matrices.length} ma trận</span>` : ""}
                 <span>·</span>
                 <span>${st.total} câu</span>
                 ${s.formulaNotebookHtml ? `<span>·</span><span style="color:#c084fc">Công thức</span>` : ""}
@@ -1198,7 +1200,7 @@
           return `
             <div class="row">
               <div class="row-main" onclick="openRead('${esc(s.id)}','lesson','${esc(it.id)}')">
-                <div class="row-title">${bm ? "★ " : ""}${esc(it.title)}</div>
+                <div class="row-title">${esc(it.title)}</div>
                 <div class="row-sub">${cnt.total} câu${route.levelFilter !== "all" ? ` · ${LEVEL_LABEL[route.levelFilter] || route.levelFilter}` : ""}</div>
               </div>
               <div class="row-acts">
@@ -1210,17 +1212,22 @@
         }).join("")}</div>`;
       } else if (route.subTab === "matrices") {
         const mats = s.matrices || [];
+        const isVan = s.id === "van";
         bodyHtml = mats.length ? (lvlStrip + `<div class="rows">${mats.map((it) => {
           const cnt = countItemQuestions(it, route.levelFilter);
+          const isDe = isVan && String(it.id || "").startsWith("ck1_de");
           return `
             <div class="row">
               <div class="row-main" onclick="openRead('${esc(s.id)}','matrix','${esc(it.id)}')">
                 <div class="row-title">${esc(it.title)}</div>
-                <div class="row-sub">${cnt.total} câu${it.period ? ` · ${esc(it.period)}` : ""}</div>
+                <div class="row-sub">${isDe ? `Đọc hiểu & viết · ${cnt.total} câu trắc nghiệm` : `${cnt.total} câu${it.period ? ` · ${esc(it.period)}` : ""}`}</div>
               </div>
               <div class="row-acts">
-                <button class="btn btn-soft btn-sm" onclick="openRead('${esc(s.id)}','matrix','${esc(it.id)}')">Xem</button>
-                <button class="btn btn-primary btn-sm" onclick="startQuiz('${esc(s.id)}','matrix','${esc(it.id)}')">Thi</button>
+                ${isDe
+                  ? `<button class="btn btn-primary btn-sm" onclick="openRead('${esc(s.id)}','matrix','${esc(it.id)}')">Đọc đề</button>
+                     <button class="btn btn-soft btn-sm" onclick="startQuiz('${esc(s.id)}','matrix','${esc(it.id)}')">TN</button>`
+                  : `<button class="btn btn-soft btn-sm" onclick="openRead('${esc(s.id)}','matrix','${esc(it.id)}')">Xem</button>
+                     <button class="btn btn-primary btn-sm" onclick="startQuiz('${esc(s.id)}','matrix','${esc(it.id)}')">Thi</button>`}
               </div>
             </div>
           `;
@@ -1262,10 +1269,18 @@
       const item = isFormula ? { id: "formula", title: "Vở công thức nhanh", summaryHtml: s.formulaNotebookHtml || "" } : (arr || []).find((x) => x.id === route.itemId);
       if (!item) { openSubject(route.sid); return; }
 
-      const bKey = `${state.grade}:${s.id}:${route.kind}:${item.id}`;
-      const isBm = !!state.bookmarks[bKey];
       const hasDetails = (item.summaryHtml || "").includes("<details");
       const cnt = isFormula ? { total: 0 } : countItemQuestions(item);
+      const listArr = isFormula ? [] : (arr || []);
+      const curIdx = listArr.findIndex((x) => x.id === item.id);
+      const prevIt = curIdx > 0 ? listArr[curIdx - 1] : null;
+      const nextIt = curIdx >= 0 && curIdx < listArr.length - 1 ? listArr[curIdx + 1] : null;
+      const navFooter = (!isFormula && (prevIt || nextIt)) ? `
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px">
+          ${prevIt ? `<button class="btn btn-soft btn-sm" onclick="openRead('${esc(s.id)}','${esc(route.kind)}','${esc(prevIt.id)}')">← Bài trước</button>` : `<span></span>`}
+          <span style="font-size:11.5px;color:var(--text-3)">${curIdx + 1}/${listArr.length}</span>
+          ${nextIt ? `<button class="btn btn-soft btn-sm" onclick="openRead('${esc(s.id)}','${esc(route.kind)}','${esc(nextIt.id)}')">Bài tiếp →</button>` : `<span></span>`}
+        </div>` : "";
 
       setTopbar(item.title, true);
 
@@ -1274,16 +1289,16 @@
           <div class="reader-bar-grp">
             <button class="icon-btn" onclick="adjustReaderScale(-0.08)" title="Giảm cỡ chữ" style="font-size:12px;font-weight:700">A−</button>
             <button class="icon-btn" onclick="adjustReaderScale(0.08)" title="Tăng cỡ chữ" style="font-size:13px;font-weight:700">A+</button>
-            <button class="icon-btn ${isBm ? 'active' : ''}" onclick="toggleBookmark('${esc(bKey)}')" title="Đánh dấu">${isBm ? "★" : "☆"}</button>
             ${hasDetails ? `<button class="icon-btn" onclick="toggleAllDetails()" title="Mở / Thu gọn hết">↕</button>` : ""}
             ${s.formulaNotebookHtml && !isFormula ? `<button class="icon-btn" onclick="openFormulaDrawer('${esc(s.id)}')" title="Vở công thức">📒</button>` : ""}
           </div>
           ${cnt.total ? `<button class="btn btn-primary btn-sm" onclick="startQuiz('${esc(s.id)}','${esc(route.kind)}','${esc(item.id)}')">Luyện ${cnt.total} câu →</button>` : ""}
         </div>
-        <article class="surface pad reader-body" id="readerArticle">
+        <article class="surface pad reader-body" id="readerArticle" style="${s.id==='van'?'line-height:1.76':''}">
           <h2 style="margin-top:0;font-size:1.25em">${esc(item.title)}</h2>
           ${item.summaryHtml || `<p style="color:var(--text-3)">Chưa có nội dung tóm tắt.</p>`}
         </article>
+        ${navFooter}
       `;
     }
 
@@ -1388,8 +1403,8 @@
         <div class="quiz-top">
           <button class="quiz-counter" onclick="openDotsDrawer()" title="Chọn nhanh câu hỏi">
             <span>${qz.items.length ? qz.idx + 1 : 0}/${qz.items.length}</span>
-            <span style="color:var(--ok)">${qz.correctCount}✓</span>
-            ${qz.wrongCount ? `<span style="color:var(--err)">${qz.wrongCount}✕</span>` : ""}
+            <span style="color:var(--ok);display:inline-flex;align-items:center;gap:2px">${qz.correctCount}<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px"><path d="M20 6 9 17l-5-5"/></svg></span>
+            ${qz.wrongCount ? `<span style="color:var(--err);display:inline-flex;align-items:center;gap:2px">${qz.wrongCount}<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" style="vertical-align:-1px"><path d="M18 6 6 18M6 6l12 12"/></svg></span>` : ""}
           </button>
           <div class="quiz-tools">
             <button class="icon-btn ${route.showQuizPanel ? 'active' : ''}" onclick="toggleQuizPanel()" title="Lọc & Mức độ">
@@ -1471,7 +1486,7 @@
         <div class="q-card">
           <div class="q-tag-row">
             <span class="chip">${esc(LEVEL_LABEL[item.lk] || item.lk)}${qz.streak >= 3 ? ` · 🔥 ${qz.streak}` : ""}</span>
-            <button class="icon-btn ${isFlagged ? 'active' : ''}" onclick="toggleFlag('${esc(item.uid)}')" title="Gắn cờ (G)" style="width:28px;height:28px;font-size:13px">${isFlagged ? "🚩" : "⚐"}</button>
+            <button class="icon-btn ${isFlagged ? 'active' : ''}" onclick="toggleFlag('${esc(item.uid)}')" title="Gắn cờ (G)" style="width:28px;height:28px">${isFlagged ? '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>' : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>'}</button>
           </div>
           ${bodyHtml}
           <div class="q-foot">
@@ -1616,7 +1631,7 @@
               <div class="row-title" style="font-weight:500">${esc((it.q.question || it.q.context || "").slice(0, 140))}</div>
               <div class="row-sub">${esc(it.sName || it.sid)} · ${esc(it.itemTitle || "")}</div>
             </div>
-            <button class="icon-btn" onclick="delete state.wrongBank['${esc(it.uid)}'];saveState();renderWrongView();updateBadges()">✕</button>
+            <button class="icon-btn" onclick="delete state.wrongBank['${esc(it.uid)}'];saveState();renderWrongView();updateBadges()"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
           </div>`).join("")}
         </div>
       `;
@@ -1726,7 +1741,16 @@
       ["overlay", "formulaDrawer", "dotsDrawer", "settingsModal", "gradeModal"].forEach((id) => document.getElementById(id).classList.remove("open"));
     }
     function selectGrade(g) { state.grade = g; saveState(); closeAllSheets(); route.flash = null; switchTab("home"); }
-    function toggleTheme() { state.theme = state.theme === "dark" ? "light" : "dark"; document.documentElement.setAttribute("data-theme", state.theme); saveState(); }
+    
+    function syncThemeIcon() {
+      const btn = document.getElementById("themeBtn");
+      if (!btn) return;
+      btn.innerHTML = state.theme === "dark"
+        ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>'
+        : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+      btn.title = state.theme === "dark" ? "Chuyển sang giao diện Sáng" : "Chuyển sang giao diện Tối";
+    }
+    function toggleTheme() { state.theme = state.theme === "dark" ? "light" : "dark"; document.documentElement.setAttribute("data-theme", state.theme); saveState(); syncThemeIcon(); }
     function setAccent(id) { state.accent = id; document.documentElement.setAttribute("data-accent", id); saveState(); openSettings(); }
     function setDailyGoal(v) { state.dailyGoal = Math.max(5, Math.min(300, parseInt(v, 10) || 20)); saveState(); if (route.tab === "home") renderHome(getGradeData()); }
 
@@ -1743,6 +1767,7 @@
           state = Object.assign(defaultState(), JSON.parse(fr.result));
           document.documentElement.setAttribute("data-theme", state.theme);
           document.documentElement.setAttribute("data-accent", state.accent);
+          syncThemeIcon();
           saveState(); closeAllSheets(); render("jump"); toast("Đã khôi phục tiến độ");
         } catch { toast("File JSON không hợp lệ"); }
       };
@@ -1846,6 +1871,7 @@
       getGradeData, renderFlashView, renderSearchView, renderWrongView, updateBadges,
     });
 
+    syncThemeIcon();
     render("jump");
   })();
   </script>
