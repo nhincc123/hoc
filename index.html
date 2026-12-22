@@ -740,7 +740,7 @@
           <div style="font-size:12.5px;font-weight:700">Tự chuyển câu khi đúng</div>
           <div style="font-size:11px;color:var(--text-3)">Chờ 0.6s sau khi chọn đáp án đúng</div>
         </div>
-        <button class="btn btn-sm ${}" id="autoNextBtn" onclick="toggleAutoNext()">Tắt</button>
+        <button class="btn btn-sm" id="autoNextBtn" onclick="toggleAutoNext()">Tắt</button>
       </div>
       <div style="border-top:1px solid var(--border);padding-top:12px;display:flex;flex-direction:column;gap:8px">
         <div style="font-size:12.5px;font-weight:700">Sao lưu & Nạp lớp</div>
@@ -766,7 +766,7 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="./lop11.js?v=20261220f"></script>
+  <script src="./lop11.js?v=20261222b"></script>
 
   <script>
   (() => {
@@ -1360,10 +1360,71 @@
       renderQuizView();
     }
 
-    function shuffleQuiz() {
+    function shuffleOptionsSafe(item) {
+      if (!item || item.qType !== "mc" || !item.q || !Array.isArray(item.q.options) || item.q.options.length !== 4) return item;
+      const opts = item.q.options;
+      if (opts.some((o) => /(Cả A|Tất cả|Đều đúng|A và B|A, B|B và C|A và C|Cả 3|Cả ba)/i.test(String(o || "")))) return item;
+      const pairs = opts.map((text, idx) => ({ text, ok: idx === item.q.correct }));
+      const mixed = shuffleArr(pairs);
+      const newQ = Object.assign({}, item.q, {
+        options: mixed.map((p) => p.text),
+        correct: mixed.findIndex((p) => p.ok)
+      });
+      return Object.assign({}, item, { q: newQ });
+    }
+
+    function retryCurrentQuestion() {
+      const qz = route.quiz; if (!qz || !qz.items.length) return;
+      const item = qz.items[qz.idx];
+      if (!item) return;
+      const prev = qz.sessionAnswers[item.uid];
+      if (prev) {
+        if (prev.ok) qz.correctCount = Math.max(0, qz.correctCount - 1);
+        else qz.wrongCount = Math.max(0, qz.wrongCount - 1);
+        delete qz.sessionAnswers[item.uid];
+      }
+      if (qz._tfDraft) delete qz._tfDraft[item.uid];
+      qz.streak = 0;
+      renderQuizView();
+      toast("Đã đặt lại câu này");
+    }
+
+    function restartQuiz() {
       const qz = route.quiz; if (!qz) return;
-      qz.allItems = shuffleArr(qz.allItems); qz.shuffled = true;
-      applyQuizFilter(qz.filter); toast("Đã trộn câu hỏi");
+      qz.sessionAnswers = {};
+      qz._tfDraft = {};
+      qz.correctCount = 0;
+      qz.wrongCount = 0;
+      qz.streak = 0;
+      qz.filter = "all";
+      qz.items = qz.allItems.slice();
+      qz.idx = 0;
+      if (typeof qz.timerSec === "number") qz.timerSec = 900;
+      renderQuizView();
+      toast("Đã làm lại toàn bộ");
+    }
+
+    function newExamVariant() {
+      const qz = route.quiz; if (!qz) return;
+      const code = Math.floor(1000 + Math.random() * 9000);
+      qz.examCode = code;
+      qz.allItems = shuffleArr(qz.allItems).map((it) => shuffleOptionsSafe(it));
+      qz.shuffled = true;
+      qz.sessionAnswers = {};
+      qz._tfDraft = {};
+      qz.correctCount = 0;
+      qz.wrongCount = 0;
+      qz.streak = 0;
+      qz.filter = "all";
+      qz.items = qz.allItems.slice();
+      qz.idx = 0;
+      if (typeof qz.timerSec === "number") qz.timerSec = 900;
+      renderQuizView();
+      toast(`Đã đổi sang Mã đề ${code}`);
+    }
+
+    function shuffleQuiz() {
+      newExamVariant();
     }
 
     function toggleFlag(uid) {
@@ -1395,6 +1456,11 @@
             <button class="lvl-pill ${qz.levelFilter === 'all' ? 'active' : ''}" onclick="setQuizLevel('all')">Gộp chung</button>
             ${getAvailableLevels(s, qz.baseArgs.kind === "matrix" ? "matrices" : "lessons").map((k) => `<button class="lvl-pill ${qz.levelFilter === k ? 'active' : ''}" onclick="setQuizLevel('${k}')">${esc(LEVEL_LABEL[k] || k)}</button>`).join("")}
           </div>` : ""}
+          <div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:4px;border-top:1px solid var(--border)">
+            <button class="btn btn-soft btn-sm" onclick="retryCurrentQuestion()">↻ Làm lại câu</button>
+            <button class="btn btn-soft btn-sm" onclick="restartQuiz()">↺ Làm lại toàn bộ</button>
+            <button class="btn btn-primary btn-sm" onclick="newExamVariant()">⇄ Đổi mã đề</button>
+          </div>
         </div>` : "";
 
       const progPct = qz.items.length ? Math.round(((qz.idx + 1) / qz.items.length) * 100) : 0;
@@ -1414,7 +1480,7 @@
             <button class="icon-btn ${qz.timerRunning ? 'active' : ''}" id="quizTimerBtn" onclick="toggleTimer()" title="Đồng hồ" style="width:auto;padding:0 8px;gap:4px;font-size:11.5px;font-weight:700">
               <span id="quizTimerText">${formatTimer(qz.timerSec)}</span>
             </button>
-            <button class="icon-btn" onclick="shuffleQuiz()" title="Trộn câu">🔀</button>
+            <button class="icon-btn" onclick="newExamVariant()" title="Đổi mã đề (trộn câu & đáp án)">⇄</button>
           </div>
         </div>
         ${panelHtml}
@@ -1485,8 +1551,11 @@
         ${topBar}
         <div class="q-card">
           <div class="q-tag-row">
-            <span class="chip">${esc(LEVEL_LABEL[item.lk] || item.lk)}${qz.streak >= 3 ? ` · 🔥 ${qz.streak}` : ""}</span>
-            <button class="icon-btn ${isFlagged ? 'active' : ''}" onclick="toggleFlag('${esc(item.uid)}')" title="Gắn cờ (G)" style="width:28px;height:28px">${isFlagged ? '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>' : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>'}</button>
+            <span class="chip">${esc(LEVEL_LABEL[item.lk] || item.lk)}${qz.examCode ? ` · Mã ${qz.examCode}` : ""}${qz.streak >= 3 ? ` · 🔥 ${qz.streak}` : ""}</span>
+            <div style="display:flex;align-items:center;gap:6px">
+              ${sa ? `<button class="btn btn-soft btn-sm" style="padding:3px 9px;font-size:11.5px;height:28px" onclick="retryCurrentQuestion()" title="Làm lại câu này">↻ Làm lại</button>` : ""}
+              <button class="icon-btn ${isFlagged ? 'active' : ''}" onclick="toggleFlag('${esc(item.uid)}')" title="Gắn cờ (G)" style="width:28px;height:28px">${isFlagged ? '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>' : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>'}</button>
+            </div>
           </div>
           ${bodyHtml}
           <div class="q-foot">
