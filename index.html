@@ -1,4 +1,26 @@
 <!DOCTYPE html>
+<!--
+AI_CONTEXT — Sổ Tay Ôn Tập 1–12 (Offline PWA)
+Repo: https://github.com/nhincc123/hoc | Live: https://nhincc123.github.io/hoc/
+Layout (flat root): index.html, manifest.json, icon.svg, lop1.js..lop12.js
+Cache busting: bump ?v=YYYYMMDDx on <script src="lop11.js?v=..."> whenever lop11.js changes.
+
+DATA SCHEMA (lop11.js):
+- Wrapper: window.STUDY_DATA = window.STUDY_DATA || {}; window.STUDY_DATA[11] = { id: 11, name: "Lớp 11", subjects: [...] };
+- 8 subjects: toan, van, anh, hoa, su, dia, ktpl, tin. Each has { id, name, lessons: [...], matrices: [...] }.
+- MC item: { id, question, options: [str,str,str,str], correct: 0..3, explanation: str }
+  CRITICAL: Use "correct" (0-based index), NEVER "answer" (app grades picked === item.q.correct).
+- TF item: { id, context, statements: [{ text, answer: true|false, explanation: str }] }
+  CRITICAL: UI auto-prepends "Đúng · " or "Sai · " before explanation. Do NOT start explanation with "Đúng"/"Sai" or use placeholder text.
+- Short item: { id, question, answer: str, explanation: str }
+- summaryHtml: Ensure balanced <div>/<ul> tags (no nested sibling cards).
+
+RULES FOR FUTURE AI EDITS:
+1. Never drop or overwrite existing questions/subjects unless user explicitly asks.
+2. Always independently solve and verify printed answer keys; flag suspect keys clearly in explanation.
+3. Validate JS syntax with `node --check lop11.js` and audit all MC items for valid numeric `correct` (0..options.length-1).
+4. Return updated index.html + lop11.js (or flat-root zip) and keep this AI_CONTEXT comment intact.
+-->
 <html lang="vi" data-theme="dark" data-accent="emerald">
 <head>
   <meta charset="UTF-8" />
@@ -766,7 +788,7 @@
 
   <div class="toast" id="toast"></div>
 
-  <script src="./lop11.js?v=20261223e"></script>
+  <script src="./lop11.js?v=20261223h"></script>
 
   <script>
   (() => {
