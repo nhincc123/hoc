@@ -17,7 +17,7 @@ DATA SCHEMA (lop11.js):
 
 RULES FOR FUTURE AI EDITS:
 1. Never drop or overwrite existing questions/subjects unless user explicitly asks.
-2. Always independently solve and verify printed answer keys; flag suspect keys clearly in explanation.
+2. Treat printed/circled keys on student review sheets as untrusted; always solve independently and set the TRUE answer in `correct`/`answer`.
 3. Validate JS syntax with `node --check lop11.js` and audit all MC items for valid numeric `correct` (0..options.length-1).
 4. Return updated index.html + lop11.js (or flat-root zip) and keep this AI_CONTEXT comment intact.
 -->
@@ -788,7 +788,7 @@ RULES FOR FUTURE AI EDITS:
 
   <div class="toast" id="toast"></div>
 
-  <script src="./lop11.js?v=20261223h"></script>
+  <script src="./lop11.js?v=20261223i"></script>
 
   <script>
   (() => {
